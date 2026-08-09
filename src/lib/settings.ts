@@ -44,6 +44,18 @@ export type SiteSettings = {
   paymentGateways: PaymentGateways;
   /** Free-trial configuration (teacher-only, opt-in via the subscription UI). */
   freeTrial: FreeTrialSettings;
+  /** Gemini API key (masked in this object; raw resolved via getGeminiApiKey). */
+  geminiApiKey: string;
+  /** Groq API key (masked in this object; raw resolved via getGroqApiKey). */
+  groqApiKey: string;
+  /** Where admins obtain a Gemini key (shown as a link in the UI). */
+  geminiApiUrl: string;
+  /** Where admins obtain a Groq key (shown as a link in the UI). */
+  groqApiUrl: string;
+  /** Master on/off switch for the Gemini provider (admin-controlled). */
+  geminiEnabled: boolean;
+  /** Master on/off switch for the Groq provider (admin-controlled). */
+  groqEnabled: boolean;
 };
 
 export const DEFAULT_FREE_TRIAL: FreeTrialSettings = {
@@ -59,6 +71,12 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   sitePrimaryColor: '#E11D48',
   defaultGateway: 'MANUAL',
   appUrl: '',
+  geminiApiKey: '',
+  groqApiKey: '',
+  geminiApiUrl: 'https://aistudio.google.com/apikey',
+  groqApiUrl: 'https://console.groq.com/keys',
+  geminiEnabled: true,
+  groqEnabled: true,
   paymentGateways: {
     SNIPPE: { enabled: false, publicKey: '', secretKey: '', webhookSecret: '' },
     CLICKPESA: { enabled: false, publicKey: '', secretKey: '', webhookSecret: '' },
@@ -70,7 +88,20 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   freeTrial: { ...DEFAULT_FREE_TRIAL },
 };
 
-export type SiteSettingsInput = Partial<SiteSettings>;
+export type SiteSettingsInput = Partial<SiteSettings> & {
+  /** When true, clears the stored Gemini key (ignores `geminiApiKey`). */
+  clearGeminiApiKey?: boolean;
+  /** When true, clears the stored Groq key (ignores `groqApiKey`). */
+  clearGroqApiKey?: boolean;
+  /** When true, clears the stored Gemini "get key" URL (resets to default). */
+  clearGeminiApiUrl?: boolean;
+  /** When true, clears the stored Groq "get key" URL (resets to default). */
+  clearGroqApiUrl?: boolean;
+  /** When true/false, sets the Gemini provider enabled state. */
+  geminiEnabled?: boolean;
+  /** When true/false, sets the Groq provider enabled state. */
+  groqEnabled?: boolean;
+};
 
 function defaultGateways(): PaymentGateways {
   return JSON.parse(JSON.stringify(DEFAULT_SITE_SETTINGS.paymentGateways));
@@ -97,6 +128,20 @@ function parseJson<T>(raw: string | undefined, fallback: T): T {
   }
 }
 
+/** Parse a stored 'true'/'false' string into a boolean (default true). */
+function parseBool(raw: string | undefined, fallback = true): boolean {
+  if (raw === undefined) return fallback;
+  return raw.trim().toLowerCase() !== 'false';
+}
+
+/** Mask a secret for display: returns "" when empty, else "••••wxyz". */
+function maskKey(raw: string | undefined): string {
+  const v = (raw ?? '').trim();
+  if (!v) return '';
+  if (v.length <= 4) return `••••${v}`;
+  return `••••${v.slice(-4)}`;
+}
+
 /** Full settings object: persisted values merged over defaults. */
 export async function getSiteSettings(): Promise<SiteSettings> {
   const rows = await readRows();
@@ -114,6 +159,11 @@ export async function getSiteSettings(): Promise<SiteSettings> {
     terms: typeof storedTrial.terms === 'string' ? storedTrial.terms : DEFAULT_FREE_TRIAL.terms,
   };
 
+  const geminiEffective =
+    rows.geminiApiKey?.trim() || process.env.GEMINI_API_KEY?.trim() || '';
+  const groqEffective =
+    rows.groqApiKey?.trim() || process.env.GROQ_API_KEY?.trim() || '';
+
   return {
     siteName: rows.siteName ?? DEFAULT_SITE_SETTINGS.siteName,
     siteTagline: rows.siteTagline ?? DEFAULT_SITE_SETTINGS.siteTagline,
@@ -123,6 +173,12 @@ export async function getSiteSettings(): Promise<SiteSettings> {
     appUrl: rows.appUrl ?? DEFAULT_SITE_SETTINGS.appUrl,
     paymentGateways: gateways,
     freeTrial: trial,
+    geminiApiKey: maskKey(geminiEffective),
+    groqApiKey: maskKey(groqEffective),
+    geminiApiUrl: rows.geminiApiUrl ?? DEFAULT_SITE_SETTINGS.geminiApiUrl,
+    groqApiUrl: rows.groqApiUrl ?? DEFAULT_SITE_SETTINGS.groqApiUrl,
+    geminiEnabled: parseBool(rows.geminiEnabled, true),
+    groqEnabled: parseBool(rows.groqEnabled, true),
   };
 }
 
@@ -155,6 +211,41 @@ export async function updateSiteSettings(input: SiteSettingsInput): Promise<Site
   if (typeof input.appUrl === 'string') {
     updates.push({ key: 'appUrl', value: input.appUrl.trim().slice(0, 2_000) });
   }
+
+  // AI provider keys. Empty value with no clear flag = leave unchanged, so we
+  // never wipe a key when the admin simply re-saves without typing a new one.
+  if (input.clearGeminiApiKey) {
+    updates.push({ key: 'geminiApiKey', value: '' });
+  } else if (typeof input.geminiApiKey === 'string' && input.geminiApiKey.trim().length > 0) {
+    updates.push({ key: 'geminiApiKey', value: input.geminiApiKey.trim() });
+  }
+  if (input.clearGroqApiKey) {
+    updates.push({ key: 'groqApiKey', value: '' });
+  } else if (typeof input.groqApiKey === 'string' && input.groqApiKey.trim().length > 0) {
+    updates.push({ key: 'groqApiKey', value: input.groqApiKey.trim() });
+  }
+
+  // "Get API key" URLs. Empty + clear flag resets to the default; otherwise a
+  // non-empty value is stored.
+  if (input.clearGeminiApiUrl) {
+    updates.push({ key: 'geminiApiUrl', value: DEFAULT_SITE_SETTINGS.geminiApiUrl });
+  } else if (typeof input.geminiApiUrl === 'string' && input.geminiApiUrl.trim().length > 0) {
+    updates.push({ key: 'geminiApiUrl', value: input.geminiApiUrl.trim().slice(0, 2_000) });
+  }
+  if (input.clearGroqApiUrl) {
+    updates.push({ key: 'groqApiUrl', value: DEFAULT_SITE_SETTINGS.groqApiUrl });
+  } else if (typeof input.groqApiUrl === 'string' && input.groqApiUrl.trim().length > 0) {
+    updates.push({ key: 'groqApiUrl', value: input.groqApiUrl.trim().slice(0, 2_000) });
+  }
+
+  // Provider master on/off switches.
+  if (typeof input.geminiEnabled === 'boolean') {
+    updates.push({ key: 'geminiEnabled', value: input.geminiEnabled ? 'true' : 'false' });
+  }
+  if (typeof input.groqEnabled === 'boolean') {
+    updates.push({ key: 'groqEnabled', value: input.groqEnabled ? 'true' : 'false' });
+  }
+
   if (input.paymentGateways && typeof input.paymentGateways === 'object') {
     const merged = defaultGateways();
     const current = await getSiteSettings();
@@ -225,6 +316,64 @@ export async function getGatewaySecret(gateway: string): Promise<string> {
 export async function getAppUrl(): Promise<string> {
   const settings = await getSiteSettings();
   return (settings.appUrl || process.env.APP_URL || '').trim().replace(/\/$/, '');
+}
+
+/**
+ * Gemini API key: admin setting first, environment variable as fallback.
+ * Used by the LLM helpers so admins can configure providers from the dashboard.
+ */
+export async function getGeminiApiKey(): Promise<string> {
+  try {
+    const row = await prisma.siteSetting.findUnique({ where: { key: 'geminiApiKey' } });
+    const db = row?.value?.trim();
+    if (db) return db;
+  } catch {
+    /* fall through to env */
+  }
+  return (process.env.GEMINI_API_KEY ?? '').trim();
+}
+
+/**
+ * Groq API key: admin setting first, environment variable as fallback.
+ * Used by the Exam Editor header extraction (primary small-model provider).
+ */
+export async function getGroqApiKey(): Promise<string> {
+  try {
+    const row = await prisma.siteSetting.findUnique({ where: { key: 'groqApiKey' } });
+    const db = row?.value?.trim();
+    if (db) return db;
+  } catch {
+    /* fall through to env */
+  }
+  return (process.env.GROQ_API_KEY ?? '').trim();
+}
+
+/**
+ * Gemini provider master switch: admin setting first (defaults to ON when
+ * unset). When off, the Exam Editor skips Gemini entirely.
+ */
+export async function getGeminiEnabled(): Promise<boolean> {
+  try {
+    const row = await prisma.siteSetting.findUnique({ where: { key: 'geminiEnabled' } });
+    if (row == null) return true;
+    return row.value.trim().toLowerCase() !== 'false';
+  } catch {
+    return true;
+  }
+}
+
+/**
+ * Groq provider master switch: admin setting first (defaults to ON when
+ * unset). When off, the Exam Editor skips Groq and uses Gemini (if enabled).
+ */
+export async function getGroqEnabled(): Promise<boolean> {
+  try {
+    const row = await prisma.siteSetting.findUnique({ where: { key: 'groqEnabled' } });
+    if (row == null) return true;
+    return row.value.trim().toLowerCase() !== 'false';
+  } catch {
+    return true;
+  }
 }
 
 /**

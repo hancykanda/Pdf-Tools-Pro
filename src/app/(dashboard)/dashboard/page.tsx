@@ -215,6 +215,7 @@ export default async function DashboardPage() {
             {[
               'AI PDF Editor',
               'Exam Generator',
+              'Exam Editor',
               'Question Bank',
               'Lesson Plans',
               'OCR + Organize',

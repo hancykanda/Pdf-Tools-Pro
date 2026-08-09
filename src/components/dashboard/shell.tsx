@@ -15,6 +15,7 @@ import {
   ClipboardList,
   GraduationCap,
   Settings,
+  FileEdit,
   LogOut,
   ChevronRight,
   Menu,
@@ -76,6 +77,7 @@ const premiumNav: NavItem[] = [
   { name: 'Question Bank', href: '/questions', icon: FileQuestion, premium: true },
   { name: 'Papers Bank', href: '/papers', icon: BookOpen, premium: true },
   { name: 'Exam Generator', href: '/exam-generator', icon: ClipboardList, premium: true },
+  { name: 'Exam Editor', href: '/exam-editor', icon: FileEdit, premium: true },
   { name: 'Lesson Plans', href: '/lesson-plans', icon: GraduationCap, premium: true },
   { name: 'Settings', href: '/settings', icon: Settings },
 ];

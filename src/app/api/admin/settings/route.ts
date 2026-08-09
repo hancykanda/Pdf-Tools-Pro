@@ -60,6 +60,14 @@ export async function PUT(request: NextRequest) {
     if (typeof body.siteLogoUrl === 'string') patch.siteLogoUrl = body.siteLogoUrl;
     if (typeof body.sitePrimaryColor === 'string') patch.sitePrimaryColor = body.sitePrimaryColor;
     if (typeof body.defaultGateway === 'string') patch.defaultGateway = body.defaultGateway;
+    if (typeof body.geminiApiKey === 'string') patch.geminiApiKey = body.geminiApiKey;
+    if (typeof body.groqApiKey === 'string') patch.groqApiKey = body.groqApiKey;
+    if (body.clearGeminiApiKey) patch.clearGeminiApiKey = true;
+    if (body.clearGroqApiKey) patch.clearGroqApiKey = true;
+    if (typeof body.geminiApiUrl === 'string') patch.geminiApiUrl = body.geminiApiUrl;
+    if (typeof body.groqApiUrl === 'string') patch.groqApiUrl = body.groqApiUrl;
+    if (typeof body.geminiEnabled === 'boolean') patch.geminiEnabled = body.geminiEnabled;
+    if (typeof body.groqEnabled === 'boolean') patch.groqEnabled = body.groqEnabled;
     const gateways = sanitizeGateways(body.paymentGateways);
     if (gateways) patch.paymentGateways = gateways;
 

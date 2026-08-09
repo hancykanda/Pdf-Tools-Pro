@@ -1,23 +1,22 @@
 import { GoogleGenerativeAI } from '@google/generative-ai';
+import { getGeminiApiKey } from './settings';
 
-const apiKey = process.env.GEMINI_API_KEY;
-
-export function getGenerativeModel(modelName = 'gemini-2.0-flash') {
-  if (!apiKey) {
-    throw new Error('GEMINI_API_KEY is not set');
-  }
+function createModel(apiKey: string, modelName: string) {
   const genAI = new GoogleGenerativeAI(apiKey);
   return genAI.getGenerativeModel({ model: modelName });
 }
 
 export async function generateWithGemini(
   prompt: string,
-  files?: { mimeType: string; data: string }[]
+  files?: { mimeType: string; data: string }[],
+  modelName = 'gemini-2.0-flash'
 ) {
+  const apiKey = await getGeminiApiKey();
   if (!apiKey) {
     throw new Error('GEMINI_API_KEY is not set');
   }
-  const model = getGenerativeModel();
+  const model = createModel(apiKey, modelName);
+
   const parts: (string | { inlineData: { mimeType: string; data: string } })[] = files
     ? files.map((file) => ({ inlineData: file }))
     : [];

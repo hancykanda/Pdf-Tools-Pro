@@ -50,6 +50,7 @@ export const PREMIUM_TOOLS: FeatureItem[] = [
   { id: 'questions', label: 'Question Bank' },
   { id: 'papers', label: 'Papers Bank' },
   { id: 'exam-generator', label: 'Exam Generator' },
+  { id: 'exam-editor', label: 'Exam Editor' },
   { id: 'lesson-plans', label: 'Lesson Plans' },
   { id: 'remove-watermark', label: 'Remove Watermark' },
 ];

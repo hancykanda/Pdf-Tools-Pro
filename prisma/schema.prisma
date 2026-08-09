@@ -194,6 +194,19 @@ model LessonPlan {
 
 
 
+model HeaderExtraction {
+  id              String   @id @default(cuid())
+  teacherId       String
+  examFileName    String
+  providerUsed    String
+  modelUsed       String
+  extractedFields String   @db.Text // JSON: HeaderFieldValues
+  selectedLayout  String?
+  createdAt       DateTime @default(now())
+
+  @@index([teacherId])
+}
+
 model SiteSetting {
   id        String   @id @default(cuid())
   key       String   @unique

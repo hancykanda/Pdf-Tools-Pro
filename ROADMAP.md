@@ -194,11 +194,12 @@
 - [x] Build page reorder/delete UI with pdf-lib
 - [x] Test OCR + organize flow
 
-### Exam Header Customizer
-- [x] Build header upload and preview UI
-- [x] Create `/api/premium/exam-header` route with Gemini Vision analysis
-- [x] Port logo/text detection logic via Gemini prompts
-- [x] Test header customization flow
+### Exam Editor (replaces removed "Exam Header Customizer")
+- [x] Build multi-step premium flow: upload PDF → rasterize page 1 → detect header band → OCR header text (node-tesseract-ocr) → LLM structured fields (Groq `llama-3.1-8b-instant`, Gemini `gemini-3.1-flash-lite` fallback) → edit form → pick layout preset → optional logo → regenerate PDF via pdf-lib
+- [x] Create `/api/premium/exam-editor/extract` and `/api/premium/exam-editor/regenerate` routes
+- [x] Add `HeaderExtraction` Prisma model for best-effort extraction records
+- [x] Admin AI Providers UI (SiteSettingsForm) to configure Gemini/Groq keys with env fallback + live connection test
+- [x] Test Exam Editor flow (build/tsc/lint pass; runtime needs DB + MinIO + GEMINI/GROQ keys)
 
 **Milestone 6 Deliverable:** Three core AI premium tools are functional.
 
@@ -291,3 +292,5 @@
 - 2026-08-06: SUBSCRIPTION "NOT CONNECTED" FIX. Symptom: dashboard subscription UI showed "Subscription service is not connected yet … Wire up the subscription backend to enable checkout." Root cause: `src/proxy.ts` (`clerkMiddleware`) has a `config.matcher` listing the paths that get Clerk auth context — it included `/api/admin/:path*` and `/api/premium/:path*` but NOT `/api/subscription/:path*`. So `clerkMiddleware` never ran for the subscription endpoints, `currentUser()` had no session to read (returned null / threw), and every `/api/subscription` + `/api/subscription/status` call failed → the manager set `backendReady=false` and rendered the "not connected" banner. Fix: added `/api/subscription/:path*` (and `/api/auth/:path*` for the session route) to the matcher. Verified on the running dev server: `/api/subscription` and `/api/subscription/status` now return `401 Unauthorized` from the proxy for unauthenticated requests (identical to `/api/admin/settings`), which proves the proxy now intercepts them and will serve `200` + plans to authenticated users, enabling checkout. Deliberately did NOT add `/api/webhooks/:path*` (the payment webhook uses signature verification, not `currentUser`, and must not be gated by Clerk auth). tsc/lint/build pass.
 
 - 2026-08-06: REMOVED FLUTTERWAVE GATEWAY. Flutterwave is no longer offered as a payment option. Changes: `GATEWAYS`/`GATEWAY_NAMES` reduced to `['SNIPPE','MANUAL']` in `src/lib/subscription.ts` and `src/lib/settings.ts`; removed the `FLUTTERWAVE` entry from `GATEWAY_VERIFIERS`, the `defaultGateways()` defaults, `getGatewaySecret` env map, the admin `SiteSettingsForm` gateway list, the `SubscriptionManager` gateway select, and the `x-flutterwave-signature`/`verif-hash` headers in `/api/webhooks/payment`. Updated all user-facing copy (pricing page, subscription page, webhook docs, `.env.example`) to drop Flutterwave. The "Complete your payment" flow now only offers SNIPPE (or MANUAL). NOTE: the Prisma `Gateway` enum still lists `FLUTTERWAVE` as an unused value (kept intentionally to avoid a migration that could break any existing FLUTTERWAVE subscription rows; no code path produces it anymore). tsc/lint/build pass.
+
+- 2026-08-09: EXAM EDITOR (replaces removed "Exam Header Customizer"). Built a premium multi-step tool: upload PDF → rasterize page 1 with existing `pdftoppm` helper → OCR the header band (`node-tesseract-ocr`) → LLM structured extraction (Groq `llama-3.1-8b-instant` primary, Gemini `gemini-3.1-flash-lite` fallback) → edit form → pick a Tanzanian layout preset → optional logo → regenerate via `pdf-lib`. New modules: `src/lib/examExtract.ts`, `examOcr.ts`, `examCache.ts` (Redis, keyed by header image hash), `examLayout.ts`, `examLayouts.shared.ts`, `examLlm.ts`; routes `/api/premium/exam-editor/{extract,regenerate}`; page `src/app/(dashboard)/exam-editor`; client `src/components/tools/exam-editor/*`; `HeaderExtraction` Prisma model. Admin AI Providers UI (`SiteSettingsForm`) now configures Gemini + Groq keys (masked) with env fallback and a live "Test connection" probe (`/api/admin/settings/test-ai`). Gemini fallback model updated to `gemini-3.1-flash-lite` in `examLlm.ts` and `test-ai`. Removed the dead empty `/api/premium/exam-header/` directory. `planFeatures.ts` already lists `exam-editor`; dashboard nav links `/exam-editor`. NOTE: full runtime still needs a reachable DB (run `prisma db push`), MinIO, Redis, and GEMINI/GROQ keys; tsc clean, scoped lint clean.

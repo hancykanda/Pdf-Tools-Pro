@@ -19,6 +19,7 @@ const PREMIUM_PAGES = [
   '/questions',
   '/papers',
   '/exam-generator',
+  '/exam-editor',
   '/lesson-plans',
   '/settings',
 ];
@@ -140,6 +141,7 @@ export const config = {
     '/questions/:path*',
     '/papers/:path*',
     '/exam-generator/:path*',
+    '/exam-editor/:path*',
     '/lesson-plans/:path*',
     '/settings/:path*',
     '/tools/:path*',

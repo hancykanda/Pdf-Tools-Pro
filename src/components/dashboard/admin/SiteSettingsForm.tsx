@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { Save, Upload, Trash2, Loader2, CreditCard, Palette, Sparkles } from 'lucide-react';
+import { Save, Upload, Trash2, Loader2, CreditCard, Palette, Sparkles, Bot, KeyRound, ExternalLink, CheckCircle2, XCircle } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Switch } from '@/components/ui/switch';
@@ -43,6 +43,18 @@ type Settings = {
   appUrl: string;
   paymentGateways: Record<string, GatewayConfig>;
   freeTrial: FreeTrialConfig;
+  /** Masked Gemini key (e.g. "••••wxyz") — empty when unset. */
+  geminiApiKey: string;
+  /** Masked Groq key — empty when unset. */
+  groqApiKey: string;
+  /** Link where admins obtain a Gemini key. */
+  geminiApiUrl: string;
+  /** Link where admins obtain a Groq key. */
+  groqApiUrl: string;
+  /** Master on/off for the Gemini provider. */
+  geminiEnabled: boolean;
+  /** Master on/off for the Groq provider. */
+  groqEnabled: boolean;
 };
 
 const EMPTY: Settings = {
@@ -52,6 +64,12 @@ const EMPTY: Settings = {
   sitePrimaryColor: '#E11D48',
   defaultGateway: 'MANUAL',
   appUrl: '',
+  geminiApiKey: '',
+  groqApiKey: '',
+  geminiApiUrl: 'https://aistudio.google.com/apikey',
+  groqApiUrl: 'https://console.groq.com/keys',
+  geminiEnabled: true,
+  groqEnabled: true,
     paymentGateways: {
       SNIPPE: { enabled: false, publicKey: '', secretKey: '', webhookSecret: '' },
       CLICKPESA: { enabled: false, publicKey: '', secretKey: '', webhookSecret: '' },
@@ -64,6 +82,36 @@ export function SiteSettingsForm() {
   const [settings, setSettings] = React.useState<Settings>(EMPTY);
   const [loading, setLoading] = React.useState(true);
   const [saving, setSaving] = React.useState(false);
+  // Typed key values (never pre-filled with the masked stored value).
+  const [geminiKeyInput, setGeminiKeyInput] = React.useState('');
+  const [groqKeyInput, setGroqKeyInput] = React.useState('');
+  const [clearGemini, setClearGemini] = React.useState(false);
+  const [clearGroq, setClearGroq] = React.useState(false);
+  // Editable "get API key" URLs (initialized from settings on load).
+  const [geminiUrl, setGeminiUrl] = React.useState('');
+  const [groqUrl, setGroqUrl] = React.useState('');
+  // Per-provider master on/off switches.
+  const [geminiEnabled, setGeminiEnabled] = React.useState(true);
+  const [groqEnabled, setGroqEnabled] = React.useState(true);
+  // Per-provider test state.
+  const [geminiTest, setGeminiTest] = React.useState<{ testing: boolean; result: { ok: boolean; message: string } | null }>({ testing: false, result: null });
+  const [groqTest, setGroqTest] = React.useState<{ testing: boolean; result: { ok: boolean; message: string } | null }>({ testing: false, result: null });
+
+  async function testProvider(provider: 'gemini' | 'groq') {
+    const setTest = provider === 'gemini' ? setGeminiTest : setGroqTest;
+    setTest({ testing: true, result: null });
+    try {
+      const res = await fetch('/api/admin/settings/test-ai', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ provider }),
+      });
+      const data = await res.json();
+      setTest({ testing: false, result: { ok: Boolean(data.ok), message: data.message || (res.ok ? 'OK' : 'Failed') } });
+    } catch (e) {
+      setTest({ testing: false, result: { ok: false, message: e instanceof Error ? e.message : 'Test request failed' } });
+    }
+  }
 
   React.useEffect(() => {
     let cancelled = false;
@@ -72,7 +120,13 @@ export function SiteSettingsForm() {
         const res = await fetch('/api/admin/settings');
         if (res.ok) {
           const data = await res.json();
-          if (!cancelled) setSettings({ ...EMPTY, ...data, paymentGateways: { ...EMPTY.paymentGateways, ...(data.paymentGateways || {}) }, freeTrial: { ...EMPTY.freeTrial, ...(data.freeTrial || {}) } });
+          if (!cancelled) {
+            setSettings({ ...EMPTY, ...data, paymentGateways: { ...EMPTY.paymentGateways, ...(data.paymentGateways || {}) }, freeTrial: { ...EMPTY.freeTrial, ...(data.freeTrial || {}) } });
+            setGeminiUrl(data.geminiApiUrl || EMPTY.geminiApiUrl);
+            setGroqUrl(data.groqApiUrl || EMPTY.groqApiUrl);
+            setGeminiEnabled(Boolean(data.geminiEnabled ?? true));
+            setGroqEnabled(Boolean(data.groqEnabled ?? true));
+          }
         } else if (res.status === 403) {
           if (!cancelled) toast('Admins only', { variant: 'error' });
         }
@@ -108,15 +162,47 @@ export function SiteSettingsForm() {
   async function save() {
     setSaving(true);
     try {
+      // Override the masked display values with the actual typed inputs, and
+      // pass clear flags so the backend can wipe a key when requested.
+      const payload = {
+        ...settings,
+        geminiApiKey: geminiKeyInput,
+        groqApiKey: groqKeyInput,
+        geminiApiUrl: geminiUrl,
+        groqApiUrl: groqUrl,
+        geminiEnabled,
+        groqEnabled,
+        clearGeminiApiKey: clearGemini,
+        clearGroqApiKey: clearGroq,
+      };
       const res = await fetch('/api/admin/settings', {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(settings),
+        body: JSON.stringify(payload),
       });
       if (!res.ok) {
         const data = await res.json().catch(() => null);
         throw new Error(data?.error || `Save failed (${res.status})`);
       }
+      // Reflect the server's returned state locally so the "Set" badge updates
+      // immediately and the typed key clears (we never echo secrets back).
+      const updated = await res.json().catch(() => null);
+      if (updated) {
+        setSettings((s) => ({
+          ...s,
+          ...updated,
+          paymentGateways: { ...s.paymentGateways, ...(updated.paymentGateways || {}) },
+          freeTrial: { ...s.freeTrial, ...(updated.freeTrial || {}) },
+        }));
+        setGeminiUrl(updated.geminiApiUrl || geminiUrl);
+        setGroqUrl(updated.groqApiUrl || groqUrl);
+        setGeminiEnabled(Boolean(updated.geminiEnabled ?? true));
+        setGroqEnabled(Boolean(updated.groqEnabled ?? true));
+      }
+      setGeminiKeyInput('');
+      setGroqKeyInput('');
+      setClearGemini(false);
+      setClearGroq(false);
       toast('Settings saved', { variant: 'success' });
     } catch (e) {
       toast(e instanceof Error ? e.message : 'Failed to save settings', { variant: 'error' });
@@ -135,15 +221,18 @@ export function SiteSettingsForm() {
 
   return (
     <Tabs defaultValue="general" className="space-y-6">
-      <TabsList>
-        <TabsTrigger value="general">
+      <TabsList className="w-full max-w-full shrink-0 overflow-x-auto overflow-y-hidden flex-nowrap justify-start rounded-md bg-muted p-1 text-muted-foreground [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <TabsTrigger value="general" className="shrink-0">
           <Palette className="w-4 h-4 mr-1.5" /> General
         </TabsTrigger>
-        <TabsTrigger value="gateways">
+        <TabsTrigger value="gateways" className="shrink-0">
           <CreditCard className="w-4 h-4 mr-1.5" /> Payment Gateways
         </TabsTrigger>
-        <TabsTrigger value="freetrial">
+        <TabsTrigger value="freetrial" className="shrink-0">
           <Sparkles className="w-4 h-4 mr-1.5" /> Free Trial
+        </TabsTrigger>
+        <TabsTrigger value="ai" className="shrink-0">
+          <Bot className="w-4 h-4 mr-1.5" /> AI Providers
         </TabsTrigger>
       </TabsList>
 
@@ -437,6 +526,68 @@ export function SiteSettingsForm() {
         </Card>
       </TabsContent>
 
+      <TabsContent value="ai">
+        <Card>
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2">
+              <KeyRound className="w-5 h-5 text-primary" /> AI Provider API Keys
+            </CardTitle>
+            <CardDescription>
+              Configure the models used by AI features (e.g. Exam Editor header extraction).
+              Keys are stored server-side and take precedence over environment variables.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="space-y-6">
+            <ProviderToggle
+              label="Gemini"
+              description="Used as the fallback model and by summarizer / translator / OCR tools."
+              enabled={geminiEnabled}
+              onEnabledChange={setGeminiEnabled}
+            />
+            <ApiKeyField
+              label="Gemini API Key"
+              description="Used as the Exam Editor fallback model (gemini-3.1-flash-lite) and by summarizer / translator / OCR tools."
+              masked={settings.geminiApiKey}
+              value={geminiKeyInput}
+              onChange={setGeminiKeyInput}
+              onClear={() => {
+                setGeminiKeyInput('');
+                setClearGemini(true);
+              }}
+              clearable={Boolean(settings.geminiApiKey)}
+              url={geminiUrl}
+              onUrlChange={setGeminiUrl}
+              testing={geminiTest.testing}
+              testResult={geminiTest.result}
+              onTest={() => testProvider('gemini')}
+            />
+            <ProviderToggle
+              label="Groq"
+              description="Primary Exam Editor model (llama-3.1-8b-instant). If disabled, the tool falls back to Gemini."
+              enabled={groqEnabled}
+              onEnabledChange={setGroqEnabled}
+            />
+            <ApiKeyField
+              label="Groq API Key"
+              description="Primary Exam Editor model (llama-3.1-8b-instant). If unset or failing, the tool falls back to Gemini."
+              masked={settings.groqApiKey}
+              value={groqKeyInput}
+              onChange={setGroqKeyInput}
+              onClear={() => {
+                setGroqKeyInput('');
+                setClearGroq(true);
+              }}
+              clearable={Boolean(settings.groqApiKey)}
+              url={groqUrl}
+              onUrlChange={setGroqUrl}
+              testing={groqTest.testing}
+              testResult={groqTest.result}
+              onTest={() => testProvider('groq')}
+            />
+          </CardContent>
+        </Card>
+      </TabsContent>
+
       <div className="flex justify-end">
         <Button onClick={save} disabled={saving}>
           {saving ? <Loader2 className="w-4 h-4 animate-spin" /> : <Save className="w-4 h-4" />}
@@ -444,5 +595,166 @@ export function SiteSettingsForm() {
         </Button>
       </div>
     </Tabs>
+  );
+}
+
+/** A labelled on/off switch row used to enable/disable an AI provider. */
+function ProviderToggle({
+  label,
+  description,
+  enabled,
+  onEnabledChange,
+}: {
+  label: string;
+  description: string;
+  enabled: boolean;
+  onEnabledChange: (v: boolean) => void;
+}) {
+  return (
+    <div className="flex items-center justify-between gap-3 rounded-xl border p-4">
+      <div className="space-y-0.5">
+        <Label htmlFor={`enable-${label}`}>{label}</Label>
+        <p className="text-xs text-muted-foreground">{description}</p>
+      </div>
+      <div className="flex items-center gap-2">
+        <span
+          className={
+            enabled
+              ? 'text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700'
+              : 'text-[11px] font-medium px-2 py-0.5 rounded-full bg-gray-100 text-gray-500'
+          }
+        >
+          {enabled ? 'Enabled' : 'Disabled'}
+        </span>
+        <Switch
+          id={`enable-${label}`}
+          checked={enabled}
+          onCheckedChange={onEnabledChange}
+        />
+      </div>
+    </div>
+  );
+}
+
+function ApiKeyField({
+  label,
+  description,
+  masked,
+  value,
+  onChange,
+  onClear,
+  clearable,
+  url,
+  onUrlChange,
+  testing,
+  testResult,
+  onTest,
+}: {
+  label: string;
+  description: string;
+  masked: string;
+  value: string;
+  onChange: (v: string) => void;
+  onClear: () => void;
+  clearable: boolean;
+  url?: string;
+  onUrlChange?: (v: string) => void;
+  testing?: boolean;
+  testResult?: { ok: boolean; message: string } | null;
+  onTest?: () => void;
+}) {
+  const safeUrl = (url || '').trim();
+  return (
+    <div className="space-y-3 rounded-xl border p-4">
+      <div className="flex items-center justify-between gap-3">
+        <Label htmlFor={`key-${label}`}>{label}</Label>
+        <span
+          className={
+            masked
+              ? 'text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700'
+              : 'text-[11px] font-medium px-2 py-0.5 rounded-full bg-gray-100 text-gray-500'
+          }
+        >
+          {masked ? `Set (${masked})` : 'Not set (env fallback)'}
+        </span>
+      </div>
+
+      <div className="flex items-center gap-2">
+        <Input
+          id={`key-${label}`}
+          type="password"
+          autoComplete="off"
+          value={value}
+          onChange={(e) => onChange(e.target.value)}
+          placeholder="Paste a new key to set or update"
+        />
+        {clearable && (
+          <Button variant="outline" size="sm" type="button" onClick={onClear}>
+            <Trash2 className="w-4 h-4" /> Clear
+          </Button>
+        )}
+      </div>
+
+      {masked && (
+        <p className="text-xs text-emerald-600">
+          Key is stored ({masked}). Leave the field blank to keep it, paste a new key to replace it, or
+          use <span className="font-medium">Clear</span> to remove it.
+        </p>
+      )}
+
+      {onUrlChange && (
+        <div>
+          <Label htmlFor={`url-${label}`} className="text-xs">
+            Get API key URL
+          </Label>
+          <div className="mt-1 flex items-center gap-2">
+            <Input
+              id={`url-${label}`}
+              type="url"
+              value={url || ''}
+              onChange={(e) => onUrlChange(e.target.value)}
+              placeholder="https://…"
+            />
+            {safeUrl && (
+              <a
+                href={safeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline whitespace-nowrap"
+              >
+                <ExternalLink className="w-3.5 h-3.5" /> Open
+              </a>
+            )}
+          </div>
+        </div>
+      )}
+
+      {onTest && (
+        <div className="flex items-center gap-3">
+          <Button variant="secondary" size="sm" type="button" onClick={onTest} disabled={testing}>
+            {testing ? <Loader2 className="w-4 h-4 animate-spin" /> : <CheckCircle2 className="w-4 h-4" />}
+            Test connection
+          </Button>
+          {testResult && (
+            <span
+              className={
+                testResult.ok
+                  ? 'inline-flex items-center gap-1 text-xs font-medium text-emerald-700'
+                  : 'inline-flex items-center gap-1 text-xs font-medium text-red-600'
+              }
+            >
+              {testResult.ok ? (
+                <CheckCircle2 className="w-3.5 h-3.5" />
+              ) : (
+                <XCircle className="w-3.5 h-3.5" />
+              )}
+              {testResult.message}
+            </span>
+          )}
+        </div>
+      )}
+
+      <p className="text-xs text-muted-foreground">{description}</p>
+    </div>
   );
 }
