@@ -4,7 +4,8 @@ import { getCurrentUser, hasPremiumAccess } from '@/lib/auth';
 import { rejectOversized } from '@/lib/limit';
 import { clientIp, rateLimit } from '@/lib/ratelimit';
 import { renderHeader, type LogoInput } from '@/lib/examLayout';
-import { getLayout, type HeaderFieldValues } from '@/lib/examLayouts.shared';
+import { getLayout, type HeaderFieldValues, type HeaderStyles } from '@/lib/examLayouts.shared';
+import { pdfToImages } from '@/lib/pdftoppm';
 import { prisma } from '@/lib/prisma';
 
 export const dynamic = 'force-dynamic';
@@ -34,12 +35,21 @@ export async function POST(request: NextRequest) {
     const formData = await request.formData();
     const file = formData.get('file') as File | null;
     const logoFile = formData.get('logo') as File | null;
-    const layout = (formData.get('layout') as string) || 'no-logo';
+    const layout = (formData.get('layout') as string) || 'standard-centered';
     const fieldsRaw = formData.get('fields') as string | null;
     const headerHeightPoints = Number(formData.get('headerHeightPoints') || '0') || undefined;
     const examFileName = (formData.get('examFileName') as string) || 'exam.pdf';
     const providerUsed = (formData.get('providerUsed') as string) || 'unknown';
     const modelUsed = (formData.get('modelUsed') as string) || 'unknown';
+
+    // Manual-boundary override analytics (sent by the client when the teacher
+    // drags the header boundary). All best-effort: missing values just mean
+    // "not overridden / unknown".
+    const manualOverrideRaw = formData.get('manualOverride');
+    const manualOverride = manualOverrideRaw === 'true' || manualOverrideRaw === '1';
+    const autoDetectedFraction = Number(formData.get('autoDetectedFraction') || 'NaN');
+    const finalFraction = Number(formData.get('finalFraction') || 'NaN');
+    const detectMethod = (formData.get('detectMethod') as string) || 'unknown';
 
     if (!file) return NextResponse.json({ error: 'PDF file is required' }, { status: 400 });
 
@@ -82,6 +92,15 @@ export async function POST(request: NextRequest) {
     const detectedHeight =
       headerHeightPoints && headerHeightPoints > 0 ? headerHeightPoints : page.getHeight() * 0.3;
 
+    // Per-block font size + style (bold / italic / underline) chosen by the teacher.
+    let styles: HeaderStyles | undefined;
+    try {
+      const raw = formData.get('styles') as string | null;
+      if (raw) styles = JSON.parse(raw) as HeaderStyles;
+    } catch {
+      styles = undefined;
+    }
+
     await renderHeader({
       pdfDoc,
       page,
@@ -89,11 +108,14 @@ export async function POST(request: NextRequest) {
       fields,
       logo,
       headerHeight: detectedHeight,
+      styles,
     });
 
     const outBytes = await pdfDoc.save();
 
     // Persist a best-effort extraction record (does not block the download).
+    // Logs both the auto-detected boundary and the final (possibly manually
+    // overridden) boundary so we can measure detector quality over time.
     try {
       await prisma.headerExtraction.create({
         data: {
@@ -103,20 +125,37 @@ export async function POST(request: NextRequest) {
           modelUsed,
           extractedFields: JSON.stringify(fields),
           selectedLayout: layout,
+          manualOverride,
+          detectMethod,
+          autoDetectedFraction: Number.isFinite(autoDetectedFraction) ? autoDetectedFraction : null,
+          finalFraction: Number.isFinite(finalFraction) ? finalFraction : null,
         },
       });
     } catch (dbErr) {
       console.warn('[exam-editor] failed to store header extraction record:', dbErr);
     }
 
+    // Rasterize page 1 of the generated PDF to a PNG so the client can show a
+    // real visual preview in the popup (browser PDF viewers are unreliable in
+    // an <iframe>). Base64 keeps it in the same JSON response as the PDF.
+    let previewBase64 = '';
+    try {
+      const raster = await pdfToImages(Buffer.from(outBytes), {
+        dpi: 110,
+        format: 'png',
+        firstPage: 1,
+        lastPage: 1,
+      });
+      previewBase64 = raster.images[0].toString('base64');
+    } catch (rasterErr) {
+      console.warn('[exam-editor] preview rasterization failed:', rasterErr);
+    }
+
     const safeName = examFileName.replace(/\.pdf$/i, '') + '-edited.pdf';
-    return new Response(Buffer.from(outBytes), {
-      status: 200,
-      headers: {
-        'Content-Type': 'application/pdf',
-        'Content-Disposition': `attachment; filename="${safeName}"`,
-        'Content-Length': String(outBytes.length),
-      },
+    return NextResponse.json({
+      fileName: safeName,
+      pdf: Buffer.from(outBytes).toString('base64'),
+      preview: previewBase64,
     });
   } catch (error) {
     console.error('[exam-editor] regenerate failed:', error);

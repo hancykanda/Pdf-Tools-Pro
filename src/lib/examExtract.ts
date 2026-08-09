@@ -9,7 +9,7 @@ import { PDFDocument } from 'pdf-lib';
 import { pdfToImages } from './pdftoppm';
 import { detectSafeZone, ocrHeaderText, headerRegion } from './examOcr';
 import { extractHeaderFields } from './examLlm';
-import { recommendLayouts, type HeaderFieldValues, type LayoutRecommendation } from './examLayouts.shared';
+import { type HeaderFieldValues } from './examLayouts.shared';
 import { getCachedExtraction, setCachedExtraction, headerImageHash } from './examCache';
 
 const DPI = 150;
@@ -27,6 +27,10 @@ export interface ExtractResult {
   /** Detected header band rectangle in image pixels (for UI highlight). */
   headerBox: { x: number; y: number; width: number; height: number };
   safeZoneFraction: number;
+  /** Auto-detected header fraction (the value to reset to; never the manual override). */
+  autoSafeZoneFraction: number;
+  /** How the boundary was found: rule-line | whitespace-gap | fallback-30% | cached | manual. */
+  detectMethod: string;
   headerHeightPoints: number;
   pageWidthPoints: number;
   pageHeightPoints: number;
@@ -34,8 +38,6 @@ export interface ExtractResult {
   rawText: string;
   provider: string | null;
   model: string | null;
-  layouts: LayoutRecommendation[];
-  recommendedLayoutId: string;
   cached: boolean;
 }
 
@@ -64,6 +66,7 @@ export async function extractExamHeader(pdfBuffer: Buffer): Promise<ExtractResul
   let provider: string | null;
   let model: string | null;
   let safeZoneFraction: number;
+  let detectMethod: string;
   let rawText = '';
 
   if (cached) {
@@ -71,10 +74,12 @@ export async function extractExamHeader(pdfBuffer: Buffer): Promise<ExtractResul
     provider = cached.provider;
     model = cached.model;
     safeZoneFraction = cached.safeZoneFraction;
+    detectMethod = 'cached';
   } else {
     // 3. Detect the header/body boundary from line-level OCR boxes.
     const zone = await detectSafeZone(imageBuffer, imageWidth, imageHeight);
     safeZoneFraction = zone.safeZoneFraction;
+    detectMethod = zone.signal;
 
     // 4. OCR the header band text via node-tesseract-ocr.
     rawText = await ocrHeaderText(imageBuffer, headerRegion(imageWidth, zone.safeZonePx));
@@ -102,15 +107,6 @@ export async function extractExamHeader(pdfBuffer: Buffer): Promise<ExtractResul
     height: Math.round(safeZoneFraction * imageHeight),
   };
 
-  // 6. Initial layout recommendation (no logo supplied yet).
-  const layouts = recommendLayouts({
-    hasLogo: false,
-    headerHeightPoints,
-    pageWidthPoints,
-    fields,
-  });
-  const recommendedLayoutId = layouts.find((l) => l.recommended)?.id ?? 'no-logo';
-
   return {
     hash,
     previewImage,
@@ -118,6 +114,8 @@ export async function extractExamHeader(pdfBuffer: Buffer): Promise<ExtractResul
     imageHeight,
     headerBox,
     safeZoneFraction,
+    autoSafeZoneFraction: safeZoneFraction,
+    detectMethod,
     headerHeightPoints,
     pageWidthPoints,
     pageHeightPoints,
@@ -125,8 +123,38 @@ export async function extractExamHeader(pdfBuffer: Buffer): Promise<ExtractResul
     rawText,
     provider,
     model,
-    layouts,
-    recommendedLayoutId,
     cached: Boolean(cached),
+  };
+}
+
+export interface ReExtractResult {
+  fields: HeaderFieldValues;
+  rawText: string;
+  provider: string | null;
+  model: string | null;
+}
+
+/**
+ * Re-run OCR + LLM extraction on an already-rasterized page-1 image using a
+ * teacher-supplied boundary. Skips rasterization and auto-detection — used when
+ * the teacher drags the header boundary in the UI and we must re-read the
+ * (possibly changed) header text before showing the edit form.
+ *
+ * `boundaryPx` is the new header/body boundary in image pixels.
+ */
+export async function reExtractFromRegion(
+  imageBuffer: Buffer,
+  imageWidth: number,
+  imageHeight: number,
+  boundaryPx: number,
+): Promise<ReExtractResult> {
+  const clampedPx = Math.min(Math.max(Math.round(boundaryPx), 1), imageHeight);
+  const rawText = await ocrHeaderText(imageBuffer, headerRegion(imageWidth, clampedPx));
+  const extracted = await extractHeaderFields(rawText || '(no text detected)');
+  return {
+    fields: extracted.fields,
+    rawText,
+    provider: extracted.provider,
+    model: extracted.model,
   };
 }

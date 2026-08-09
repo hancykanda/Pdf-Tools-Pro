@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef, useEffect, useMemo } from 'react';
+import { useState, useRef, useEffect, type PointerEvent } from 'react';
 import {
   FileEdit,
   Upload,
@@ -11,15 +11,13 @@ import {
   Image as ImageIcon,
   RefreshCw,
   AlertTriangle,
+  MoveVertical,
+  RotateCcw,
+  X,
+  ExternalLink,
 } from 'lucide-react';
 import { PageContainer, Section, PageHeader, Card, ActionButton, Alert } from '@/components/layout/PageShell';
-import {
-  LAYOUTS,
-  recommendLayouts,
-  getLayout,
-  type HeaderFieldValues,
-  type LayoutRecommendation,
-} from '@/lib/examLayouts.shared';
+import { type HeaderFieldValues, defaultHeaderStyles, type HeaderStyles, type StyleTarget, type FieldStyle } from '@/lib/examLayouts.shared';
 
 interface ExtractResult {
   hash: string;
@@ -28,6 +26,8 @@ interface ExtractResult {
   imageHeight: number;
   headerBox: { x: number; y: number; width: number; height: number };
   safeZoneFraction: number;
+  autoSafeZoneFraction: number;
+  detectMethod: string;
   headerHeightPoints: number;
   pageWidthPoints: number;
   pageHeightPoints: number;
@@ -35,8 +35,6 @@ interface ExtractResult {
   rawText: string;
   provider: string | null;
   model: string | null;
-  layouts: LayoutRecommendation[];
-  recommendedLayoutId: string;
   cached: boolean;
 }
 
@@ -47,7 +45,6 @@ const EMPTY_FIELDS: HeaderFieldValues = {
   class_or_form: '',
   date: '',
   time_duration: '',
-  instructions: '',
 };
 
 const FIELD_DEFS: { key: keyof HeaderFieldValues; label: string; textarea?: boolean }[] = [
@@ -57,8 +54,32 @@ const FIELD_DEFS: { key: keyof HeaderFieldValues; label: string; textarea?: bool
   { key: 'class_or_form', label: 'Class / Form' },
   { key: 'date', label: 'Date' },
   { key: 'time_duration', label: 'Time Duration' },
-  { key: 'instructions', label: 'Instructions', textarea: true },
 ];
+
+const STYLE_LABELS: Record<StyleTarget, string> = {
+  school_name: 'School name',
+  class_or_form: 'Class / Form',
+  subject: 'Subject',
+  time_date: 'Time & Date line',
+};
+
+function StyleToggle({ active, label, onClick }: { active: boolean; label: string; onClick: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      className={[
+        'w-8 h-8 rounded-lg border text-sm font-semibold transition-all',
+        active
+          ? 'border-brand-red bg-brand-red/10 text-brand-red'
+          : 'border-gray-200 text-gray-500 hover:border-brand-red/50',
+      ].join(' ')}
+      aria-pressed={active}
+    >
+      {label}
+    </button>
+  );
+}
 
 export default function ExamEditorClient() {
   const [file, setFile] = useState<File | null>(null);
@@ -67,16 +88,26 @@ export default function ExamEditorClient() {
   const [error, setError] = useState<string | null>(null);
 
   const [fields, setFields] = useState<HeaderFieldValues>(EMPTY_FIELDS);
-  const [selectedLayout, setSelectedLayout] = useState<string>('no-logo');
+  const [styles, setStyles] = useState<HeaderStyles>(defaultHeaderStyles());
+  const [selectedLayout, setSelectedLayout] = useState<string>('standard-centered');
   const [logo, setLogo] = useState<File | null>(null);
   const [logoPreview, setLogoPreview] = useState<string | null>(null);
 
   const [regenerating, setRegenerating] = useState(false);
   const [resultUrl, setResultUrl] = useState<string | null>(null);
+  const [resultPreview, setResultPreview] = useState<string | null>(null);
+  const [showPreview, setShowPreview] = useState(false);
   const [resultName, setResultName] = useState<string>('exam-edited.pdf');
+
+  // Manual header-boundary override (drag-to-adjust). null = use auto-detected.
+  const [manualBoundaryPx, setManualBoundaryPx] = useState<number | null>(null);
+  const [detectMethod, setDetectMethod] = useState<string>('unknown');
+  const [dragging, setDragging] = useState(false);
+  const [reExtracting, setReExtracting] = useState(false);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
   const logoInputRef = useRef<HTMLInputElement>(null);
+  const previewWrapRef = useRef<HTMLDivElement>(null);
 
   // Revoke object URLs on unmount.
   useEffect(() => {
@@ -86,16 +117,94 @@ export default function ExamEditorClient() {
     };
   }, [resultUrl, logoPreview]);
 
-  // Live layout recommendation as the teacher edits fields / uploads a logo.
-  const liveLayouts = useMemo<LayoutRecommendation[]>(() => {
-    if (!extract) return [];
-    return recommendLayouts({
-      hasLogo: Boolean(logo),
-      headerHeightPoints: extract.headerHeightPoints,
-      pageWidthPoints: extract.pageWidthPoints,
-      fields,
-    });
-  }, [extract, fields, logo]);
+  // Current header boundary (auto-detected, or the teacher's manual override).
+  const autoPx = extract ? Math.round(extract.autoSafeZoneFraction * extract.imageHeight) : 0;
+  const currentPx = manualBoundaryPx ?? autoPx;
+  const currentFraction = extract ? currentPx / extract.imageHeight : 0;
+  const currentHeaderHeightPoints = extract ? currentFraction * extract.pageHeightPoints : 0;
+  const isManual = manualBoundaryPx !== null;
+
+  function methodLabel(method: string): string {
+    switch (method) {
+      case 'rule-line':
+        return 'via rule-line';
+      case 'whitespace-gap':
+        return 'via whitespace-gap';
+      case 'fallback-30%':
+        return 'via fallback';
+      case 'cached':
+        return 'from cache';
+      case 'manual':
+        return 'manually adjusted';
+      default:
+        return method || 'unknown';
+    }
+  }
+
+  function pointerToImageY(clientY: number): number {
+    const wrap = previewWrapRef.current;
+    if (!wrap) return currentPx;
+    const rect = wrap.getBoundingClientRect();
+    const ratio = (clientY - rect.top) / rect.height;
+    const clamped = Math.min(0.95, Math.max(0.05, ratio));
+    return Math.round(clamped * extract!.imageHeight);
+  }
+
+  function onBoundaryPointerDown(e: PointerEvent<HTMLDivElement>) {
+    e.preventDefault();
+    (e.target as HTMLElement).setPointerCapture(e.pointerId);
+    setDragging(true);
+    setManualBoundaryPx(pointerToImageY(e.clientY));
+  }
+
+  function onBoundaryPointerMove(e: PointerEvent<HTMLDivElement>) {
+    if (!dragging) return;
+    setManualBoundaryPx(pointerToImageY(e.clientY));
+  }
+
+  async function onBoundaryPointerUp(e: PointerEvent<HTMLDivElement>) {
+    if (!dragging) return;
+    (e.target as HTMLElement).releasePointerCapture?.(e.pointerId);
+    setDragging(false);
+    if (!extract) return;
+    // If the teacher released back near the auto value, treat as "not adjusted".
+    if (manualBoundaryPx !== null && Math.abs(manualBoundaryPx - autoPx) <= 2) {
+      setManualBoundaryPx(null);
+      return;
+    }
+    if (manualBoundaryPx === null) return;
+    // Re-run OCR + field extraction on the new region before showing the form.
+    setReExtracting(true);
+    try {
+      const res = await fetch('/api/premium/exam-editor/re-extract', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          image: extract.previewImage,
+          boundaryPx: manualBoundaryPx,
+          imageWidth: extract.imageWidth,
+          imageHeight: extract.imageHeight,
+        }),
+      });
+      if (res.ok) {
+        const data = await res.json();
+        setFields({ ...EMPTY_FIELDS, ...data.fields });
+        setExtract((prev) =>
+          prev ? { ...prev, provider: data.provider, model: data.model, rawText: data.rawText } : prev,
+        );
+        setDetectMethod('manual');
+      }
+    } catch {
+      // Keep the manual boundary; the teacher can still proceed or reset.
+    } finally {
+      setReExtracting(false);
+    }
+  }
+
+  function resetBoundary() {
+    setManualBoundaryPx(null);
+    setDetectMethod(extract?.detectMethod || 'unknown');
+  }
 
   async function handleFile(selected: FileList | null) {
     if (!selected?.[0]) return;
@@ -122,7 +231,16 @@ export default function ExamEditorClient() {
       if (!res.ok) throw new Error(data.error || 'Extraction failed');
       setExtract(data as ExtractResult);
       setFields({ ...EMPTY_FIELDS, ...data.fields });
-      setSelectedLayout(data.recommendedLayoutId || 'no-logo');
+      setStyles(defaultHeaderStyles());
+      setSelectedLayout('standard-centered');
+      setResultUrl(null);
+      setResultPreview(null);
+      setShowPreview(false);
+      // Reset any prior manual boundary to the (new) auto-detected value.
+      setManualBoundaryPx(null);
+      setDetectMethod(data.detectMethod || 'unknown');
+      setDragging(false);
+      setReExtracting(false);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Extraction failed');
     } finally {
@@ -143,13 +261,6 @@ export default function ExamEditorClient() {
     // If a logo-requiring layout was disabled and now becomes available, keep current.
   }
 
-  function pickLayout(id: string) {
-    const preset = getLayout(id);
-    if (!preset) return;
-    if (preset.requiresLogo && !logo) return; // disabled
-    setSelectedLayout(id);
-  }
-
   async function handleRegenerate() {
     if (!file || !extract) return;
     setRegenerating(true);
@@ -160,29 +271,32 @@ export default function ExamEditorClient() {
       if (logo) fd.append('logo', logo);
       fd.append('layout', selectedLayout);
       fd.append('fields', JSON.stringify(fields));
-      fd.append('headerHeightPoints', String(extract.headerHeightPoints));
+      fd.append('headerHeightPoints', String(currentHeaderHeightPoints));
       fd.append('examFileName', file.name);
       fd.append('providerUsed', extract.provider || 'unknown');
       fd.append('modelUsed', extract.model || 'unknown');
+      fd.append('manualOverride', isManual ? 'true' : 'false');
+      fd.append('autoDetectedFraction', String(extract.autoSafeZoneFraction));
+      fd.append('finalFraction', String(currentFraction));
+      fd.append('detectMethod', isManual ? 'manual' : extract.detectMethod);
+      fd.append('styles', JSON.stringify(styles));
 
       const res = await fetch('/api/premium/exam-editor/regenerate', { method: 'POST', body: fd });
-      if (!res.ok) {
-        const data = await res.json().catch(() => ({}));
-        throw new Error(data.error || 'Regeneration failed');
-      }
-      const blob = await res.blob();
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error((data as { error?: string }).error || 'Regeneration failed');
       if (resultUrl) URL.revokeObjectURL(resultUrl);
-      const url = URL.createObjectURL(blob);
+      const pdfBytes = Uint8Array.from(atob((data as { pdf: string }).pdf), (c) => c.charCodeAt(0));
+      const url = URL.createObjectURL(new Blob([pdfBytes], { type: 'application/pdf' }));
       setResultUrl(url);
-      setResultName(file.name.replace(/\.pdf$/i, '') + '-edited.pdf');
+      setResultName((data as { fileName?: string }).fileName || file.name.replace(/\.pdf$/i, '') + '-edited.pdf');
+      setResultPreview((data as { preview?: string }).preview ? `data:image/png;base64,${(data as { preview: string }).preview}` : null);
+      setShowPreview(true);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Regeneration failed');
     } finally {
       setRegenerating(false);
     }
   }
-
-  const selectedPreset = getLayout(selectedLayout);
 
   return (
     <PageContainer>
@@ -238,22 +352,66 @@ export default function ExamEditorClient() {
                 <Sparkles className="w-5 h-5 text-amber-500" />
                 <h3 className="font-display font-semibold text-brand-dark">Detected header</h3>
               </div>
-              <div className="relative rounded-xl overflow-hidden border border-gray-200 bg-gray-50">
+              <div
+                ref={previewWrapRef}
+                className="relative rounded-xl overflow-hidden border border-gray-200 bg-gray-50 select-none touch-none"
+              >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={extract.previewImage} alt="Exam page 1" className="w-full block" />
+                <img src={extract.previewImage} alt="Exam page 1" className="w-full block" draggable={false} />
+                {/* Highlighted safe-zone (header) band — updates live while dragging. */}
                 <div
-                  className="absolute left-0 top-0 border-2 border-amber-400 bg-amber-300/20"
+                  className="absolute left-0 top-0 border-2 border-amber-400 bg-amber-300/20 pointer-events-none"
                   style={{
                     width: `${(extract.headerBox.width / extract.imageWidth) * 100}%`,
-                    height: `${(extract.headerBox.height / extract.imageHeight) * 100}%`,
+                    height: `${currentFraction * 100}%`,
                   }}
                 />
+                {/* Draggable boundary line + handle. */}
+                <div
+                  className="absolute left-0 right-0 z-10 cursor-ns-resize"
+                  style={{ top: `${currentFraction * 100}%`, transform: 'translateY(-50%)' }}
+                  onPointerDown={onBoundaryPointerDown}
+                  onPointerMove={onBoundaryPointerMove}
+                  onPointerUp={onBoundaryPointerUp}
+                >
+                  <div className="h-0.5 bg-amber-500 shadow-[0_0_0_1px_rgba(0,0,0,0.15)]" />
+                  <div className="absolute left-1/2 -translate-x-1/2 -top-3 flex items-center gap-1 rounded-full bg-amber-500 px-2 py-0.5 text-[10px] font-semibold text-white shadow">
+                    <MoveVertical className="w-3 h-3" />
+                    {isManual ? 'manually adjusted' : methodLabel(detectMethod)}
+                    <span className="opacity-80">· {(currentFraction * 100).toFixed(0)}%</span>
+                  </div>
+                </div>
+                {reExtracting && (
+                  <div className="absolute inset-0 z-20 flex items-center justify-center bg-white/60">
+                    <p className="text-xs text-gray-600 flex items-center gap-2">
+                      <Loader2 className="w-4 h-4 animate-spin" />
+                      Re-reading header…
+                    </p>
+                  </div>
+                )}
               </div>
               <p className="text-xs text-gray-500 mt-2">
-                Highlighted zone is the detected safe zone (header height ≈{' '}
-                {(extract.safeZoneFraction * 100).toFixed(0)}% of the page).
+                Drag the line to adjust the header boundary. Everything above it is treated as the
+                header; below it stays as the exam body.
+                {isManual && (
+                  <button
+                    type="button"
+                    onClick={resetBoundary}
+                    className="ml-2 inline-flex items-center gap-1 text-brand-red hover:underline"
+                  >
+                    <RotateCcw className="w-3 h-3" />
+                    Reset to detected
+                  </button>
+                )}
               </p>
               <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
+                <span className="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-gray-100 text-gray-600">
+                  {isManual ? 'manually adjusted' : methodLabel(detectMethod)}
+                  {!isManual && extract.cached ? ' (from cache)' : ''}
+                </span>
+                <span className="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-gray-100 text-gray-600">
+                  header height ≈ {(currentFraction * 100).toFixed(0)}% of the page
+                </span>
                 <span className="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-gray-100 text-gray-600">
                   {extract.cached ? 'From cache' : `via ${extract.provider || 'n/a'}`}
                   {extract.model ? ` · ${extract.model}` : ''}
@@ -289,63 +447,59 @@ export default function ExamEditorClient() {
                 ))}
               </div>
             </Card>
+
+            {/* Header styling */}
+            <Card>
+              <h3 className="font-display font-semibold text-brand-dark mb-4">Header styling (Inter)</h3>
+              <p className="text-xs text-gray-500 mb-4">
+                Set the font size and style for each header block. All headers use the Inter typeface.
+              </p>
+              <div className="space-y-4">
+                {(Object.keys(STYLE_LABELS) as StyleTarget[]).map((key) => {
+                  const st = styles[key] || defaultHeaderStyles()[key];
+                  const set = (patch: Partial<FieldStyle>) =>
+                    setStyles((prev) => ({
+                      ...prev,
+                      [key]: { ...(prev[key] || defaultHeaderStyles()[key]), ...patch },
+                    }));
+                  return (
+                    <div key={key} className="flex flex-wrap items-center gap-3">
+                      <span className="w-32 text-sm font-medium text-gray-700">{STYLE_LABELS[key]}</span>
+                      <label className="flex items-center gap-1 text-xs text-gray-500">
+                        Size
+                        <input
+                          type="number"
+                          min={6}
+                          max={40}
+                          value={st.size}
+                          onChange={(e) => set({ size: Math.max(6, Math.min(40, Number(e.target.value) || 6)) })}
+                          className="w-16 px-2 py-1 border border-gray-200 rounded-lg text-sm"
+                        />
+                      </label>
+                      <StyleToggle active={st.bold} label="B" onClick={() => set({ bold: !st.bold })} />
+                      <StyleToggle active={st.italic} label="I" onClick={() => set({ italic: !st.italic })} />
+                      <StyleToggle active={st.underline} label="U" onClick={() => set({ underline: !st.underline })} />
+                    </div>
+                  );
+                })}
+              </div>
+            </Card>
           </div>
         )}
 
         {extract && (
           <>
-            {/* Step 4: Layout presets */}
+            {/* Step 4: Applied layout (single, non-interactive) */}
             <Card className="mb-6">
-              <div className="flex items-center justify-between mb-4">
-                <h3 className="font-display font-semibold text-brand-dark">Choose a header layout</h3>
-                <span className="text-xs text-gray-500 inline-flex items-center gap-1">
-                  <Star className="w-3.5 h-3.5 text-amber-500" /> Recommended fits your content
-                </span>
+              <div className="flex items-center gap-2 mb-1">
+                <Star className="w-4 h-4 text-amber-500" />
+                <h3 className="font-display font-semibold text-brand-dark">Header layout</h3>
               </div>
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
-                {LAYOUTS.map((preset) => {
-                  const rec = liveLayouts.find((l) => l.id === preset.id);
-                  const disabled = rec?.disabled ?? false;
-                  const isRecommended = rec?.recommended ?? false;
-                  const isSelected = selectedLayout === preset.id;
-                  return (
-                    <button
-                      key={preset.id}
-                      type="button"
-                      disabled={disabled}
-                      onClick={() => pickLayout(preset.id)}
-                      className={[
-                        'relative rounded-xl border p-2 text-left transition-all',
-                        disabled
-                          ? 'border-gray-200 opacity-50 cursor-not-allowed'
-                          : isSelected
-                            ? 'border-brand-red ring-2 ring-brand-red/30 shadow-md'
-                            : 'border-gray-200 hover:border-brand-red/50 cursor-pointer',
-                      ].join(' ')}
-                      title={preset.description}
-                    >
-                      {isRecommended && (
-                        <span className="absolute -top-2 -right-2 bg-amber-400 text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full">
-                          ★
-                        </span>
-                      )}
-                      <LayoutThumb thumbnail={preset.thumbnail} />
-                      <p className="text-[11px] font-medium text-gray-700 mt-1.5 leading-tight">
-                        {preset.name}
-                      </p>
-                      {disabled && (
-                        <p className="text-[10px] text-amber-600 mt-0.5">Needs logo</p>
-                      )}
-                    </button>
-                  );
-                })}
-              </div>
-              {selectedPreset?.requiresLogo && !logo && (
-                <p className="text-xs text-amber-600 mt-3 flex items-center gap-1">
-                  <AlertTriangle className="w-3.5 h-3.5" />
-                  This layout needs a logo. Upload one below or pick a text-only layout.
-                </p>
-              )}
+              <p className="text-sm text-gray-600">
+                <span className="font-medium text-brand-dark">Standard Centered</span> is applied
+                automatically — logo (centered), school name, class/form and subject centered, with
+                Time (left) and Date (right) on one line and a bold rule beneath.
+              </p>
             </Card>
 
             {/* Step 5: Logo */}
@@ -382,7 +536,6 @@ export default function ExamEditorClient() {
                         setLogo(null);
                         if (logoPreview) URL.revokeObjectURL(logoPreview);
                         setLogoPreview(null);
-                        if (selectedPreset?.requiresLogo) setSelectedLayout('no-logo');
                       }}
                     >
                       Remove logo
@@ -400,75 +553,70 @@ export default function ExamEditorClient() {
               </ActionButton>
 
               {resultUrl && (
-                <a
-                  href={resultUrl}
-                  download={resultName}
-                  className="mt-4 flex items-center justify-center gap-2 text-brand-red hover:text-red-700 font-medium"
+                <button
+                  type="button"
+                  onClick={() => setShowPreview(true)}
+                  className="mt-4 flex items-center justify-center gap-2 text-brand-red hover:text-red-700 font-medium w-full"
                 >
                   <Download className="w-4 h-4" />
-                  Download edited PDF
-                </a>
+                  View preview / download
+                </button>
               )}
             </Card>
           </>
+        )}
+
+        {/* Preview popup: generated PDF + download */}
+        {showPreview && resultUrl && (
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+            onClick={() => setShowPreview(false)}
+          >
+            <div
+              className="bg-white rounded-2xl w-full max-w-3xl max-h-[90vh] flex flex-col overflow-hidden"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="flex items-center justify-between px-5 py-3 border-b border-gray-100">
+                <h3 className="font-display font-semibold text-brand-dark">Preview — {resultName}</h3>
+                <button
+                  type="button"
+                  onClick={() => setShowPreview(false)}
+                  className="text-gray-400 hover:text-gray-700"
+                  aria-label="Close preview"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
+              <div className="flex-1 min-h-0 bg-gray-100 flex items-center justify-center overflow-auto p-4">
+                {resultPreview ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={resultPreview} alt="Generated PDF preview" className="max-w-full max-h-full shadow" />
+                ) : (
+                  <p className="text-sm text-gray-500">Preview unavailable — use download.</p>
+                )}
+              </div>
+              <div className="flex items-center justify-end gap-3 px-5 py-3 border-t border-gray-100">
+                <button
+                  type="button"
+                  onClick={() => window.open(resultUrl, '_blank')}
+                  className="text-sm text-gray-600 hover:underline flex items-center gap-1"
+                >
+                  <ExternalLink className="w-4 h-4" /> Open in new tab
+                </button>
+                <a
+                  href={resultUrl}
+                  download={resultName}
+                  className="inline-flex items-center gap-2 rounded-xl bg-brand-red px-4 py-2 text-sm font-medium text-white hover:bg-red-700"
+                >
+                  <Download className="w-4 h-4" /> Download PDF
+                </a>
+              </div>
+            </div>
+          </div>
         )}
       </Section>
     </PageContainer>
   );
 }
 
-/** Tiny visual preview of each layout preset. */
-const ThumbLine = ({ w, className = '' }: { w: string; className?: string }) => (
-  <div className={`h-1 rounded-full bg-gray-300 ${className}`} style={{ width: w }} />
-);
-const ThumbLogo = ({ className = '' }: { className?: string }) => (
-  <div className={`bg-brand-red/70 rounded ${className}`} />
-);
 
-function LayoutThumb({ thumbnail }: { thumbnail: string }) {
-  return (
-    <div className="h-16 rounded-lg bg-gray-50 p-2 flex flex-col justify-center gap-1">
-      {thumbnail === 'left-right' && (
-        <div className="flex items-center gap-2">
-          <ThumbLogo className="w-6 h-6 flex-shrink-0" />
-          <div className="flex flex-col gap-1 items-end flex-1">
-            <ThumbLine w="80%" />
-            <ThumbLine w="60%" />
-          </div>
-        </div>
-      )}
-      {thumbnail === 'top-center' && (
-        <div className="flex flex-col items-center gap-1">
-          <ThumbLogo className="w-6 h-6" />
-          <ThumbLine w="70%" />
-          <ThumbLine w="50%" />
-        </div>
-      )}
-      {thumbnail === 'two-col' && (
-        <div className="flex items-start gap-2">
-          <ThumbLogo className="w-5 h-5 flex-shrink-0" />
-          <div className="flex flex-col gap-1 items-end flex-1">
-            <ThumbLine w="90%" />
-            <ThumbLine w="70%" />
-            <ThumbLine w="50%" />
-          </div>
-        </div>
-      )}
-      {thumbnail === 'center' && (
-        <div className="flex flex-col items-center gap-1">
-          <ThumbLogo className="w-5 h-5" />
-          <ThumbLine w="85%" />
-          <ThumbLine w="65%" />
-          <ThumbLine w="45%" />
-        </div>
-      )}
-      {thumbnail === 'text' && (
-        <div className="flex flex-col items-center gap-1">
-          <ThumbLine w="80%" />
-          <ThumbLine w="60%" />
-          <ThumbLine w="40%" />
-        </div>
-      )}
-    </div>
-  );
-}

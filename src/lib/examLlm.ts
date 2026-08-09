@@ -2,7 +2,7 @@
  * Unified small-model caller for Exam Editor.
  *
  * Strategy (per product spec):
- *  - PRIMARY: Groq `llama-3.1-8b-instant` (small, free-tier)
+ *  - PRIMARY: Groq `openai/gpt-oss-20b` (small, free-tier)
  *  - FALLBACK: Gemini `gemini-3.1-flash-lite` when Groq is unavailable,
  *    errors, or returns a 429/rate-limit.
  *
@@ -98,7 +98,6 @@ export interface HeaderFields {
   class_or_form: string;
   date: string;
   time_duration: string;
-  instructions: string;
 }
 
 export const EMPTY_HEADER_FIELDS: HeaderFields = {
@@ -108,7 +107,6 @@ export const EMPTY_HEADER_FIELDS: HeaderFields = {
   class_or_form: '',
   date: '',
   time_duration: '',
-  instructions: '',
 };
 
 function coerceFields(value: unknown): HeaderFields {
@@ -121,7 +119,6 @@ function coerceFields(value: unknown): HeaderFields {
     class_or_form: str(v.class_or_form),
     date: str(v.date),
     time_duration: str(v.time_duration),
-    instructions: str(v.instructions),
   };
 }
 
@@ -157,13 +154,11 @@ Below is OCR text from the top of the exam's first page. Return ONLY a JSON obje
 - class_or_form
 - date
 - time_duration
-- instructions
 
 Rules:
 - Use an empty string "" for any field that is NOT present in the text. Do NOT invent or guess values.
 - "class_or_form" is the class/grade/form (e.g. "Form Four", "Class 6", "Grade 7").
 - "time_duration" is the allowed writing time if present (e.g. "2:30 Hours").
-- "instructions" is any general instruction text to candidates (e.g. "This paper consists of sections A and B...").
 - Preserve the original wording and spelling from the text.
 
 OCR TEXT:

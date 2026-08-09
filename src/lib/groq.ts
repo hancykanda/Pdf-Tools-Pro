@@ -2,7 +2,7 @@
  * Minimal Groq chat-completion client (OpenAI-compatible API).
  *
  * Used as the PRIMARY small-model provider for Exam Editor header extraction.
- * Model default: `llama-3.1-8b-instant` (small, free-tier). The API key is
+ * Model default: `openai/gpt-oss-20b` (small, free-tier). The API key is
  * resolved from admin settings first, with the GROQ_API_KEY env var as a
  * fallback. Throws on non-2xx so callers can fall back to Gemini.
  */
@@ -10,7 +10,7 @@ import { getGroqApiKey } from './settings';
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 
-export const GROQ_MODEL = 'llama-3.1-8b-instant';
+export const GROQ_MODEL = 'openai/gpt-oss-20b';
 
 export interface GroqOptions {
   model?: string;

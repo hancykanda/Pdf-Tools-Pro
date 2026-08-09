@@ -202,6 +202,14 @@ model HeaderExtraction {
   modelUsed       String
   extractedFields String   @db.Text // JSON: HeaderFieldValues
   selectedLayout  String?
+  // Boundary-override analytics: how the header/body boundary was found and
+  // whether the teacher corrected it. autoDetectedFraction is the original
+  // auto-detected value (0..1 of page height); finalFraction is what was
+  // actually used (manual override if different).
+  detectMethod          String? // rule-line | whitespace-gap | fallback-30% | cached | manual
+  manualOverride        Boolean @default(false)
+  autoDetectedFraction  Float?
+  finalFraction         Float?
   createdAt       DateTime @default(now())
 
   @@index([teacherId])

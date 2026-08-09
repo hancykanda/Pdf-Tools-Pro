@@ -10,12 +10,8 @@
  *
  * Both operate on the rasterized page-1 PNG produced by `pdfToImages`.
  */
-import { writeFileSync, readFileSync } from 'node:fs';
 import sharp from 'sharp';
 import { recognize } from 'node-tesseract-ocr';
-import { runCommand, makeTempDir, which } from './cli';
-
-const TESSERACT = which('tesseract') || 'tesseract';
 
 export interface LineBox {
   left: number;
@@ -30,6 +26,12 @@ export interface SafeZone {
   safeZonePx: number;
   /** safeZonePx / imageHeight. */
   safeZoneFraction: number;
+  /**
+   * How the boundary was determined — used by the UI to label the preview and
+   * by analytics to measure auto-detection quality:
+   *   'rule-line' | 'whitespace-gap' | 'fallback-30%' | 'manual'.
+   */
+  signal: string;
   /** Line-level bounding boxes inside the band (for UI highlight / debugging). */
   lines: LineBox[];
 }
@@ -58,64 +60,106 @@ export async function ocrHeaderText(
   }
 }
 
-function parseTsvLine(row: string): LineBox | null {
-  const cols = row.split('\t');
-  if (cols.length < 12) return null;
-  const level = Number(cols[0]);
-  if (level !== 3) return null; // level 3 = line
-  const left = Number(cols[6]);
-  const top = Number(cols[7]);
-  const width = Number(cols[8]);
-  const height = Number(cols[9]);
-  if ([left, top, width, height].some((n) => Number.isNaN(n))) return null;
-  return { left, top, width, height, text: cols[11] ?? '' };
-}
+// parseTsvLine removed — boundary detection is now pure image processing.
 
-/** Locate the header/body boundary using line-level bounding boxes. */
+/**
+ * Locate the header/body boundary using pure image processing (no OCR, no
+ * fixed percentage). Scans the top 40% of the grayscale page:
+ *   (a) a horizontal rule/line — a row where a high % of pixels are dark,
+ *   (b) a whitespace gap — the largest vertical run of mostly-white rows
+ *       between two text blocks.
+ * Prefers (a); falls back to (b); only if neither is found uses a 25–35% last
+ * resort. Logs the detected y + % of page height for verification.
+ */
 export async function detectSafeZone(
   imageBuffer: Buffer,
   width: number,
   height: number,
 ): Promise<SafeZone> {
-  const { dir, cleanup } = makeTempDir('examzone-');
   try {
-    const inPath = `${dir}/page.png`;
-    const outBase = `${dir}/out`;
-    writeFileSync(inPath, imageBuffer);
+    // Grayscale raw pixels (1 channel) for fast per-row analysis.
+    const { data, info } = await sharp(imageBuffer)
+      .grayscale()
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+    const w = info.width;
+    const h = info.height;
+    const scanH = Math.max(1, Math.floor(h * 0.4)); // top 40% only
 
-    // `tsv` is a tesseract config file (writes <outBase>.tsv with line boxes).
-    const res = await runCommand(
-      TESSERACT,
-      [inPath, outBase, '--psm', '6', '-l', 'eng', 'tsv'],
-      { timeoutMs: 120_000 },
-    );
+    // Fraction of dark pixels per row.
+    const DARK = 128;
+    const rowDark: number[] = new Array(scanH);
+    for (let y = 0; y < scanH; y++) {
+      let dark = 0;
+      const off = y * w;
+      for (let x = 0; x < w; x++) {
+        if (data[off + x] < DARK) dark++;
+      }
+      rowDark[y] = dark / w;
+    }
 
-    const lines: LineBox[] = [];
-    if (res.code === 0) {
-      const tsv = readFileSync(`${outBase}.tsv`, 'utf8');
-      for (const raw of tsv.split('\n').slice(1)) {
-        if (!raw.trim()) continue;
-        const box = parseTsvLine(raw);
-        if (box && box.top < height * 0.5) lines.push(box);
+    // (a) Horizontal rule: a row where >= 60% of the width is dark.
+    const RULE_RATIO = 0.6;
+    let ruleY = -1;
+    for (let y = 0; y < scanH; y++) {
+      if (rowDark[y] >= RULE_RATIO) {
+        ruleY = y;
+        break;
       }
     }
 
-    if (lines.length === 0) {
-      return { safeZonePx: Math.round(height * 0.3), safeZoneFraction: 0.3, lines: [] };
+    // (b) Whitespace gap: largest run of mostly-white rows between two text
+    // rows. The top margin (whitespace before the first text row) is ignored.
+    const TEXT_RATIO = 0.02;
+    const isTextRow = (y: number) => rowDark[y] >= TEXT_RATIO;
+    let textSeen = false;
+    let runStart = -1;
+    let bestGap = 0;
+    let gapBottom = -1; // last whitespace row = header/body boundary
+    for (let y = 0; y < scanH; y++) {
+      if (isTextRow(y)) {
+        if (runStart !== -1) {
+          const gap = y - runStart;
+          if (textSeen && gap > bestGap) {
+            bestGap = gap;
+            gapBottom = runStart;
+          }
+          runStart = -1;
+        }
+        textSeen = true;
+      } else if (runStart === -1) {
+        runStart = y;
+      }
     }
 
-    const bottoms = lines.map((l) => l.top + l.height);
-    const maxBottom = Math.max(...bottoms);
-    // Margin ~ half a line height below the last header line.
-    const lastLine = lines.reduce((a, b) => (b.top + b.height > a.top + a.height ? b : a));
-    const margin = lastLine.height * 0.6;
-    const safeZonePx = Math.min(Math.round(maxBottom + margin), Math.round(height * 0.5));
-    return { safeZonePx, safeZoneFraction: safeZonePx / height, lines };
+    let safeZonePx: number;
+    let signal: string;
+    if (ruleY >= 0) {
+      safeZonePx = ruleY + 1;
+      signal = 'rule-line';
+    } else if (bestGap > 0 && gapBottom >= 0) {
+      safeZonePx = gapBottom + 1;
+      signal = 'whitespace-gap';
+    } else {
+      safeZonePx = Math.round(h * 0.3);
+      signal = 'fallback-30%';
+    }
+
+    // Generous clamps: never below 12%, never above 85% of the page.
+    const MIN_FRACTION = 0.12;
+    const MAX_FRACTION = 0.85;
+    safeZonePx = Math.min(
+      Math.max(safeZonePx, Math.round(h * MIN_FRACTION)),
+      Math.round(h * MAX_FRACTION),
+    );
+
+    console.log(
+      `[exam-editor] header boundary signal=${signal} y=${safeZonePx}px (${(safeZonePx / h * 100).toFixed(1)}% of page)`,
+    );
+    return { safeZonePx, safeZoneFraction: safeZonePx / h, signal, lines: [] };
   } catch (err) {
     console.error('[exam-editor] safe-zone detection failed:', err);
-    return { safeZonePx: Math.round(height * 0.3), safeZoneFraction: 0.3, lines: [] };
-  } finally {
-    cleanup();
+    return { safeZonePx: Math.round(height * 0.3), safeZoneFraction: 0.3, signal: 'fallback-30%', lines: [] };
   }
 }
 

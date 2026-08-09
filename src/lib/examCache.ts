@@ -28,7 +28,7 @@ export function headerImageHash(imageBuffer: Buffer): string {
 
 export async function getCachedExtraction(hash: string): Promise<CachedExtraction | null> {
   try {
-    const raw = await redis.get(`exam-header:${hash}`);
+    const raw = await redis.get(`exam-header:v2:${hash}`);
     return raw ? (JSON.parse(raw) as CachedExtraction) : null;
   } catch {
     return null;
@@ -37,7 +37,7 @@ export async function getCachedExtraction(hash: string): Promise<CachedExtractio
 
 export async function setCachedExtraction(hash: string, payload: CachedExtraction): Promise<void> {
   try {
-    await redis.set(`exam-header:${hash}`, JSON.stringify(payload), 'EX', TTL_SECONDS);
+    await redis.set(`exam-header:v2:${hash}`, JSON.stringify(payload), 'EX', TTL_SECONDS);
   } catch {
     // non-fatal
   }
