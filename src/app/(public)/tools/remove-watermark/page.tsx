@@ -114,9 +114,11 @@ export default function RemoveWatermarkPage() {
   };
 
   useEffect(() => {
-    if (step === 'options' && mode === 'manual') {
-      renderPreview();
-    }
+    if (step !== 'options' || mode !== 'manual') return;
+    const id = requestAnimationFrame(() => {
+      void renderPreview();
+    });
+    return () => cancelAnimationFrame(id);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [step, mode]);
 

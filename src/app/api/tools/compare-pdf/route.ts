@@ -8,6 +8,8 @@ import {
   looksLikePdf,
   readToolRequest,
 } from '@/lib/securityTools';
+import { rejectOversized } from '@/lib/limit';
+import { rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 120;
@@ -19,6 +21,13 @@ export const maxDuration = 120;
  * no output file.
  */
 export async function POST(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   try {
     const payload = await readToolRequest(request);
 

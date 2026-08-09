@@ -1,5 +1,7 @@
 import { NextRequest } from 'next/server';
 import { PDFDocument } from 'pdf-lib';
+import { rejectOversized } from '@/lib/limit';
+import { rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 120;
@@ -34,6 +36,13 @@ function detectImageType(bytes: Uint8Array): 'png' | 'jpg' | null {
 }
 
 export async function POST(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   try {
     // The page posts multipart/form-data: repeated `files` entries (already in
     // the order the user arranged in the thumbnail grid) plus option fields.

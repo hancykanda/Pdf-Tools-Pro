@@ -10,6 +10,8 @@ import {
   toNumber,
   toolErrorResponse,
 } from '@/lib/pdfEdit';
+import { rejectOversized } from '@/lib/limit';
+import { rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -27,6 +29,13 @@ export const maxDuration = 60;
  * Responds with the rotated PDF bytes.
  */
 export async function POST(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   try {
     const { bytes, options, filename } = await readPdfUpload(request);
     const pdfDoc = await loadPdf(bytes);

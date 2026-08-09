@@ -10,6 +10,8 @@ import {
   type PageGroup,
 } from '@/lib/pdfPages';
 import { base64ToBytes, bytesToBase64 } from '@/lib/pdfUtils';
+import { rejectOversized } from '@/lib/limit';
+import { rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 
@@ -35,6 +37,13 @@ type SplitMode = 'range' | 'every' | 'custom' | 'pages';
  * `mimeType` is 'application/zip' when more than one PDF was produced.
  */
 export async function POST(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   try {
     const body = await request.json();
     const { file, mode, from, to, everyN, ranges, pages, mergeParts, filename, pageIndices } = body ?? {};

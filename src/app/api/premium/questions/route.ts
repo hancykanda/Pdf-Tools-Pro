@@ -1,10 +1,19 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentUser, hasPremiumAccess } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
+import { rejectOversized } from '@/lib/limit';
+import { rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   try {
     const user = await getCurrentUser();
     if (!user) {
@@ -37,6 +46,13 @@ export async function GET(request: NextRequest) {
 }
 
 export async function POST(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   try {
     const user = await getCurrentUser();
     if (!user) {
@@ -76,6 +92,13 @@ export async function POST(request: NextRequest) {
 }
 
 export async function PUT(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   try {
     const user = await getCurrentUser();
     if (!user) {
@@ -117,6 +140,13 @@ export async function PUT(request: NextRequest) {
 }
 
 export async function DELETE(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   try {
     const user = await getCurrentUser();
     if (!user) {

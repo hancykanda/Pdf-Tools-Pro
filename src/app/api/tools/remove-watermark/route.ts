@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentUser, hasPremiumAccess } from '@/lib/auth';
+import { rejectOversized } from '@/lib/limit';
+import { rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
@@ -14,6 +16,13 @@ const SIDECAR_URL = process.env.PYTHON_SIDECAR_URL || 'http://localhost:8001';
  * to the Python OpenCV sidecar and streams the cleaned file back.
  */
 export async function POST(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   try {
     const user = await getCurrentUser();
     if (!user) {
@@ -78,8 +87,13 @@ export async function POST(request: NextRequest) {
 
     const buffer = Buffer.from(await upstreamRes.arrayBuffer());
     const contentType = upstreamRes.headers.get('content-type') || 'application/octet-stream';
-    const disposition =
-      upstreamRes.headers.get('content-disposition') || 'attachment; filename="cleaned.pdf"';
+    // Never echo the sidecar's Content-Disposition verbatim — pull the filename
+    // out of it and strip anything that could break out of the quoted value
+    // (header injection / response splitting).
+    const rawDisposition = upstreamRes.headers.get('content-disposition') ?? '';
+    const safeName = (rawDisposition.match(/filename="([^"]+)"/)?.[1] ?? 'cleaned.pdf')
+      .replace(/[^A-Za-z0-9._-]/g, '_');
+    const disposition = `attachment; filename="${safeName}"`;
 
     return new Response(new Uint8Array(buffer), {
       status: 200,

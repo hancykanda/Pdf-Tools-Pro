@@ -73,7 +73,11 @@ export async function getCurrentUser(): Promise<AppUser | null> {
       // email — reconcile instead of failing the request.
       user =
         (await prisma.user.findUnique({ where: { clerkId } })) ??
-        (await prisma.user.update({ where: { email }, data: { clerkId } }));
+        (await prisma.user.upsert({
+          where: { email },
+          update: { clerkId },
+          create: { clerkId, email, role },
+        }));
     }
   }
 

@@ -32,6 +32,8 @@ app = FastAPI(title="pdf-tools remove-watermark sidecar")
 MATCH_THRESHOLD = 0.55
 # Inpainting radius (pixels).
 INPAINT_RADIUS = 5
+# Hard cap on the size of an uploaded document (50 MB).
+MAX_UPLOAD_BYTES = 50 * 1024 * 1024
 
 
 def _is_pdf(data: bytes) -> bool:
@@ -156,6 +158,11 @@ async def remove_watermark(
     data = await file.read()
     if not data:
         raise HTTPException(status_code=400, detail="File is required")
+    if len(data) > MAX_UPLOAD_BYTES:
+        raise HTTPException(
+            status_code=413,
+            detail=f"File too large (max {MAX_UPLOAD_BYTES // (1024 * 1024)} MB)",
+        )
 
     template_bgr: Optional[np.ndarray] = None
     if template is not None:

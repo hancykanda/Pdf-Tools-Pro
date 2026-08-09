@@ -8,19 +8,23 @@ services:
     ports:
       - '3000:3000'
     environment:
+      # Overrides for in-cluster service discovery: the values in `.env` point at
+      # `localhost` (host-side dev), but inside Compose the services resolve as
+      # `db` / `minio` / `redis` on the shared network.
       - NODE_ENV=production
-      - DATABASE_URL=${DATABASE_URL}
+      - DATABASE_URL=mysql://pdfuser:pdfpassword@db:3306/pdf_tools
       - JWT_SECRET=${JWT_SECRET}
       - NEXTAUTH_SECRET=${NEXTAUTH_SECRET}
-      - MINIO_ENDPOINT=${MINIO_ENDPOINT}
-      - MINIO_PORT=${MINIO_PORT}
-      - MINIO_USE_SSL=${MINIO_USE_SSL}
-      - MINIO_ACCESS_KEY=${MINIO_ACCESS_KEY}
-      - MINIO_SECRET_KEY=${MINIO_SECRET_KEY}
-      - MINIO_BUCKET=${MINIO_BUCKET}
-      - REDIS_URL=${REDIS_URL}
+      - MINIO_ENDPOINT=minio
+      - MINIO_PORT=9000
+      - MINIO_USE_SSL=false
+      - MINIO_ACCESS_KEY=${MINIO_ACCESS_KEY:-minioadmin}
+      - MINIO_SECRET_KEY=${MINIO_SECRET_KEY:-minioadmin}
+      - MINIO_BUCKET=pdf-tools
+      - REDIS_URL=redis://redis:6379
       - GEMINI_API_KEY=${GEMINI_API_KEY}
       - PYTHON_SIDECAR_URL=http://remove-watermark:8001
+      - PAYMENT_GATEWAY=${PAYMENT_GATEWAY:-snippe}
     depends_on:
       - redis
       - minio
@@ -86,8 +90,8 @@ services:
     build:
       context: ./python-services/remove-watermark
       dockerfile: Dockerfile
-    ports:
-      - '8001:8001'
+    # No host port mapping: the sidecar is internal-only and is reached by the
+    # app over the Compose network at http://remove-watermark:8001.
     environment:
       - PORT=8001
     restart: unless-stopped

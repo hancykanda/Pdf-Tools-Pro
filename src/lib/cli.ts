@@ -1,7 +1,7 @@
-import { spawn } from 'node:child_process';
-import { mkdtempSync, rmSync } from 'node:fs';
+import { spawn, spawnSync } from 'node:child_process';
+import { accessSync, constants, mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { delimiter, join } from 'node:path';
 
 export interface RunResult {
   code: number | null;
@@ -45,13 +45,34 @@ export function makeTempDir(prefix = 'pdftools-'): {
   return { dir, cleanup: () => rmSync(dir, { recursive: true, force: true }) };
 }
 
+/** Fallback PATH scan used when the `which` binary is unavailable. */
+function findOnPath(bin: string): string | null {
+  if (bin.includes('/')) {
+    try {
+      accessSync(bin, constants.X_OK);
+      return bin;
+    } catch {
+      return null;
+    }
+  }
+  for (const dir of (process.env.PATH || '').split(delimiter)) {
+    if (!dir) continue;
+    const candidate = join(dir, bin);
+    try {
+      accessSync(candidate, constants.X_OK);
+      return candidate;
+    } catch {
+      // keep looking
+    }
+  }
+  return null;
+}
+
 /** Locate a binary on PATH; returns null if missing. */
 export function which(bin: string): string | null {
-  try {
-    return require('node:child_process')
-      .execSync(`command -v ${bin}`, { encoding: 'utf8' })
-      .trim();
-  } catch {
-    return null;
-  }
+  // Arg array (never a shell string) so the binary name is not interpolated.
+  const res = spawnSync('which', [bin], { encoding: 'utf8' });
+  if (res.error) return findOnPath(bin);
+  if (res.status !== 0) return null;
+  return res.stdout.trim() || null;
 }

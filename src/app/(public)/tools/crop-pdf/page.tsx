@@ -129,7 +129,7 @@ export default function CropPdfPage() {
 
   /* ---------------- crop box dragging ---------------- */
 
-  const startDrag = (mode: DragMode) => (event: React.PointerEvent) => {
+  const startDrag = (event: React.PointerEvent, mode: DragMode) => {
     const container = containerRef.current;
     if (!container) return;
     event.preventDefault();
@@ -384,7 +384,7 @@ export default function CropPdfPage() {
                       />
 
                       <div
-                        onPointerDown={startDrag('move')}
+                        onPointerDown={(event) => startDrag(event, 'move')}
                         className="absolute border-2 border-brand-red cursor-move"
                         style={{
                           left: `${box.x0 * 100}%`,
@@ -397,7 +397,7 @@ export default function CropPdfPage() {
                         {HANDLES.map((handle) => (
                           <div
                             key={handle.mode}
-                            onPointerDown={startDrag(handle.mode)}
+                            onPointerDown={(event) => startDrag(event, handle.mode)}
                             className={`absolute w-3.5 h-3.5 bg-white border-2 border-brand-red rounded-sm ${handle.className}`}
                             style={{ cursor: handle.cursor }}
                           />

@@ -34,7 +34,6 @@ enum SubscriptionStatus {
 
 enum Gateway {
   SNIPPE
-  FLUTTERWAVE
   CLICKPESA
   MANUAL
 }
@@ -79,7 +78,7 @@ model Subscription {
   userId            String
   user              User               @relation(fields: [userId], references: [id], onDelete: Cascade)
   planId            String
-  plan              Plan               @relation(fields: [planId], references: [id])
+  plan              Plan               @relation(fields: [planId], references: [id], onDelete: Restrict)
   status            SubscriptionStatus @default(PENDING)
   gateway           Gateway            @default(MANUAL)
   gatewayRef        String?

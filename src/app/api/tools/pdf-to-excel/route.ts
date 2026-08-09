@@ -1,6 +1,8 @@
 import { NextRequest } from 'next/server';
 import * as XLSX from 'xlsx';
 import { extractTables, parsePageRange } from '@/lib/pdfTable';
+import { rejectOversized } from '@/lib/limit';
+import { rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
@@ -9,6 +11,13 @@ const XLSX_MIME =
   'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
 
 export async function POST(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   let file: File | null = null;
   let pageRange = '';
   let tablesOnly = true;

@@ -56,6 +56,12 @@ export default clerkMiddleware(async (auth, request) => {
 
   const { userId } = await auth();
 
+  // 0. Session probe: anonymous users get `{ user: null }` — always pass
+  //    through to the route handler, never 401.
+  if (pathname === '/api/auth/session') {
+    return NextResponse.next();
+  }
+
   // 1. Unauthenticated -> 401 for APIs, sign-in redirect for pages.
   if (!userId) {
     if (premiumApi || pathname.startsWith('/api/')) {

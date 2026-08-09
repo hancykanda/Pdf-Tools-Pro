@@ -3,6 +3,8 @@ import { PDFDocument } from 'pdf-lib';
 import { gsRepair } from '@/lib/ghostscript';
 import { makeTempDir, runCommand, which } from '@/lib/cli';
 import { readFileSync, writeFileSync, existsSync, statSync } from 'node:fs';
+import { rejectOversized } from '@/lib/limit';
+import { rateLimit } from '@/lib/ratelimit';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -145,6 +147,13 @@ function outputName(filename: string): string {
 }
 
 export async function POST(request: NextRequest) {
+  const tooBig = await rejectOversized(request);
+  if (tooBig) return tooBig;
+  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  if (!(await rateLimit(ip))) {
+    return Response.json({ error: 'Too many requests' }, { status: 429 });
+  }
+
   try {
     const upload = await readUpload(request);
     if ('error' in upload) {
