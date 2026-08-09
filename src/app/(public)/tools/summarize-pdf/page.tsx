@@ -18,7 +18,7 @@ import { ProcessingModal } from '@/components/layout';
 
 export default function AISummarizerPage() {
   const [summary, setSummary] = useState('');
-  const [warning, setWarning] = useState<string | null>(null);
+  const [, setWarning] = useState<string | null>(null);
   const {
     step,
     setStep,

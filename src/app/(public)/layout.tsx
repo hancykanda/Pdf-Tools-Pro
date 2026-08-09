@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import SiteHeader from '@/components/layout/SiteHeader';
 import { SiteFooter } from '@/components/layout/SiteFooter';
 import { BrandingProvider } from '@/components/layout/Branding';

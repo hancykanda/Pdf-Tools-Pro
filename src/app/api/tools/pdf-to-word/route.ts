@@ -1,7 +1,7 @@
 import { NextRequest } from 'next/server';
 import { OfficeConvertError, pdfToDocx, safeBaseName } from '@/lib/pdfToOffice';
 import { rejectOversized } from '@/lib/limit';
-import { rateLimit } from '@/lib/ratelimit';
+import { clientIp, rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
@@ -47,7 +47,7 @@ async function parseRequest(request: NextRequest): Promise<ParsedRequest | null>
 export async function POST(request: NextRequest) {
   const tooBig = await rejectOversized(request);
   if (tooBig) return tooBig;
-  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  const ip = clientIp(request);
   if (!(await rateLimit(ip))) {
     return Response.json({ error: 'Too many requests' }, { status: 429 });
   }

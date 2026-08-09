@@ -4,16 +4,15 @@ import { uploadFile } from '@/lib/minio';
 import { dispatchPremiumJob, type PremiumJobData } from '@/lib/premiumDispatch';
 import '@/lib/premiumWorker';
 import { generateWithGemini } from '@/lib/gemini';
-import { PDFDocument } from 'pdf-lib';
 import { rejectOversized } from '@/lib/limit';
-import { rateLimit } from '@/lib/ratelimit';
+import { clientIp, rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(request: NextRequest) {
   const tooBig = await rejectOversized(request);
   if (tooBig) return tooBig;
-  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  const ip = clientIp(request);
   if (!(await rateLimit(ip))) {
     return Response.json({ error: 'Too many requests' }, { status: 429 });
   }
@@ -50,7 +49,6 @@ export async function POST(request: NextRequest) {
 
     let detectionNote = '';
     try {
-      const base64 = buffer.toString('base64');
       detectionNote = await generateWithGemini(
         `You are an exam header analyzer. The user wants to add/update the header text to: "${headerText}" at position "${logoPosition}". Briefly confirm if the PDF appears to have a header area and suggest the best y-position for header text.`
       );

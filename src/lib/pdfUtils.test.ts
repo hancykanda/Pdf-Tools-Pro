@@ -10,9 +10,7 @@ import { PDFDocument } from 'pdf-lib';
 
 async function createValidPDF(): Promise<Uint8Array> {
   const doc = await PDFDocument.create();
-  const page = doc.addPage();
-  const { width, height } = page.getSize();
-  doc.save();
+  doc.addPage();
   return doc.save();
 }
 

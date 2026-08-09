@@ -1,4 +1,4 @@
-import { PDFDocument, degrees, rgb, StandardFonts } from 'pdf-lib';
+import { PDFDocument } from 'pdf-lib';
 
 // Environment-agnostic base64 helpers (no Node `Buffer` dependency, so this
 // module works identically in the Node server runtime and in jsdom/vitest).

@@ -3,14 +3,14 @@ import { getCurrentUser, hasPremiumAccess } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 import { generateWithGemini } from '@/lib/gemini';
 import { rejectOversized } from '@/lib/limit';
-import { rateLimit } from '@/lib/ratelimit';
+import { clientIp, rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(request: NextRequest) {
   const tooBig = await rejectOversized(request);
   if (tooBig) return tooBig;
-  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  const ip = clientIp(request);
   if (!(await rateLimit(ip))) {
     return Response.json({ error: 'Too many requests' }, { status: 429 });
   }
@@ -47,7 +47,7 @@ export async function GET(request: NextRequest) {
 export async function POST(request: NextRequest) {
   const tooBig = await rejectOversized(request);
   if (tooBig) return tooBig;
-  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  const ip = clientIp(request);
   if (!(await rateLimit(ip))) {
     return Response.json({ error: 'Too many requests' }, { status: 429 });
   }
@@ -104,7 +104,7 @@ export async function POST(request: NextRequest) {
 export async function DELETE(request: NextRequest) {
   const tooBig = await rejectOversized(request);
   if (tooBig) return tooBig;
-  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  const ip = clientIp(request);
   if (!(await rateLimit(ip))) {
     return Response.json({ error: 'Too many requests' }, { status: 429 });
   }

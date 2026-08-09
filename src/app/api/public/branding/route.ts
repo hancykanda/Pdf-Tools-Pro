@@ -1,6 +1,4 @@
 import { NextResponse } from 'next/server';
-import { requireRole } from '@/lib/auth';
-import { prisma } from '@/lib/prisma';
 import { getSiteBranding } from '@/lib/settings';
 
 export const dynamic = 'force-dynamic';

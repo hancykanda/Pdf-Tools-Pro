@@ -1,6 +1,5 @@
 import { redirect } from 'next/navigation';
 import { getCurrentUser } from '@/lib/auth';
-import { Badge } from '@/components/ui/badge';
 import { SubscriptionManager } from '@/components/dashboard/subscription-manager';
 
 export default async function SubscriptionPage() {

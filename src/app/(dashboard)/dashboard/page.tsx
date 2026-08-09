@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import {
   GraduationCap,
-  Crown,
   ArrowRight,
   CheckCircle2,
   AlertCircle,

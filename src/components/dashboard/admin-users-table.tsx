@@ -30,12 +30,6 @@ type UserRow = {
   subscriptionActive: boolean;
 };
 
-const ROLE_LABEL: Record<Role, string> = {
-  ADMIN: 'Admin',
-  TEACHER: 'Teacher',
-  STUDENT: 'Student',
-};
-
 export function AdminUsersTable() {
   const [users, setUsers] = React.useState<UserRow[]>([]);
   const [loading, setLoading] = React.useState(true);

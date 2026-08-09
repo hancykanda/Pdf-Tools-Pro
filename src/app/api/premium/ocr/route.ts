@@ -5,14 +5,14 @@ import { dispatchPremiumJob, type PremiumJobData } from '@/lib/premiumDispatch';
 import '@/lib/premiumWorker';
 import { generateWithGemini } from '@/lib/gemini';
 import { rejectOversized } from '@/lib/limit';
-import { rateLimit } from '@/lib/ratelimit';
+import { clientIp, rateLimit } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(request: NextRequest) {
   const tooBig = await rejectOversized(request);
   if (tooBig) return tooBig;
-  const ip = request.headers.get('x-forwarded-for') ?? 'anon';
+  const ip = clientIp(request);
   if (!(await rateLimit(ip))) {
     return Response.json({ error: 'Too many requests' }, { status: 429 });
   }
@@ -43,7 +43,6 @@ export async function POST(request: NextRequest) {
 
     let ocrText = '';
     try {
-      const base64 = buffer.toString('base64');
       ocrText = await generateWithGemini(
         'Extract all readable text from this document image/PDF page. Return the text content only, preserving structure where possible.'
       );

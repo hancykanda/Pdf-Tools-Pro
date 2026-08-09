@@ -7,7 +7,6 @@ import {
   Download,
   CheckCircle2,
   AlertCircle,
-  Info,
   Image as ImageIcon,
   Crown,
 } from 'lucide-react';
@@ -71,7 +70,6 @@ export default function RemoveWatermarkPage() {
   });
 
   const isImage = !!file && file.type.startsWith('image/');
-  const isPdf = !!file && file.type === 'application/pdf';
 
   // --- First-page preview (canvas) -----------------------------------------
   const renderPreview = async () => {

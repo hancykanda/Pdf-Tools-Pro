@@ -1,6 +1,5 @@
 'use client';
 
-import { ReactNode } from 'react';
 import { Spinner } from '@/components/ui/Spinner';
 
 interface LoadingSpinnerProps {
