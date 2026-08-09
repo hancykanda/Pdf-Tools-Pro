@@ -15,7 +15,6 @@ import type { UserRole } from '@prisma/client';
 /** Premium teacher-workspace pages (require ADMIN, or TEACHER + active sub). */
 const PREMIUM_PAGES = [
   '/ai-editor',
-  '/exam-header',
   '/ocr-organize',
   '/questions',
   '/papers',
@@ -137,7 +136,6 @@ export const config = {
     '/api/auth/:path*',
     '/dashboard/:path*',
     '/ai-editor/:path*',
-    '/exam-header/:path*',
     '/ocr-organize/:path*',
     '/questions/:path*',
     '/papers/:path*',

@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: 'What premium tools are available?',
-    a: 'Premium tools include AI PDF Editor, Exam Header Customizer, OCR + Organize PDF, Question Bank, Papers Bank, Exam Generator, and Lesson Plans Master.',
+    a: 'Premium tools include AI PDF Editor, OCR + Organize PDF, Question Bank, Papers Bank, Exam Generator, and Lesson Plans Master.',
   },
   {
     q: 'Is there a limit on how many files I can process?',

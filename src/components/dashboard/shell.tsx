@@ -9,7 +9,6 @@ import {
   Wrench,
   Crown,
   BrainCircuit,
-  Award,
   FileText,
   FileQuestion,
   BookOpen,
@@ -73,7 +72,6 @@ const commonNav: NavItem[] = [
 
 const premiumNav: NavItem[] = [
   { name: 'AI PDF Editor', href: '/ai-editor', icon: BrainCircuit, premium: true },
-  { name: 'Exam Header Customizer', href: '/exam-header', icon: Award, premium: true },
   { name: 'OCR + Organize PDF', href: '/ocr-organize', icon: FileText, premium: true },
   { name: 'Question Bank', href: '/questions', icon: FileQuestion, premium: true },
   { name: 'Papers Bank', href: '/papers', icon: BookOpen, premium: true },

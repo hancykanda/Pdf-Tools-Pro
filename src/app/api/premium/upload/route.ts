@@ -40,7 +40,6 @@ export async function POST(request: NextRequest) {
     'ai-editor',
     'ocr',
     'ocr-organize',
-    'exam-header',
     'exam-generator',
     'papers',
     'lesson-plans',
@@ -53,7 +52,7 @@ export async function POST(request: NextRequest) {
   const objectName = `${user.id}/${tool}/${Date.now()}_${file.name}`;
 
   // Capture tool-specific parameters so they reach the worker.
-  const extraFields = ['prompt', 'headerText', 'logoPosition', 'pageOrder', 'options'];
+    const extraFields = ['prompt', 'pageOrder', 'options'];
   const extra: Record<string, unknown> = {};
   for (const field of extraFields) {
     const value = formData.get(field);

@@ -55,7 +55,6 @@ model User {
   questions     Question[]
   papers        Paper[]
   lessonPlans   LessonPlan[]
-  examHeaders   ExamHeader[]
   subscriptions Subscription[]
 }
 
@@ -193,26 +192,7 @@ model LessonPlan {
   @@index([subject, classLevel])
 }
 
-model ExamHeader {
-  id              String   @id @default(cuid())
-  userId          String
-  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
-  name            String
-  governingBody   String
-  ministry        String
-  council         String
-  level           String
-  logoUrl         String?
-  logoPosition    Json?
-  defaultFont     String   @default("Times New Roman")
-  primaryColor    String   @default("#1E293B")
-  secondaryColor  String   @default("#475569")
-  isDefault       Boolean  @default(false)
-  createdAt       DateTime @default(now())
-  updatedAt       DateTime @updatedAt
 
-  @@index([userId])
-}
 
 model SiteSetting {
   id        String   @id @default(cuid())

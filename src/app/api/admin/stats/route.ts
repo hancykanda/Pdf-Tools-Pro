@@ -16,9 +16,8 @@ export async function GET() {
       activeSubs,
       questions,
       papers,
-      lessonPlans,
-      examHeaders,
-      plans,
+       lessonPlans,
+       plans,
       revenueAgg,
     ] = await Promise.all([
       prisma.user.count(),
@@ -29,7 +28,6 @@ export async function GET() {
       prisma.question.count(),
       prisma.paper.count(),
       prisma.lessonPlan.count(),
-      prisma.examHeader.count(),
       prisma.plan.count(),
       prisma.subscription.findMany({
         where: { status: 'ACTIVE' },
@@ -48,7 +46,6 @@ export async function GET() {
         questions,
         papers,
         lessonPlans,
-        examHeaders,
       },
       plans,
     });

@@ -16,14 +16,12 @@ type Counts = {
   questions: number;
   papers: number;
   lessonPlans: number;
-  examHeaders: number;
 };
 
 const LABELS: Record<keyof Counts, string> = {
   questions: 'Questions',
   papers: 'Papers',
   lessonPlans: 'Lesson Plans',
-  examHeaders: 'Exam Headers',
 };
 
 export function ContentManager() {

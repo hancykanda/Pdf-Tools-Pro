@@ -396,7 +396,6 @@ export async function ensureDefaultPlan(): Promise<string> {
     features: JSON.stringify([
       ...ALL_FREE_TOOL_IDS,
       'ai-editor',
-      'exam-header',
       'ocr-organize',
       'questions',
       'papers',

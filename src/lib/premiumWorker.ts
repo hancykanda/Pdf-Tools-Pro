@@ -154,21 +154,6 @@ async function applyAiEdit(buffer: Buffer, prompt: string): Promise<Buffer> {
   return Buffer.from(await pdf.save());
 }
 
-async function applyHeader(buffer: Buffer, headerText: string): Promise<Buffer> {
-  const pdfDoc = await PDFDocument.load(buffer);
-  const pages = pdfDoc.getPages();
-  for (const page of pages) {
-    const { height } = page.getSize();
-    page.drawText(headerText, {
-      x: 40,
-      y: height - 40,
-      size: 11,
-      color: rgb(0.2, 0.2, 0.2),
-    });
-  }
-  return Buffer.from(await pdfDoc.save());
-}
-
 async function applyOcr(buffer: Buffer, mimeType: string): Promise<Buffer> {
   // PDF (including scanned/image-based): use Gemini's document understanding
   // for real OCR. This extracts text from rendered pages, not just an embedded
@@ -247,9 +232,6 @@ export async function handleJob(job: Job<PremiumJobData, PremiumJobResult, strin
   switch (tool) {
     case 'ai-editor':
       resultBuffer = await applyAiEdit(sourceBuffer, String(data.prompt || ''));
-      break;
-    case 'exam-header':
-      resultBuffer = await applyHeader(sourceBuffer, String(data.headerText || 'Header'));
       break;
     case 'ocr':
       resultBuffer = await applyOcr(sourceBuffer, mimeType);

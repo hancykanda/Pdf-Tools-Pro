@@ -4,7 +4,7 @@ import { prisma } from '@/lib/prisma';
 
 export const dynamic = 'force-dynamic';
 
-const TYPES = ['questions', 'papers', 'lessonPlans', 'examHeaders'] as const;
+const TYPES = ['questions', 'papers', 'lessonPlans'] as const;
 type ContentType = (typeof TYPES)[number];
 
 function countByType(type: ContentType): Promise<number> {
@@ -15,18 +15,16 @@ function countByType(type: ContentType): Promise<number> {
       return prisma.paper.count();
     case 'lessonPlans':
       return prisma.lessonPlan.count();
-    case 'examHeaders':
-      return prisma.examHeader.count();
   }
 }
 
 export async function GET() {
   try {
     await requireRole(['ADMIN']);
-    const [questions, papers, lessonPlans, examHeaders] = await Promise.all(
+    const [questions, papers, lessonPlans] = await Promise.all(
       TYPES.map((t) => countByType(t)),
     );
-    return NextResponse.json({ questions, papers, lessonPlans, examHeaders });
+    return NextResponse.json({ questions, papers, lessonPlans });
   } catch {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
   }
@@ -53,9 +51,6 @@ export async function DELETE(request: NextRequest) {
         case 'lessonPlans':
           await prisma.lessonPlan.delete({ where: { id } });
           break;
-        case 'examHeaders':
-          await prisma.examHeader.delete({ where: { id } });
-          break;
       }
       return NextResponse.json({ ok: true, deleted: 1 });
     }
@@ -72,13 +67,10 @@ export async function DELETE(request: NextRequest) {
       case 'papers':
         deleted = (await prisma.paper.deleteMany()).count;
         break;
-      case 'lessonPlans':
-        deleted = (await prisma.lessonPlan.deleteMany()).count;
-        break;
-      case 'examHeaders':
-        deleted = (await prisma.examHeader.deleteMany()).count;
-        break;
-    }
+        case 'lessonPlans':
+          deleted = (await prisma.lessonPlan.deleteMany()).count;
+          break;
+      }
     return NextResponse.json({ ok: true, deleted });
   } catch {
     return NextResponse.json({ error: 'Failed to delete content' }, { status: 400 });

@@ -217,7 +217,6 @@ export default async function DashboardPage() {
               'Exam Generator',
               'Question Bank',
               'Lesson Plans',
-              'Exam Header Customizer',
               'OCR + Organize',
             ].map((t) => (
               <div key={t} className="flex items-center gap-2 text-sm">

@@ -46,7 +46,6 @@ export const FREE_TOOLS: FeatureItem[] = [
 
 export const PREMIUM_TOOLS: FeatureItem[] = [
   { id: 'ai-editor', label: 'AI PDF Editor' },
-  { id: 'exam-header', label: 'Exam Header Customizer' },
   { id: 'ocr-organize', label: 'OCR + Organize PDF' },
   { id: 'questions', label: 'Question Bank' },
   { id: 'papers', label: 'Papers Bank' },

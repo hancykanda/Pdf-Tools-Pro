@@ -119,7 +119,7 @@ const homeFaqs = [
   },
   {
     q: 'What premium tools are available?',
-    a: 'Premium tools include AI PDF Editor, Exam Header Customizer, OCR + Organize PDF, Question Bank, Papers Bank, Exam Generator, and Lesson Plans Master.',
+    a: 'Premium tools include AI PDF Editor, OCR + Organize PDF, Question Bank, Papers Bank, Exam Generator, and Lesson Plans Master.',
   },
 ];
 
@@ -330,7 +330,7 @@ export default function Home() {
             AI-Powered Tools for Educators
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto mb-8">
-            Unlock AI PDF editing, exam header customization, OCR, question banks, exam generation, and lesson plans.
+            Unlock AI PDF editing, OCR, question banks, exam generation, and lesson plans.
           </p>
           <Link
             href="/pricing"

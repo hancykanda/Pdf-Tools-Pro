@@ -8,7 +8,6 @@ import {
   FileQuestion,
   BookOpen,
   ClipboardList,
-  Award,
   Settings,
   Trash2,
   LayoutDashboard,
@@ -31,7 +30,7 @@ export default async function AdminOverviewPage() {
   if (!user) redirect('/sign-in');
   if (user.role !== 'ADMIN') redirect('/dashboard');
 
-  const [totalUsers, teachers, students, activeSubs, questions, papers, lessonPlans, examHeaders, plans, revenueAgg] =
+  const [totalUsers, teachers, students, activeSubs, questions, papers, lessonPlans, plans, revenueAgg] =
     await Promise.all([
       prisma.user.count(),
       prisma.user.count({ where: { role: 'TEACHER' } }),
@@ -40,7 +39,6 @@ export default async function AdminOverviewPage() {
       prisma.question.count(),
       prisma.paper.count(),
       prisma.lessonPlan.count(),
-      prisma.examHeader.count(),
       prisma.plan.count(),
       prisma.subscription.findMany({ where: { status: 'ACTIVE' }, select: { plan: { select: { priceMonthly: true } } } }),
     ]);
@@ -55,7 +53,6 @@ export default async function AdminOverviewPage() {
     { label: 'Questions', value: questions, icon: FileQuestion, href: '/dashboard/admin/content' },
     { label: 'Papers', value: papers, icon: BookOpen, href: '/dashboard/admin/content' },
     { label: 'Lesson Plans', value: lessonPlans, icon: ClipboardList, href: '/dashboard/admin/content' },
-    { label: 'Exam Headers', value: examHeaders, icon: Award, href: '/dashboard/admin/content' },
     { label: 'Plans', value: plans, icon: Settings, href: '/dashboard/admin/plans' },
   ];
 
