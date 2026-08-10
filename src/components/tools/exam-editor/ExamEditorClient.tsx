@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect, type PointerEvent } from 'react';
+import dynamic from 'next/dynamic';
 import {
   FileEdit,
   Upload,
@@ -13,11 +14,12 @@ import {
   AlertTriangle,
   MoveVertical,
   RotateCcw,
-  X,
-  ExternalLink,
 } from 'lucide-react';
 import { PageContainer, Section, PageHeader, Card, ActionButton, Alert } from '@/components/layout/PageShell';
 import { type HeaderFieldValues, defaultHeaderStyles, type HeaderStyles, type StyleTarget, type FieldStyle } from '@/lib/examLayouts.shared';
+
+// react-pdf touches pdf.js (which needs the DOM), so load it client-side only.
+const ExamPreview = dynamic(() => import('@/components/tools/exam-editor/ExamPreview'), { ssr: false });
 
 interface ExtractResult {
   hash: string;
@@ -95,8 +97,6 @@ export default function ExamEditorClient() {
 
   const [regenerating, setRegenerating] = useState(false);
   const [resultUrl, setResultUrl] = useState<string | null>(null);
-  const [resultPreview, setResultPreview] = useState<string | null>(null);
-  const [showPreview, setShowPreview] = useState(false);
   const [resultName, setResultName] = useState<string>('exam-edited.pdf');
 
   // Manual header-boundary override (drag-to-adjust). null = use auto-detected.
@@ -234,8 +234,7 @@ export default function ExamEditorClient() {
       setStyles(defaultHeaderStyles());
       setSelectedLayout('standard-centered');
       setResultUrl(null);
-      setResultPreview(null);
-      setShowPreview(false);
+      setResultName('exam-edited.pdf');
       // Reset any prior manual boundary to the (new) auto-detected value.
       setManualBoundaryPx(null);
       setDetectMethod(data.detectMethod || 'unknown');
@@ -289,8 +288,6 @@ export default function ExamEditorClient() {
       const url = URL.createObjectURL(new Blob([pdfBytes], { type: 'application/pdf' }));
       setResultUrl(url);
       setResultName((data as { fileName?: string }).fileName || file.name.replace(/\.pdf$/i, '') + '-edited.pdf');
-      setResultPreview((data as { preview?: string }).preview ? `data:image/png;base64,${(data as { preview: string }).preview}` : null);
-      setShowPreview(true);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Regeneration failed');
     } finally {
@@ -553,66 +550,23 @@ export default function ExamEditorClient() {
               </ActionButton>
 
               {resultUrl && (
-                <button
-                  type="button"
-                  onClick={() => setShowPreview(true)}
-                  className="mt-4 flex items-center justify-center gap-2 text-brand-red hover:text-red-700 font-medium w-full"
-                >
-                  <Download className="w-4 h-4" />
-                  View preview / download
-                </button>
+                <div className="mt-6">
+                  <ExamPreview url={resultUrl} />
+                </div>
               )}
-            </Card>
-          </>
-        )}
 
-        {/* Preview popup: generated PDF + download */}
-        {showPreview && resultUrl && (
-          <div
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
-            onClick={() => setShowPreview(false)}
-          >
-            <div
-              className="bg-white rounded-2xl w-full max-w-3xl max-h-[90vh] flex flex-col overflow-hidden"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <div className="flex items-center justify-between px-5 py-3 border-b border-gray-100">
-                <h3 className="font-display font-semibold text-brand-dark">Preview — {resultName}</h3>
-                <button
-                  type="button"
-                  onClick={() => setShowPreview(false)}
-                  className="text-gray-400 hover:text-gray-700"
-                  aria-label="Close preview"
-                >
-                  <X className="w-5 h-5" />
-                </button>
-              </div>
-              <div className="flex-1 min-h-0 bg-gray-100 flex items-center justify-center overflow-auto p-4">
-                {resultPreview ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={resultPreview} alt="Generated PDF preview" className="max-w-full max-h-full shadow" />
-                ) : (
-                  <p className="text-sm text-gray-500">Preview unavailable — use download.</p>
-                )}
-              </div>
-              <div className="flex items-center justify-end gap-3 px-5 py-3 border-t border-gray-100">
-                <button
-                  type="button"
-                  onClick={() => window.open(resultUrl, '_blank')}
-                  className="text-sm text-gray-600 hover:underline flex items-center gap-1"
-                >
-                  <ExternalLink className="w-4 h-4" /> Open in new tab
-                </button>
+              {resultUrl && (
                 <a
                   href={resultUrl}
                   download={resultName}
-                  className="inline-flex items-center gap-2 rounded-xl bg-brand-red px-4 py-2 text-sm font-medium text-white hover:bg-red-700"
+                  className="mt-4 flex items-center justify-center gap-2 rounded-xl bg-brand-red px-4 py-3 text-sm font-medium text-white hover:bg-red-700 w-full"
                 >
-                  <Download className="w-4 h-4" /> Download PDF
+                  <Download className="w-4 h-4" />
+                  Download edited PDF
                 </a>
-              </div>
-            </div>
-          </div>
+              )}
+            </Card>
+          </>
         )}
       </Section>
     </PageContainer>

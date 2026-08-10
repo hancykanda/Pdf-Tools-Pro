@@ -5,7 +5,6 @@ import { rejectOversized } from '@/lib/limit';
 import { clientIp, rateLimit } from '@/lib/ratelimit';
 import { renderHeader, type LogoInput } from '@/lib/examLayout';
 import { getLayout, type HeaderFieldValues, type HeaderStyles } from '@/lib/examLayouts.shared';
-import { pdfToImages } from '@/lib/pdftoppm';
 import { prisma } from '@/lib/prisma';
 
 export const dynamic = 'force-dynamic';
@@ -112,6 +111,7 @@ export async function POST(request: NextRequest) {
     });
 
     const outBytes = await pdfDoc.save();
+    const safeName = examFileName.replace(/\.pdf$/i, '') + '-edited.pdf';
 
     // Persist a best-effort extraction record (does not block the download).
     // Logs both the auto-detected boundary and the final (possibly manually
@@ -135,27 +135,9 @@ export async function POST(request: NextRequest) {
       console.warn('[exam-editor] failed to store header extraction record:', dbErr);
     }
 
-    // Rasterize page 1 of the generated PDF to a PNG so the client can show a
-    // real visual preview in the popup (browser PDF viewers are unreliable in
-    // an <iframe>). Base64 keeps it in the same JSON response as the PDF.
-    let previewBase64 = '';
-    try {
-      const raster = await pdfToImages(Buffer.from(outBytes), {
-        dpi: 110,
-        format: 'png',
-        firstPage: 1,
-        lastPage: 1,
-      });
-      previewBase64 = raster.images[0].toString('base64');
-    } catch (rasterErr) {
-      console.warn('[exam-editor] preview rasterization failed:', rasterErr);
-    }
-
-    const safeName = examFileName.replace(/\.pdf$/i, '') + '-edited.pdf';
     return NextResponse.json({
       fileName: safeName,
       pdf: Buffer.from(outBytes).toString('base64'),
-      preview: previewBase64,
     });
   } catch (error) {
     console.error('[exam-editor] regenerate failed:', error);
