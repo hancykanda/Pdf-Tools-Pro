@@ -35,6 +35,7 @@ export const dynamic = 'force-dynamic';
 const SIGNATURE_HEADERS = [
   'x-signature',
   'x-webhook-signature',
+  'x-sonicpesa-signature',
   'x-snippe-signature',
   'snippe-signature',
   'x-hub-signature-256',

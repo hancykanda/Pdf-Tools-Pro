@@ -65,7 +65,7 @@ const PREMIUM_STATUSES: SubscriptionStatus[] = ['ACTIVE', 'TRIALING'];
 export const DEFAULT_PLAN_NAME = 'Teacher Premium';
 
 /** All gateways we accept (mirrors the Prisma `Gateway` enum). */
-export const GATEWAYS = ['SNIPPE', 'MANUAL', 'CLICKPESA'] as const;
+export const GATEWAYS = ['SNIPPE', 'MANUAL', 'CLICKPESA', 'SONICPESA'] as const;
 export type GatewayName = (typeof GATEWAYS)[number];
 
 /** Normalizes free-form input ("snippe", "manual") to the Prisma enum. */
@@ -189,13 +189,19 @@ function clickpesaVerify(opts: VerifyOpts): boolean {
   }
   const rawChecksum = payload.checksum;
   const checksum = typeof rawChecksum === 'string' ? rawChecksum : '';
+  if (!checksum) return false;
   const body = { ...payload };
   delete body.checksum;
   delete body.checksumMethod;
-  if (!checksum) return false;
+
+  // ClickPesa's docs describe the checksum as HMAC-SHA256 over the canonical
+  // (key-sorted, checksum-removed) JSON. Some deployments instead sign the raw
+  // request bytes. Accept either so a correct key validates across variants.
   const canonical = JSON.stringify(canonicalize(body));
-  const mac = createHmac('sha256', opts.secret).update(canonical, 'utf8').digest('hex');
-  return constantTimeEqual(provided.toLowerCase(), mac);
+  const macCanonical = createHmac('sha256', opts.secret).update(canonical, 'utf8').digest('hex');
+  const macRaw = createHmac('sha256', opts.secret).update(opts.rawBody, 'utf8').digest('hex');
+  const target = provided.toLowerCase();
+  return constantTimeEqual(target, macCanonical) || constantTimeEqual(target, macRaw);
 }
 
 function asRecord(value: unknown): Record<string, unknown> {
@@ -302,15 +308,55 @@ export const GATEWAY_VERIFIERS: Record<GatewayName, GatewayAdapter> = {
           : typeof payload.eventType === 'string'
             ? payload.eventType
             : null;
-      const status = pickString(data, ['status']) ?? (typeof payload.status === 'string' ? payload.status : null);
+      const status =
+        pickString(data, ['status', 'paymentStatus']) ??
+        (typeof payload.status === 'string' ? payload.status : null);
       const statusOutcome = classify(status);
       const outcome = statusOutcome !== 'pending' ? statusOutcome : classify(event);
-      return {
-        // `orderReference` is set to our gatewayRef when creating the link.
-        ref: pickString(data, ['orderReference', 'reference', 'paymentReference']) ?? pickString(payload, ['orderReference']),
-        userId: null,
-        outcome,
-      };
+
+      // Order reference field name varies across ClickPesa webhook shapes
+      // (orderReference / order_reference / reference / paymentReference). Our
+      // create-link call sets `orderReference` = our gatewayRef.
+      const refKeys = [
+        'orderReference',
+        'order_reference',
+        'reference',
+        'paymentReference',
+        'payment_reference',
+      ];
+      const ref =
+        pickString(data, refKeys) ??
+        pickString(payload, refKeys) ??
+        pickString(asRecord(data.metadata ?? payload.metadata), refKeys);
+      const userIdKeys = ['userId', 'user_id', 'customerId', 'customer_id', 'clerkId'];
+      const userId =
+        pickString(data, userIdKeys) ?? pickString(payload, userIdKeys);
+
+      return { ref, userId, outcome };
+    },
+  },
+
+  /**
+   * SONICPESA — Push USSD collection (no hosted checkout link). Create an order
+   * via `POST /payment/create_order`; the customer approves a USSD push on their
+   * phone. Webhooks are signed with `X-SonicPesa-Signature` = HMAC-SHA256 over
+   * the raw body using the API secret (see docs.sonicpesa.com). Success event is
+   * `payment.completed` (status `SUCCESS`); failure is `payment.failed`.
+   */
+  SONICPESA: {
+    secretEnv: 'SONICPESA_WEBHOOK_SECRET',
+    // Signature is HMAC-SHA256 over the raw body (no prefix) — same as MANUAL.
+    verify: (opts) => hmacSha256Verify(opts),
+    parse: (payload) => {
+      const data = asRecord(payload.data ?? payload);
+      const refKeys = ['order_id', 'orderId', 'reference', 'reference_id', 'orderReference'];
+      const ref =
+        pickString(payload, refKeys) ?? pickString(data, refKeys);
+      const statusKeys = ['status', 'payment_status'];
+      const status = pickString(payload, statusKeys) ?? pickString(data, statusKeys);
+      const event = typeof payload.event === 'string' ? payload.event : null;
+      const outcome = classify(status) !== 'pending' ? classify(status) : classify(event);
+      return { ref, userId: null, outcome };
     },
   },
 };

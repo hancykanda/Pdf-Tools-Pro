@@ -10,7 +10,7 @@
  */
 import { prisma } from '@/lib/prisma';
 
-export const GATEWAY_NAMES = ['SNIPPE', 'MANUAL', 'CLICKPESA'] as const;
+export const GATEWAY_NAMES = ['SNIPPE', 'MANUAL', 'CLICKPESA', 'SONICPESA'] as const;
 export type GatewayName = (typeof GATEWAY_NAMES)[number];
 
 export type GatewayConfig = {
@@ -84,6 +84,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
       enabled: true,
       instructions: 'Record bank transfers manually and confirm the subscription in the admin dashboard.',
     },
+    SONICPESA: { enabled: false, publicKey: '', secretKey: '', webhookSecret: '' },
   },
   freeTrial: { ...DEFAULT_FREE_TRIAL },
 };
@@ -308,6 +309,7 @@ export async function getGatewaySecret(gateway: string): Promise<string> {
     SNIPPE: 'SNIPPE_WEBHOOK_SECRET',
     MANUAL: 'MANUAL_WEBHOOK_SECRET',
     CLICKPESA: 'CLICKPESA_CHECKSUM_KEY',
+    SONICPESA: 'SONICPESA_WEBHOOK_SECRET',
   };
   return (process.env[envMap[name]] ?? '').trim();
 }
@@ -391,6 +393,7 @@ export async function getGatewayApiKey(gateway: string): Promise<string> {
     SNIPPE: 'SNIPPE_API_KEY',
     MANUAL: 'MANUAL_API_KEY',
     CLICKPESA: 'CLICKPESA_API_KEY',
+    SONICPESA: 'SONICPESA_API_KEY',
   };
   return (process.env[envMap[name]] ?? '').trim();
 }

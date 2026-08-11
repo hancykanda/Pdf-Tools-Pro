@@ -17,7 +17,7 @@ import {
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { toast } from '@/components/ui/sonner';
 
-const GATEWAYS = ['SNIPPE', 'CLICKPESA', 'MANUAL'] as const;
+const GATEWAYS = ['SNIPPE', 'CLICKPESA', 'MANUAL', 'SONICPESA'] as const;
 type GatewayName = (typeof GATEWAYS)[number];
 
 type GatewayConfig = {
@@ -403,6 +403,7 @@ export function SiteSettingsForm() {
                     </div>
                   ) : (
                     <>
+                      {name !== 'SONICPESA' && (
                       <div>
                         <Label htmlFor={`pk-${name}`}>
                           {name === 'CLICKPESA' ? 'Client ID' : 'Public Key'}
@@ -414,6 +415,7 @@ export function SiteSettingsForm() {
                           placeholder={name === 'CLICKPESA' ? 'From ClickPesa app settings' : 'pk_…'}
                         />
                       </div>
+                      )}
                       <div>
                         <Label htmlFor={`sk-${name}`}>
                           {name === 'CLICKPESA' ? 'API Key' : 'API Key (Bearer)'}
@@ -455,6 +457,12 @@ export function SiteSettingsForm() {
                           Point this URL at {name}&apos;s webhook settings and set the
                           {name === 'CLICKPESA' ? ' Checksum Key' : ' Webhook Secret'} above to its signing key.
                         </p>
+                        {name === 'CLICKPESA' && !g.webhookSecret?.trim() && (
+                          <p className="text-xs text-amber-600 mt-1">
+                            ⚠ Set the Checksum Key — without it ClickPesa webhook signatures cannot be
+                            verified, so payments will be confirmed on ClickPesa but never activate here.
+                          </p>
+                        )}
                       </div>
                     </>
                   )}

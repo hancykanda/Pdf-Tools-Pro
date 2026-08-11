@@ -3,6 +3,7 @@
 import * as React from 'react';
 import { Loader2, CreditCard, CheckCircle2, AlertCircle, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
 import {
   Card,
   CardContent,
@@ -54,6 +55,7 @@ type StatusView = {
 const GATEWAYS = [
   { value: 'SNIPPE', label: 'Snippe (Mobile Money)' },
   { value: 'CLICKPESA', label: 'ClickPesa (Hosted)' },
+  { value: 'SONICPESA', label: 'SonicPesa (USSD)' },
   { value: 'MANUAL', label: 'Manual / Bank transfer' },
 ] as const;
 
@@ -66,10 +68,51 @@ export function SubscriptionManager({ initialActive }: { initialActive: boolean 
   const [submitting, setSubmitting] = React.useState(false);
   const [gatewayRef, setGatewayRef] = React.useState<string | null>(null);
   const [checkoutUrl, setCheckoutUrl] = React.useState<string | null>(null);
+  const [phone, setPhone] = React.useState('');
   const [backendReady, setBackendReady] = React.useState(true);
   const [freeTrial, setFreeTrial] = React.useState<FreeTrialView | null>(null);
   const [startingTrial, setStartingTrial] = React.useState(false);
   const [pollingTrial, setPollingTrial] = React.useState(false);
+  const [waiting, setWaiting] = React.useState(false);
+  const [success, setSuccess] = React.useState(false);
+  const [secondsLeft, setSecondsLeft] = React.useState(120);
+  const waitInterval = React.useRef<ReturnType<typeof setInterval> | null>(null);
+  const waitTimeout = React.useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  function stopWaitingTimers() {
+    if (waitInterval.current) clearInterval(waitInterval.current);
+    if (waitTimeout.current) clearTimeout(waitTimeout.current);
+    waitInterval.current = null;
+    waitTimeout.current = null;
+  }
+
+  // SonicPesa Push USSD: show a "waiting for payment" modal with a 2-minute
+  // auto-close. The gateway webhook flips the subscription to ACTIVE, which the
+  // status poll detects and turns into the success screen.
+  function startWaiting() {
+    setWaiting(true);
+    setSecondsLeft(120);
+    stopWaitingTimers();
+    waitInterval.current = setInterval(() => {
+      setSecondsLeft((s) => (s <= 1 ? 0 : s - 1));
+    }, 1000);
+    waitTimeout.current = setTimeout(() => {
+      setWaiting(false);
+      stopWaitingTimers();
+    }, 120_000);
+  }
+
+  function handleCancelWaiting() {
+    stopWaitingTimers();
+    setWaiting(false);
+    setGatewayRef(null);
+    // Best-effort: ask the server to cancel the pending subscription.
+    fetch('/api/subscription/manage', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'cancel' }),
+    }).catch(() => {});
+  }
 
   React.useEffect(() => {
     let cancelled = false;
@@ -174,11 +217,13 @@ export function SubscriptionManager({ initialActive }: { initialActive: boolean 
           ? '/api/subscription/snippe'
           : gateway === 'CLICKPESA'
             ? '/api/subscription/clickpesa'
-            : '/api/subscription';
+            : gateway === 'SONICPESA'
+              ? '/api/subscription/sonicpesa'
+              : '/api/subscription';
       const res = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ planId, gateway }),
+        body: JSON.stringify({ planId, gateway, ...(gateway === 'SONICPESA' ? { phone } : {}) }),
       });
       const data = (await res.json()) as {
         gatewayRef?: string;
@@ -192,6 +237,7 @@ export function SubscriptionManager({ initialActive }: { initialActive: boolean 
       }
       setGatewayRef(data.gatewayRef ?? null);
       setCheckoutUrl(data.checkoutUrl ?? null);
+      if (gateway === 'SONICPESA') startWaiting();
       toast('Subscription request created', { variant: 'success' });
     } catch {
       toast('Could not reach the subscription service', { variant: 'error' });
@@ -219,6 +265,10 @@ export function SubscriptionManager({ initialActive }: { initialActive: boolean 
         if (data.active) {
           clearInterval(interval);
           setCheckoutUrl(null);
+          setGatewayRef(null);
+          setWaiting(false);
+          stopWaitingTimers();
+          setSuccess(true);
         }
       } catch {
         /* keep polling */
@@ -229,6 +279,9 @@ export function SubscriptionManager({ initialActive }: { initialActive: boolean 
       clearInterval(interval);
     };
   }, [gatewayRef]);
+
+  // Clear any pending waiting-modal timers on unmount.
+  React.useEffect(() => () => stopWaitingTimers(), []);
 
   async function handleCancel() {
     setSubmitting(true);
@@ -382,19 +435,19 @@ export function SubscriptionManager({ initialActive }: { initialActive: boolean 
             </CardTitle>
             <CardDescription>
               {checkoutUrl
-                ? 'Pay with mobile money in the widget below. It activates automatically once Snippe confirms the payment.'
+                ? `Pay with mobile money in the widget below. It activates automatically once ${gateway} confirms the payment.`
                 : 'Use the reference below when paying via the selected gateway. Status updates automatically via webhook.'}
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-3">
             {checkoutUrl && (
               <div className="overflow-hidden rounded-xl border border-border bg-white">
-                <iframe
-                  src={checkoutUrl}
-                  title="Snippe secure checkout"
-                  className="h-[560px] w-full"
-                  allow="payment"
-                />
+                  <iframe
+                    src={checkoutUrl}
+                    title={`${gateway} secure checkout`}
+                    className="h-[560px] w-full"
+                    allow="payment"
+                  />
               </div>
             )}
             <div className="rounded-lg bg-white border border-border p-4">
@@ -495,6 +548,21 @@ export function SubscriptionManager({ initialActive }: { initialActive: boolean 
                   </SelectContent>
                 </Select>
               </div>
+              {gateway === 'SONICPESA' && (
+                <div className="space-y-2">
+                  <Label htmlFor="phone">Phone number</Label>
+                  <Input
+                    id="phone"
+                    type="tel"
+                    value={phone}
+                    onChange={(e) => setPhone(e.target.value)}
+                    placeholder="2557XXXXXXX"
+                  />
+                  <p className="text-xs text-muted-foreground">
+                    SonicPesa sends a USSD prompt to this number to approve the payment.
+                  </p>
+                </div>
+              )}
             </div>
 
             <Button onClick={handleSubscribe} disabled={submitting || !planId} className="w-full sm:w-auto">
@@ -510,6 +578,48 @@ export function SubscriptionManager({ initialActive }: { initialActive: boolean 
             </p>
           </CardContent>
         </Card>
+      )}
+
+      {waiting && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
+          <div className="bg-white rounded-2xl w-full max-w-sm p-6 text-center shadow-xl">
+            <Loader2 className="w-10 h-10 animate-spin mx-auto text-primary" />
+            <h3 className="mt-4 font-display font-semibold text-lg text-brand-dark">Waiting for payment</h3>
+            <p className="text-sm text-muted-foreground mt-2">
+              Please approve the USSD prompt on your phone to complete the payment.
+            </p>
+            <p className="text-xs text-muted-foreground mt-3">
+              This window closes automatically in {Math.floor(secondsLeft / 60)}:
+              {String(secondsLeft % 60).padStart(2, '0')}.
+            </p>
+            <button
+              type="button"
+              onClick={handleCancelWaiting}
+              className="mt-5 w-full rounded-xl border border-gray-200 px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"
+            >
+              Cancel payment
+            </button>
+          </div>
+        </div>
+      )}
+
+      {success && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
+          <div className="bg-white rounded-2xl w-full max-w-sm p-6 text-center shadow-xl">
+            <CheckCircle2 className="w-12 h-12 mx-auto text-emerald-500" />
+            <h3 className="mt-4 font-display font-semibold text-lg text-brand-dark">Payment successful</h3>
+            <p className="text-sm text-muted-foreground mt-2">
+              Your subscription is now active. Enjoy all premium teacher tools.
+            </p>
+            <button
+              type="button"
+              onClick={() => setSuccess(false)}
+              className="mt-5 w-full rounded-xl bg-brand-red px-4 py-2 text-sm font-medium text-white hover:bg-red-700"
+            >
+              Continue
+            </button>
+          </div>
+        </div>
       )}
     </div>
   );

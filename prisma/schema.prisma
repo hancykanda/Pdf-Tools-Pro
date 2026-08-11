@@ -36,6 +36,7 @@ enum Gateway {
   SNIPPE
   CLICKPESA
   MANUAL
+  SONICPESA
 }
 
 model User {
