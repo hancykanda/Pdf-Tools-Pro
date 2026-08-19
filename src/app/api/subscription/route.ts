@@ -3,7 +3,7 @@
  * `POST /api/subscription` — create a PENDING subscription ("intent to pay").
  *
  * There is NO payment SDK here: the response hands back a `gatewayRef` that
- * the user quotes when paying on the local gateway (Snippe.me).
+ * the user quotes when paying on the SonicPesa gateway (Push USSD).
  * The gateway's webhook (`/api/webhooks/payment`) flips the row to ACTIVE.
  */
 import { NextRequest, NextResponse } from 'next/server';
@@ -70,7 +70,7 @@ export async function POST(request: NextRequest) {
     const gatewayName = normalizeGateway(
       typeof gateway === 'string' && gateway.trim()
         ? gateway
-        : process.env.PAYMENT_GATEWAY || 'MANUAL',
+        : process.env.PAYMENT_GATEWAY || 'SONICPESA',
     );
     if (!gatewayName) {
       return NextResponse.json({ error: 'Unsupported payment gateway' }, { status: 400 });

@@ -17,7 +17,7 @@ import {
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { toast } from '@/components/ui/sonner';
 
-const GATEWAYS = ['SNIPPE', 'CLICKPESA', 'MANUAL', 'SONICPESA'] as const;
+const GATEWAYS = ['SONICPESA'] as const;
 type GatewayName = (typeof GATEWAYS)[number];
 
 type GatewayConfig = {
@@ -62,7 +62,7 @@ const EMPTY: Settings = {
   siteTagline: 'Pro Document Platform',
   siteLogoUrl: '',
   sitePrimaryColor: '#E11D48',
-  defaultGateway: 'MANUAL',
+  defaultGateway: 'SONICPESA',
   appUrl: '',
   geminiApiKey: '',
   groqApiKey: '',
@@ -71,9 +71,7 @@ const EMPTY: Settings = {
   geminiEnabled: true,
   groqEnabled: true,
     paymentGateways: {
-      SNIPPE: { enabled: false, publicKey: '', secretKey: '', webhookSecret: '' },
-      CLICKPESA: { enabled: false, publicKey: '', secretKey: '', webhookSecret: '' },
-      MANUAL: { enabled: true, instructions: '' },
+      SONICPESA: { enabled: false, publicKey: '', secretKey: '', webhookSecret: '' },
     },
   freeTrial: { enabled: false, durationDays: 14, terms: '' },
 };
@@ -339,8 +337,8 @@ export function SiteSettingsForm() {
           <CardHeader>
             <CardTitle>Public URL</CardTitle>
             <CardDescription>
-              The public origin Snippe uses to reach your webhook and redirect customers after payment.
-              Required for the embedded Snippe checkout to call back correctly.
+              The public origin SonicPesa uses to reach your webhook and redirect customers after payment.
+              Required for the SonicPesa Push USSD flow to call back correctly.
             </CardDescription>
           </CardHeader>
           <CardContent>
@@ -352,124 +350,78 @@ export function SiteSettingsForm() {
               placeholder="https://pdf-tools.example.com"
             />
             <p className="text-xs text-muted-foreground mt-1">
-              Used to build <code className="text-foreground">/api/webhooks/payment?gateway=snippe</code> and
+              Used to build <code className="text-foreground">/api/webhooks/payment?gateway=sonicpesa</code> and
               the post-payment redirect. Falls back to the request origin if empty.
             </p>
           </CardContent>
         </Card>
 
         <div className="space-y-4">
-          {GATEWAYS.map((name) => {
-            const g = settings.paymentGateways[name] || (EMPTY.paymentGateways[name] as GatewayConfig);
-            return (
-              <Card key={name}>
-                <CardHeader className="flex flex-row items-center justify-between space-y-0">
-                  <div>
-                    <CardTitle className="flex items-center gap-2">
-                      {name}
-                      {settings.defaultGateway === name && (
-                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary/10 text-primary">
-                          Default
-                        </span>
-                      )}
-                    </CardTitle>
-                    <CardDescription>
-                      {name === 'MANUAL'
-                        ? 'Admin-confirmed bank transfer — no live API.'
-                        : 'Webhook-driven payment gateway.'}
-                    </CardDescription>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Label htmlFor={`enable-${name}`} className="text-xs">
-                      Enabled
-                    </Label>
-                    <Switch
-                      id={`enable-${name}`}
-                      checked={g.enabled}
-                      onCheckedChange={(v) => setGateway(name, { enabled: v })}
-                    />
-                  </div>
-                </CardHeader>
-                <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  {name === 'MANUAL' ? (
-                    <div className="md:col-span-2">
-                      <Label htmlFor={`instr-${name}`}>Payment Instructions</Label>
-                      <Textarea
-                        id={`instr-${name}`}
-                        value={g.instructions || ''}
-                        onChange={(e) => setGateway(name, { instructions: e.target.value })}
-                        placeholder="e.g. Transfer to account 1234… quote your user id."
-                      />
-                    </div>
-                  ) : (
-                    <>
-                      {name !== 'SONICPESA' && (
-                      <div>
-                        <Label htmlFor={`pk-${name}`}>
-                          {name === 'CLICKPESA' ? 'Client ID' : 'Public Key'}
-                        </Label>
-                        <Input
-                          id={`pk-${name}`}
-                          value={g.publicKey || ''}
-                          onChange={(e) => setGateway(name, { publicKey: e.target.value })}
-                          placeholder={name === 'CLICKPESA' ? 'From ClickPesa app settings' : 'pk_…'}
-                        />
-                      </div>
-                      )}
-                      <div>
-                        <Label htmlFor={`sk-${name}`}>
-                          {name === 'CLICKPESA' ? 'API Key' : 'API Key (Bearer)'}
-                        </Label>
-                        <Input
-                          id={`sk-${name}`}
-                          type="password"
-                          value={g.secretKey || ''}
-                          onChange={(e) => setGateway(name, { secretKey: e.target.value })}
-                          placeholder={name === 'CLICKPESA' ? 'From ClickPesa app settings' : 'snp_…'}
-                        />
-                        <p className="text-xs text-muted-foreground mt-1">
-                          {name === 'CLICKPESA'
-                            ? 'Your ClickPesa API Key — exchanged for a JWT used to create checkout links.'
-                            : 'Your Snippe API key — used by the server to create checkout sessions.'}
-                        </p>
-                      </div>
-                      <div className="md:col-span-2">
-                        <Label htmlFor={`wh-${name}`}>
-                          {name === 'CLICKPESA' ? 'Checksum Key' : 'Webhook Secret'}
-                        </Label>
-                        <Input
-                          id={`wh-${name}`}
-                          type="password"
-                          value={g.webhookSecret || ''}
-                          onChange={(e) => setGateway(name, { webhookSecret: e.target.value })}
-                          placeholder="Used to verify gateway webhooks"
-                        />
-                        <p className="text-xs text-muted-foreground mt-1">
-                          Admin-entered secrets are used for webhook verification (env var is the fallback).
-                        </p>
-                      </div>
-                      <div className="md:col-span-2">
-                        <Label>Webhook URL</Label>
-                        <code className="block rounded-md bg-muted px-3 py-2 text-xs break-all">
-                          {(settings.appUrl || (typeof window !== 'undefined' ? window.location.origin : ''))}/api/webhooks/payment?gateway={name.toLowerCase()}
-                        </code>
-                        <p className="text-xs text-muted-foreground mt-1">
-                          Point this URL at {name}&apos;s webhook settings and set the
-                          {name === 'CLICKPESA' ? ' Checksum Key' : ' Webhook Secret'} above to its signing key.
-                        </p>
-                        {name === 'CLICKPESA' && !g.webhookSecret?.trim() && (
-                          <p className="text-xs text-amber-600 mt-1">
-                            ⚠ Set the Checksum Key — without it ClickPesa webhook signatures cannot be
-                            verified, so payments will be confirmed on ClickPesa but never activate here.
-                          </p>
-                        )}
-                      </div>
-                    </>
+          <Card>
+            <CardHeader className="flex flex-row items-center justify-between space-y-0">
+              <div>
+                <CardTitle className="flex items-center gap-2">
+                  SONICPESA
+                  {settings.defaultGateway === 'SONICPESA' && (
+                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary/10 text-primary">
+                      Default
+                    </span>
                   )}
-                </CardContent>
-              </Card>
-            );
-          })}
+                </CardTitle>
+                <CardDescription>
+                  Webhook-driven mobile-money (USSD push) payment gateway.
+                </CardDescription>
+              </div>
+              <div className="flex items-center gap-2">
+                <Label htmlFor="enable-SONICPESA" className="text-xs">
+                  Enabled
+                </Label>
+                <Switch
+                  id="enable-SONICPESA"
+                  checked={settings.paymentGateways.SONICPESA?.enabled ?? false}
+                  onCheckedChange={(v) => setGateway('SONICPESA', { enabled: v })}
+                />
+              </div>
+            </CardHeader>
+            <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <Label htmlFor="sk-SONICPESA">API Key (X-API-KEY)</Label>
+                <Input
+                  id="sk-SONICPESA"
+                  type="password"
+                  value={settings.paymentGateways.SONICPESA?.secretKey ?? ''}
+                  onChange={(e) => setGateway('SONICPESA', { secretKey: e.target.value })}
+                  placeholder="SonicPesa API key"
+                />
+                <p className="text-xs text-muted-foreground mt-1">
+                  Your SonicPesa API key — used by the server to create Push USSD orders.
+                </p>
+              </div>
+              <div className="md:col-span-2">
+                <Label htmlFor="wh-SONICPESA">Webhook Secret</Label>
+                <Input
+                  id="wh-SONICPESA"
+                  type="password"
+                  value={settings.paymentGateways.SONICPESA?.webhookSecret ?? ''}
+                  onChange={(e) => setGateway('SONICPESA', { webhookSecret: e.target.value })}
+                  placeholder="Used to verify SonicPesa webhooks"
+                />
+                <p className="text-xs text-muted-foreground mt-1">
+                  Admin-entered secrets are used for webhook verification (env var is the fallback).
+                </p>
+              </div>
+              <div className="md:col-span-2">
+                <Label>Webhook URL</Label>
+                <code className="block rounded-md bg-muted px-3 py-2 text-xs break-all">
+                  {(settings.appUrl || (typeof window !== 'undefined' ? window.location.origin : ''))}/api/webhooks/payment?gateway=sonicpesa
+                </code>
+                <p className="text-xs text-muted-foreground mt-1">
+                  Point this URL at SonicPesa&apos;s webhook settings and set the Webhook Secret above to
+                  its signing key.
+                </p>
+              </div>
+            </CardContent>
+          </Card>
         </div>
       </TabsContent>
 

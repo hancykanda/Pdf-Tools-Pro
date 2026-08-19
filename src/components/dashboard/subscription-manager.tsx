@@ -52,19 +52,14 @@ type StatusView = {
   role?: string;
 };
 
-const GATEWAYS = [
-  { value: 'SNIPPE', label: 'Snippe (Mobile Money)' },
-  { value: 'CLICKPESA', label: 'ClickPesa (Hosted)' },
-  { value: 'SONICPESA', label: 'SonicPesa (USSD)' },
-  { value: 'MANUAL', label: 'Manual / Bank transfer' },
-] as const;
+const GATEWAYS = [{ value: 'SONICPESA', label: 'SonicPesa (USSD)' }] as const;
 
 export function SubscriptionManager({ initialActive }: { initialActive: boolean }) {
   const [plans, setPlans] = React.useState<Plan[]>([]);
   const [status, setStatus] = React.useState<StatusView | null>(null);
   const [loading, setLoading] = React.useState(true);
   const [planId, setPlanId] = React.useState<string>('');
-  const [gateway, setGateway] = React.useState<string>('SNIPPE');
+  const [gateway, setGateway] = React.useState<string>('SONICPESA');
   const [submitting, setSubmitting] = React.useState(false);
   const [gatewayRef, setGatewayRef] = React.useState<string | null>(null);
   const [checkoutUrl, setCheckoutUrl] = React.useState<string | null>(null);
@@ -210,16 +205,8 @@ export function SubscriptionManager({ initialActive }: { initialActive: boolean 
     }
     setSubmitting(true);
     try {
-      // Snippe/ClickPesa use their own endpoint that creates the embedded
-      // checkout session; MANUAL uses the generic endpoint.
-      const endpoint =
-        gateway === 'SNIPPE'
-          ? '/api/subscription/snippe'
-          : gateway === 'CLICKPESA'
-            ? '/api/subscription/clickpesa'
-            : gateway === 'SONICPESA'
-              ? '/api/subscription/sonicpesa'
-              : '/api/subscription';
+      // SonicPesa: create the Push USSD order with the supplied phone number.
+      const endpoint = '/api/subscription/sonicpesa';
       const res = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

@@ -33,9 +33,6 @@ enum SubscriptionStatus {
 }
 
 enum Gateway {
-  SNIPPE
-  CLICKPESA
-  MANUAL
   SONICPESA
 }
 
@@ -80,7 +77,7 @@ model Subscription {
   planId            String
   plan              Plan               @relation(fields: [planId], references: [id], onDelete: Restrict)
   status            SubscriptionStatus @default(PENDING)
-  gateway           Gateway            @default(MANUAL)
+  gateway           Gateway            @default(SONICPESA)
   gatewayRef        String?
   currentPeriodEnd  DateTime?
   cancelAtPeriodEnd Boolean           @default(false)

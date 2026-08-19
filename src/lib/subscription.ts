@@ -4,17 +4,16 @@
  * Design rules (do not change without updating `@/lib/auth` + `src/proxy.ts`):
  * - Clerk is used for AUTH ONLY. There is NO Clerk Billing and NO Stripe.
  * - The subscription state lives entirely in OUR database (Prisma / MySQL).
- * - Payment happens OUTSIDE the app, on a local gateway (Snippe.me,
- *   or a MANUAL bank transfer recorded by an admin). The UI only
+ * - Payment happens OUTSIDE the app, on the SonicPesa gateway (Push USSD
+ *   mobile-money collection). The UI only
  *   creates a `PENDING` subscription and shows the user a payment reference
  *   (`gatewayRef`). The gateway then calls `POST /api/webhooks/payment`, which
  *   funnels into `applyWebhook()` below and flips the row to `ACTIVE`.
  * - Therefore there is no client-side payment SDK anywhere in this codebase.
  *
  * Env vars used here:
- * - `SNIPPE_WEBHOOK_SECRET`      shared secret for Snippe.me webhook signatures
- * - `MANUAL_WEBHOOK_SECRET`      shared secret for the MANUAL/admin gateway
- * - `PAYMENT_GATEWAY`            default gateway used by the API routes
+ * - `SONICPESA_WEBHOOK_SECRET`   shared secret for SonicPesa webhook signatures
+ * - `PAYMENT_GATEWAY`            default gateway used by the API routes (sonicpesa)
  * - `PREMIUM_PLAN_ID`            id of the teacher monthly plan; when set,
  *                                `ensureDefaultPlan()` upserts THAT id so all
  *                                environments share one stable plan id and the
@@ -65,10 +64,10 @@ const PREMIUM_STATUSES: SubscriptionStatus[] = ['ACTIVE', 'TRIALING'];
 export const DEFAULT_PLAN_NAME = 'Teacher Premium';
 
 /** All gateways we accept (mirrors the Prisma `Gateway` enum). */
-export const GATEWAYS = ['SNIPPE', 'MANUAL', 'CLICKPESA', 'SONICPESA'] as const;
+export const GATEWAYS = ['SONICPESA'] as const;
 export type GatewayName = (typeof GATEWAYS)[number];
 
-/** Normalizes free-form input ("snippe", "manual") to the Prisma enum. */
+/** Normalizes free-form input ("sonicpesa") to the Prisma enum. */
 export function normalizeGateway(value: string | null | undefined): Gateway | null {
   if (!value) return null;
   const upper = value.trim().toUpperCase();
@@ -108,7 +107,7 @@ type VerifyOpts = {
   rawBody: string;
   signature: string;
   secret: string;
-  /** Gateway-specific extra (e.g. Snippe's `X-Webhook-Timestamp`). */
+  /** Optional gateway-specific extra (e.g. a request timestamp). */
   timestamp?: string;
 };
 
@@ -129,8 +128,8 @@ function constantTimeEqual(a: string, b: string): boolean {
 }
 
 /**
- * HMAC-SHA256 over `prefix + rawBody` (Snippe signs `{timestamp}.{body}`;
- * MANUAL signs the body alone, so `prefix` is empty). Accepts hex, base64 and a
+ * HMAC-SHA256 over `prefix + rawBody` (SonicPesa signs the body alone, so
+ * `prefix` is empty). Accepts hex, base64 and a
  * `sha256=` prefix on the provided signature.
  */
 function hmacSha256Verify(opts: VerifyOpts & { prefix?: string }): boolean {
@@ -144,65 +143,7 @@ function hmacSha256Verify(opts: VerifyOpts & { prefix?: string }): boolean {
   );
 }
 
-/**
- * Snippe's webhook scheme: signature = HMAC-SHA256(secret, `{ts}.{body}`),
- * sent in `X-Webhook-Signature` with `X-Webhook-Timestamp`. We also reject
- * timestamps older/newer than 5 minutes to block replayed payloads.
- */
-function snippeVerify(opts: VerifyOpts): boolean {
-  const ts = opts.timestamp?.trim();
-  if (!ts || !/^\d{1,12}$/.test(ts)) return false;
-  const eventTime = Number.parseInt(ts, 10);
-  const now = Math.floor(Date.now() / 1000);
-  if (Math.abs(now - eventTime) > 300) return false;
-  return hmacSha256Verify({ ...opts, prefix: `${ts}.` });
-}
-
-/**
- * ClickPesa's webhook scheme: the body carries a `checksum` (and optional
- * `checksumMethod`) computed as HMAC-SHA256(checksumKey, canonical_json),
- * where canonical_json is the payload with `checksum`/`checksumMethod` removed
- * and all object keys recursively sorted. We recompute and compare in hex.
- */
-function canonicalize(value: unknown): unknown {
-  if (Array.isArray(value)) return value.map(canonicalize);
-  if (value && typeof value === 'object') {
-    const obj = value as Record<string, unknown>;
-    return Object.keys(obj)
-      .sort()
-      .reduce<Record<string, unknown>>((acc, key) => {
-        acc[key] = canonicalize(obj[key]);
-        return acc;
-      }, {});
-  }
-  return value;
-}
-
-function clickpesaVerify(opts: VerifyOpts): boolean {
-  const provided = opts.signature?.trim();
-  if (!provided) return false;
-  let payload: Record<string, unknown>;
-  try {
-    payload = JSON.parse(opts.rawBody) as Record<string, unknown>;
-  } catch {
-    return false;
-  }
-  const rawChecksum = payload.checksum;
-  const checksum = typeof rawChecksum === 'string' ? rawChecksum : '';
-  if (!checksum) return false;
-  const body = { ...payload };
-  delete body.checksum;
-  delete body.checksumMethod;
-
-  // ClickPesa's docs describe the checksum as HMAC-SHA256 over the canonical
-  // (key-sorted, checksum-removed) JSON. Some deployments instead sign the raw
-  // request bytes. Accept either so a correct key validates across variants.
-  const canonical = JSON.stringify(canonicalize(body));
-  const macCanonical = createHmac('sha256', opts.secret).update(canonical, 'utf8').digest('hex');
-  const macRaw = createHmac('sha256', opts.secret).update(opts.rawBody, 'utf8').digest('hex');
-  const target = provided.toLowerCase();
-  return constantTimeEqual(target, macCanonical) || constantTimeEqual(target, macRaw);
-}
+// SonicPesa uses HMAC-SHA256 over the raw body (see the SONICPESA adapter below).
 
 function asRecord(value: unknown): Record<string, unknown> {
   return value && typeof value === 'object' ? (value as Record<string, unknown>) : {};
@@ -240,103 +181,6 @@ function classify(status: string | null): WebhookEvent['outcome'] {
  */
 export const GATEWAY_VERIFIERS: Record<GatewayName, GatewayAdapter> = {
   /**
-   * Snippe.me — configure the webhook URL as
-   *   https://<host>/api/webhooks/payment?gateway=snippe
-   * and the shared secret as `SNIPPE_WEBHOOK_SECRET`. Snippe signs the raw
-   * body with HMAC-SHA256 and sends it in `x-snippe-signature`.
-   * Expected payload (map field names here if Snippe renames them):
-   *   { event: 'payment.success', status: 'success',
-   *     reference: 'sub_ab12…', metadata: { userId } }
-   */
-  SNIPPE: {
-    secretEnv: 'SNIPPE_WEBHOOK_SECRET',
-    verify: (opts) => snippeVerify(opts),
-    parse: (payload) => {
-      // Snippe Sessions webhook: { type, data: { reference, session_reference,
-      // status, metadata: { gatewayRef, userId }, ... } }. Older/flat payloads
-      // (event/status/reference at the top level) are still accepted.
-      const data = asRecord(payload.data ?? payload);
-      const meta = { ...asRecord(data.metadata), ...asRecord(payload.metadata) };
-      const ref =
-        pickString(meta, ['gatewayRef', 'reference', 'ref', 'external_reference']) ??
-        pickString(data, ['gatewayRef', 'reference', 'session_reference', 'external_reference']);
-      const status =
-        pickString(data, ['status', 'payment_status']) ??
-        (typeof payload.type === 'string' ? payload.type : null) ??
-        pickString(payload, ['event', 'status', 'type']);
-      return {
-        ref,
-        userId: pickString(meta, ['userId', 'user_id', 'clerkId']),
-        outcome: classify(status),
-      };
-    },
-  },
-
-  /**
-   * MANUAL — bank transfer / cash confirmed by an admin (or an internal
-   * script). Same HMAC contract (body-only), secret in `MANUAL_WEBHOOK_SECRET`.
-   * Payload: { gatewayRef: 'sub_ab12…', status: 'success', userId? }
-   */
-  MANUAL: {
-    secretEnv: 'MANUAL_WEBHOOK_SECRET',
-    verify: (opts) => hmacSha256Verify(opts),
-    parse: (payload) => {
-      const data = asRecord(payload.data ?? payload);
-      return {
-        ref: pickString(data, ['gatewayRef', 'reference', 'ref', 'tx_ref']),
-        userId: pickString(data, ['userId', 'user_id', 'clerkId']),
-        outcome: classify(pickString(data, ['status', 'event'])),
-      };
-    },
-  },
-
-  /**
-   * CLICKPESA — hosted checkout link (Integration Type: Hosted). Create the
-   * link via `POST /checkout-links` with `orderReference` = our gatewayRef,
-   * then iframe/redirect the customer. Webhooks are checksum-signed: the body
-   * carries `checksum`, validated by `clickpesaVerify` above. Success event is
-   * `PAYMENT RECEIVED` (status `SUCCESS`); failure is `PAYMENT FAILED`.
-   */
-  CLICKPESA: {
-    secretEnv: 'CLICKPESA_CHECKSUM_KEY',
-    verify: (opts) => clickpesaVerify(opts),
-    parse: (payload) => {
-      const data = asRecord(payload.data ?? payload);
-      const event =
-        typeof payload.event === 'string'
-          ? payload.event
-          : typeof payload.eventType === 'string'
-            ? payload.eventType
-            : null;
-      const status =
-        pickString(data, ['status', 'paymentStatus']) ??
-        (typeof payload.status === 'string' ? payload.status : null);
-      const statusOutcome = classify(status);
-      const outcome = statusOutcome !== 'pending' ? statusOutcome : classify(event);
-
-      // Order reference field name varies across ClickPesa webhook shapes
-      // (orderReference / order_reference / reference / paymentReference). Our
-      // create-link call sets `orderReference` = our gatewayRef.
-      const refKeys = [
-        'orderReference',
-        'order_reference',
-        'reference',
-        'paymentReference',
-        'payment_reference',
-      ];
-      const ref =
-        pickString(data, refKeys) ??
-        pickString(payload, refKeys) ??
-        pickString(asRecord(data.metadata ?? payload.metadata), refKeys);
-      const userIdKeys = ['userId', 'user_id', 'customerId', 'customer_id', 'clerkId'];
-      const userId =
-        pickString(data, userIdKeys) ?? pickString(payload, userIdKeys);
-
-      return { ref, userId, outcome };
-    },
-  },
-
-  /**
    * SONICPESA — Push USSD collection (no hosted checkout link). Create an order
    * via `POST /payment/create_order`; the customer approves a USSD push on their
    * phone. Webhooks are signed with `X-SonicPesa-Signature` = HMAC-SHA256 over
@@ -345,7 +189,7 @@ export const GATEWAY_VERIFIERS: Record<GatewayName, GatewayAdapter> = {
    */
   SONICPESA: {
     secretEnv: 'SONICPESA_WEBHOOK_SECRET',
-    // Signature is HMAC-SHA256 over the raw body (no prefix) — same as MANUAL.
+    // Signature is HMAC-SHA256 over the raw body (no prefix).
     verify: (opts) => hmacSha256Verify(opts),
     parse: (payload) => {
       const data = asRecord(payload.data ?? payload);
@@ -529,7 +373,7 @@ export async function startFreeTrial(userId: string): Promise<StartTrialResult> 
       userId,
       planId,
       status: 'TRIALING',
-      gateway: 'MANUAL',
+      gateway: 'SONICPESA',
       currentPeriodEnd: trialEndsAt,
     },
     select: { id: true, status: true, currentPeriodEnd: true },

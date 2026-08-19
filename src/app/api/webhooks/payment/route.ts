@@ -4,13 +4,11 @@
  * ────────────────────────────────────────────────────────────────────────────
  * HOW TO PLUG IN A GATEWAY
  * ────────────────────────────────────────────────────────────────────────────
- * 1. Set the shared secret in the env var of the gateway you use:
- *      SNIPPE_WEBHOOK_SECRET      (Snippe.me)
- *      MANUAL_WEBHOOK_SECRET      (admin / bank-transfer confirmations)
+ * 1. Set the shared secret in `SONICPESA_WEBHOOK_SECRET`.
  *    Missing secret => rejected in production, skipped (with a warning) in dev.
  *
- * 2. Point the gateway dashboard at:
- *      https://<host>/api/webhooks/payment?gateway=snippe
+ * 2. Point the SonicPesa dashboard at:
+ *      https://<host>/api/webhooks/payment?gateway=sonicpesa
  *    (or send the gateway name in the `x-gateway` header / `gateway` body
  *    field; `PAYMENT_GATEWAY` is the final fallback).
  *
@@ -36,37 +34,15 @@ const SIGNATURE_HEADERS = [
   'x-signature',
   'x-webhook-signature',
   'x-sonicpesa-signature',
-  'x-snippe-signature',
-  'snippe-signature',
   'x-hub-signature-256',
 ];
 
-function readSignature(request: NextRequest, rawBody?: string): string | undefined {
+function readSignature(request: NextRequest): string | undefined {
   for (const header of SIGNATURE_HEADERS) {
     const value = request.headers.get(header);
     if (value && value.trim()) return value.trim();
   }
-  // ClickPesa (and some others) carry the signature in the body as `checksum`.
-  if (rawBody) {
-    try {
-      const parsed = JSON.parse(rawBody) as Record<string, unknown>;
-      const bodySig =
-        typeof parsed.checksum === 'string'
-          ? parsed.checksum
-          : typeof (parsed.data as Record<string, unknown> | undefined)?.checksum === 'string'
-            ? ((parsed.data as Record<string, unknown>).checksum as string)
-            : undefined;
-      if (bodySig?.trim()) return bodySig.trim();
-    } catch {
-      /* not JSON */
-    }
-  }
   return undefined;
-}
-
-/** Snippe sends the timestamp used to build the signature in this header. */
-function readTimestamp(request: NextRequest): string | undefined {
-  return request.headers.get('x-webhook-timestamp')?.trim() || undefined;
 }
 
 function readGateway(request: NextRequest, rawBody: string): string {
@@ -92,10 +68,8 @@ export async function POST(request: NextRequest) {
     // RAW body — signatures are computed over the exact bytes sent.
     const rawBody = await request.text();
     const gateway = readGateway(request, rawBody);
-    const signature = readSignature(request, rawBody);
-    const timestamp = readTimestamp(request);
-
-    const result = await applyWebhook({ gateway, payload: rawBody, signature, timestamp });
+    const signature = readSignature(request);
+    const result = await applyWebhook({ gateway, payload: rawBody, signature });
 
     if (!result.ok) {
       console.warn(`[webhook] ${gateway || 'unknown gateway'}: payload rejected`);

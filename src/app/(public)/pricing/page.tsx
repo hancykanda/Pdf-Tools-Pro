@@ -56,7 +56,7 @@ export default async function PricingPage() {
           </h1>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
             Start free with every PDF tool. Teachers upgrade with a small monthly subscription — paid
-            via SNIPPE, no Stripe.
+            via SonicPesa, no Stripe.
           </p>
         </div>
 

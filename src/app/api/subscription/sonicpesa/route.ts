@@ -9,7 +9,7 @@
  * `X-SonicPesa-Signature`-signed webhook to `POST /api/webhooks/payment?gateway=sonicpesa`,
  * which flips the row to ACTIVE.
  *
- * Requires the SNIPPE-style admin settings: API Key (Secret Key) and the webhook
+ * Requires the SonicPesa admin settings: API Key (Secret Key) and the webhook
  * signing secret (Webhook Secret). The customer phone is required for the USSD
  * push and is collected in the subscription UI.
  */
@@ -22,7 +22,7 @@ import { createSubscription, ensureDefaultPlan } from '@/lib/subscription';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-const SONICPESA_API_BASE = process.env.SONICPESA_API_BASE ?? 'https://api.sonicpesa.com/api/v1';
+const SONICPESA_API_BASE = (process.env.SONICPESA_API_BASE || 'https://api.sonicpesa.com/api/v1').replace(/\/+$/, '');
 const CREATE_ORDER_PATH = '/payment/create_order';
 const MIN_AMOUNT = 500; // SonicPesa minimum collection amount (TZS).
 
