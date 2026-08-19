@@ -12,6 +12,7 @@
     "db:push": "prisma db push",
     "db:seed": "npx --yes tsx prisma/seed.ts",
     "seed": "npm run db:seed",
+    "setup": "node setup.sh",
     "migrate:clerk": "npx --yes tsx scripts/migrate-clerk-to-betterauth.ts"
   },
   "dependencies": {
