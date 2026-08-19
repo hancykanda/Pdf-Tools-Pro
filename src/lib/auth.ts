@@ -44,10 +44,49 @@ export const auth = betterAuth({
   secret:
     process.env.BETTER_AUTH_SECRET ??
     (process.env.NODE_ENV === "production" ? undefined : "dev-only-insecure-secret-change-me"),
-  baseURL: process.env.BETTER_AUTH_URL ?? process.env.NEXT_PUBLIC_APP_URL,
-  trustedOrigins: [process.env.BETTER_AUTH_URL, process.env.NEXT_PUBLIC_APP_URL].filter(
-    (v): v is string => Boolean(v),
-  ),
+  // Dynamic baseURL: derive the origin from the incoming request host so the
+  // app works on any domain it is deployed to (callbacks, redirects and auth
+  // cookies all use the correct host) without per-domain config. `allowedHosts:
+  // ["*"]` trusts every host; `protocol: "auto"` allows both http (localhost)
+  // and https (prod). `fallback` is used for server-to-server calls where no
+  // request host is available.
+  baseURL: {
+    fallback: process.env.BETTER_AUTH_URL ?? process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000",
+    allowedHosts: ["*"],
+    protocol: "auto",
+  },
+  /**
+   * Automatic, host-aware origin trust.
+   *
+   * Better Auth validates the `Origin` of credentialed (cookie-bearing)
+   * requests against `trustedOrigins`; a mismatch returns `403 INVALID_ORIGIN`.
+   * The static entries below cover server-to-server / non-request contexts
+   * (env-driven). The function covers browser requests: it trusts the
+   * request's own `Origin` *only when that origin's host matches the host the
+   * app is actually being served from* (`x-forwarded-host` behind a proxy,
+   * else `host`).
+   *
+   * This makes CORS work automatically on whatever domain the app is deployed
+   * to — no hardcoded domain list to maintain — while still rejecting
+   * cross-site origins (CSRF protection intact).
+   */
+  trustedOrigins: (request?: Request) => {
+    const origins = [process.env.BETTER_AUTH_URL, process.env.NEXT_PUBLIC_APP_URL];
+    if (!request) return origins;
+    const origin =
+      request.headers.get("origin") || request.headers.get("referer") || "";
+    if (!origin || origin === "null") return origins;
+    let originHost: string | null = null;
+    try {
+      originHost = new URL(origin).host;
+    } catch {
+      return origins;
+    }
+    const requestHost =
+      request.headers.get("x-forwarded-host") || request.headers.get("host");
+    if (requestHost && originHost === requestHost) origins.push(origin);
+    return origins;
+  },
   emailAndPassword: {
     enabled: true,
     // No email provider is configured, so don't block sign-in on verification.
