@@ -1,6 +1,6 @@
 import { Job } from 'bullmq';
 import { registerPremiumWorker, type PremiumJobData, type PremiumJobResult } from './queue';
-import { downloadFile, uploadFile } from './minio';
+import { getFileStream, uploadFile } from './storage';
 import { PDFDocument, rgb } from 'pdf-lib';
 import { extractPdfText } from './pdfText';
 import { generateWithGemini } from './gemini';
@@ -226,7 +226,7 @@ export async function handleJob(job: Job<PremiumJobData, PremiumJobResult, strin
     return { objectName, fileName: 'exam.pdf', tool };
   }
 
-  const sourceBuffer = await streamToBuffer(await downloadFile(objectName));
+  const sourceBuffer = await streamToBuffer(await getFileStream(objectName));
 
   let resultBuffer: Buffer;
   switch (tool) {

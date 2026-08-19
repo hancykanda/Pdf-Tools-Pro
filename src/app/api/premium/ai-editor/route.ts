@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentUser, hasPremiumAccess } from '@/lib/auth';
-import { uploadFile } from '@/lib/minio';
+import { uploadFile } from '@/lib/storage';
 import { dispatchPremiumJob, type PremiumJobData } from '@/lib/premiumDispatch';
 import '@/lib/premiumWorker';
 import { generateWithGemini } from '@/lib/gemini';

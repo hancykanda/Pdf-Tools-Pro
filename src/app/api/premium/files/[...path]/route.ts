@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentUser, hasPremiumAccess } from '@/lib/auth';
-import { downloadFile } from '@/lib/minio';
+import { getFileStream } from '@/lib/storage';
 
 export const dynamic = 'force-dynamic';
 
@@ -31,7 +31,7 @@ export async function GET(
   }
 
   try {
-    const stream = await downloadFile(objectName);
+    const stream = await getFileStream(objectName);
     const readable = new ReadableStream({
       async start(controller) {
         try {

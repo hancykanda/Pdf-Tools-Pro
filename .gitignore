@@ -48,5 +48,9 @@ next-env.d.ts
 .vscode
 *.swp
 *.swo
+
+# user-uploaded files (keep the directory, ignore its contents)
+/public/uploads/*
+!/public/uploads/.gitkeep
 # clerk configuration (can include secrets)
 /.clerk/

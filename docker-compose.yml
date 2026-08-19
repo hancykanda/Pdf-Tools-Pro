@@ -8,26 +8,23 @@ services:
     environment:
       # Overrides for in-cluster service discovery: the values in `.env` point at
       # `localhost` (host-side dev), but inside Compose the services resolve as
-      # `db` / `minio` / `redis` on the shared network.
+      # `db` / `redis` on the shared network.
       - NODE_ENV=production
       - DATABASE_URL=mysql://pdfuser:pdfpassword@db:3306/pdf_tools
       - BETTER_AUTH_SECRET=${BETTER_AUTH_SECRET}
       - BETTER_AUTH_URL=${BETTER_AUTH_URL:-http://localhost:3000}
       - DEFAULT_ROLE=${DEFAULT_ROLE:-TEACHER}
-      - MINIO_ENDPOINT=minio
-      - MINIO_PORT=9000
-      - MINIO_USE_SSL=false
-      - MINIO_ACCESS_KEY=${MINIO_ACCESS_KEY:-minioadmin}
-      - MINIO_SECRET_KEY=${MINIO_SECRET_KEY:-minioadmin}
-      - MINIO_BUCKET=pdf-tools
+      - UPLOAD_DIR=/app/public/uploads
+      - UPLOAD_BASE_URL=/uploads
       - REDIS_URL=redis://redis:6379
       - GEMINI_API_KEY=${GEMINI_API_KEY}
       - PYTHON_SIDECAR_URL=http://remove-watermark:8001
       - PAYMENT_GATEWAY=${PAYMENT_GATEWAY:-snippe}
     depends_on:
       - redis
-      - minio
       - db
+    volumes:
+      - uploads-data:/app/public/uploads
     restart: unless-stopped
     healthcheck:
       test: ['CMD', 'wget', '--spider', '-q', 'http://localhost:3000/health']
@@ -45,24 +42,6 @@ services:
     restart: unless-stopped
     healthcheck:
       test: ['CMD', 'redis-cli', 'ping']
-      interval: 10s
-      timeout: 5s
-      retries: 3
-
-  minio:
-    image: minio/minio:latest
-    ports:
-      - '9000:9000'
-      - '9001:9001'
-    environment:
-      - MINIO_ROOT_USER=${MINIO_ACCESS_KEY}
-      - MINIO_ROOT_PASSWORD=${MINIO_SECRET_KEY}
-    command: server /data --console-address ':9001'
-    volumes:
-      - minio-data:/data
-    restart: unless-stopped
-    healthcheck:
-      test: ['CMD', 'curl', '-f', 'http://localhost:9000/minio/health/live']
       interval: 10s
       timeout: 5s
       retries: 3
@@ -102,5 +81,5 @@ services:
 
 volumes:
   redis-data:
-  minio-data:
   db-data:
+  uploads-data:

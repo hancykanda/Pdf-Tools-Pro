@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentUser, hasPremiumAccess } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
-import { uploadFile, getPresignedUrl } from '@/lib/minio';
+import { uploadFile, getFileUrl } from '@/lib/storage';
 import { rejectOversized } from '@/lib/limit';
 import { clientIp, rateLimit } from '@/lib/ratelimit';
 
@@ -42,7 +42,7 @@ export async function GET(request: NextRequest) {
     const papersWithUrls = await Promise.all(
       items.map(async (paper) => ({
         ...paper,
-        downloadUrl: await getPresignedUrl(paper.fileUrl, 3600),
+        downloadUrl: getFileUrl(paper.fileUrl),
       }))
     );
 
