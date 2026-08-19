@@ -17,7 +17,8 @@
 .DS_Store
 *.pem
 .env*.local
-.env
+# .env  (intentionally tracked for this deployment per request)
+# .env
 !.env.example
 
 # debug
@@ -31,7 +32,7 @@ yarn-error.log*
 /env
 
 # prisma
-/prisma/migrations
+# /prisma/migrations  (intentionally tracked for this deployment per request)
 
 # turbo
 .turbo
