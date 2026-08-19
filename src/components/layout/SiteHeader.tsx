@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { Menu, X, LayoutDashboard } from 'lucide-react';
-import { useUser } from '@clerk/nextjs';
+import { authClient } from "@/lib/auth-client";
 import { useBranding } from '@/components/layout/Branding';
 import { Logo } from '@/components/layout/Logo';
 
@@ -16,7 +16,8 @@ const navLinks = [
 export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const brand = useBranding();
-  const { isSignedIn } = useUser();
+  const { data: session, isPending } = authClient.useSession();
+  const isSignedIn = !isPending && Boolean(session?.user);
 
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100">

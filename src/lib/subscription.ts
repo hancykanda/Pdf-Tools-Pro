@@ -2,7 +2,7 @@
  * Subscription / billing service.
  *
  * Design rules (do not change without updating `@/lib/auth` + `src/proxy.ts`):
- * - Clerk is used for AUTH ONLY. There is NO Clerk Billing and NO Stripe.
+ * - Better Auth is used for AUTH ONLY. There is NO billing/Stripe here.
  * - The subscription state lives entirely in OUR database (Prisma / MySQL).
  * - Payment happens OUTSIDE the app, on the SonicPesa gateway (Push USSD
  *   mobile-money collection). The UI only
@@ -97,7 +97,7 @@ export function parsePlanFeatures(plan: Pick<Plan, 'features'>): string[] {
 export type WebhookEvent = {
   /** Our `gatewayRef` (payment reference) as echoed back by the gateway. */
   ref: string | null;
-  /** Optional user identifier (our `User.id` or Clerk id) sent in metadata. */
+  /** Optional user identifier (our `User.id` or legacy Clerk id) sent in metadata. */
   userId: string | null;
   /** Normalized payment outcome. */
   outcome: 'success' | 'failed' | 'pending';
@@ -589,7 +589,7 @@ export async function resumeSubscription(
 /* Webhook                                                                    */
 /* -------------------------------------------------------------------------- */
 
-/** Resolves `userId` from metadata: our `User.id` first, then the Clerk id. */
+/** Resolves `userId` from metadata: our `User.id` first, then the legacy Clerk id. */
 async function resolveUserId(candidate: string | null): Promise<string | null> {
   if (!candidate) return null;
   const byId = await prisma.user.findUnique({ where: { id: candidate }, select: { id: true } });

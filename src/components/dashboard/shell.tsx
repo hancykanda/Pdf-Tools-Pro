@@ -3,7 +3,7 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { useClerk } from '@clerk/nextjs';
+import { authClient } from '@/lib/auth-client';
 import {
   LayoutDashboard,
   Wrench,
@@ -221,7 +221,6 @@ export function DashboardShell({
 }) {
   const pathname = usePathname();
   const router = useRouter();
-  const { signOut } = useClerk();
   const [mobileOpen, setMobileOpen] = React.useState(false);
 
   const initials = (user?.name || user?.email || 'U')
@@ -238,11 +237,12 @@ export function DashboardShell({
 
   async function handleSignOut() {
     try {
-      await signOut({ redirectUrl: '/sign-in' });
+      await authClient.signOut();
     } catch {
-      router.push('/sign-in');
-      router.refresh();
+      // ignore — fall through to a manual redirect
     }
+    router.push('/sign-in');
+    router.refresh();
   }
 
   return (

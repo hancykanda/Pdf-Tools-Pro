@@ -1,25 +1,24 @@
-import { NextResponse } from 'next/server';
-import { auth, clerkClient } from '@clerk/nextjs/server';
+import { NextResponse } from "next/server";
+import { auth } from "@/lib/auth";
 
-export const dynamic = 'force-dynamic';
+export const dynamic = "force-dynamic";
 
 /**
- * Sign out. Clerk owns the session, so "logout" == revoking the active Clerk
- * session server-side (client components can also use `<SignOutButton />` /
- * `useClerk().signOut()`).
+ * Sign out. Better Auth owns the session, so "logout" == ending the active
+ * Better Auth session server-side (the client also calls `authClient.signOut()`
+ * directly, which hits `/api/auth/sign-out`; this route mirrors that for any
+ * server-side callers).
  */
-export async function POST() {
+export async function POST(request: Request) {
   try {
-    const { sessionId } = await auth();
-
-    if (sessionId) {
-      const client = await clerkClient();
-      await client.sessions.revokeSession(sessionId);
-    }
-
-    return NextResponse.json({ ok: true });
+    const res = await auth.api.signOut({ headers: request.headers, asResponse: true });
+    const nextRes = NextResponse.json({ ok: true });
+    res.headers.forEach((value, key) => {
+      if (key.toLowerCase() === "set-cookie") nextRes.headers.append("set-cookie", value);
+    });
+    return nextRes;
   } catch (error) {
-    console.error('Logout error:', error);
-    return NextResponse.json({ error: 'Logout failed' }, { status: 500 });
+    console.error("Logout error:", error);
+    return NextResponse.json({ error: "Logout failed" }, { status: 500 });
   }
 }
