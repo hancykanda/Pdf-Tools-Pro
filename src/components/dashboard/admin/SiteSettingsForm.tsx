@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { Save, Upload, Trash2, Loader2, CreditCard, Palette, Sparkles, Bot, KeyRound, ExternalLink, CheckCircle2, XCircle } from 'lucide-react';
+import { Save, Upload, Trash2, Loader2, CreditCard, Palette, Sparkles, Bot, KeyRound, ExternalLink, CheckCircle2, XCircle, Globe } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Switch } from '@/components/ui/switch';
@@ -55,6 +55,12 @@ type Settings = {
   geminiEnabled: boolean;
   /** Master on/off for the Groq provider. */
   groqEnabled: boolean;
+  /** Master on/off for "Sign in with Google". */
+  googleEnabled: boolean;
+  /** Google OAuth client id (safe to display). */
+  googleClientId: string;
+  /** Masked Google client secret (e.g. "••••wxyz") — empty when unset. */
+  googleClientSecret: string;
 };
 
 const EMPTY: Settings = {
@@ -70,6 +76,9 @@ const EMPTY: Settings = {
   groqApiUrl: 'https://console.groq.com/keys',
   geminiEnabled: true,
   groqEnabled: true,
+  googleEnabled: false,
+  googleClientId: '',
+  googleClientSecret: '',
     paymentGateways: {
       SONICPESA: { enabled: false, publicKey: '', secretKey: '', webhookSecret: '' },
     },
@@ -91,6 +100,11 @@ export function SiteSettingsForm() {
   // Per-provider master on/off switches.
   const [geminiEnabled, setGeminiEnabled] = React.useState(true);
   const [groqEnabled, setGroqEnabled] = React.useState(true);
+  // Google login toggle + key inputs.
+  const [googleEnabled, setGoogleEnabled] = React.useState(false);
+  const [googleClientId, setGoogleClientId] = React.useState('');
+  const [googleSecretInput, setGoogleSecretInput] = React.useState('');
+  const [clearGoogleSecret, setClearGoogleSecret] = React.useState(false);
   // Per-provider test state.
   const [geminiTest, setGeminiTest] = React.useState<{ testing: boolean; result: { ok: boolean; message: string } | null }>({ testing: false, result: null });
   const [groqTest, setGroqTest] = React.useState<{ testing: boolean; result: { ok: boolean; message: string } | null }>({ testing: false, result: null });
@@ -124,6 +138,10 @@ export function SiteSettingsForm() {
             setGroqUrl(data.groqApiUrl || EMPTY.groqApiUrl);
             setGeminiEnabled(Boolean(data.geminiEnabled ?? true));
             setGroqEnabled(Boolean(data.groqEnabled ?? true));
+            setGoogleEnabled(Boolean(data.googleEnabled ?? false));
+            setGoogleClientId(data.googleClientId || '');
+            setGoogleSecretInput('');
+            setClearGoogleSecret(false);
           }
         } else if (res.status === 403) {
           if (!cancelled) toast('Admins only', { variant: 'error' });
@@ -170,6 +188,10 @@ export function SiteSettingsForm() {
         groqApiUrl: groqUrl,
         geminiEnabled,
         groqEnabled,
+        googleEnabled,
+        googleClientId,
+        googleClientSecret: googleSecretInput,
+        clearGoogleClientSecret: clearGoogleSecret,
         clearGeminiApiKey: clearGemini,
         clearGroqApiKey: clearGroq,
       };
@@ -196,8 +218,12 @@ export function SiteSettingsForm() {
         setGroqUrl(updated.groqApiUrl || groqUrl);
         setGeminiEnabled(Boolean(updated.geminiEnabled ?? true));
         setGroqEnabled(Boolean(updated.groqEnabled ?? true));
+        setGoogleEnabled(Boolean(updated.googleEnabled ?? false));
+        setGoogleClientId(updated.googleClientId || '');
+        setGoogleSecretInput('');
+        setClearGoogleSecret(false);
+        setGeminiKeyInput('');
       }
-      setGeminiKeyInput('');
       setGroqKeyInput('');
       setClearGemini(false);
       setClearGroq(false);
@@ -229,9 +255,12 @@ export function SiteSettingsForm() {
         <TabsTrigger value="freetrial" className="shrink-0">
           <Sparkles className="w-4 h-4 mr-1.5" /> Free Trial
         </TabsTrigger>
-        <TabsTrigger value="ai" className="shrink-0">
-          <Bot className="w-4 h-4 mr-1.5" /> AI Providers
-        </TabsTrigger>
+          <TabsTrigger value="ai" className="shrink-0">
+            <Bot className="w-4 h-4 mr-1.5" /> AI Providers
+          </TabsTrigger>
+          <TabsTrigger value="login" className="shrink-0">
+            <Globe className="w-4 h-4 mr-1.5" /> Login
+          </TabsTrigger>
       </TabsList>
 
       <TabsContent value="general">
@@ -544,6 +573,111 @@ export function SiteSettingsForm() {
               testResult={groqTest.result}
               onTest={() => testProvider('groq')}
             />
+          </CardContent>
+        </Card>
+      </TabsContent>
+
+      <TabsContent value="login">
+        <Card>
+          <CardHeader className="flex flex-row items-center justify-between space-y-0">
+            <div>
+              <CardTitle className="flex items-center gap-2">
+                <Globe className="w-5 h-5 text-primary" /> Google Login
+              </CardTitle>
+              <CardDescription>
+                Let users sign in with their Google account. Requires a Google
+                OAuth client from the Google Cloud Console.
+              </CardDescription>
+            </div>
+            <div className="flex items-center gap-2">
+              <span
+                className={
+                  googleEnabled
+                    ? 'text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700'
+                    : 'text-[11px] font-medium px-2 py-0.5 rounded-full bg-gray-100 text-gray-500'
+                }
+              >
+                {googleEnabled ? 'Enabled' : 'Disabled'}
+              </span>
+              <Switch
+                id="google-enabled"
+                checked={googleEnabled}
+                onCheckedChange={setGoogleEnabled}
+              />
+            </div>
+          </CardHeader>
+          <CardContent className="space-y-5">
+            <div>
+              <Label htmlFor="google-client-id">Client ID</Label>
+              <Input
+                id="google-client-id"
+                value={googleClientId}
+                onChange={(e) => setGoogleClientId(e.target.value)}
+                placeholder="123456789-abcdefgh.apps.googleusercontent.com"
+              />
+              <p className="text-xs text-muted-foreground mt-1">
+                Found in the Google Cloud Console under your OAuth 2.0 Client ID.
+              </p>
+            </div>
+
+            <div className="space-y-3 rounded-xl border p-4">
+              <div className="flex items-center justify-between gap-3">
+                <Label htmlFor="google-secret">Client Secret</Label>
+                <span
+                  className={
+                    settings.googleClientSecret
+                      ? 'text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700'
+                      : 'text-[11px] font-medium px-2 py-0.5 rounded-full bg-gray-100 text-gray-500'
+                  }
+                >
+                  {settings.googleClientSecret
+                    ? `Set (${settings.googleClientSecret})`
+                    : 'Not set (env fallback)'}
+                </span>
+              </div>
+              <div className="flex items-center gap-2">
+                <Input
+                  id="google-secret"
+                  type="password"
+                  autoComplete="off"
+                  value={googleSecretInput}
+                  onChange={(e) => setGoogleSecretInput(e.target.value)}
+                  placeholder="Paste a new secret to set or update"
+                />
+                {settings.googleClientSecret && (
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    type="button"
+                    onClick={() => {
+                      setGoogleSecretInput('');
+                      setClearGoogleSecret(true);
+                    }}
+                  >
+                    <Trash2 className="w-4 h-4" /> Clear
+                  </Button>
+                )}
+              </div>
+              {settings.googleClientSecret && (
+                <p className="text-xs text-emerald-600">
+                  Secret is stored ({settings.googleClientSecret}). Leave the field blank to keep it,
+                  paste a new secret to replace it, or use <span className="font-medium">Clear</span> to
+                  remove it.
+                </p>
+              )}
+            </div>
+
+            <div className="rounded-md bg-muted px-3 py-2 text-xs text-muted-foreground">
+              <p className="font-medium text-foreground">Authorized redirect URI</p>
+              <code className="block break-all">
+                {(settings.appUrl || (typeof window !== 'undefined' ? window.location.origin : ''))}/api/auth/callback/google
+              </code>
+              <p className="mt-1">
+                Add this exact URI to the OAuth client&apos;s &quot;Authorized redirect URIs&quot; in the
+                Google Cloud Console. It must use <span className="font-medium">https</span> (or
+                http://localhost) and match the domain users sign in from.
+              </p>
+            </div>
           </CardContent>
         </Card>
       </TabsContent>

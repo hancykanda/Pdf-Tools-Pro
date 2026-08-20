@@ -21,6 +21,7 @@ import bcrypt from "bcryptjs";
 import { headers } from "next/headers";
 import { prisma } from "@/lib/prisma";
 import { getSubscriptionStatus } from "@/lib/subscription";
+import { googleCreds } from "@/lib/google-credentials";
 import type { User, UserRole } from "@prisma/client";
 
 export type AppUser = User & { subscriptionActive: boolean };
@@ -129,6 +130,23 @@ export const auth = betterAuth({
             return v === "ADMIN" ? "STUDENT" : v;
           },
         },
+      },
+    },
+  },
+  /**
+   * Google social login. Credentials are read through `googleCreds` getters so
+   * they stay live: an admin can rotate them from the dashboard (or they can be
+   * loaded from the DB at startup) without restarting the server. When no
+   * client id/secret are configured the provider is registered but inert — the
+   * UI hides the button via the `/api/auth/google/status` flag.
+   */
+  socialProviders: {
+    google: {
+      get clientId() {
+        return googleCreds.clientId;
+      },
+      get clientSecret() {
+        return googleCreds.clientSecret;
       },
     },
   },

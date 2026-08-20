@@ -56,6 +56,12 @@ export type SiteSettings = {
   geminiEnabled: boolean;
   /** Master on/off switch for the Groq provider (admin-controlled). */
   groqEnabled: boolean;
+  /** Master on/off switch for "Sign in with Google". */
+  googleEnabled: boolean;
+  /** Google OAuth client id (not secret; safe to surface to admins). */
+  googleClientId: string;
+  /** Google OAuth client secret (masked in this object; raw via getGoogleClientSecret). */
+  googleClientSecret: string;
 };
 
 export const DEFAULT_FREE_TRIAL: FreeTrialSettings = {
@@ -77,6 +83,9 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   groqApiUrl: 'https://console.groq.com/keys',
   geminiEnabled: true,
   groqEnabled: true,
+  googleEnabled: false,
+  googleClientId: '',
+  googleClientSecret: '',
   paymentGateways: {
     SONICPESA: { enabled: false, publicKey: '', secretKey: '', webhookSecret: '' },
   },
@@ -96,6 +105,14 @@ export type SiteSettingsInput = Partial<SiteSettings> & {
   geminiEnabled?: boolean;
   /** When true/false, sets the Groq provider enabled state. */
   groqEnabled?: boolean;
+  /** When true/false, sets the Google login enabled state. */
+  googleEnabled?: boolean;
+  /** Google OAuth client id. */
+  googleClientId?: string;
+  /** Google OAuth client secret. */
+  googleClientSecret?: string;
+  /** When true, clears the stored Google client secret (ignores googleClientSecret). */
+  clearGoogleClientSecret?: boolean;
 };
 
 function defaultGateways(): PaymentGateways {
@@ -174,6 +191,9 @@ export async function getSiteSettings(): Promise<SiteSettings> {
     groqApiUrl: rows.groqApiUrl ?? DEFAULT_SITE_SETTINGS.groqApiUrl,
     geminiEnabled: parseBool(rows.geminiEnabled, true),
     groqEnabled: parseBool(rows.groqEnabled, true),
+    googleEnabled: parseBool(rows.googleEnabled, false),
+    googleClientId: rows.googleClientId ?? '',
+    googleClientSecret: maskKey(rows.googleClientSecret || process.env.GOOGLE_CLIENT_SECRET),
   };
 }
 
@@ -239,6 +259,22 @@ export async function updateSiteSettings(input: SiteSettingsInput): Promise<Site
   }
   if (typeof input.groqEnabled === 'boolean') {
     updates.push({ key: 'groqEnabled', value: input.groqEnabled ? 'true' : 'false' });
+  }
+
+  // Google login master switch.
+  if (typeof input.googleEnabled === 'boolean') {
+    updates.push({ key: 'googleEnabled', value: input.googleEnabled ? 'true' : 'false' });
+  }
+  if (typeof input.googleClientId === 'string') {
+    updates.push({ key: 'googleClientId', value: input.googleClientId.trim().slice(0, 2_000) });
+  }
+  if (input.clearGoogleClientSecret) {
+    updates.push({ key: 'googleClientSecret', value: '' });
+  } else if (
+    typeof input.googleClientSecret === 'string' &&
+    input.googleClientSecret.trim().length > 0
+  ) {
+    updates.push({ key: 'googleClientSecret', value: input.googleClientSecret.trim() });
   }
 
   if (input.paymentGateways && typeof input.paymentGateways === 'object') {
@@ -384,4 +420,51 @@ export async function getGatewayApiKey(gateway: string): Promise<string> {
     SONICPESA: 'SONICPESA_API_KEY',
   };
   return (process.env[envMap[name]] ?? '').trim();
+}
+
+/**
+ * Google login master switch: admin setting first (defaults to OFF when
+ * unset). When off, the sign-in UI hides the "Continue with Google" button.
+ */
+export async function getGoogleEnabled(): Promise<boolean> {
+  try {
+    const row = await prisma.siteSetting.findUnique({ where: { key: 'googleEnabled' } });
+    if (row == null) return false;
+    return row.value.trim().toLowerCase() !== 'false';
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Resolved Google credentials for the Better Auth provider.
+ * Admin setting first (DB), environment variables as fallback.
+ */
+export async function getGoogleCredentials(): Promise<{ clientId: string; clientSecret: string }> {
+  try {
+    const [idRow, secretRow] = await Promise.all([
+      prisma.siteSetting.findUnique({ where: { key: 'googleClientId' } }),
+      prisma.siteSetting.findUnique({ where: { key: 'googleClientSecret' } }),
+    ]);
+    const clientId = idRow?.value?.trim() || process.env.GOOGLE_CLIENT_ID?.trim() || '';
+    const clientSecret = secretRow?.value?.trim() || process.env.GOOGLE_CLIENT_SECRET?.trim() || '';
+    return { clientId, clientSecret };
+  } catch {
+    return {
+      clientId: process.env.GOOGLE_CLIENT_ID?.trim() || '',
+      clientSecret: process.env.GOOGLE_CLIENT_SECRET?.trim() || '',
+    };
+  }
+}
+
+/**
+ * Whether Google login is fully configured and should be offered to users:
+ * the master switch is ON and both a client id and secret are present
+ * (admin setting or environment).
+ */
+export async function isGoogleLoginAvailable(): Promise<boolean> {
+  const enabled = await getGoogleEnabled();
+  if (!enabled) return false;
+  const { clientId, clientSecret } = await getGoogleCredentials();
+  return Boolean(clientId && clientSecret);
 }

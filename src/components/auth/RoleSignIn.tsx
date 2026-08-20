@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { SignInForm } from '@daveyplate/better-auth-ui';
+import { GoogleSignInButton } from '@/components/auth/GoogleSignInButton';
 
 export function RoleSignIn() {
   return (
@@ -15,6 +16,17 @@ export function RoleSignIn() {
         </div>
 
         <SignInForm localization={{}} />
+
+        <div className="relative">
+          <div className="absolute inset-0 flex items-center">
+            <span className="w-full border-t border-gray-200" />
+          </div>
+          <div className="relative flex justify-center text-xs uppercase">
+            <span className="bg-[#F8F9FA] px-2 text-muted-foreground">or</span>
+          </div>
+        </div>
+
+        <GoogleSignInButton callbackURL="/dashboard" />
 
         <p className="text-center text-sm text-muted-foreground">
           Don&apos;t have an account?{' '}

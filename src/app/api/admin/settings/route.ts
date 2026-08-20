@@ -3,10 +3,13 @@ import { requireRole } from '@/lib/auth';
 import {
   getSiteSettings,
   updateSiteSettings,
+  getGoogleCredentials,
+  getGoogleEnabled,
   GATEWAY_NAMES,
   type PaymentGateways,
   type GatewayConfig,
 } from '@/lib/settings';
+import { setGoogleCredentials } from '@/lib/google-credentials';
 
 export const dynamic = 'force-dynamic';
 
@@ -60,6 +63,7 @@ export async function PUT(request: NextRequest) {
     if (typeof body.siteLogoUrl === 'string') patch.siteLogoUrl = body.siteLogoUrl;
     if (typeof body.sitePrimaryColor === 'string') patch.sitePrimaryColor = body.sitePrimaryColor;
     if (typeof body.defaultGateway === 'string') patch.defaultGateway = body.defaultGateway;
+    if (typeof body.appUrl === 'string') patch.appUrl = body.appUrl;
     if (typeof body.geminiApiKey === 'string') patch.geminiApiKey = body.geminiApiKey;
     if (typeof body.groqApiKey === 'string') patch.groqApiKey = body.groqApiKey;
     if (body.clearGeminiApiKey) patch.clearGeminiApiKey = true;
@@ -68,10 +72,34 @@ export async function PUT(request: NextRequest) {
     if (typeof body.groqApiUrl === 'string') patch.groqApiUrl = body.groqApiUrl;
     if (typeof body.geminiEnabled === 'boolean') patch.geminiEnabled = body.geminiEnabled;
     if (typeof body.groqEnabled === 'boolean') patch.groqEnabled = body.groqEnabled;
+    if (typeof body.googleEnabled === 'boolean') patch.googleEnabled = body.googleEnabled;
+    if (typeof body.googleClientId === 'string') patch.googleClientId = body.googleClientId;
+    if (typeof body.googleClientSecret === 'string') patch.googleClientSecret = body.googleClientSecret;
+    if (body.clearGoogleClientSecret) patch.clearGoogleClientSecret = true;
     const gateways = sanitizeGateways(body.paymentGateways);
     if (gateways) patch.paymentGateways = gateways;
 
+    // Free-trial configuration (edited in the admin dashboard). Forward the
+    // whole object; `updateSiteSettings` validates/merges against defaults.
+    if (body.freeTrial && typeof body.freeTrial === 'object') {
+      patch.freeTrial = body.freeTrial as Parameters<typeof updateSiteSettings>[0]['freeTrial'];
+    }
+
     const updated = await updateSiteSettings(patch);
+
+    // Push the resolved Google credentials into the live Better Auth holder so
+    // the change takes effect immediately (no server restart required).
+    try {
+      const [creds, enabled] = await Promise.all([getGoogleCredentials(), getGoogleEnabled()]);
+      setGoogleCredentials({
+        clientId: creds.clientId,
+        clientSecret: creds.clientSecret,
+        enabled: enabled && Boolean(creds.clientId && creds.clientSecret),
+      });
+    } catch {
+      /* non-fatal */
+    }
+
     return NextResponse.json(updated);
   } catch (e) {
     const msg = e instanceof Error ? e.message : 'Save failed';
