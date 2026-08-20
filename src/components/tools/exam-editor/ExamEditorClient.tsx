@@ -355,15 +355,7 @@ export default function ExamEditorClient() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={extract.previewImage} alt="Exam page 1" className="w-full block" draggable={false} />
-                {/* Highlighted safe-zone (header) band — updates live while dragging. */}
-                <div
-                  className="absolute left-0 top-0 border-2 border-amber-400 bg-amber-300/20 pointer-events-none"
-                  style={{
-                    width: `${(extract.headerBox.width / extract.imageWidth) * 100}%`,
-                    height: `${currentFraction * 100}%`,
-                  }}
-                />
-                {/* Draggable boundary line + handle. */}
+                {/* Thin boundary line + small centered drag handle (no box, no text over the doc). */}
                 <div
                   className="absolute left-0 right-0 z-10 cursor-ns-resize"
                   style={{ top: `${currentFraction * 100}%`, transform: 'translateY(-50%)' }}
@@ -371,19 +363,14 @@ export default function ExamEditorClient() {
                   onPointerMove={onBoundaryPointerMove}
                   onPointerUp={onBoundaryPointerUp}
                 >
-                  <div className="h-0.5 bg-amber-500 shadow-[0_0_0_1px_rgba(0,0,0,0.15)]" />
-                  <div className="absolute left-1/2 -translate-x-1/2 -top-3 flex items-center gap-1 rounded-full bg-amber-500 px-2 py-0.5 text-[10px] font-semibold text-white shadow">
-                    <MoveVertical className="w-3 h-3" />
-                    {isManual ? 'manually adjusted' : methodLabel(detectMethod)}
-                    <span className="opacity-80">· {(currentFraction * 100).toFixed(0)}%</span>
+                  <div className="h-[2px] bg-amber-500 shadow-[0_0_2px_rgba(0,0,0,0.35)]" />
+                  <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center w-8 h-8 rounded-full bg-amber-500 text-white shadow-md ring-2 ring-white/70">
+                    <MoveVertical className="w-4 h-4" />
                   </div>
                 </div>
                 {reExtracting && (
                   <div className="absolute inset-0 z-20 flex items-center justify-center bg-white/60">
-                    <p className="text-xs text-gray-600 flex items-center gap-2">
-                      <Loader2 className="w-4 h-4 animate-spin" />
-                      Re-reading header…
-                    </p>
+                    <Loader2 className="w-5 h-5 animate-spin text-amber-500" />
                   </div>
                 )}
               </div>
