@@ -1,8 +1,0 @@
-fastapi
-uvicorn[standard]
-python-multipart
-opencv-python-headless
-numpy
-pillow
-pdf2image
-img2pdf

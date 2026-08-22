@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pdf-Tools-Pro — Server Setup &amp; Migration Guide</title>
+<style>
+  :root { --brand:#e11d2a; --ink:#1f2430; --muted:#5b6472; --line:#e3e7ee; --codebg:#f4f6fa; --accent:#fff4f4; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; padding:0; color:var(--ink); font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .page { max-width:920px; margin:0 auto; padding:40px 48px 64px; }
+  h1 { font-size:30px; margin:0 0 4px; color:var(--brand); }
+  h2 { font-size:21px; margin:34px 0 10px; padding-bottom:6px; border-bottom:2px solid var(--line); }
+  h3 { font-size:17px; margin:22px 0 6px; color:#2b3242; }
+  h4 { font-size:15px; margin:16px 0 4px; color:#33405a; }
+  p { margin:8px 0; }
+  ul,ol { margin:8px 0 8px 0; padding-left:22px; }
+  li { margin:4px 0; }
+  code { background:var(--codebg); padding:1px 5px; border-radius:4px; font:13px/1.4 "SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace; color:#0b3d91; }
+  pre { background:var(--codebg); border:1px solid var(--line); border-radius:8px; padding:12px 14px; overflow-x:auto; margin:10px 0; }
+  pre code { background:none; padding:0; color:#1f2430; font:12.5px/1.5 "SFMono-Regular",Consolas,Menlo,monospace; white-space:pre; }
+  .note { background:var(--accent); border-left:4px solid var(--brand); padding:10px 14px; border-radius:6px; margin:12px 0; color:#5a1a1f; }
+  .ok { background:#eefaf0; border-left:4px solid #1f9d4d; }
+  .warn { background:#fff8e6; border-left:4px solid #d99a00; color:#5c4400; }
+  table { border-collapse:collapse; width:100%; margin:10px 0; font-size:13.5px; }
+  th,td { border:1px solid var(--line); padding:7px 10px; text-align:left; vertical-align:top; }
+  th { background:#f7f9fc; }
+  .req { color:var(--brand); font-weight:700; }
+  .opt { color:#2b7a3a; font-weight:700; }
+  .toc { columns:2; column-gap:32px; background:#fafbfd; border:1px solid var(--line); border-radius:8px; padding:14px 20px; margin:18px 0; font-size:14px; }
+  .toc a { color:#243; text-decoration:none; }
+  .toc a:hover { text-decoration:underline; }
+  .small { color:var(--muted); font-size:13px; }
+  hr { border:none; border-top:1px solid var(--line); margin:24px 0; }
+  .path { color:#0b3d91; }
+  @media print { h2 { page-break-after:avoid; } pre,table,.note { page-break-inside:avoid; } .page { padding:0; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>Pdf-Tools-Pro — Server Setup &amp; Migration Guide</h1>
+<p class="small">Project: <code>pdf-tools</code> (Next.js 16, React 19). This runbook takes you from a blank server to a fully running production deployment, and explains how to move an existing installation (database + uploaded files) to a new machine.</p>
+
+<div class="toc">
+  <strong>Contents</strong><br>
+  <a href="#overview">1. Overview &amp; stack</a><br>
+  <a href="#arch">2. Architecture &amp; services</a><br>
+  <a href="#prereq">3. Prerequisites</a><br>
+  <a href="#overview">4. Option A — Docker (recommended)</a><br>
+  <a href="#bare">5. Option B — Manual bare-metal</a><br>
+  <a href="#env">6. Environment configuration</a><br>
+  <a href="#db">7. Database setup</a><br>
+  <a href="#migrate">8. Migrating data from the old server</a><br>
+  <a href="#proxy">9. Reverse proxy &amp; SSL</a><br>
+  <a href="#run">10. Running in production</a><br>
+  <a href="#verify">11. Post-deployment verification</a><br>
+  <a href="#trouble">12. Troubleshooting</a><br>
+  <a href="#ref">13. Quick reference &amp; file map</a>
+</div>
+
+<h2 id="overview">1. Overview &amp; stack</h2>
+<p><b>Pdf-Tools-Pro</b> is a Next.js web application that provides a suite of PDF / document tools (merge, split, compress, convert Office⇄PDF, protect/unlock, watermark, OCR, exam-paper editing, etc.). It is a single Node.js service — there is <b>no Python component</b>.</p>
+<p>The application is built with Next.js <b>standalone</b> output (<code>output: "standalone"</code> in <span class="path">next.config.ts</span>), so the production server is a self-contained Node bundle.</p>
+<table>
+  <tr><th>Layer</th><th>Technology</th><th>Notes</th></tr>
+  <tr><td>Web framework</td><td>Next.js 16 (App Router), React 19</td><td>Node 20 required.</td></tr>
+  <tr><td>Auth</td><td>Better Auth</td><td>Uses <code>BETTER_AUTH_SECRET</code>. (README still mentions Clerk — that is outdated.)</td></tr>
+  <tr><td>Database</td><td>Prisma + MySQL / MariaDB</td><td><code>mysql</code> provider. Schema in <span class="path">prisma/schema.prisma</span>.</td></tr>
+  <tr><td>Cache / Queue</td><td>Redis + BullMQ</td><td>Rate limiting + premium job queue. Worker runs <i>in-process</i> (no separate worker command).</td></tr>
+  <tr><td>AI</td><td>Groq (primary) + Gemini (optional fallback)</td><td>Used by the Exam Editor header extraction.</td></tr>
+  <tr><td>Payments</td><td>SonicPesa (configurable gateway)</td><td>Webhook updates subscription status.</td></tr>
+  <tr><td>File storage</td><td>Local disk (<span class="path">public/uploads</span>)</td><td>Served at <code>/uploads/*</code>. (README mentions MinIO — outdated; the app uses local uploads.)</td></tr>
+</table>
+
+<div class="note warn"><b>Two deployment paths.</b> <b>Option A (Docker Compose)</b> is the fastest, most reproducible way to migrate and is recommended. <b>Option B (bare-metal)</b> is for when you want to run directly on the host OS. Both are documented below.</div>
+
+<h2 id="arch">2. Architecture &amp; services</h2>
+<ul>
+  <li><b>app</b> — Next.js server, listens on <code>0.0.0.0:3000</code>. Health endpoint: <code>GET /health</code> (returns 200).</li>
+  <li><b>db</b> — MariaDB 11 (MySQL-compatible), database <code>pdf_tools</code>, user <code>pdfuser</code>.</li>
+  <li><b>redis</b> — Redis 7, used for rate limiting + BullMQ.</li>
+</ul>
+<p>Native command-line tools used by the app at runtime: <code>qpdf</code> (protect/unlock), <code>libreoffice</code> writer/calc/impress (Office⇄PDF), <code>chromium</code> (Puppeteer / HTML→PDF; the app points <code>PUPPETEER_EXECUTABLE_PATH</code> at the system build), <code>pdftoppm</code> (poppler, used for PDF rendering), and <code>tesseract</code> (Exam Editor OCR via <code>node-tesseract-ocr</code>).</p>
+
+<h2 id="prereq">3. Prerequisites</h2>
+<ul>
+  <li><b>Server:</b> 2+ vCPU, <b>4 GB RAM minimum — 8 GB recommended</b> (LibreOffice and Chromium are memory-hungry). 20 GB+ disk.</li>
+  <li><b>OS:</b> Ubuntu 22.04/24.04 LTS or Debian 12 (bare-metal). Docker path is OS-agnostic (Linux host).</li>
+  <li><b>Node.js 20</b> (bare-metal / build host).</li>
+  <li><b>Docker 24+ &amp; Docker Compose v2</b> (Docker path).</li>
+  <li><b>Domain name</b> with an A record pointing at the server IP (for HTTPS in production).</li>
+  <li><b>Network:</b> inbound 80/443 (public) and, for the app, 3000 (only if not behind a proxy).</li>
+</ul>
+
+<h2 id="docker">4. Option A — Docker (recommended)</h2>
+<p>This is the simplest path to a clean, reproducible server. The included <span class="path">docker-compose.yml</span> starts the app, MariaDB, and Redis together.</p>
+
+<h3>4.1 Install Docker</h3>
+<pre><code># Ubuntu / Debian
+sudo apt-get update &amp;&amp; sudo apt-get install -y ca-certificates curl gnupg
+curl -fsSL https://get.docker.com | sudo sh
+sudo usermod -aG docker $USER   # log out/in afterwards
+docker --version &amp;&amp; docker compose version</code></pre>
+
+<h3>4.2 Get the code &amp; environment</h3>
+<pre><code>git clone &lt;your-repo-url&gt; pdf-tools &amp;&amp; cd pdf-tools
+cp .env.example .env           # then edit .env with real values (see §6)
+# or, when migrating, copy the existing .env from the old server instead.</code></pre>
+<div class="note"><b>Compose overrides.</b> <span class="path">docker-compose.yml</span> sets these for in-cluster service discovery and overrides your <code>.env</code> values for the container:
+<code>DATABASE_URL=mysql://pdfuser:pdfpassword@db:3306/pdf_tools</code>,
+<code>REDIS_URL=redis://redis:6379</code>,
+<code>UPLOAD_DIR=/app/public/uploads</code>,
+<code>PAYMENT_GATEWAY=${PAYMENT_GATEWAY:-snippe}</code>.
+Make sure <code>BETTER_AUTH_SECRET</code>, <code>BETTER_AUTH_URL</code>, <code>GEMINI_API_KEY</code>, and <code>PAYMENT_GATEWAY</code> are exported into the environment (e.g. in a <span class="path">.env</span> file read by Compose) so the substitutions resolve.</div>
+
+<h3>4.3 Build &amp; start</h3>
+<pre><code>docker compose up --build -d
+docker compose ps                 # app, db, redis should be "healthy"/"running"
+docker compose logs -f app        # watch startup</code></pre>
+<p>The app healthcheck hits <code>GET /health</code>. Uploaded files persist in the <code>uploads-data</code> volume; the database persists in <code>db-data</code>; Redis in <code>redis-data</code>.</p>
+
+<div class="note warn"><b>Required fix before relying on the Exam Editor:</b> the current <span class="path">Dockerfile</span> installs <code>qpdf</code>, <code>libreoffice-*</code>, <code>chromium</code>, <code>poppler-utils</code> but <b>does not install <code>tesseract</code></b>. The Exam Editor OCR (<code>node-tesseract-ocr</code>) shells out to the <code>tesseract</code> binary and will fail without it. Add the following to <b>both</b> the <code>deps</code> and <code>runner</code> stages of the Dockerfile:</p>
+<pre><code>RUN apk add --no-cache tesseract-ocr tesseract-ocr-eng</code></pre>
+<p>Then rebuild. (See §12 if you see "spawn tesseract ENOENT".)</p>
+
+<h3>4.4 Migrating data into Docker (from the old server)</h3>
+<p>Follow §8 to produce a database dump and an <code>uploads</code> archive on the old server, then:</p>
+<pre><code># Database: restore into the running db container
+docker compose cp pdf_tools.sql db:/tmp/pdf_tools.sql
+docker compose exec db mysql -u root -p pdf_tools &lt; /tmp/pdf_tools.sql
+
+# Uploads: copy into the uploads-data volume
+docker compose cp uploads.tgz app:/tmp/uploads.tgz
+docker compose exec app sh -c "cd /app &amp;&amp; tar xzf /tmp/uploads.tgz -C public &amp;&amp; chown -R nextjs public/uploads"</code></pre>
+
+<h2 id="bare">5. Option B — Manual bare-metal (Debian / Ubuntu)</h2>
+
+<h3>5.1 Node, database, Redis</h3>
+<pre><code># Node 20 (via NodeSource)
+curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+sudo apt-get install -y nodejs
+node -v   # expect v20.x
+
+# MariaDB (MySQL-compatible)
+sudo apt-get install -y mariadb-server
+sudo mysql_secure_installation
+# create database + user:
+sudo mysql -e "CREATE DATABASE pdf_tools; CREATE USER 'pdfuser'@'localhost' IDENTIFIED BY 'pdfpassword'; GRANT ALL ON pdf_tools.* TO 'pdfuser'@'localhost';"
+
+# Redis
+sudo apt-get install -y redis-server
+sudo systemctl enable --now redis-server</code></pre>
+
+<h3>5.2 Native tools &amp; Chromium libraries</h3>
+<pre><code>sudo apt-get update &amp;&amp; sudo apt-get install -y \
+  qpdf libreoffice-writer libreoffice-calc libreoffice-impress \
+  chromium poppler-utils \
+  tesseract-ocr tesseract-ocr-eng \
+  fonts-liberation fonts-dejavu \
+  libnss3 libatk-bridge2.0-0 libgtk-3-0 libgbm1 libasound2</code></pre>
+<div class="note">On bare-metal, tell Puppeteer to use the system Chromium instead of downloading its own: set <code>PUPPETEER_SKIP_DOWNLOAD=true</code> and <code>PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium-browser</code> in the environment (or in <code>.env</code> if your launcher exports it). If the app runs as <b>root</b>, also pass Chromium <code>--no-sandbox</code> (the app already targets the system binary).</div>
+
+<h3>5.3 Install app dependencies &amp; build</h3>
+<pre><code>cd /root/pdf-tools
+npm ci                       # installs deps; postinstall runs `prisma generate`
+npm run db:generate          # ensure Prisma client is generated
+# configure .env (see §6), then:
+NODE_ENV=production npm run build
+NODE_ENV=production npm run start   # serves on :3000</code></pre>
+
+<h2 id="env">6. Environment configuration</h2>
+<p>All runtime configuration lives in <span class="path">.env</span> (gitignored). The canonical list is <span class="path">.env.example</span>. You can bootstrap interactively:</p>
+<pre><code>npm run setup    # copies .env.example -&gt; .env, generates BETTER_AUTH_SECRET,
+                 # and prompts for the REQUIRED values below.</code></pre>
+<p>For non-interactive/migration use, simply copy your existing <code>.env</code> (or <code>.env.example</code>) and edit it directly.</p>
+
+<h3>6.1 REQUIRED</h3>
+<table>
+  <tr><th>Variable</th><th>Purpose</th></tr>
+  <tr><td><code>BETTER_AUTH_SECRET</code></td><td>Auto-generated (32-byte base64url). <b>Keep the same value when migrating</b> so existing sessions stay valid.</td></tr>
+  <tr><td><code>NEXT_PUBLIC_APP_URL</code></td><td>Public base URL, e.g. <code>https://pdf-tools.example.com</code>. Also drives <code>APP_URL</code> and <code>BETTER_AUTH_URL</code>.</td></tr>
+  <tr><td><code>DATABASE_URL</code></td><td>MySQL DSN, e.g. <code>mysql://pdfuser:pdfpassword@localhost:3306/pdf_tools</code>.</td></tr>
+  <tr><td><code>SONICPESA_API_KEY</code></td><td>Payment gateway API key (webhook updates subscription status).</td></tr>
+  <tr><td><code>SONICPESA_WEBHOOK_SECRET</code></td><td>Verifies incoming payment webhooks.</td></tr>
+  <tr><td><code>GROQ_API_KEY</code></td><td>Primary AI provider for Exam Editor header extraction.</td></tr>
+</table>
+
+<h3>6.2 OPTIONAL (sensible defaults already in <span class="path">.env.example</span>)</h3>
+<table>
+  <tr><th>Variable</th><th>Default</th><th>Notes</th></tr>
+  <tr><td><code>NODE_ENV</code></td><td><code>production</code></td><td></td></tr>
+  <tr><td><code>APP_URL</code> / <code>BETTER_AUTH_URL</code></td><td>derived from <code>NEXT_PUBLIC_APP_URL</code></td><td></td></tr>
+  <tr><td><code>DEFAULT_ROLE</code></td><td><code>TEACHER</code></td><td></td></tr>
+  <tr><td><code>PAYMENT_GATEWAY</code></td><td><code>sonicpesa</code></td><td>Compose defaults to <code>snippe</code> if unset — set it explicitly to avoid mismatch.</td></tr>
+  <tr><td><code>SONICPESA_API_BASE</code> / <code>PREMIUM_PLAN_ID</code> / <code>PREMIUM_PLAN_PRICE</code></td><td>see example</td><td>Override only if needed.</td></tr>
+  <tr><td><code>UPLOAD_DIR</code> / <code>UPLOAD_BASE_URL</code></td><td><code>public/uploads</code> / <code>/uploads</code></td><td>Local file storage. Must be writable by the running user.</td></tr>
+  <tr><td><code>REDIS_URL</code></td><td><code>redis://localhost:6379</code></td><td></td></tr>
+  <tr><td><code>PREMIUM_INLINE_PROCESSING</code></td><td><code>false</code></td><td><code>false</code> = BullMQ worker (needs Redis). <code>true</code> = process jobs inline (no queue). Worker runs in-process either way.</td></tr>
+  <tr><td><code>GEMINI_API_KEY</code></td><td>(empty)</td><td>Optional AI fallback used only if Groq fails.</td></tr>
+  <tr><td><code>RATE_LIMIT_MAX</code> / <code>RATE_LIMIT_WINDOW</code></td><td><code>100</code> / <code>60000</code></td><td>Per-IP; fail-open if Redis is down.</td></tr>
+  <tr><td><code>GOOGLE_CLIENT_ID</code> / <code>GOOGLE_CLIENT_SECRET</code></td><td>(empty)</td><td>Optional "Sign in with Google". Can also be set in the admin dashboard (Settings → Login), which takes precedence.</td></tr>
+  <tr><td><code>ALLOWED_DEV_ORIGINS</code></td><td><code>185.227.108.235</code> (hard-coded fallback in <span class="path">next.config.ts</span>)</td><td>Comma-separated. Update or override for your environment.</td></tr>
+</table>
+
+<div class="note"><b>Outdated README warning.</b> <span class="path">README.md</span> still references Clerk auth and MinIO storage. Those are <b>not</b> used by the current code — the app uses Better Auth and local <code>public/uploads</code>. Follow <span class="path">.env.example</span>, <span class="path">docker-compose.yml</span>, and this guide, not the README, for environment setup.</div>
+
+<h2 id="db">7. Database setup</h2>
+<pre><code>npm run db:generate        # generate Prisma client (also runs on postinstall)
+npm run db:push            # sync schema to the database (use `npx prisma migrate dev` if you manage migrations)
+npm run db:seed            # seed default plan + admin settings (optional but recommended)</code></pre>
+<p>Provider is MySQL/MariaDB. The connection string is read from <code>DATABASE_URL</code>.</p>
+
+<h2 id="migrate">8. Migrating data from the old server</h2>
+<p>The application state that must move is: (1) the environment secrets, (2) the database, and (3) the uploaded files. Redis is ephemeral.</p>
+
+<h3>8.1 Secrets</h3>
+<pre><code># On the OLD server
+cp .env ~/pdf-tools.env          # transfer this file securely (scp / password manager)
+# On the NEW server, place it as pdf-tools/.env
+# IMPORTANT: keep the same BETTER_AUTH_SECRET so users stay logged in.</code></pre>
+
+<h3>8.2 Database (MariaDB/MySQL)</h3>
+<pre><code># OLD server — dump
+mysqldump -u root -p pdf_tools &gt; pdf_tools.sql
+
+# transfer pdf_tools.sql to the new server, then:
+# NEW server (bare-metal):
+mysql -u pdfuser -p pdf_tools &lt; pdf_tools.sql
+# NEW server (Docker): see §4.4 for restoring into the db container.</code></pre>
+
+<h3>8.3 Uploaded files</h3>
+<pre><code># OLD server — archive public/uploads
+tar czf uploads.tgz -C pdf-tools public/uploads
+
+# NEW server (bare-metal): extract into the repo's public/uploads
+tar xzf uploads.tgz -C /root/pdf-tools
+chown -R &lt;app-user&gt;:&lt;app-user&gt; /root/pdf-tools/public/uploads
+
+# NEW server (Docker): see §4.4 (copy into the uploads-data volume).</code></pre>
+<div class="note warn">If you skip §8.3, previously generated/edited files and images will return 404 and any feature that references them will break. The uploads directory <b>must</b> be migrated.</div>
+
+<h3>8.4 Redis (optional)</h3>
+<p>Redis holds rate-limit counters and in-flight BullMQ jobs — it is safe to start empty. Only migrate <code>dump.rdb</code> if you must preserve exact rate-limit state.</p>
+
+<h2 id="proxy">9. Reverse proxy &amp; SSL (production)</h2>
+<p>In production, put the app behind Nginx with HTTPS. This example proxies to a server on <code>localhost:3000</code> (works for both Docker-host and bare-metal).</p>
+<pre><code>server {
+  listen 80;
+  server_name pdf-tools.example.com;
+  # ACME challenge for certbot
+  location /.well-known/acme-challenge/ { root /var/www/letsencrypt; }
+  location / { return 301 https://$host$request_uri; }
+}
+
+server {
+  listen 443 ssl;
+  server_name pdf-tools.example.com;
+
+  ssl_certificate     /etc/letsencrypt/live/pdf-tools.example.com/fullchain.pem;
+  ssl_certificate_key /etc/letsencrypt/live/pdf-tools.example.com/fullchain.pem;
+
+  client_max_body_size 100M;   # allow large PDF uploads
+
+  location / {
+    proxy_pass http://127.0.0.1:3000;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+  }
+}</code></pre>
+<pre><code>sudo apt-get install -y certbot python3-certbot-nginx
+sudo certbot --nginx -d pdf-tools.example.com
+# Then set NEXT_PUBLIC_APP_URL / APP_URL / BETTER_AUTH_URL to https://pdf-tools.example.com</code></pre>
+
+<h2 id="run">10. Running in production</h2>
+<h3>Docker</h3>
+<pre><code>docker compose up -d          # restart: unless-stopped is set in compose
+docker compose restart app</code></pre>
+<h3>Bare-metal (systemd example)</h3>
+<pre><code># /etc/systemd/system/pdf-tools.service
+[Unit]
+Description=Pdf-Tools-Pro
+After=network.target mariadb.service redis-server.service
+
+[Service]
+WorkingDirectory=/root/pdf-tools
+Environment=NODE_ENV=production
+Environment=PUPPETEER_SKIP_DOWNLOAD=true
+Environment=PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium-browser
+ExecStart=/usr/bin/npm run start
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target</code></pre>
+<pre><code>sudo systemctl daemon-reload
+sudo systemctl enable --now pdf-tools</code></pre>
+<div class="note ok">The BullMQ premium worker runs <b>inside</b> the Next.js process (registered in <code>src/lib/premiumWorker.ts</code>). There is <b>no separate worker process</b> to start. Set <code>PREMIUM_INLINE_PROCESSING=true</code> only if you want to skip Redis/BullMQ and process jobs inline.</div>
+
+<h2 id="verify">11. Post-deployment verification</h2>
+<ol>
+  <li><code>curl -i http://localhost:3000/health</code> → <code>HTTP/1.1 200</code>.</li>
+  <li>Open the site in a browser; confirm the homepage and a few tools load.</li>
+  <li>Sign in (Better Auth). If you migrated secrets, existing sessions should still work.</li>
+  <li>Smoke-test each native dependency:
+    <ul>
+      <li><b>LibreOffice:</b> convert a .docx → PDF.</li>
+      <li><b>qpdf:</b> protect / unlock a PDF.</li>
+      <li><b>Chromium/Puppeteer:</b> HTML → PDF tool.</li>
+      <li><b>tesseract:</b> run the Exam Editor on a scanned page (boundary detection + header OCR).</li>
+    </ul>
+  </li>
+  <li>Check logs: <code>docker compose logs -f app</code> or <code>journalctl -u pdf-tools -f</code>.</li>
+</ol>
+
+<h2 id="trouble">12. Troubleshooting</h2>
+<table>
+  <tr><th>Symptom</th><th>Cause / fix</th></tr>
+  <tr><td><code>spawn tesseract ENOENT</code> in Exam Editor</td><td>tesseract not installed. Bare-metal: install <code>tesseract-ocr tesseract-ocr-eng</code>. Docker: add it to the Dockerfile (see §4.3) and rebuild.</td></tr>
+  <tr><td>Chromium / Puppeteer errors on HTML→PDF</td><td>Missing Chromium or libs. Set <code>PUPPETEER_EXECUTABLE_PATH</code> to the system binary; if running as root add <code>--no-sandbox</code>.</td></tr>
+  <tr><td>Office conversions fail</td><td>LibreOffice not installed, or ran out of memory. Verify <code>libreoffice --version</code>.</td></tr>
+  <tr><td>DB connection errors</td><td>Check <code>DATABASE_URL</code> and that MariaDB is reachable from the app (hostnames differ in Docker: use <code>db</code>).</td></tr>
+  <tr><td>Rate limiting / premium jobs stall</td><td>Redis down. <code>PREMIUM_INLINE_PROCESSING=true</code> disables the queue as a quick fallback.</td></tr>
+  <tr><td>Uploaded files 404</td><td><code>public/uploads</code> missing or wrong permissions, or <code>UPLOAD_DIR</code> misconfigured. Ensure the dir exists and is writable.</td></tr>
+  <tr><td>Auth/session issues after migration</td><td>You changed <code>BETTER_AUTH_SECRET</code>. Restore the original value from the old server.</td></tr>
+  <tr><td>Compose healthcheck always unhealthy</td><td>Confirm <code>GET /health</code> returns 200; the container still runs even if the check fails.</td></tr>
+</table>
+
+<h2 id="ref">13. Quick reference &amp; file map</h2>
+<table>
+  <tr><th>File / command</th><th>What it is</th></tr>
+  <tr><td><span class="path">docker-compose.yml</span></td><td>Full stack: app + MariaDB + Redis.</td></tr>
+  <tr><td><span class="path">Dockerfile</span></td><td>Multi-stage build; produces the standalone Next.js server.</td></tr>
+  <tr><td><span class="path">next.config.ts</span></td><td>Sets <code>output:"standalone"</code>; legacy redirects; <code>ALLOWED_DEV_ORIGINS</code>.</td></tr>
+  <tr><td><span class="path">.env.example</span></td><td>Authoritative list of all environment variables.</td></tr>
+  <tr><td><span class="path">setup.sh</span> (<code>npm run setup</code>)</td><td>Interactive first-time bootstrap.</td></tr>
+  <tr><td><span class="path">prisma/schema.prisma</span></td><td>Database schema (MySQL).</td></tr>
+  <tr><td><span class="path">src/lib/queue.ts</span>, <span class="path">src/lib/premiumWorker.ts</span></td><td>BullMQ queue + in-process worker.</td></tr>
+  <tr><td><code>npm run build</code> / <code>npm run start</code></td><td>Build and run the production server.</td></tr>
+  <tr><td><code>npm run db:push</code> / <code>npm run db:seed</code></td><td>Sync schema / seed defaults.</td></tr>
+</table>
+
+<hr>
+<p class="small">Generated as a migration/setup runbook for Pdf-Tools-Pro (Python-free deployment). Keep this alongside the repository; update §4.3 if the Dockerfile tesseract fix is merged, and keep the environment-variable table in sync with <span class="path">.env.example</span>.</p>
+
+</div>
+</body>
+</html>
