@@ -6,6 +6,16 @@
  *
  * Run with:  npm run setup
  *
+ * Current stack (installation prerequisites):
+ *   - Node.js 20+ and npm
+ *   - MySQL / MariaDB (DATABASE_URL)
+ *   - Redis (rate limiting + BullMQ premium job queue)
+ *   - Local filesystem storage for uploads. MinIO was REMOVED — files live
+ *     under UPLOAD_DIR (default public/uploads) and are served statically at
+ *     UPLOAD_BASE_URL (default /uploads).
+ *   - Better Auth (BETTER_AUTH_SECRET) for authentication.
+ *   - Optional: SonicPesa payments, Groq/Gemini AI.
+ *
  * Modes:
  *   - Default (non-interactive / fully automated):
  *       Resolves every value WITHOUT prompting. Precedence for each key:
@@ -24,14 +34,18 @@
  *      and fill in missing optional defaults.
  *   2. Auto-generate BETTER_AUTH_SECRET (crypto.randomBytes(32).toString('base64url'))
  *      only when it is missing/empty — never overwrites an existing secret.
- *   3. Resolves the REQUIRED vars (non-interactive from env/.env/.env.example,
+ *   3. Removes legacy MINIO_* keys (MinIO was removed in favour of local
+ *      filesystem storage) so the bootstrapped `.env` stays current.
+ *   4. Creates the uploads directory (UPLOAD_DIR, default public/uploads) so
+ *      local file storage works out of the box.
+ *   5. Resolves the REQUIRED vars (non-interactive from env/.env/.env.example,
  *      or interactively when `--interactive` is passed):
  *        - DATABASE_URL
  *        - SONICPESA_API_KEY
  *        - SONICPESA_WEBHOOK_SECRET
  *        - GROQ_API_KEY  (Gemini is an optional fallback)
  *        - NEXT_PUBLIC_APP_URL  (applied to APP_URL and BETTER_AUTH_URL)
- *   4. Ensures every other var from `.env.example` exists in `.env` with its
+ *   6. Ensures every other var from `.env.example` exists in `.env` with its
  *      working default (OPTIONAL vars are never prompted).
  */
 
@@ -150,6 +164,25 @@ async function main() {
     console.log('Generated BETTER_AUTH_SECRET.\n');
   }
 
+  // 3. Drop legacy MINIO_* keys — MinIO was removed; storage is now local FS.
+  let origRawClean = origRaw;
+  {
+    const legacy = Object.keys(env).filter((k) => k.startsWith('MINIO_'));
+    if (legacy.length) {
+      for (const k of legacy) delete env[k];
+      origRawClean = origRaw
+        .split('\n')
+        .filter((l) => !/^\s*MINIO_/i.test(l))
+        .join('\n');
+      console.log(`Removed legacy MINIO_* keys: ${legacy.join(', ')}`);
+    }
+  }
+
+  // 4. Ensure the uploads directory exists for local filesystem storage.
+  const uploadDir = env.UPLOAD_DIR || exampleDefaults.UPLOAD_DIR || 'public/uploads';
+  fs.mkdirSync(path.resolve(cwd, uploadDir), { recursive: true });
+  console.log(`Ensured upload directory: ${uploadDir}\n`);
+
   let ask;
   let lineInterface = null;
   if (interactive) {
@@ -216,7 +249,7 @@ async function main() {
     if (env[k] === undefined) env[k] = v;
   }
 
-  writeEnv(origRaw, parseEnv(origRaw), env);
+  writeEnv(origRawClean, parseEnv(origRawClean), env);
 
   // Validation summary.
   const emptyRequired = [];

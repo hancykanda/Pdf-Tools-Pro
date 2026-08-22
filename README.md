@@ -26,7 +26,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - **Node.js 20+** and npm
 - A **MySQL / MariaDB** database
 - **Redis** (rate limiting + BullMQ premium job queue)
-- **MinIO** (S3-compatible object storage for uploads)
+- **Local filesystem storage** for uploads (served from `public/uploads` at `/uploads/*`)
 - Native CLI tools used by several tools:
   - `qpdf` — protect / unlock PDF
   - `libreoffice` (writer/calc/impress) — Office ⇄ PDF conversions
@@ -44,7 +44,7 @@ npm install
 ```
 
 ### 2. Configure environment
-Copy the example env file and fill in real values (Clerk keys, DB/Redis/MinIO credentials, payment gateway secrets, Gemini key):
+Copy the example env file and fill in real values (DATABASE_URL, Redis, payment gateway secrets, Gemini key):
 ```bash
 cp .env.example .env
 # edit .env with your real values
@@ -72,7 +72,7 @@ npm run start
 ```
 
 ### 6. Docker (all-in-one)
-The included `docker-compose.yml` starts the app, MySQL and Redis. It already overrides `DATABASE_URL`/`MINIO_ENDPOINT`/`REDIS_URL` to the compose service hostnames, and the image is built with `output: "standalone"` (set in `next.config.ts`), so it is self-contained:
+The included `docker-compose.yml` starts the app, MySQL and Redis. It already overrides `DATABASE_URL`/`REDIS_URL` to the compose service hostnames, and the image is built with `output: "standalone"` (set in `next.config.ts`), so it is self-contained:
 ```bash
 docker compose up --build -d
 ```
@@ -82,7 +82,7 @@ The app healthcheck hits `/health`.
 Key variables (see `.env.example` for the full list):
 - `DATABASE_URL` — MySQL connection string.
 - `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` / `CLERK_SECRET_KEY` — Clerk auth.
-- `MINIO_ENDPOINT` / `MINIO_ACCESS_KEY` / `MINIO_SECRET_KEY` / `MINIO_BUCKET` — object storage.
+- `UPLOAD_DIR` / `UPLOAD_BASE_URL` — local filesystem upload storage (served from `public/uploads` at `/uploads/*`).
 - `REDIS_URL` — Redis for rate limiting + BullMQ.
 - `PAYMENT_GATEWAY` / `SNIPPE_*` / `CLICKPESA_*` / `MANUAL_WEBHOOK_SECRET` — subscription gateways.
 - `GEMINI_API_KEY` — AI features.
