@@ -3,6 +3,7 @@ import { prisma } from '@/lib/prisma';
 import { blogPosts } from '@/lib/blogPosts';
 import { SITE_URL } from '@/lib/seo';
 import { paperSlug, slugify } from '@/lib/slug';
+import { schoolTypeSlug, SCHOOL_TYPES } from '@/lib/schools';
 
 const TOOLS = [
   'merge', 'split', 'compress', 'word-to-pdf', 'pdf-to-word', 'jpg-to-pdf',
@@ -25,11 +26,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages = [
     '/', '/past-papers', '/notes', '/books', '/books-analysis', '/tools',
     '/pricing', '/about', '/contact', '/faq', '/privacy', '/terms',
-    '/cookies', '/disclaimer', '/blog', '/search',
+    '/cookies', '/disclaimer', '/blog', '/search', '/schools',
   ];
 
   // Real lastmod dates from the database — no `new Date()` fabricated freshness.
-  const [latestPaper, latestResource, papers, resources] = await Promise.all([
+  const [latestPaper, latestResource, papers, resources, schools] = await Promise.all([
     prisma.pastPaper.aggregate({ _max: { updatedAt: true } }).catch(() => ({ _max: { updatedAt: null } })),
     prisma.resource.aggregate({ _max: { updatedAt: true } }).catch(() => ({ _max: { updatedAt: null } })),
     prisma.pastPaper.findMany({
@@ -41,6 +42,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     prisma.resource.findMany({
       where: { published: true },
       select: { id: true, category: true, updatedAt: true },
+      orderBy: { updatedAt: 'desc' },
+      take: 5000,
+    }).catch(() => []),
+    prisma.school.findMany({
+      where: { published: true },
+      select: { slug: true, updatedAt: true },
       orderBy: { updatedAt: 'desc' },
       take: 5000,
     }).catch(() => []),
@@ -69,5 +76,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       const prefix = r.category === 'book_analysis' ? '/books-analysis' : r.category === 'book' ? '/books' : '/notes';
       return entry(`${prefix}/${r.id}`, r.updatedAt, 'monthly', 0.6);
     }),
+    ...SCHOOL_TYPES.map((t) => entry(`/schools/${schoolTypeSlug(t)}`, STATIC_LASTMOD, 'monthly', 0.6)),
+    entry('/schools/search', STATIC_LASTMOD, 'monthly', 0.6),
+    ...schools.map((s) => entry(`/schools/school/${s.slug}`, s.updatedAt, 'monthly', 0.6)),
   ];
 }

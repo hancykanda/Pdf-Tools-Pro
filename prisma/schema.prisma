@@ -56,6 +56,11 @@ model User {
   papers        Paper[]
   lessonPlans   LessonPlan[]
   subscriptions Subscription[]
+  pastPapersUploaded PastPaper[] @relation("PastPaperUploader")
+  notesAuthored Note[] @relation("NoteAuthor")
+  videoLessons VideoLesson[] @relation("VideoUploader")
+  quizAttempts QuizAttempt[]
+  studyPlanItems StudyPlanItem[]
 }
 
 model Plan {
@@ -66,6 +71,9 @@ model Plan {
   currency      String   @default("TZS")
   features      String   @db.Text @default("[]")
   active        Boolean  @default(true)
+  // Daily past-paper download allowance for subscribers on this plan.
+  // 0 = use the defaults (5/day guests, 10/day authenticated users).
+  dailyPastPaperDownloads Int @default(0)
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 
@@ -95,7 +103,7 @@ model Account {
   userId                 String
   accountId              String
   providerId             String
-  issuer                 String
+  issuer                 String?
   accessToken            String?   @db.Text
   refreshToken           String?   @db.Text
   idToken                String?   @db.Text
@@ -226,6 +234,179 @@ model HeaderExtraction {
 model SiteSetting {
   id        String   @id @default(cuid())
   key       String   @unique
-  value     String   @db.Text
+  // LONGTEXT (not TEXT): some settings (e.g. legacy logo data URLs) can exceed
+  // MySQL's 64 KB TEXT limit. Widened so writes never fail with "value too long".
+  value     String   @db.LongText
   updatedAt DateTime @updatedAt
+}
+// ───────────────────────── Student learning ─────────────────────────
+
+// NECTA past paper (with optional marking scheme) for Std 7 / Form 2 / 4 / 6.
+model PastPaper {
+  id                    String   @id @default(cuid())
+  level                 String // "Std 7" | "Form 2" | "Form 4" | "Form 6"
+  subject               String
+  year                  Int
+  title                 String
+  paperUrl              String // storage object key
+  paperFileName         String
+  paperSize             Int      @default(0)
+  markingSchemeUrl      String? // storage object key
+  markingSchemeFileName String?
+  markingSchemeSize     Int?
+  uploadedBy            String
+  uploader              User     @relation("PastPaperUploader", fields: [uploadedBy], references: [id], onDelete: Cascade)
+  downloadCount         Int      @default(0)
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+
+  @@index([level, subject, year])
+  @@index([uploadedBy])
+}
+
+// Per-day past-paper download quota tracking. Guests are identified by a
+// random httpOnly cookie value; signed-in users by their user id.
+model PastPaperDownload {
+  id        String   @id @default(cuid())
+  subjectId String   // user id, or `guest:<random cookie token>`
+  day       String   // UTC date, YYYY-MM-DD
+  count     Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([subjectId, day])
+  @@index([day])
+}
+
+// Public study resource (TIE book, note or literature reading) imported from
+// external sources. Anyone can browse; only PDFs/metadata are stored here.
+model Resource {
+  id          String   @id @default(cuid())
+  title       String
+  category    String   // "book" | "note" | "reading"
+  level       String   // "primary" | "form1-4" | "form5-6"
+  subject     String
+  medium      String   @default("english") // "english" | "swahili" | "unknown"
+  fileName    String
+  fileUrl     String   // R2 object key
+  fileSize    Int      @default(0)
+  textContent String?  @db.LongText // inline readable plain text
+  contentHtml String?  @db.MediumText // formatted HTML from source (headings, lists, bold)
+  sourceUrl   String?
+  downloadCount Int    @default(0)
+  published   Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([category, level, subject])
+  @@index([medium])
+  @@index([published])
+}
+
+// Syllabus note, organised by level → subject → topic.
+model Note {
+  id        String   @id @default(cuid())
+  level     String
+  subject   String
+  topic     String
+  title     String
+  summary   String?  @db.Text
+  content   String   @db.LongText // plain text / light markdown
+  published Boolean  @default(true)
+  authorId  String
+  author    User     @relation("NoteAuthor", fields: [authorId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([level, subject, topic])
+  @@index([authorId])
+}
+
+// Teaching video uploaded by a teacher/admin.
+model VideoLesson {
+  id          String   @id @default(cuid())
+  title       String
+  subject     String
+  level       String
+  topic       String?
+  description String?  @db.Text
+  videoUrl    String   // storage object key
+  fileName    String
+  fileSize    Int      @default(0)
+  mimeType    String?
+  durationSeconds Int?
+  published   Boolean  @default(true)
+  views       Int      @default(0)
+  uploaderId  String
+  uploader    User     @relation("VideoUploader", fields: [uploaderId], references: [id], onDelete: Cascade)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([level, subject])
+  @@index([uploaderId])
+}
+
+// One completed practice quiz (used for progress + weak-topic tracking).
+model QuizAttempt {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  level     String
+  subject   String
+  topic     String?
+  total     Int
+  correct   Int
+  score     Int // percentage 0–100
+  details   String   @db.LongText // JSON per-question results
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+  @@index([userId, subject, topic])
+}
+
+// Study planner item with an optional reminder.
+model StudyPlanItem {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title       String
+  subject     String?
+  topic       String?
+  notes       String?  @db.Text
+  dueAt       DateTime
+  remindAt    DateTime?
+  completed   Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([userId, dueAt])
+  @@index([userId, completed])
+}
+
+// Schools directory — public listings of Tanzanian schools.
+// Separate from User/Paper models; no relation to accounts or payments.
+model School {
+  id            String   @id @default(cuid())
+  slug          String   @unique
+  name          String
+  type          String   // Nursery & Primary | Secondary | Vocational | University | International | Boarding | Religious
+  region        String
+  district      String?
+  address       String?
+  phone         String?
+  email         String?
+  website       String?
+  curriculum    String?
+  description   String?  @db.Text
+  logoUrl       String?
+  coverUrl      String?
+  foundedYear   Int?
+  featured      Boolean  @default(false)
+  published     Boolean  @default(true)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@index([published, type])
+  @@index([published, region])
+  @@index([featured, published])
 }
