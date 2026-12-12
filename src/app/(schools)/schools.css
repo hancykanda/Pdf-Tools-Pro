@@ -1,26 +1,26 @@
-/* Schools directory — visual language modelled on schoolguide.co.tz.
-   Forest-green palette keeps ZevPdf brand, layout/spacing follows reference. */
+/* Schools directory — visual language modelled on schoolguide.co.tz,
+   coloured in the refined burgundy-and-gold palette of Qatar Airways. */
 
 .sc-root {
-  --navy: #0f6b46;          /* primary (ZevPdf green) */
-  --navy-light: #188a5b;
-  --navy-pale: #eaf5ef;
-  --red: #0f6b46;
-  --red-dark: #0b5436;
-  --red-deeper: #073b26;
-  --red-light: #eaf5ef;
-  --red-mid: #188a5b;
-  --gold: #e8a020;
-  --gold-light: #fdf3d8;
-  --dark: #0c1712;
-  --text: #1d2a24;
-  --mid: #3f574c;
-  --muted: #6b7f75;
-  --gray: #6b7f75;
-  --light: #f6f8f7;
-  --surface: #f6f8f7;
+  --navy: #5c0632;          /* Qatar burgundy */
+  --navy-light: #7c0038;
+  --navy-pale: #fbf2f5;
+  --red: #5c0632;
+  --red-dark: #450425;
+  --red-deeper: #2a0a1a;
+  --red-light: #fbf2f5;
+  --red-mid: #a0134b;
+  --gold: #c8a45c;
+  --gold-light: #f7e9cd;
+  --dark: #2a0a1a;
+  --text: #331426;
+  --mid: #5c2a45;
+  --muted: #8a6b7b;
+  --gray: #8a6b7b;
+  --light: #fdf9fb;
+  --surface: #fdf9fb;
   --white: #ffffff;
-  --border: #d7e6de;
+  --border: #ecd8e1;
   --radius: 12px;
   --radius-sm: 8px;
   font-family: 'DM Sans', sans-serif;
@@ -38,12 +38,12 @@
   display: flex; justify-content: flex-end; align-items: center; gap: 1.5rem;
 }
 .sc-topbar a { color: rgba(255,255,255,.7); text-decoration: none; }
-.sc-topbar a:hover { color: #8fe0b6; }
+.sc-topbar a:hover { color: #e7cfa8; }
 
 /* ── header ── */
 .sc-header {
   background: var(--navy); position: sticky; top: 0; z-index: 999;
-  box-shadow: 0 2px 16px rgba(15,107,70,.35);
+  box-shadow: 0 2px 16px rgba(92,6,50,.35);
 }
 .sc-header-inner {
   max-width: 1280px; margin: 0 auto; padding: .9rem 2rem;
@@ -69,8 +69,8 @@
 .sc-hero {
   min-height: 420px; width: 100%; text-align: center; position: relative;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  background: radial-gradient(ellipse at 80% 20%, rgba(232,160,32,.2), transparent 55%),
-              linear-gradient(135deg, #0b5436 0%, #0f6b46 45%, #188a5b 100%);
+  background: radial-gradient(ellipse at 80% 20%, rgba(200,164,92,.28), transparent 55%),
+              linear-gradient(135deg, #450425 0%, #5c0632 45%, #a0134b 100%);
   overflow: hidden;
 }
 .sc-hero::after {
@@ -84,14 +84,14 @@
 .sc-hero p { color: rgba(255,255,255,.88); font-size: 1rem; max-width: 560px; margin: 0 0 1.5rem; line-height: 1.65; }
 .sc-search-box {
   display: flex; align-items: center; max-width: 720px; width: 92%; margin: 0 auto;
-  background: #fff6f6; border: 3px solid rgba(255,255,255,.55); border-radius: 999px;
+  background: #fdf6f9; border: 3px solid rgba(255,255,255,.55); border-radius: 999px;
   padding: 5px 5px 5px 22px; box-shadow: 0 10px 32px rgba(0,0,0,.3); text-align: left;
 }
 .sc-search-box .sb-input { flex: 1; min-width: 0; display: flex; align-items: center; gap: 14px; }
 .sc-search-box input { flex: 1; padding: 12px 0; font-size: 16px; background: transparent; border: none; outline: none; min-width: 0; color: var(--text); }
 .sc-search-box select { background: transparent; border: none; border-left: 1px solid var(--border); padding: 12px 14px; max-width: 160px; color: var(--text); outline: none; }
-.sc-search-box button { display: inline-flex; align-items: center; gap: 9px; background: #0b5436; border-radius: 999px; padding: 14px 26px; font-size: 15px; font-weight: 700; color: #fff; border: none; cursor: pointer; margin-left: 8px; }
-.sc-search-box button:hover { background: #073b26; }
+.sc-search-box button { display: inline-flex; align-items: center; gap: 9px; background: #450425; border-radius: 999px; padding: 14px 26px; font-size: 15px; font-weight: 700; color: #fff; border: none; cursor: pointer; margin-left: 8px; }
+.sc-search-box button:hover { background: #2a0a1a; }
 @media (max-width: 640px) { .sc-search-box select { display: none; } .sc-search-box button { padding: 11px 20px; } }
 
 /* ── section divider ── */
@@ -109,7 +109,7 @@
 /* ── categories ── */
 .sc-cat-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; }
 .sc-cat-card { background: #fff; border: 1.5px solid var(--border); padding: 1.5rem 1rem; text-align: center; text-decoration: none; color: var(--dark); transition: all .25s; }
-.sc-cat-card:hover { border-color: var(--navy); transform: translateY(-4px); box-shadow: 0 8px 24px rgba(15,107,70,.12); }
+.sc-cat-card:hover { border-color: var(--navy); transform: translateY(-4px); box-shadow: 0 8px 24px rgba(92,6,50,.12); }
 .sc-cat-icon { width: 52px; height: 52px; background: var(--navy-pale); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 26px; }
 .sc-cat-name { font-weight: 700; font-size: .9rem; margin-bottom: .3rem; }
 .sc-cat-count { color: var(--gray); font-size: .78rem; }
@@ -125,8 +125,8 @@
 /* ── featured schools grid ── */
 .sc-schools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
 .sc-school-card { background: #fff; overflow: hidden; border: 1.5px solid var(--border); transition: all .25s; text-decoration: none; color: inherit; display: block; }
-.sc-school-card:hover { box-shadow: 0 10px 30px rgba(15,107,70,.12); transform: translateY(-4px); border-color: var(--navy); }
-.sc-school-cover { height: 180px; display: flex; align-items: center; justify-content: center; font-size: 4rem; background: linear-gradient(135deg, var(--navy-pale), #d8ecdf); position: relative; }
+.sc-school-card:hover { box-shadow: 0 10px 30px rgba(92,6,50,.12); transform: translateY(-4px); border-color: var(--navy); }
+.sc-school-cover { height: 180px; display: flex; align-items: center; justify-content: center; font-size: 4rem; background: linear-gradient(135deg, var(--navy-pale), #f2dde7); position: relative; }
 .sc-school-cover img { width: 100%; height: 100%; object-fit: cover; }
 .sc-school-body { padding: 2rem 1.2rem 1.2rem; }
 .sc-school-type { font-size: .82rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--navy); margin-bottom: .4rem; }
@@ -156,7 +156,7 @@
 
 /* ── CTA ── */
 .sc-cta { background: var(--navy); padding: 4rem 2rem; text-align: center; position: relative; overflow: hidden; }
-.sc-cta::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(232,160,32,.22), transparent 60%); }
+.sc-cta::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(200,164,92,.25), transparent 60%); }
 .sc-cta h2 { color: #fff; font-size: clamp(1.6rem, 3vw, 2.4rem); margin-bottom: 1rem; position: relative; }
 .sc-cta p { color: rgba(255,255,255,.82); margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto; position: relative; }
 .sc-cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; position: relative; }
@@ -171,7 +171,7 @@
 .sc-footer-col ul { list-style: none; padding: 0; margin: 0; }
 .sc-footer-col ul li { margin-bottom: .55rem; }
 .sc-footer-col ul li a { color: rgba(255,255,255,.5); text-decoration: none; font-size: .84rem; }
-.sc-footer-col ul li a:hover { color: #8fe0b6; }
+.sc-footer-col ul li a:hover { color: #e7cfa8; }
 .sc-footer-brand p { color: rgba(255,255,255,.5); font-size: .85rem; line-height: 1.7; max-width: 380px; }
 .sc-footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: 1.5rem; color: rgba(255,255,255,.4); font-size: .8rem; }
 @media (max-width: 900px) { .sc-footer-grid { grid-template-columns: 1fr 1fr; } }
