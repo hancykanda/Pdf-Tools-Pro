@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { ArrowLeft, Download } from 'lucide-react';
 import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
+import { LangSetter } from '@/components/seo/LangSetter';
 
 export const dynamic = 'force-dynamic';
 
@@ -29,6 +30,7 @@ export default async function ReadResourcePage({ params }: { params: Promise<{ i
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      {resource.medium === 'swahili' && <LangSetter lang="sw" />}
       <Link href="/notes" className="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-brand-red transition-all group mb-8">
         <ArrowLeft className="w-4 h-4 transform group-hover:-translate-x-1 transition-transform" /> Back to Notes
       </Link>

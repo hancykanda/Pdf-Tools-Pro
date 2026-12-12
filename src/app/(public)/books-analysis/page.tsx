@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ResourcesBrowser } from '@/components/public/ResourcesBrowser';
 import { pageMetadata } from '@/lib/seo';
 import { prisma } from '@/lib/prisma';
+import { LangSetter } from '@/components/seo/LangSetter';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Uchambuzi wa Vitabu: Tamthiliya, Riwaya, Ushairi',
@@ -20,6 +21,7 @@ export default async function BooksAnalysisPage() {
 
   return (
     <>
+      <LangSetter lang="sw" />
       <section className="bg-white border-b border-gray-100">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <h2 className="font-display font-extrabold text-2xl text-green-800 mb-4">Uchambuzi wa vitabu</h2>
