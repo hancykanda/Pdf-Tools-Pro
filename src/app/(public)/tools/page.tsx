@@ -1,3 +1,8 @@
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
+
+export const metadata: Metadata = pageMetadata({ title: 'Free PDF Tools', description: "Merge, split, compress, convert, edit and sign PDFs online with ZevPdf's free tool collection for students and teachers.", path: '/tools' });
+
 import Link from 'next/link';
 import {
   MergePdfIcon,
@@ -108,7 +113,7 @@ export default function ToolsPage() {
             Free PDF Tools
           </h1>
           <p className="text-gray-500 max-w-2xl mx-auto">
-            All tools run locally in your browser. Your files never leave your device.
+            Free tools are processed through ZevPdf. Files are used only for the task you request and are not kept afterwards. Guests have a daily download allowance.
           </p>
         </div>
 

@@ -1,3 +1,8 @@
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
+
+export const metadata: Metadata = pageMetadata({ title: 'Plans and Pricing', description: 'Compare free and paid ZevPdf plans for students and teachers, including the premium teacher workspace.', path: '/pricing' });
+
 import Link from 'next/link';
 import { Check, Sparkles } from 'lucide-react';
 import { prisma } from '@/lib/prisma';

@@ -1,0 +1,73 @@
+import type { MetadataRoute } from 'next';
+import { prisma } from '@/lib/prisma';
+import { blogPosts } from '@/lib/blogPosts';
+import { SITE_URL } from '@/lib/seo';
+import { paperSlug, slugify } from '@/lib/slug';
+
+const TOOLS = [
+  'merge', 'split', 'compress', 'word-to-pdf', 'pdf-to-word', 'jpg-to-pdf',
+  'pdf-to-jpg', 'powerpoint-to-pdf', 'excel-to-pdf', 'html-to-pdf',
+  'pdf-to-powerpoint', 'pdf-to-excel', 'rotate-pdf', 'page-numbers',
+  'watermark', 'crop-pdf', 'edit-pdf', 'remove-watermark', 'unlock-pdf',
+  'protect-pdf', 'sign-pdf', 'redact-pdf', 'compare-pdf', 'organize-pdf',
+  'remove-pages', 'extract-pages', 'repair-pdf', 'ocr-pdf', 'pdf-to-pdfa',
+  'scan-to-pdf', 'summarize-pdf', 'translate-pdf', 'pdf-to-markdown',
+];
+
+/** Static pages with no DB record: use a fixed, honest build-independent date. */
+const STATIC_LASTMOD = new Date('2026-12-12T00:00:00.000Z');
+
+function entry(path: string, lastModified: Date, changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'], priority: number): MetadataRoute.Sitemap[number] {
+  return { url: `${SITE_URL}${path}`, lastModified, changeFrequency, priority };
+}
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const staticPages = [
+    '/', '/past-papers', '/notes', '/books', '/books-analysis', '/tools',
+    '/pricing', '/about', '/contact', '/faq', '/privacy', '/terms',
+    '/cookies', '/disclaimer', '/blog', '/search',
+  ];
+
+  // Real lastmod dates from the database — no `new Date()` fabricated freshness.
+  const [latestPaper, latestResource, papers, resources] = await Promise.all([
+    prisma.pastPaper.aggregate({ _max: { updatedAt: true } }).catch(() => ({ _max: { updatedAt: null } })),
+    prisma.resource.aggregate({ _max: { updatedAt: true } }).catch(() => ({ _max: { updatedAt: null } })),
+    prisma.pastPaper.findMany({
+      where: { title: { not: '' } },
+      select: { id: true, level: true, subject: true, year: true, title: true, updatedAt: true, paperUrl: true },
+      orderBy: { updatedAt: 'desc' },
+      take: 5000,
+    }).catch(() => []),
+    prisma.resource.findMany({
+      where: { published: true },
+      select: { id: true, category: true, updatedAt: true },
+      orderBy: { updatedAt: 'desc' },
+      take: 5000,
+    }).catch(() => []),
+  ]);
+
+  const paperLastmod = latestPaper._max.updatedAt ?? STATIC_LASTMOD;
+  const resourceLastmod = latestResource._max.updatedAt ?? STATIC_LASTMOD;
+
+  const paperPaths = new Set<string>();
+  for (const p of papers) {
+    const level = encodeURIComponent(p.level.toLowerCase().replace(/\s+/g, '-'));
+    const subject = encodeURIComponent(p.subject.toLowerCase().replace(/\s+/g, '-'));
+    if (level && subject && p.paperUrl) {
+      paperPaths.add(`/past-papers/${level}`);
+      paperPaths.add(`/past-papers/${level}/${subject}`);
+      paperPaths.add(`/past-papers/${level}/${subject}/${paperSlug(p.year, p.title)}`);
+    }
+  }
+
+  return [
+    ...staticPages.map((path) => entry(path, STATIC_LASTMOD, 'weekly', path === '/' ? 1 : 0.8)),
+    ...TOOLS.map((slug) => entry(`/tools/${slug}`, STATIC_LASTMOD, 'monthly', 0.6)),
+    ...blogPosts.map((post) => entry(`/blog/${post.slug}`, new Date(post.date), 'monthly', 0.7)),
+    ...[...paperPaths].map((path) => entry(path, paperLastmod, 'monthly', 0.7)),
+    ...resources.map((r) => {
+      const prefix = r.category === 'book_analysis' ? '/books-analysis' : r.category === 'book' ? '/books' : '/notes';
+      return entry(`${prefix}/${r.id}`, r.updatedAt, 'monthly', 0.6);
+    }),
+  ];
+}

@@ -1,0 +1,90 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { prisma } from '@/lib/prisma';
+import { pageMetadata } from '@/lib/seo';
+import { fromSlug, paperSlug, slugify } from '@/lib/slug';
+
+export const dynamic = 'force-dynamic';
+const PAGE_SIZE = 15;
+
+type Params = { params: Promise<{ level: string; subject: string }>; searchParams: Promise<{ page?: string }> };
+
+async function resolve(params: Params['params']) {
+  const { level: ls, subject: ss } = await params;
+  const levels = await prisma.pastPaper.findMany({ select: { level: true }, distinct: ['level'] }).catch(() => []);
+  const level = fromSlug(ls, levels.map((l) => l.level));
+  if (!level) return null;
+  const subjects = await prisma.pastPaper.findMany({ where: { level }, select: { subject: true }, distinct: ['subject'] }).catch(() => []);
+  const subject = fromSlug(ss, subjects.map((s) => s.subject));
+  if (!subject) return null;
+  return { level, subject, ls, ss };
+}
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const r = await resolve(params);
+  if (!r) return pageMetadata({ title: 'Past papers not found', description: 'This paper list could not be found.', path: '/past-papers' });
+  const count = await prisma.pastPaper.count({ where: { level: r.level, subject: r.subject } }).catch(() => 0);
+  return pageMetadata({
+    title: `${r.subject} ${r.level} Past Papers`,
+    description: `Browse ${count} ${r.subject} NECTA past papers for ${r.level}, with year, file type, size and marking scheme availability.`,
+    path: `/past-papers/${r.ls}/${r.ss}`,
+  });
+}
+
+export default async function PastPaperSubjectPage({ params, searchParams }: Params) {
+  const r = await resolve(params);
+  if (!r) notFound();
+  const { page: pageParam } = await searchParams;
+  const page = Math.max(1, Number(pageParam) || 1);
+
+  const [total, papers] = await Promise.all([
+    prisma.pastPaper.count({ where: { level: r.level, subject: r.subject } }),
+    prisma.pastPaper.findMany({
+      where: { level: r.level, subject: r.subject },
+      select: { id: true, level: true, subject: true, year: true, title: true, paperFileName: true, paperSize: true, markingSchemeUrl: true },
+      orderBy: [{ year: 'desc' }, { title: 'asc' }],
+      skip: (page - 1) * PAGE_SIZE,
+      take: PAGE_SIZE,
+    }),
+  ]);
+  if (page > 1 && papers.length === 0) notFound();
+  const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+
+  return (
+    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <nav className="text-sm text-gray-500 mb-6" aria-label="Breadcrumb">
+        <Link href="/past-papers" className="hover:text-green-800">Past Papers</Link>
+        <span className="mx-2">/</span>
+        <Link href={`/past-papers/${r.ls}`} className="hover:text-green-800">{r.level}</Link>
+        <span className="mx-2">/</span><span>{r.subject}</span>
+      </nav>
+      <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-green-800 mb-3">
+        {r.subject} Past Papers — {r.level}
+      </h1>
+      <p className="text-gray-600 mb-8 leading-relaxed">
+        {total} NECTA past papers for {r.subject} ({r.level}). Each entry shows the year, file type, size and whether a marking scheme is available.
+      </p>
+      <ul className="space-y-3">
+        {papers.map((p) => (
+          <li key={p.id} className="bg-white border border-gray-200 rounded-lg p-4">
+            <a href={`/past-papers/${r.ls}/${r.ss}/${paperSlug(p.year, p.title)}`} className="font-semibold text-green-800 hover:underline">
+              {p.year} — {p.title}
+            </a>
+            <p className="text-sm text-gray-500 mt-1">
+              {p.paperFileName?.split('.').pop()?.toUpperCase() || 'PDF'} · {Math.round((p.paperSize || 0) / 1024)} KB
+              {p.markingSchemeUrl ? ' · Marking scheme available' : ' · No marking scheme'}
+            </p>
+          </li>
+        ))}
+      </ul>
+      {totalPages > 1 && (
+        <nav className="flex gap-4 mt-8" aria-label="Pagination">
+          {page > 1 && <a href={`/past-papers/${r.ls}/${r.ss}?page=${page - 1}`} className="text-green-800 font-semibold">Previous page</a>}
+          <span className="text-gray-500">Page {page} of {totalPages}</span>
+          {page < totalPages && <a href={`/past-papers/${r.ls}/${r.ss}?page=${page + 1}`} className="text-green-800 font-semibold">Next page</a>}
+        </nav>
+      )}
+    </div>
+  );
+}

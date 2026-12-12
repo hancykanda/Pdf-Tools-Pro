@@ -1,3 +1,8 @@
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
+
+export const metadata: Metadata = pageMetadata({ title: 'Cookie Policy', description: 'How ZevPdf uses cookies for sign-in, guest download limits and site preferences.', path: '/cookies' });
+
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 
@@ -36,8 +41,8 @@ export default function CookiesPage() {
           <section className="space-y-3">
             <h2 className="font-display font-bold text-lg text-brand-dark">How We Use Cookies</h2>
             <p>
-              PDF Tools Pro uses cookies to enhance your browsing experience, analyze site traffic, and personalize content.
-              All processing happens locally in your browser, and we do not upload your files to any server.
+              ZevPdf uses cookies to enhance your browsing experience, analyze site traffic, and personalize content.
+              Files are sent to ZevPdf only to complete the task you request and are not retained afterwards.
             </p>
           </section>
 

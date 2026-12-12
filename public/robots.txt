@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /dashboard
+Disallow: /student
+Disallow: /settings
+Disallow: /sign-in
+Disallow: /sign-up
+Disallow: /upgrade
+
+Sitemap: https://zevpdf.com/sitemap.xml
