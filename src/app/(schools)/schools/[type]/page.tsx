@@ -33,7 +33,7 @@ export default async function SchoolTypePage({ params, searchParams }: Params) {
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Schools', path: '/schools' }, { name: type, path: `/schools/${slug}` }])} />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <nav className="text-sm text-slate-500 mb-4"><Link href="/schools" className="hover:text-[#0f6b46]">Schools</Link> / {type}</nav>
-        <h1 className="font-display text-3xl font-extrabold text-slate-900 mb-2">{type} Schools in Tanzania</h1>
+        <h1 className="sc-title mb-2">{type} Schools in Tanzania</h1>
         <p className="text-slate-600 mb-8">{total} schools listed in this category.</p>
 
         {items.length === 0 ? (

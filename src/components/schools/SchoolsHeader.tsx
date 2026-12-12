@@ -10,7 +10,8 @@ const links = [
   { href: '/schools/secondary', label: 'Find a School' },
   { href: '/schools#categories', label: 'Browse by Category' },
   { href: 'https://zevpdf.com/past-papers', label: 'Past Papers' },
-  { href: 'https://zevpdf.com/notes', label: 'Study Notes' },
+  { href: 'https://zevpdf.com/notes', label: 'Resources' },
+  { href: 'https://zevpdf.com/about', label: 'About' },
 ];
 
 export function SchoolsHeader() {
@@ -18,46 +19,46 @@ export function SchoolsHeader() {
   const pathname = usePathname();
 
   return (
-    <header className="bg-white border-b border-slate-200 sticky top-0 z-40">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex h-16 items-center justify-between">
-          <Link href="/schools" className="flex items-center gap-2">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#0f6b46] text-white">
-              <GraduationCap className="h-5 w-5" />
-            </span>
-            <span className="font-display text-lg font-extrabold text-slate-900">
-              ZevPdf <span className="text-[#0f6b46]">Schools</span>
-            </span>
+    <>
+      <div className="sc-topbar">
+        <div className="sc-topbar-right" style={{ display: 'flex', gap: '1.5rem', alignItems: 'center' }}>
+          <a href="https://zevpdf.com/past-papers">Past Papers &amp; Answers</a>
+          <a href="https://zevpdf.com/tools">PDF Tools</a>
+          <a href="https://zevpdf.com/sign-in">Log In</a>
+          <a href="https://zevpdf.com/sign-up">Sign-Up</a>
+        </div>
+      </div>
+      <header className="sc-header">
+        <div className="sc-header-inner">
+          <Link href="/schools" className="sc-logo">
+            <span className="sc-logo-icon"><GraduationCap className="h-5 w-5" /></span>
+            <span style={{ color: '#fff' }}>ZevPdf <span style={{ color: 'var(--gold-light)' }}>Schools</span></span>
           </Link>
-
-          <nav className="hidden md:flex items-center gap-6" aria-label="Schools navigation">
-            {links.map((l) => (
-              <Link
-                key={l.href}
-                href={l.href}
-                className={`text-sm font-medium transition-colors ${pathname === l.href ? 'text-[#0f6b46]' : 'text-slate-600 hover:text-[#0f6b46]'}`}
-              >
-                {l.label}
-              </Link>
-            ))}
+          <nav className="sc-nav" aria-label="Schools navigation">
+            <ul>
+              {links.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className={pathname === l.href ? 'active' : ''}>{l.label}</Link>
+                </li>
+              ))}
+            </ul>
           </nav>
-
-          <Link href="https://zevpdf.com/tools" className="hidden sm:inline-flex items-center gap-2 rounded-lg bg-[#0f6b46] px-4 py-2 text-sm font-semibold text-white hover:bg-[#0b5436]">
-            Free PDF Tools
-          </Link>
-
-          <button className="md:hidden p-2 text-slate-700" onClick={() => setOpen(!open)} aria-label="Toggle menu">
+          <div style={{ display: 'flex', gap: '.7rem', alignItems: 'center' }}>
+            <Link href="https://zevpdf.com/tools" className="sc-btn sc-btn-outline">Free PDF Tools</Link>
+            <Link href="/schools/search" className="sc-btn sc-btn-primary">Find a School</Link>
+          </div>
+          <button className="md:hidden p-2 text-white" onClick={() => setOpen(!open)} aria-label="Toggle menu">
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
         {open && (
-          <nav className="md:hidden border-t border-slate-100 py-3 space-y-2" aria-label="Mobile schools navigation">
+          <nav className="md:hidden" style={{ padding: '0 1rem 1rem', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>
             {links.map((l) => (
-              <Link key={l.href} href={l.href} className="block text-sm text-slate-700 py-1" onClick={() => setOpen(false)}>{l.label}</Link>
+              <Link key={l.href} href={l.href} style={{ color: '#fff', fontSize: '.9rem' }} onClick={() => setOpen(false)}>{l.label}</Link>
             ))}
           </nav>
         )}
-      </div>
-    </header>
+      </header>
+    </>
   );
 }

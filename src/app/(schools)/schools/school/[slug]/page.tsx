@@ -81,7 +81,7 @@ export default async function SchoolDetailPage({ params }: Params) {
         </div>
 
         <div className="mt-8 rounded-xl bg-[#0f6b46] p-6 text-white">
-          <h2 className="font-display text-xl font-bold">Studying for exams?</h2>
+          <h2 className="sc-title">Studying for exams?</h2>
           <p className="mt-1 text-sm text-emerald-50/80">Use free NECTA past papers and study notes from ZevPdf to prepare for your school&apos;s assessments.</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link href="https://zevpdf.com/past-papers" className="rounded-lg bg-white px-4 py-2 text-sm font-bold text-[#0f6b46]">Past Papers</Link>

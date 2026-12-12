@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { MapPin, GraduationCap, Search, ArrowRight, School } from 'lucide-react';
+import { MapPin, GraduationCap, Search, ArrowRight, School, Sparkles, BookOpen, Award, Briefcase } from 'lucide-react';
 import { pageMetadata } from '@/lib/seo';
 import { getFeaturedSchools, getCountsByType, getRegions, SCHOOL_TYPES, schoolTypeSlug } from '@/lib/schools';
 import { JsonLd, breadcrumbJsonLd } from '@/components/seo/JsonLd';
@@ -11,14 +11,14 @@ export const metadata: Metadata = pageMetadata({
   path: '/schools',
 });
 
-const typeIcons: Record<string, React.ReactNode> = {
-  'Nursery & Primary': <span className="text-2xl">🧒</span>,
-  Secondary: <span className="text-2xl">🎓</span>,
-  Vocational: <span className="text-2xl">🛠️</span>,
-  University: <span className="text-2xl">🏛️</span>,
-  International: <span className="text-2xl">🌍</span>,
-  Boarding: <span className="text-2xl">🏠</span>,
-  Religious: <span className="text-2xl">✦</span>,
+const catIcons: Record<string, React.ReactNode> = {
+  'Nursery & Primary': '🧒',
+  Secondary: '🎓',
+  Vocational: '🛠️',
+  University: '🏛️',
+  International: '🌍',
+  Boarding: '🏠',
+  Religious: '✦',
 };
 
 export const dynamic = 'force-dynamic';
@@ -34,87 +34,136 @@ export default async function SchoolsHomePage() {
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Schools', path: '/schools' }])} />
 
-      {/* Hero */}
-      <section className="bg-[#0b3d2e] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
-          <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase tracking-widest text-emerald-300 mb-3">ZevPdf Schools</p>
-            <h1 className="font-display text-4xl sm:text-5xl font-extrabold leading-tight mb-4">
-              Find the <span className="text-emerald-300">perfect school</span> for your child
-            </h1>
-            <p className="text-lg text-emerald-50/80 leading-relaxed mb-8">
-              Explore schools across Tanzania by level, region and curriculum, then use ZevPdf&apos;s free past papers and study notes to prepare.
-            </p>
-            <form action="/schools/search" method="get" className="flex flex-col sm:flex-row gap-3 max-w-2xl">
-              <div className="relative flex-1">
-                <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
-                <input name="q" type="search" placeholder="Search school name or region..." className="w-full rounded-lg bg-white px-12 py-3.5 text-sm text-slate-900 outline-none focus:ring-2 focus:ring-emerald-300" />
-              </div>
-              <select name="region" className="rounded-lg bg-white px-4 py-3.5 text-sm text-slate-900 outline-none" defaultValue="">
-                <option value="">All regions</option>
-                {regions.map((r) => <option key={r} value={r}>{r}</option>)}
-              </select>
-              <button type="submit" className="rounded-lg bg-emerald-400 px-6 py-3.5 text-sm font-bold text-[#0b3d2e] hover:bg-emerald-300">Search</button>
-            </form>
+      {/* HERO */}
+      <section className="sc-hero">
+        <div style={{ maxWidth: 780, padding: '3rem 1rem 3.5rem' }}>
+          <p className="sc-label" style={{ color: '#bfe6d0' }}>ZevPdf Schools</p>
+          <h1>Find the <em>Perfect School</em><br />for Your Child</h1>
+          <p>Explore schools across Tanzania by level, region and curriculum — then use ZevPdf&apos;s free past papers and study notes to prepare.</p>
+          <form action="/schools/search" method="get" className="sc-search-box">
+            <div className="sb-input">
+              <Search className="h-5 w-5" style={{ color: 'var(--navy)', flexShrink: 0 }} />
+              <input name="q" type="search" placeholder="Search school name or region..." />
+            </div>
+            <select name="region" defaultValue="">
+              <option value="">All Regions</option>
+              {regions.map((r) => <option key={r} value={r}>{r}</option>)}
+            </select>
+            <button type="submit"><Search className="h-4 w-4" /> Search</button>
+          </form>
+        </div>
+      </section>
+      <div className="sc-divider" />
+
+      {/* FEATURE STRIP */}
+      <div className="sc-feature-strip">
+        <Link href="https://zevpdf.com/past-papers" className="sc-feature-pill"><BookOpen className="h-4 w-4" /> Past Papers &amp; Answers</Link>
+        <Link href="https://zevpdf.com/notes" className="sc-feature-pill"><GraduationCap className="h-4 w-4" /> Study Notes &amp; Books</Link>
+        <Link href="https://zevpdf.com/tools" className="sc-feature-pill hot"><Sparkles className="h-4 w-4" /> Free PDF Tools</Link>
+        <Link href="https://zevpdf.com/blog" className="sc-feature-pill"><Award className="h-4 w-4" /> Education Insights</Link>
+      </div>
+
+      {/* FEATURED INSTITUTIONS */}
+      <section className="sc-section sc-section-light">
+        <div className="sc-inner">
+          <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', marginBottom: 14 }}>
+            <div>
+              <p className="sc-label">Discover</p>
+              <h2 className="sc-title">Featured Institutions</h2>
+              <p className="sc-sub">Explore schools listed on ZevPdf Schools.</p>
+            </div>
+            <Link href="/schools/search" className="see-all" style={{ color: 'var(--navy)', fontWeight: 700, fontSize: 13 }}>View all →</Link>
           </div>
+          {featured.length === 0 ? (
+            <div className="sc-empty">
+              <School className="h-8 w-8" style={{ margin: '0 auto 12px', color: 'var(--navy)' }} />
+              <p style={{ margin: 0 }}>No featured schools have been listed yet.</p>
+              <p style={{ fontSize: '.85rem', marginTop: 6 }}>Schools can be added by the site owner — no sample listings are shown here.</p>
+            </div>
+          ) : (
+            <div className="sc-schools-grid">
+              {featured.map((s) => (
+                <Link key={s.id} href={`/schools/school/${s.slug}`} className="sc-school-card">
+                  <div className="sc-school-cover">
+                    {s.coverUrl ? <img src={s.coverUrl} alt="" /> : <School className="h-12 w-12" style={{ color: 'var(--navy)' }} />}
+                  </div>
+                  <div className="sc-school-body">
+                    <p className="sc-school-type">{s.type}</p>
+                    <h3 className="sc-school-name">{s.name}</h3>
+                    <p className="sc-school-loc"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          )}
         </div>
       </section>
 
-      {/* Featured institutions */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="flex items-center justify-between mb-6">
-          <h2 className="font-display text-2xl font-extrabold text-slate-900">Featured institutions</h2>
-          <Link href="/schools/search" className="inline-flex items-center gap-1 text-sm font-semibold text-[#0f6b46] hover:underline">View all <ArrowRight className="h-4 w-4" /></Link>
-        </div>
-        {featured.length === 0 ? (
-          <div className="rounded-xl border border-dashed border-slate-300 bg-white p-10 text-center text-slate-500">
-            No featured schools have been listed yet.
+      {/* CATEGORIES */}
+      <section className="sc-section" id="categories">
+        <div className="sc-inner">
+          <div className="sc-section-header">
+            <p className="sc-label">Find your fit</p>
+            <h2 className="sc-title">Browse by Category</h2>
+            <p className="sc-sub">Schools grouped by level and type.</p>
           </div>
-        ) : (
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {featured.map((s) => (
-              <Link key={s.id} href={`/schools/school/${s.slug}`} className="group overflow-hidden rounded-xl border border-slate-200 bg-white transition-all hover:shadow-lg hover:-translate-y-0.5">
-                <div className="h-36 w-full overflow-hidden bg-emerald-50">
-                  {s.coverUrl ? <img src={s.coverUrl} alt="" className="h-full w-full object-cover" /> : <div className="flex h-full items-center justify-center text-[#0f6b46]"><School className="h-10 w-10" /></div>}
-                </div>
-                <div className="p-5">
-                  <p className="text-xs font-semibold uppercase tracking-wide text-[#0f6b46]">{s.type}</p>
-                  <h3 className="mt-1 font-display text-lg font-bold text-slate-900 group-hover:text-[#0f6b46]">{s.name}</h3>
-                  <p className="mt-2 flex items-center gap-1 text-sm text-slate-500"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
-                  {s.description && <p className="mt-3 line-clamp-2 text-sm text-slate-600">{s.description}</p>}
-                </div>
-              </Link>
-            ))}
-          </div>
-        )}
-      </section>
-
-      {/* Browse by category */}
-      <section id="categories" className="bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="font-display text-2xl font-extrabold text-slate-900 mb-6">Browse by category</h2>
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7">
+          <div className="sc-cat-grid">
             {SCHOOL_TYPES.map((type) => (
-              <Link key={type} href={`/schools/${schoolTypeSlug(type)}`} className="rounded-xl border border-slate-200 p-5 text-center hover:border-[#0f6b46] hover:shadow-md transition-all">
-                <div className="mb-2">{typeIcons[type] || <GraduationCap className="h-6 w-6 mx-auto text-[#0f6b46]" />}</div>
-                <p className="text-sm font-semibold text-slate-800">{type}</p>
-                <p className="text-xs text-slate-500 mt-1">{counts.get(type) || 0} schools</p>
+              <Link key={type} href={`/schools/${schoolTypeSlug(type)}`} className="sc-cat-card">
+                <div className="sc-cat-icon">{catIcons[type] || <GraduationCap className="h-6 w-6" />}</div>
+                <p className="sc-cat-name">{type}</p>
+                <p className="sc-cat-count">{counts.get(type) || 0} schools</p>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Cross-promo */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="rounded-2xl bg-[#0f6b46] p-8 text-white sm:p-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <div>
-            <h2 className="font-display text-2xl font-extrabold mb-2">Preparing for exams?</h2>
-            <p className="text-emerald-50/80 max-w-xl">Use free NECTA past papers, study notes and TIE books on ZevPdf — the resource library behind this directory.</p>
+      {/* ADVERT / OPPORTUNITIES */}
+      <section className="sc-section sc-section-light" style={{ paddingTop: 0 }}>
+        <div className="sc-inner">
+          <div className="sc-advert">
+            <p><strong>Opportunities.</strong><br />Scholarships, bursaries and school jobs — plus free study resources for every level.</p>
+            <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+              <Link href="https://zevpdf.com/notes" className="sc-advert-btn">Find resources</Link>
+              <Link href="https://zevpdf.com/contact" className="sc-btn sc-btn-outline" style={{ borderColor: '#fff' }}>Advertise</Link>
+            </div>
           </div>
-          <div className="flex flex-wrap gap-3">
-            <Link href="https://zevpdf.com/past-papers" className="rounded-lg bg-white px-5 py-2.5 text-sm font-bold text-[#0f6b46]">Past Papers</Link>
-            <Link href="https://zevpdf.com/notes" className="rounded-lg border border-white/60 px-5 py-2.5 text-sm font-bold">Study Notes</Link>
+        </div>
+      </section>
+
+      {/* STORIES / INSIGHTS */}
+      <section className="sc-testi">
+        <div className="sc-inner">
+          <div className="sc-section-header">
+            <p className="sc-label">For families</p>
+            <h2 className="sc-title">Educational insights</h2>
+            <p className="sc-sub">Guides and study advice from the ZevPdf blog.</p>
+          </div>
+          <div className="sc-testi-grid">
+            {[
+              { icon: <BookOpen className="h-5 w-5" />, title: 'How to study for NECTA exams', href: 'https://zevpdf.com/blog/how-to-study-for-necta-exams' },
+              { icon: <Award className="h-5 w-5" />, title: 'Why past papers are the best study tool', href: 'https://zevpdf.com/blog/why-past-papers-are-the-best-study-tool' },
+              { icon: <Briefcase className="h-5 w-5" />, title: 'Choosing a TIE book or study guide', href: 'https://zevpdf.com/blog/choosing-a-tie-book-study-guide' },
+            ].map((item) => (
+              <Link key={item.href} href={item.href} className="sc-testi-card" style={{ display: 'block', textDecoration: 'none' }}>
+                <div style={{ color: 'var(--navy)', marginBottom: 12 }}>{item.icon}</div>
+                <p className="sc-quote" style={{ fontStyle: 'normal', color: 'var(--dark)', fontWeight: 600 }}>{item.title}</p>
+                <span style={{ color: 'var(--navy)', fontWeight: 700, fontSize: 13 }}>Read article →</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="sc-cta">
+        <div className="sc-inner">
+          <h2>Is your school listed?</h2>
+          <p>Reach parents and students across Tanzania. Get in touch to add your school to the directory.</p>
+          <div className="sc-cta-buttons">
+            <Link href="https://zevpdf.com/contact" className="sc-btn-white">List Your School</Link>
+            <Link href="/schools/search" className="sc-btn-ghost">Browse Schools</Link>
           </div>
         </div>
       </section>
