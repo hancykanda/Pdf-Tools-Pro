@@ -132,11 +132,13 @@ All scripts need env loaded: `set -a; source .env; set +a`
 4. **`scripts/inspect-school-profile.mjs`** — Playwright inspection helper used to discover all tabs on `s4964`.
 5. **`scripts/seed-schools.ts`** — deliberately empty template for manual verified entries.
 
-### Current DB state (as of 13 Dec 2026)
-- 278 schools imported (regions Arusha → Morogoro from the first pass; the interrupted second pass may have added more).
-- All 278 enriched with phone/phone2/address/features/curriculum/logo/description.
-- Deep tab data not yet applied to all schools.
-- Remaining regions to finish importing: Mtwara, Mwanza, Njombe, Pemba Kaskazini, Pemba Kusini, Pwani, Rukwa, Ruvuma, Shinyanga, Simiyu, Singida, Songwe, Tabora, Tanga, Unguja Kaskazini, Unguja Kusini, Unguja Mjini Magharibi.
+### Current DB state (as of 13 Dec 2026 — COMPLETE)
+- **371 schools** imported from all regions found on school.co.tz.
+- **371** enriched: phones (280 have phone2), address + P.O. Box, website (59 real links), Facebook/Twitter, email, description, tagline, features, logo.
+- **371** deep-imported: subjects, combinations, teacher/student counts, ratio, facilities, fees, gallery.
+- **282** schools have real gallery images; **174** have facility images (classroom/dormitory/sports). They were first missed because source stores them at `/gallery/images/<id>/…`, not `/uploads/` — import now handles both.
+- NECTA results: source publishes `nectaData = []` for the sampled schools; parser reads the array when present, but there is currently no public result data to show. Fees similarly are `--- Tsh.` for almost all schools, so fee fields are null with a clear "not published on source directory" message.
+- No invented ratings, reviews or statistics. The star widget stores a visitor's own rating in their browser only.
 
 ---
 
@@ -151,11 +153,9 @@ All scripts need env loaded: `set -a; source .env; set +a`
 
 ## 7. What is left to do
 
-1. Run `scripts/import-school-deep.ts --apply` for all schools (and re-run for newly imported regions).
-2. Finish importing the 17 remaining regions with `import-schools-co-tz.ts --apply --regions=...`, then re-run `enrich-schools.ts --apply` and `import-school-deep.ts --apply`.
-3. Verify a few profiles with Playwright against the source to confirm all tabs match.
-4. Submit updated sitemap in Google Search Console / Bing Webmaster Tools (manual, owner task).
-5. Optional: add cover images (currently only logos are imported; `coverUrl` is null).
+1. Submit updated sitemap in Google Search Console / Bing Webmaster Tools (manual, owner task).
+2. Optional: add cover images (only logos are imported; `coverUrl` is null, so the maroon cover placeholder is hidden).
+3. Optional: if the source later publishes NECTA results or fees, re-run `enrich-schools.ts --apply` and `import-school-deep.ts --apply` to pick them up.
 
 ---
 
