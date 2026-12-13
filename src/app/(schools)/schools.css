@@ -328,3 +328,47 @@
 }
 .school-subnav button.active { color: var(--navy); border-bottom-color: var(--navy); }
 @media (max-width: 560px) { .school-tabs-nav { grid-template-columns: 1fr; } }
+
+/* ── school detail: edge-to-edge full width ── */
+.school-detail-page { padding: 0 !important; width: 100% !important; margin: 0 !important; }
+.sc-section:has(.school-detail-page) { padding: 2rem 0 0 !important; }
+.school-detail-page .school-profile-card { border-left: 0; border-right: 0; border-radius: 0; }
+.school-detail-page .school-tabs { border-radius: 0; border-left: 0; border-right: 0; }
+.school-detail-page .school-profile-cover { height: 280px; }
+.school-detail-page .school-profile-body { padding: 2rem 2.5rem 2.4rem; }
+@media (max-width: 640px) {
+  .school-detail-page .school-profile-body { padding: 1.4rem 1.1rem 1.8rem; }
+  .school-detail-page .school-tabs-panel { padding: 1.2rem 1.1rem 1.6rem; }
+  .school-detail-page .school-tabs-nav { padding: .8rem .7rem 0; }
+}
+
+/* ── star rating widget (elegant, honest — no invented scores) ── */
+.rating-widget {
+  margin-top: 1.5rem; padding: 1.4rem 1.6rem;
+  background: linear-gradient(135deg, #fffdf8 0%, #fbf2f5 100%);
+  border: 1.5px solid var(--border); border-radius: 12px;
+}
+.rating-summary { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap; }
+.rating-score {
+  font-family: 'Playfair Display', serif; font-size: 2.8rem; font-weight: 900;
+  line-height: 1; color: var(--navy); min-width: 72px; text-align: center;
+}
+.rating-stars { display: flex; gap: .15rem; }
+.rating-star-btn {
+  background: none; border: none; padding: .1rem; cursor: pointer; line-height: 0;
+  transition: transform .15s ease;
+}
+.rating-star-btn:hover { transform: scale(1.18) rotate(-6deg); }
+.rating-star { width: 28px; height: 28px; color: #d9dde2; stroke-width: 1.5; }
+.rating-star.filled { color: var(--gold); fill: var(--gold); stroke: #b9903e; filter: drop-shadow(0 2px 3px rgba(200,164,92,.35)); }
+.rating-star.half { color: var(--gold); fill: var(--gold); stroke: #b9903e; }
+.rating-meta { margin: .45rem 0 0; font-size: .85rem; color: var(--mid); }
+.rating-note {
+  margin-top: 1rem; padding-top: .8rem; border-top: 1px dashed var(--border);
+  font-size: .75rem; color: var(--muted);
+}
+@media (max-width: 560px) {
+  .rating-score { font-size: 2.2rem; min-width: 56px; }
+  .rating-star { width: 24px; height: 24px; }
+  .rating-widget { padding: 1.1rem; }
+}

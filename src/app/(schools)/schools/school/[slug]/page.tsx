@@ -6,6 +6,7 @@ import { pageMetadata } from '@/lib/seo';
 import { getSchoolBySlug } from '@/lib/schools';
 import { breadcrumbJsonLd, JsonLd } from '@/components/seo/JsonLd';
 import { SchoolDetailTabs } from '@/components/schools/SchoolDetailTabs';
+import { StarRating } from '@/components/schools/StarRating';
 import { fetchSchoolStaticParams } from '@/lib/publicStaticParams';
 
 
@@ -87,7 +88,7 @@ export default async function SchoolDetailPage({ params }: Params) {
       ]} />
 
       <div className="sc-section" style={{ paddingTop: '2rem' }}>
-        <div className="sc-inner">
+        <div className="school-detail-page sc-inner">
           <Link href="/schools" className="see-all" style={{ color: 'var(--navy)', fontSize: 13, display: 'inline-flex', alignItems: 'center', gap: 6, marginBottom: 20 }}>
             <ArrowLeft className="h-4 w-4" /> Back to schools
           </Link>
@@ -124,6 +125,9 @@ export default async function SchoolDetailPage({ params }: Params) {
                   {features.map((f) => <span key={f} className="school-profile-chip">{f}</span>)}
                 </div>
               )}
+
+              {/* Rating widget — no invented scores; visitors rate on their own device */}
+              <StarRating slug={slug} name={s.name} />
 
               {/* All real details, directly under the school heading */}
               <SchoolDetailTabs
