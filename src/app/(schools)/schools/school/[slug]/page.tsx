@@ -117,7 +117,6 @@ export default async function SchoolDetailPage({ params }: Params) {
 
               <div className="school-profile-meta">
                 {s.foundedYear && <span><CalendarDays className="h-4 w-4" /> Founded {s.foundedYear}</span>}
-                {s.curriculum && <span><GraduationCap className="h-4 w-4" /> {s.curriculum}</span>}
               </div>
 
               {/* Features are shown once, inside the Basic Info tab */}

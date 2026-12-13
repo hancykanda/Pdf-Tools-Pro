@@ -108,7 +108,6 @@ export function SchoolDetailTabs(props: Props) {
                 <h3 className="school-tab-h3"><GraduationCap className="h-4 w-4" /> About</h3>
                 {props.tagline && <p className="school-tagline">{props.tagline}</p>}
                 {props.description ? <p className="school-tab-text">{props.description}</p> : <Empty>No description is published on the source directory.</Empty>}
-                {props.curriculum && <p className="school-tab-note">Curriculum: {props.curriculum}</p>}
               </div>
               <div>
                 <h3 className="school-tab-h3"><MapPin className="h-4 w-4" /> Location</h3>
