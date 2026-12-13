@@ -125,36 +125,14 @@ export function SchoolDetailTabs(props: Props) {
                   {props.phones.length === 0 && !props.email && !props.website && <Empty>No contact details are published on the source directory.</Empty>}
                 </div>
               </div>
-              <div>
-                <h3 className="school-tab-h3"><BookOpen className="h-4 w-4" /> At a glance</h3>
-                <div className="school-stats-inline">
-                  {props.teachersCount ? <span><strong>{props.teachersCount}</strong> Teachers</span> : null}
-                  {props.studentsCount ? <span><strong>{props.studentsCount}</strong> Students</span> : null}
-                  {props.studentRatio ? <span><strong>{props.studentRatio}</strong> Student–teacher ratio</span> : null}
-                </div>
-                {!props.teachersCount && !props.studentsCount && !props.studentRatio && <Empty>Class-size data has not been published on the source directory.</Empty>}
-              </div>
             </div>
-
-            {props.subjects.length > 0 && (
-              <div className="school-basic-extra">
-                <h3 className="school-tab-h3"><BookOpen className="h-4 w-4" /> Subjects taught</h3>
-                <div className="school-chip-list">{props.subjects.map((s) => <span key={s} className="school-profile-chip">{s}</span>)}</div>
-              </div>
-            )}
-            {props.combinations.length > 0 && (
-              <div className="school-basic-extra">
-                <h3 className="school-tab-h3"><Trophy className="h-4 w-4" /> A-Level combinations</h3>
-                <div className="school-chip-list">{props.combinations.map((c) => <span key={c} className="school-profile-chip">{c}</span>)}</div>
-              </div>
-            )}
-            {props.sourceUrl && <p className="school-profile-source"><a href={props.sourceUrl} target="_blank" rel="noopener noreferrer">View original listing →</a></p>}
           </div>
         )}
 
         {/* ACADEMIC */}
         {active === 'academic' && (
           <div>
+            {props.curriculum && <p className="school-tab-note" style={{ marginBottom: '1rem' }}>Curriculum: {props.curriculum}</p>}
             <div className="school-subnav">
               {(['subjects', 'combinations', 'stats'] as const).map((s) => (
                 <button key={s} type="button" className={academicSub === s ? 'active' : ''} onClick={() => setAcademicSub(s)}>

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { MapPin, Phone, Mail, Globe, GraduationCap, CalendarDays, ArrowLeft, School as SchoolIcon } from 'lucide-react';
+import { MapPin, Phone, Mail, Globe, GraduationCap, CalendarDays, ArrowLeft } from 'lucide-react';
 import { pageMetadata } from '@/lib/seo';
 import { getSchoolBySlug } from '@/lib/schools';
 import { breadcrumbJsonLd, JsonLd } from '@/components/seo/JsonLd';
@@ -94,13 +94,13 @@ export default async function SchoolDetailPage({ params }: Params) {
           </Link>
 
           <div className="school-profile-card">
-            {/* Cover */}
-            <div className="school-profile-cover">
-              {s.coverUrl ? <img src={s.coverUrl} alt={s.name} /> : (
-                <div className="school-profile-cover-fallback"><SchoolIcon className="h-14 w-14" /></div>
-              )}
-              {s.featured && <span className="school-profile-badge">Featured</span>}
-            </div>
+            {/* Cover — only when the school actually has one */}
+            {s.coverUrl && (
+              <div className="school-profile-cover">
+                <img src={s.coverUrl} alt={s.name} />
+                {s.featured && <span className="school-profile-badge">Featured</span>}
+              </div>
+            )}
 
             {/* Body */}
             <div className="school-profile-body">
@@ -167,11 +167,6 @@ export default async function SchoolDetailPage({ params }: Params) {
                 </div>
               </div>
 
-              {s.sourceUrl && (
-                <p className="school-profile-source">
-                  <a href={s.sourceUrl} target="_blank" rel="noopener noreferrer">View original listing →</a>
-                </p>
-              )}
             </div>
           </div>
 
