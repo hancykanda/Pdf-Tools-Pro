@@ -111,7 +111,7 @@ export default async function SchoolDetailPage({ params }: Params) {
                 <div style={{ flex: 1 }}>
                   <p className="sc-label">{s.type}</p>
                   <h1 className="school-profile-name">{s.name}</h1>
-                  <p className="school-profile-loc"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}{s.address ? ` — ${s.address}` : ''}</p>
+                  <p className="school-profile-loc"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
                 </div>
               </div>
 
