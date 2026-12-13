@@ -6,12 +6,10 @@ _Date: 2026-12-13 · Tool: Lighthouse 12 (mobile, simulated throttling) + manual
 
 | Page | Performance | Accessibility | Best Practices | SEO |
 |------|:-----------:|:-------------:|:--------------:|:---:|
-| `/` (home) | 61–64 | 96 → 100* | 100 | **100** |
+| `/` (home) | 61–64 | **100** | 100 | **100** |
 | `/schools` | 62 | **100** | 100 | **100** |
 | `/schools/school/:slug` | 62 | **100** | 100 | **100** |
-| `/past-papers` | 65–68 | 96 → 100* | 100 | **100** |
-
-\* contrast fixes deployed in final build.
+| `/past-papers` | 65–68 | **100** | 100 | **100** |
 
 ## 2. SEO — strong (100/100)
 
