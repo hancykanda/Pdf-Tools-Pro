@@ -120,11 +120,7 @@ export default async function SchoolDetailPage({ params }: Params) {
                 {s.curriculum && <span><GraduationCap className="h-4 w-4" /> {s.curriculum}</span>}
               </div>
 
-              {features.length > 0 && (
-                <div className="school-profile-chips">
-                  {features.map((f) => <span key={f} className="school-profile-chip">{f}</span>)}
-                </div>
-              )}
+              {/* Features are shown once, inside the Basic Info tab */}
 
               {/* All real details, directly under the school heading */}
               <SchoolDetailTabs
