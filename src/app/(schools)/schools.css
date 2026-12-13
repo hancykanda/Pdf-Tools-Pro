@@ -378,3 +378,17 @@
   .rating-star { width: 24px; height: 24px; }
   .rating-widget { padding: 1.1rem; }
 }
+
+/* ── NECTA result summaries (no student records) ── */
+.necta-list { display: flex; flex-direction: column; gap: 1rem; }
+.necta-card { background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--navy); padding: 1.2rem 1.4rem; }
+.necta-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.necta-title { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--dark); margin: 0 0 .2rem; }
+.necta-school { color: var(--gray); font-size: .82rem; margin: 0; }
+.necta-link { color: var(--navy); font-size: .85rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.necta-link:hover { text-decoration: underline; }
+.necta-div-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: .6rem; margin-top: 1rem; }
+.necta-div-grid div { background: var(--navy-pale); border: 1px solid var(--border); text-align: center; padding: .5rem .3rem; }
+.necta-div-grid strong { display: block; font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--navy); }
+.necta-div-grid span { font-size: .7rem; color: var(--gray); }
+.necta-meta { margin: .8rem 0 0; font-size: .85rem; color: var(--mid); }

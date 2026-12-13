@@ -411,6 +411,7 @@ model School {
   feePrimary    String?
   feeNursery    String?
   gallery       String?  @db.Text // JSON array of gallery image URLs
+  nectaResults  String?  @db.LongText // JSON object of NECTA exam results by year/type
   sourceUrl     String?
   description   String?  @db.Text
   logoUrl       String?

@@ -145,6 +145,7 @@ export default async function SchoolDetailPage({ params }: Params) {
                 feeNursery={s.feeNursery}
                 gallery={gallery}
                 sourceUrl={s.sourceUrl}
+                nectaResults={s.nectaResults}
               />
               {/* Rating widget — no invented scores; visitors rate on their own device */}
               <StarRating slug={slug} name={s.name} />
