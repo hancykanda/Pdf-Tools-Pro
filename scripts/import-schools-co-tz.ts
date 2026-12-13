@@ -50,6 +50,7 @@ function schoolType(name: string): string {
   if (/high|secondary|o.level|o-level|a.level|a-level/.test(n)) return 'Secondary';
   if (/university|college|institute/.test(n)) return 'University';
   if (/vocational|tvet|technical/.test(n)) return 'Vocational';
+  if (/boarding/i.test(n)) return 'Boarding';
   return 'Secondary';
 }
 

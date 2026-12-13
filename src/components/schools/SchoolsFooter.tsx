@@ -18,14 +18,14 @@ export function SchoolsFooter() {
               <span style={{ color: '#fff' }}>ZevPdf <span style={{ color: 'var(--gold-light)' }}>Schools</span></span>
             </Link>
             <p>Tanzania&apos;s school directory — find primary, secondary, vocational and international schools, plus free study resources from ZevPdf.</p>
-            <div className="sc-footer-contact" style={{ color: 'rgba(255,255,255,.5)', fontSize: '.83rem', lineHeight: 1.6 }}>
+            <div className="sc-footer-contact" style={{ color: 'rgba(255,255,255,.75)', fontSize: '.83rem', lineHeight: 1.6 }}>
               <span><MapPin className="h-4 w-4" style={{ display: 'inline', verticalAlign: 'middle' }} /> Dar es Salaam, Tanzania</span><br />
               <span><Mail className="h-4 w-4" style={{ display: 'inline', verticalAlign: 'middle' }} /> <a href="mailto:info@zevpdf.com">info@zevpdf.com</a></span>
             </div>
           </div>
 
           <div className="sc-footer-col">
-            <h4>Explore Schools</h4>
+            <h3>Explore Schools</h3>
             <ul>
               {SCHOOL_TYPES.map((type) => (
                 <li key={type}><Link href={`/schools/${schoolTypeSlug(type)}`}>{type} Schools</Link></li>
@@ -34,7 +34,7 @@ export function SchoolsFooter() {
           </div>
 
           <div className="sc-footer-col">
-            <h4>Resources</h4>
+            <h3>Resources</h3>
             <ul>
               <li><Link href="https://zevpdf.com/past-papers">NECTA Past Papers</Link></li>
               <li><Link href="https://zevpdf.com/notes">Study Notes &amp; TIE Books</Link></li>
@@ -45,7 +45,7 @@ export function SchoolsFooter() {
           </div>
 
           <div className="sc-footer-col">
-            <h4>ZevPdf</h4>
+            <h3>ZevPdf</h3>
             <ul>
               <li><Link href="https://zevpdf.com/about">About ZevPdf</Link></li>
               <li><Link href="https://zevpdf.com/contact">Contact Us</Link></li>

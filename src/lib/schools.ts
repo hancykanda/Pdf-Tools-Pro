@@ -66,9 +66,9 @@ export async function getSchoolBySlug(slug: string) {
 }
 
 export async function getRegions() {
-  const rows = await prisma.school.findMany({
-    where: { published: true }, select: { region: true }, distinct: ['region'], orderBy: { region: 'asc' },
-  }).catch(() => []);
+  const rows = await prisma.$queryRaw<{ region: string }[]>`
+    SELECT DISTINCT region FROM School WHERE published = true ORDER BY region
+  `;
   return rows.map((r) => r.region);
 }
 

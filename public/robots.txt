@@ -6,6 +6,6 @@ Disallow: /student
 Disallow: /settings
 Disallow: /sign-in
 Disallow: /sign-up
-Disallow: /upgrade
+Disallow: /schools/search
 
 Sitemap: https://zevpdf.com/sitemap.xml

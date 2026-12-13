@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/seo';
 import { getSchools, typeFromSlug } from '@/lib/schools';
 import { breadcrumbJsonLd, JsonLd } from '@/components/seo/JsonLd';
 
-export const dynamic = 'force-dynamic';
+export const dynamic = undefined;
 
 type Params = { params: Promise<{ type: string }>; searchParams: Promise<{ page?: string }> };
 

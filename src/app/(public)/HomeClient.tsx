@@ -161,7 +161,7 @@ export default function HomeClient() {
 
           {/* Search */}
           <div className="relative max-w-xl mx-auto">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" />
+            <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-500" />
             <input
               type="text"
               value={searchQuery}
@@ -172,7 +172,7 @@ export default function HomeClient() {
             {searchQuery && (
               <button
                 onClick={() => setSearchQuery('')}
-                className="absolute right-3 top-1/2 -translate-y-1/2 p-1 hover:bg-gray-100 text-gray-400 rounded-full transition-colors"
+                className="absolute right-3 top-1/2 -translate-y-1/2 p-1 hover:bg-gray-100 text-gray-500 rounded-full transition-colors"
                 aria-label="Clear search"
               >
                 <X className="w-4 h-4" />
@@ -198,7 +198,7 @@ export default function HomeClient() {
                 <Search className="w-8 h-8" />
               </div>
               <h3 className="font-display font-bold text-lg text-brand-dark mb-1">No tools found</h3>
-              <p className="text-gray-400 text-sm max-w-sm mb-6">
+              <p className="text-gray-500 text-sm max-w-sm mb-6">
                 We couldn&apos;t find any PDF utilities matching &quot;{searchQuery}&quot;.
               </p>
               <button
@@ -247,7 +247,7 @@ export default function HomeClient() {
                     <div className="font-display font-bold text-sm text-brand-dark leading-tight">
                       {stat.title}
                     </div>
-                    <div className="text-[11px] text-gray-400 font-medium leading-tight">
+                    <div className="text-[11px] text-gray-500 font-medium leading-tight">
                       {stat.subtitle}
                     </div>
                   </div>
@@ -298,7 +298,7 @@ export default function HomeClient() {
             <h2 className="font-display font-bold text-2xl sm:text-3xl text-brand-dark">
               Frequently Asked Questions
             </h2>
-            <p className="text-gray-400 text-sm mt-2">
+            <p className="text-gray-500 text-sm mt-2">
               Everything you need to know about ZevPdf:
             </p>
           </div>
@@ -319,7 +319,7 @@ export default function HomeClient() {
                     {isOpen ? (
                       <ChevronUp className="w-4 h-4 text-brand-red flex-shrink-0" />
                     ) : (
-                      <ChevronDown className="w-4 h-4 text-gray-400 flex-shrink-0" />
+                      <ChevronDown className="w-4 h-4 text-gray-500 flex-shrink-0" />
                     )}
                   </button>
                   {isOpen && (

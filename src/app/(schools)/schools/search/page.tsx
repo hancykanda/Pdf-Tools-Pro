@@ -8,11 +8,14 @@ import { JsonLd } from '@/components/seo/JsonLd';
 
 export const dynamic = 'force-dynamic';
 
-export const metadata: Metadata = pageMetadata({
-  title: 'Search Schools in Tanzania',
-  description: 'Filter schools in Tanzania by name, region and school type using the ZevPdf Schools directory.',
-  path: '/schools/search',
-});
+export const metadata: Metadata = {
+  ...pageMetadata({
+    title: 'Search Schools in Tanzania',
+    description: 'Filter schools in Tanzania by name, region and school type using the ZevPdf Schools directory.',
+    path: '/schools/search',
+  }),
+  robots: { index: false, follow: true },
+};
 
 export default async function SchoolsSearchPage({
   searchParams,

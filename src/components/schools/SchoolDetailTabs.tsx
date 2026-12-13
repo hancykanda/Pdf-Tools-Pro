@@ -64,9 +64,9 @@ function Empty({ children }: { children: React.ReactNode }) {
 function FeaturePills({ features }: { features: string[] }) {
   return (
     <div className="school-feature-grid">
-      {ALL_FEATURES.map((f) => {
-        const on = features.includes(f);
+      {features.map((f) => {
         const label = f === 'Boys & Girls' ? 'Boys & Girls' : f;
+        const on = ALL_FEATURES.includes(f);
         return (
           <span key={f} className={`school-feature-pill ${on ? 'on' : 'off'}`}>
             {label}
@@ -256,16 +256,14 @@ export function SchoolDetailTabs(props: Props) {
               ))}
             </div>
             {feeSub === 'primary'
-              ? <p className="school-tab-fee">{props.feePrimary || 'Fee has not been published on the source directory — please contact the school.'}</p>
-              : <p className="school-tab-fee">{props.feeNursery || 'Fee has not been published on the source directory — please contact the school.'}</p>}
+              ? <p className="school-tab-fee">{props.feePrimary || 'Fee has not been published on the source directory.'}</p>
+              : <p className="school-tab-fee">{props.feeNursery || 'Nursery / A-Level fee has not been published on the source directory.'}</p>}
           </div>
         )}
 
-        {/* GALLERY */}
-        {active === 'gallery' && (
-          props.gallery.length ? (
-            <div className="school-photo-grid">{props.gallery.map((src) => <img key={src} src={src} alt="School gallery" />)}</div>
-          ) : <Empty>The source directory has not uploaded gallery images for this school.</Empty>
+        {/* GALLERY — only show when images exist; otherwise hide tab */}
+        {props.gallery.length && active === 'gallery' && (
+          <div className="school-photo-grid">{props.gallery.map((src) => <img key={src} src={src} alt="School gallery" />)}</div>
         )}
 
         {/* APPLY */}

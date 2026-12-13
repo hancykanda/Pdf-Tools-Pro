@@ -1,9 +1,12 @@
 'use client';
 
+import { useEffect, useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
-import { Sparkles, FileStack, FileText, Lock, ShieldCheck } from 'lucide-react';
+import { Sparkles, FileStack, FileText, Lock, ArrowUp } from 'lucide-react';
 import { useBranding } from '@/components/layout/Branding';
 import { Logo } from '@/components/layout/Logo';
+import logoFooter from '@/branding/logo-footer.webp';
 
 const tools = [
   { name: 'Merge PDF', href: '/tools/merge' },
@@ -42,31 +45,46 @@ const tools = [
 ];
 
 const otherLinks = [
+  { name: 'Past Papers', href: '/past-papers' },
+  { name: 'Notes', href: '/notes' },
+  { name: 'Books Analysis', href: '/books-analysis' },
   { name: 'About Us', href: '/about' },
+  { name: 'Contact Us', href: '/contact' },
+  { name: 'FAQ & Help', href: '/faq' },
+  { name: 'Blog', href: '/blog' },
   { name: 'Privacy Policy', href: '/privacy' },
   { name: 'Terms of Service', href: '/terms' },
-  { name: 'Contact Us', href: '/contact' },
   { name: 'Cookie Policy', href: '/cookies' },
-  { name: 'FAQ & Help', href: '/faq' },
+  { name: 'Disclaimer', href: '/disclaimer' },
 ];
 
 export function SiteFooter() {
   const brand = useBranding();
-  const accent = brand.sitePrimaryColor || '#E11D48';
+  const logoSrc = brand.siteLogoDarkUrl || brand.siteLogoUrl;
+  const accent = brand.sitePrimaryColor || '#15803d';
   const year = new Date().getFullYear();
+  const [showTop, setShowTop] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setShowTop(window.scrollY > 400);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   return (
+    <>
     <footer className="bg-slate-950 text-slate-400 border-t border-slate-800 relative overflow-hidden">
-      <div className="h-1 w-full bg-gradient-to-r from-brand-red via-amber-500 to-indigo-500" />
+      <div className="h-1 w-full bg-gradient-to-r from-brand-red to-brand-orange" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800/80">
           {/* Brand Column */}
           <div className="lg:col-span-2 space-y-5">
              <Link href="/" className="flex items-center gap-2.5 group text-left">
-               {brand.siteLogoUrl ? (
+               {logoSrc ? (
                  // eslint-disable-next-line @next/next/no-img-element
-                 <img src={brand.siteLogoUrl} alt={brand.siteName} className="h-8 w-auto object-contain" />
+                 <Image src={logoFooter} alt={brand.siteName} width={160} height={40} className="h-10 w-auto object-contain" />
                ) : (
                  <Logo onDark textClassName="text-2xl" />
                )}
@@ -85,10 +103,10 @@ export function SiteFooter() {
 
           {/* Popular Tools */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white flex items-center gap-1.5">
+            <p className="text-xs font-bold uppercase tracking-wider text-white flex items-center gap-1.5">
               <FileStack className="w-3.5 h-3.5" style={{ color: accent }} />
               <span>Popular Tools</span>
-            </h4>
+            </p>
             <ul className="space-y-2 text-xs font-sans">
               {tools.slice(0, 5).map((tool) => (
                 <li key={tool.name}>
@@ -102,10 +120,10 @@ export function SiteFooter() {
 
           {/* Converters & Security */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white flex items-center gap-1.5">
+            <p className="text-xs font-bold uppercase tracking-wider text-white flex items-center gap-1.5">
               <FileText className="w-3.5 h-3.5 text-emerald-500" />
               <span>Converters & Security</span>
-            </h4>
+            </p>
             <ul className="space-y-2 text-xs font-sans">
               <li><Link href="/tools/word-to-pdf" className="hover:text-emerald-400 text-slate-400 transition-colors">Word to PDF</Link></li>
               <li><Link href="/tools/pdf-to-word" className="hover:text-emerald-400 text-slate-400 transition-colors">PDF to Word</Link></li>
@@ -117,10 +135,10 @@ export function SiteFooter() {
 
           {/* Other Links */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white flex items-center gap-1.5">
+            <p className="text-xs font-bold uppercase tracking-wider text-white flex items-center gap-1.5">
               <Lock className="w-3.5 h-3.5 text-indigo-400" />
               <span>Other Links</span>
-            </h4>
+            </p>
             <ul className="space-y-2 text-xs font-sans">
               {otherLinks.map((link) => (
                 <li key={link.name}>
@@ -134,31 +152,27 @@ export function SiteFooter() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 font-sans">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600 font-sans">
           <div className="flex items-center gap-3">
             <span>© {year} {brand.siteName}. All rights reserved.</span>
             <span className="hidden sm:inline text-slate-700">•</span>
             <span className="hidden sm:inline text-slate-400">Crafted for Educators & Professionals</span>
           </div>
 
-          <div className="flex items-center gap-4">
-            <div className="flex items-center gap-1.5 text-slate-400 text-[11px]">
-              <ShieldCheck className="w-3.5 h-3.5 text-slate-500" />
-              <span>Browser Offline Compatible</span>
-            </div>
-            <button
-              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-              className="p-2 bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white rounded-xl transition-all border border-slate-800 shadow-sm flex items-center gap-1 text-[11px]"
-              title="Scroll back to top"
-            >
-              <span>Top</span>
-              <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
-              </svg>
-            </button>
-          </div>
+          <div />
         </div>
       </div>
     </footer>
+    {showTop && (
+      <button
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        aria-label="Scroll back to top"
+        title="Back to top"
+        className="fixed bottom-5 right-5 z-50 p-3 rounded-full bg-[#1b5e20] text-white shadow-lg hover:bg-[#144816] transition-colors"
+      >
+        <ArrowUp className="w-5 h-5" />
+      </button>
+    )}
+    </>
   );
 }
