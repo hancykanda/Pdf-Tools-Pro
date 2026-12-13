@@ -93,8 +93,17 @@ async function deepOne(sourceUrl: string) {
   const studentRatio = acText.match(/Student-Teacher ratio:\s*([0-9:]+)/i)?.[1] || null;
 
   // NECTA results: store raw text only when real data exists.
-  const necta7 = decode(cleanBlock(s7, /Standard 7 NECTA/i, /School Info/i)).replace(/No Data Uploaded Yet/gi, '').trim();
-  const necta4 = decode(cleanBlock(s4, /Standard 4 NECTA/i, /School Info/i)).replace(/No Data Uploaded Yet/gi, '').trim();
+  // NECTA results are stored as a JS array: var nectaData = [...]
+  const nectaFrom = (html: string) => {
+    const m = html.match(/var\s+nectaData\s*=\s*(\[[\s\S]*?\]);/i);
+    if (!m) return null;
+    try {
+      const arr = JSON.parse(m[1]);
+      return Array.isArray(arr) && arr.length ? JSON.stringify(arr).slice(0, 6000) : null;
+    } catch { return null; }
+  };
+  const necta7 = nectaFrom(s7);
+  const necta4 = nectaFrom(s4);
 
   // Facilities images and flags.
   const facilityImages = {
@@ -118,7 +127,8 @@ async function deepOne(sourceUrl: string) {
     const text = decode(html);
     const m = text.match(new RegExp(`${label}\\s*FEE[\\s\\S]{0,500}?FEE\\s*:\\s*([^\\n]+)`, 'i'));
     const v = m ? m[1].trim() : '';
-    return v && !/^[-–—\\s]+(?:Tsh\\.?)?$/i.test(v) ? v.slice(0, 80) : null;
+    const meaningful = v.replace(/[^0-9A-Za-z]/g, '');
+    return /\d/.test(meaningful) ? v.slice(0, 80) : null;
   };
 
   const galleryImages = imagesIn(gallery)

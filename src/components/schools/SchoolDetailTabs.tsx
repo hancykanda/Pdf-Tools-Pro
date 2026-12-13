@@ -107,7 +107,7 @@ export function SchoolDetailTabs(props: Props) {
               <div>
                 <h3 className="school-tab-h3"><GraduationCap className="h-4 w-4" /> About</h3>
                 {props.tagline && <p className="school-tagline">{props.tagline}</p>}
-                {props.description ? <p className="school-tab-text">{props.description}</p> : <Empty>No description published.</Empty>}
+                {props.description ? <p className="school-tab-text">{props.description}</p> : <Empty>No description is published on the source directory.</Empty>}
                 {props.curriculum && <p className="school-tab-note">Curriculum: {props.curriculum}</p>}
               </div>
               <div>
@@ -123,7 +123,7 @@ export function SchoolDetailTabs(props: Props) {
                   {props.website && <a href={props.website} target="_blank" rel="noopener noreferrer"><Globe className="h-4 w-4" /> {props.website}</a>}
                   {props.facebookUrl && <a href={props.facebookUrl} target="_blank" rel="noopener noreferrer">Facebook page</a>}
                   {props.twitterUrl && <a href={props.twitterUrl} target="_blank" rel="noopener noreferrer">Twitter page</a>}
-                  {props.phones.length === 0 && !props.email && !props.website && <Empty>No contacts published.</Empty>}
+                  {props.phones.length === 0 && !props.email && !props.website && <Empty>No contact details are published on the source directory.</Empty>}
                 </div>
               </div>
               <div>
@@ -133,7 +133,7 @@ export function SchoolDetailTabs(props: Props) {
                   {props.studentsCount ? <span><strong>{props.studentsCount}</strong> Students</span> : null}
                   {props.studentRatio ? <span><strong>{props.studentRatio}</strong> Student–teacher ratio</span> : null}
                 </div>
-                {!props.teachersCount && !props.studentsCount && !props.studentRatio && <Empty>No class-size data published.</Empty>}
+                {!props.teachersCount && !props.studentsCount && !props.studentRatio && <Empty>Class-size data has not been published on the source directory.</Empty>}
               </div>
             </div>
 
@@ -165,18 +165,18 @@ export function SchoolDetailTabs(props: Props) {
             </div>
             {academicSub === 'subjects' && (
               props.subjects.length ? <div className="school-chip-list">{props.subjects.map((s) => <span key={s} className="school-profile-chip">{s}</span>)}</div>
-                : <Empty>No subject list published for this school.</Empty>
+                : <Empty>The source directory has no subject list for this school.</Empty>
             )}
             {academicSub === 'combinations' && (
               props.combinations.length ? <div className="school-chip-list">{props.combinations.map((c) => <span key={c} className="school-profile-chip">{c}</span>)}</div>
-                : <Empty>No combination list published for this school.</Empty>
+                : <Empty>The source directory has no combination list for this school.</Empty>
             )}
             {academicSub === 'stats' && (
               <div className="school-stats">
                 {props.teachersCount ? <div><strong>{props.teachersCount}</strong><span>Teachers</span></div> : null}
                 {props.studentsCount ? <div><strong>{props.studentsCount}</strong><span>Students</span></div> : null}
                 {props.studentRatio ? <div><strong>{props.studentRatio}</strong><span>Student–teacher ratio</span></div> : null}
-                {!props.teachersCount && !props.studentsCount && !props.studentRatio && <Empty>No class-size data published.</Empty>}
+                {!props.teachersCount && !props.studentsCount && !props.studentRatio && <Empty>Class-size data has not been published on the source directory.</Empty>}
               </div>
             )}
           </div>
@@ -201,7 +201,7 @@ export function SchoolDetailTabs(props: Props) {
                   {props.facilities?.transport && <span className="school-profile-chip">Transport</span>}
                   {props.facilities?.otherActivities && <span className="school-profile-chip">Other activities</span>}
                 </div>
-                {!props.facilities?.library && !props.facilities?.food && !props.facilities?.transport && !props.facilities?.otherActivities && <Empty>No service information published.</Empty>}
+                {!props.facilities?.library && !props.facilities?.food && !props.facilities?.transport && !props.facilities?.otherActivities && <Empty>No service information has been published on the source directory.</Empty>}
                 {props.facilities?.necta7 && <><h3 className="school-tab-h3" style={{ marginTop: 16 }}>Standard 7 NECTA</h3><p className="school-tab-text">{props.facilities.necta7}</p></>}
                 {props.facilities?.necta4 && <><h3 className="school-tab-h3" style={{ marginTop: 16 }}>Standard 4 NECTA</h3><p className="school-tab-text">{props.facilities.necta4}</p></>}
               </div>
@@ -210,7 +210,7 @@ export function SchoolDetailTabs(props: Props) {
                 <div className="school-photo-grid">
                   {props.facilities[facilitySub].map((src) => <img key={src} src={src} alt={`${facilitySub} at school`} />)}
                 </div>
-              ) : <Empty>No uploaded pictures for {facilitySub}.</Empty>
+              ) : <Empty>The source directory has no uploaded pictures for {facilitySub}.</Empty>
             )}
           </div>
         )}
@@ -226,8 +226,8 @@ export function SchoolDetailTabs(props: Props) {
               ))}
             </div>
             {feeSub === 'primary'
-              ? <p className="school-tab-fee">{props.feePrimary || 'Fee not published — please contact the school.'}</p>
-              : <p className="school-tab-fee">{props.feeNursery || 'Fee not published — please contact the school.'}</p>}
+              ? <p className="school-tab-fee">{props.feePrimary || 'Fee has not been published on the source directory — please contact the school.'}</p>
+              : <p className="school-tab-fee">{props.feeNursery || 'Fee has not been published on the source directory — please contact the school.'}</p>}
           </div>
         )}
 
@@ -235,7 +235,7 @@ export function SchoolDetailTabs(props: Props) {
         {active === 'gallery' && (
           props.gallery.length ? (
             <div className="school-photo-grid">{props.gallery.map((src) => <img key={src} src={src} alt="School gallery" />)}</div>
-          ) : <Empty>No gallery images published for this school.</Empty>
+          ) : <Empty>The source directory has not uploaded gallery images for this school.</Empty>
         )}
 
         {/* APPLY */}
