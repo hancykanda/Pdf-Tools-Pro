@@ -226,9 +226,11 @@ async function main() {
         const image = cu.image_url || null;
         // Clerk's `email_addresses[].verification` is an object `{ status }` at
         // runtime (despite some typings showing an array) — handle both shapes.
-        const verified = (cu.email_addresses ?? []).some((e: any) =>
+        const verified = (cu.email_addresses ?? []).some((e: {
+          verification?: { status?: string } | Array<{ status?: string }>;
+        }) =>
           Array.isArray(e?.verification)
-            ? e.verification.some((v: any) => v?.status === "verified")
+            ? e.verification.some((v: { status?: string }) => v?.status === "verified")
             : e?.verification?.status === "verified",
         );
         const passwordHash = normalizeBcryptHash(hashesById.get(cu.id));

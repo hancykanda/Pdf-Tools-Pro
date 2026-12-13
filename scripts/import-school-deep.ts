@@ -52,7 +52,7 @@ function imagesIn(html: string, keyword?: RegExp): string[] {
   }
   return Array.from(src.matchAll(/(?:src|href)="(\/uploads\/[^"]+\.(?:jpg|jpeg|png|webp|gif))"/gi))
     .map((m) => `${BASE}${m[1]}`)
-    .filter((v, i, a) => a.indexOf(v) === i)
+    .filter((v, i, a) => a.indexOf(v) === i && !/school_logo/i.test(v))
     .slice(0, 30);
 }
 
@@ -75,7 +75,7 @@ async function deepOne(sourceUrl: string) {
   ]);
 
   // Tagline: often shown next to the school name on profile.
-  const tagline = decode(cleanBlock(basic, /profile_sname|school-name/i, /Basic Info/i)).slice(0, 180) || null;
+  const tagline = decode(basic.match(/<div class="profile_smoto">\s*<div>([^<]+)<\/div>/i)?.[1] || '').slice(0, 180) || null;
 
   // Academics subjects and combinations.
   const acText = decode(academics);

@@ -53,6 +53,9 @@ export default async function SchoolDetailPage({ params }: Params) {
   const { slug } = await params;
   const s = await getSchoolBySlug(slug);
   if (!s) notFound();
+  const cleanDescription = s.description
+    ? s.description.replace(/[a-z_]+">\s*/gi, '').replace(/<div[^>]*>/gi, '').trim()
+    : null;
   const features = parseArr(s.features);
   const subjects = parseArr(s.subjects);
   const combinations = parseArr(s.combinations);
@@ -124,6 +127,18 @@ export default async function SchoolDetailPage({ params }: Params) {
 
               {/* All real details, directly under the school heading */}
               <SchoolDetailTabs
+                description={cleanDescription}
+                features={features}
+                phones={[s.phone, s.phone2].filter(Boolean).flatMap((p) => (p || '').split('/').map((x) => x.trim()).filter(Boolean))}
+                email={s.email}
+                website={s.website}
+                facebookUrl={s.facebookUrl}
+                twitterUrl={s.twitterUrl}
+                address={s.address}
+                tagline={s.tagline}
+                region={s.region}
+                district={s.district}
+                curriculum={s.curriculum}
                 subjects={subjects}
                 combinations={combinations}
                 teachersCount={s.teachersCount}
@@ -133,12 +148,13 @@ export default async function SchoolDetailPage({ params }: Params) {
                 feePrimary={s.feePrimary}
                 feeNursery={s.feeNursery}
                 gallery={gallery}
+                sourceUrl={s.sourceUrl}
               />
 
-              {s.description && (
+              {cleanDescription && (
                 <div className="school-profile-section">
                   <h2 className="school-profile-h2">About this school</h2>
-                  <p className="school-profile-text">{s.description}</p>
+                  <p className="school-profile-text">{cleanDescription}</p>
                 </div>
               )}
 

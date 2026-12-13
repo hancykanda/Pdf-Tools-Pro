@@ -43,7 +43,7 @@ export function SchoolsHeader() {
               ))}
             </ul>
           </nav>
-          <div style={{ display: 'flex', gap: '.7rem', alignItems: 'center' }}>
+          <div className="sc-header-actions" style={{ display: 'flex', gap: '.7rem', alignItems: 'center' }}>
             <Link href="https://zevpdf.com/tools" className="sc-btn sc-btn-outline">Free PDF Tools</Link>
             <Link href="/schools/search" className="sc-btn sc-btn-primary">Find a School</Link>
           </div>
