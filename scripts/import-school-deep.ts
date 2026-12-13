@@ -50,10 +50,12 @@ function imagesIn(html: string, keyword?: RegExp): string[] {
     if (i < 0) return [];
     src = src.slice(i, i + 6000);
   }
-  return Array.from(src.matchAll(/(?:src|href)="(\/uploads\/[^"]+\.(?:jpg|jpeg|png|webp|gif))"/gi))
+  // Source stores gallery/facility photos under /gallery/images/<id>/… and
+  // /uploads/… — both must be captured (earlier runs only matched /uploads/).
+  return Array.from(src.matchAll(/(?:src|href|data-src|data-original)=["'](\/(?:uploads|gallery\/images|gallery\/thumbs)\/[^"']+\.(?:jpg|jpeg|png|webp|gif))["']/gi))
     .map((m) => `${BASE}${m[1]}`)
-    .filter((v, i, a) => a.indexOf(v) === i && !/school_logo/i.test(v))
-    .slice(0, 30);
+    .filter((v, i, a) => a.indexOf(v) === i && !/school_logo|\/thumbs\//i.test(v))
+    .slice(0, 60);
 }
 
 async function deepOne(sourceUrl: string) {

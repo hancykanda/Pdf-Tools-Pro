@@ -36,6 +36,8 @@ function parseProfile(html: string) {
 
   const phones = Array.from(html.matchAll(/href="tel:([^"]+)"/gi)).map((m) => m[1].replace(/\s/g, '')).filter(Boolean);
   const email = (html.match(/href="mailto:([^"]+)"/i)?.[1] || '').trim();
+  // Website link lives in the contacts block as "School Website".
+  const website = (html.match(/href="(https?:\/\/[^"]+)"[^>]*>\s*School Website\s*</i)?.[1] || '').trim() || null;
   const pobox = decode(html.match(/<div class="pobox">([\s\S]*?)<\/div>/i)?.[1] || '');
 
   const fbRaw = html.match(/<i class="icon-facebook"><\/i>\s*<a href="([^"]+)"[^>]*>/i)?.[1] || '';
@@ -70,6 +72,7 @@ function parseProfile(html: string) {
     phone: phones[0] || null,
     phone2: phones[1] || null,
     email: email || null,
+    website,
     address,
     facebookUrl,
     twitterUrl,
