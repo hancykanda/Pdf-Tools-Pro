@@ -283,20 +283,26 @@
 .sc-header-inner > div:last-of-type { flex-shrink: 0; }
 @media (max-width: 1023px) { .sc-header-inner > div:last-of-type { display: none; } }
 
-/* ── tabs as a 2-column grid of buttons (matches source layout) ── */
+/* ── tabs: single horizontal row, scrollable to the right on small screens ── */
 .school-tabs-nav {
-  display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; padding: 1.2rem 1.4rem;
-  background: #fff; border-bottom: 1px solid var(--border);
+  display: flex; flex-direction: row; flex-wrap: nowrap; gap: .35rem;
+  padding: .6rem 1rem 0; background: #fff; border-bottom: 1px solid var(--border);
+  overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin; scrollbar-color: #e0a458 transparent;
 }
+.school-tabs-nav::-webkit-scrollbar { height: 4px; }
+.school-tabs-nav::-webkit-scrollbar-thumb { background: #e0a458; border-radius: 4px; }
 .school-tab-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
-  border: 1.5px solid #e0a458; background: #fff; color: #5a6472;
-  padding: .85rem 1rem; border-radius: 4px; font-size: 1rem; font-weight: 500;
+  flex: 0 0 auto; white-space: nowrap;
+  display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+  border: 1.5px solid transparent; border-bottom: 3px solid transparent;
+  background: transparent; color: #5a6472;
+  padding: .85rem 1.2rem; border-radius: 8px 8px 0 0; font-size: .95rem; font-weight: 600;
   font-family: 'DM Sans', sans-serif; cursor: pointer; transition: all .2s;
 }
-.school-tab-btn:hover { background: #fffaf3; border-color: #c8802a; }
-.school-tab-btn.active { background: #f3f6fa; color: #2f4055; border-color: #e0a458; box-shadow: inset 0 0 0 1px #e0a458; }
-.school-tab-btn.disabled { color: #b8bec7; border-color: #d9dde2; cursor: not-allowed; }
+.school-tab-btn:hover { color: var(--navy); background: var(--navy-pale); }
+.school-tab-btn.active { color: var(--navy); border-bottom-color: var(--navy); background: var(--navy-pale); }
+.school-tab-btn.disabled { color: #b8bec7; cursor: not-allowed; }
 .school-tabs-panel { padding: 1.6rem 1.4rem 2rem; }
 .school-tab-h2 { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; color: #1f2937; margin-bottom: 1rem; }
 .school-basic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.6rem; margin-top: 1.8rem; }
@@ -327,7 +333,7 @@
   font-family: inherit; font-size: .9rem; font-weight: 600; color: var(--gray); cursor: pointer;
 }
 .school-subnav button.active { color: var(--navy); border-bottom-color: var(--navy); }
-@media (max-width: 560px) { .school-tabs-nav { grid-template-columns: 1fr; } }
+
 
 /* ── school detail: edge-to-edge full width ── */
 .school-detail-page { padding: 0 !important; width: 100% !important; margin: 0 !important; }

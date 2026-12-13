@@ -126,9 +126,6 @@ export default async function SchoolDetailPage({ params }: Params) {
                 </div>
               )}
 
-              {/* Rating widget — no invented scores; visitors rate on their own device */}
-              <StarRating slug={slug} name={s.name} />
-
               {/* All real details, directly under the school heading */}
               <SchoolDetailTabs
                 description={cleanDescription}
@@ -154,6 +151,9 @@ export default async function SchoolDetailPage({ params }: Params) {
                 gallery={gallery}
                 sourceUrl={s.sourceUrl}
               />
+              {/* Rating widget — no invented scores; visitors rate on their own device */}
+              <StarRating slug={slug} name={s.name} />
+
 
               {cleanDescription && (
                 <div className="school-profile-section">
