@@ -40,7 +40,7 @@ export default async function SchoolsSearchPage({
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Schools', path: '/schools' }, { name: 'Search', path: '/schools/search' }])} />
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div className="sc-inner py-10">
         <h1 className="sc-title mb-2">Find a school</h1>
         <p className="text-slate-600 mb-8">{total} schools found</p>
 

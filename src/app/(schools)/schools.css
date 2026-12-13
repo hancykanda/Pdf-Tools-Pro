@@ -46,7 +46,7 @@
   box-shadow: 0 2px 16px rgba(92,6,50,.35);
 }
 .sc-header-inner {
-  max-width: 1280px; margin: 0 auto; padding: .9rem 2rem;
+  width: 100%; margin: 0 auto; padding: .9rem 2rem;
   display: flex; align-items: center; gap: 2rem;
 }
 .sc-logo { font-family: 'Playfair Display', serif; font-size: 1.55rem; font-weight: 900; color: #fff; text-decoration: none; display: flex; align-items: center; gap: .5rem; white-space: nowrap; }
@@ -100,14 +100,14 @@
 /* ── generic section ── */
 .sc-section { padding: 4rem 2rem; }
 .sc-section-light { background: var(--light); }
-.sc-inner { max-width: 1280px; margin: 0 auto; }
+.sc-inner { width: 100%; margin: 0 auto; padding: 0 2rem; box-sizing: border-box; }
 .sc-section-header { text-align: center; margin-bottom: 2.5rem; }
 .sc-label { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--navy); margin-bottom: .5rem; }
 .sc-title { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 800; color: var(--dark); }
 .sc-sub { color: var(--gray); font-size: .95rem; margin-top: .5rem; }
 
 /* ── categories ── */
-.sc-cat-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; }
+.sc-cat-grid { width: 100%; margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; }
 .sc-cat-card { background: #fff; border: 1.5px solid var(--border); padding: 1.5rem 1rem; text-align: center; text-decoration: none; color: var(--dark); transition: all .25s; }
 .sc-cat-card:hover { border-color: var(--navy); transform: translateY(-4px); box-shadow: 0 8px 24px rgba(92,6,50,.12); }
 .sc-cat-icon { width: 52px; height: 52px; background: var(--navy-pale); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 26px; }
@@ -144,7 +144,7 @@
 
 /* ── testimonials ── */
 .sc-testi { background: var(--navy-pale); padding: 5rem 2rem; }
-.sc-testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; max-width: 1100px; margin-left: auto; margin-right: auto; }
+.sc-testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; width: 100%; margin-left: auto; margin-right: auto; }
 .sc-testi-card { background: #fff; padding: 1.8rem; border: 1.5px solid var(--border); }
 .sc-stars { color: var(--gold); font-size: 1rem; margin-bottom: .8rem; }
 .sc-quote { color: var(--mid); font-size: .9rem; line-height: 1.7; margin-bottom: 1.2rem; font-style: italic; }
@@ -165,7 +165,7 @@
 
 /* ── footer ── */
 .sc-footer { background: var(--dark); padding: 4rem 2rem 1.5rem; color: #fff; }
-.sc-footer-inner { max-width: 1280px; margin: 0 auto; }
+.sc-footer-inner { width: 100%; margin: 0 auto; padding: 0 2rem; box-sizing: border-box; }
 .sc-footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
 .sc-footer-col h4 { color: #fff; font-size: .88rem; font-weight: 700; letter-spacing: .05em; margin-bottom: 1rem; }
 .sc-footer-col ul { list-style: none; padding: 0; margin: 0; }

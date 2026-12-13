@@ -87,7 +87,7 @@ export default async function SchoolDetailPage({ params }: Params) {
       ]} />
 
       <div className="sc-section" style={{ paddingTop: '2rem' }}>
-        <div className="sc-inner" style={{ maxWidth: 1080 }}>
+        <div className="sc-inner">
           <Link href="/schools" className="see-all" style={{ color: 'var(--navy)', fontSize: 13, display: 'inline-flex', alignItems: 'center', gap: 6, marginBottom: 20 }}>
             <ArrowLeft className="h-4 w-4" /> Back to schools
           </Link>
