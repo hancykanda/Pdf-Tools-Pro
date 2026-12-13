@@ -394,9 +394,24 @@ model School {
   district      String?
   address       String?
   phone         String?
+  phone2        String?
+  facebookUrl   String?
+  twitterUrl    String?
   email         String?
   website       String?
   curriculum    String?
+  features      String?  @db.Text // JSON array of real features from source directory
+  tagline       String?
+  subjects      String?  @db.Text // JSON array of O-Level subjects
+  combinations  String?  @db.Text // JSON array of A-Level combinations
+  teachersCount Int?
+  studentsCount Int?
+  studentRatio  String?
+  facilities    String?  @db.Text // JSON object: classrooms/dormitories/sports images + library/food/transport flags
+  feePrimary    String?
+  feeNursery    String?
+  gallery       String?  @db.Text // JSON array of gallery image URLs
+  sourceUrl     String?
   description   String?  @db.Text
   logoUrl       String?
   coverUrl      String?

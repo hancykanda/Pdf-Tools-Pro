@@ -1,12 +1,17 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { MapPin, Phone, Mail, Globe, GraduationCap, CalendarDays } from 'lucide-react';
+import { MapPin, Phone, Mail, Globe, GraduationCap, CalendarDays, ArrowLeft, School as SchoolIcon } from 'lucide-react';
 import { pageMetadata } from '@/lib/seo';
 import { getSchoolBySlug } from '@/lib/schools';
 import { breadcrumbJsonLd, JsonLd } from '@/components/seo/JsonLd';
+import { SchoolDetailTabs } from '@/components/schools/SchoolDetailTabs';
+import { fetchSchoolStaticParams } from '@/lib/publicStaticParams';
 
-export const dynamic = 'force-dynamic';
+
+export async function generateStaticParams() {
+  return fetchSchoolStaticParams(1000);
+}
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -21,10 +26,38 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   });
 }
 
+function parseArr(raw: string | null | undefined): string[] {
+  if (!raw) return [];
+  try {
+    const v = JSON.parse(raw);
+    return Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+function parseFacilities(raw: string | null | undefined) {
+  if (!raw) return null;
+  try {
+    return JSON.parse(raw) as {
+      classrooms: string[]; dormitories: string[]; sports: string[];
+      library: boolean; food: boolean; transport: boolean; otherActivities: boolean;
+      necta7: string | null; necta4: string | null;
+    };
+  } catch {
+    return null;
+  }
+}
+
 export default async function SchoolDetailPage({ params }: Params) {
   const { slug } = await params;
   const s = await getSchoolBySlug(slug);
   if (!s) notFound();
+  const features = parseArr(s.features);
+  const subjects = parseArr(s.subjects);
+  const combinations = parseArr(s.combinations);
+  const gallery = parseArr(s.gallery);
+  const facilities = parseFacilities(s.facilities);
 
   const schema = {
     '@context': 'https://schema.org',
@@ -49,43 +82,91 @@ export default async function SchoolDetailPage({ params }: Params) {
           { name: s.name, path: `/schools/school/${slug}` },
         ]),
       ]} />
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        <nav className="text-sm text-slate-500 mb-6">
-          <Link href="/schools" className="hover:text-[#0f6b46]">Schools</Link> / <span>{s.type}</span> / <span>{s.name}</span>
-        </nav>
 
-        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
-          <div className="h-56 w-full bg-emerald-50">
-            {s.coverUrl ? <img src={s.coverUrl} alt={s.name} className="h-full w-full object-cover" /> : (
-              <div className="flex h-full items-center justify-center text-[#0f6b46]"><GraduationCap className="h-16 w-16" /></div>
-            )}
-          </div>
-          <div className="p-6 sm:p-8">
-            <p className="text-xs font-semibold uppercase tracking-widest text-[#0f6b46]">{s.type}</p>
-            <h1 className="font-display mt-1 text-3xl font-extrabold text-slate-900">{s.name}</h1>
-            <p className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-600">
-              <span className="flex items-center gap-1"><MapPin className="h-4 w-4 text-[#0f6b46]" /> {s.region}{s.district ? `, ${s.district}` : ''}</span>
-              {s.foundedYear && <span className="flex items-center gap-1"><CalendarDays className="h-4 w-4 text-[#0f6b46]" /> Founded {s.foundedYear}</span>}
-              {s.curriculum && <span className="flex items-center gap-1"><GraduationCap className="h-4 w-4 text-[#0f6b46]" /> {s.curriculum}</span>}
-            </p>
+      <div className="sc-section" style={{ paddingTop: '2rem' }}>
+        <div className="sc-inner" style={{ maxWidth: 1080 }}>
+          <Link href="/schools" className="see-all" style={{ color: 'var(--navy)', fontSize: 13, display: 'inline-flex', alignItems: 'center', gap: 6, marginBottom: 20 }}>
+            <ArrowLeft className="h-4 w-4" /> Back to schools
+          </Link>
 
-            {s.description && <p className="mt-6 leading-relaxed text-slate-700">{s.description}</p>}
+          <div className="school-profile-card">
+            {/* Cover */}
+            <div className="school-profile-cover">
+              {s.coverUrl ? <img src={s.coverUrl} alt={s.name} /> : (
+                <div className="school-profile-cover-fallback"><SchoolIcon className="h-14 w-14" /></div>
+              )}
+              {s.featured && <span className="school-profile-badge">Featured</span>}
+            </div>
 
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              {s.phone && <a href={`tel:${s.phone}`} className="flex items-center gap-3 rounded-xl border border-slate-200 p-4 hover:border-[#0f6b46]"><Phone className="h-5 w-5 text-[#0f6b46]" /><span className="text-sm">{s.phone}</span></a>}
-              {s.email && <a href={`mailto:${s.email}`} className="flex items-center gap-3 rounded-xl border border-slate-200 p-4 hover:border-[#0f6b46]"><Mail className="h-5 w-5 text-[#0f6b46]" /><span className="text-sm break-all">{s.email}</span></a>}
-              {s.website && <a href={s.website} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 rounded-xl border border-slate-200 p-4 hover:border-[#0f6b46]"><Globe className="h-5 w-5 text-[#0f6b46]" /><span className="text-sm break-all">{s.website}</span></a>}
-              {s.address && <div className="flex items-center gap-3 rounded-xl border border-slate-200 p-4"><MapPin className="h-5 w-5 text-[#0f6b46]" /><span className="text-sm">{s.address}</span></div>}
+            {/* Body */}
+            <div className="school-profile-body">
+              <div className="school-profile-head">
+                <div className="school-profile-logo">
+                  {s.logoUrl ? <img src={s.logoUrl} alt={`${s.name} logo`} /> : <GraduationCap className="h-8 w-8" />}
+                </div>
+                <div style={{ flex: 1 }}>
+                  <p className="sc-label">{s.type}</p>
+                  <h1 className="school-profile-name">{s.name}</h1>
+                  <p className="school-profile-loc"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}{s.address ? ` — ${s.address}` : ''}</p>
+                </div>
+              </div>
+
+              <div className="school-profile-meta">
+                {s.foundedYear && <span><CalendarDays className="h-4 w-4" /> Founded {s.foundedYear}</span>}
+                {s.curriculum && <span><GraduationCap className="h-4 w-4" /> {s.curriculum}</span>}
+              </div>
+
+              {features.length > 0 && (
+                <div className="school-profile-chips">
+                  {features.map((f) => <span key={f} className="school-profile-chip">{f}</span>)}
+                </div>
+              )}
+
+              {/* All real details, directly under the school heading */}
+              <SchoolDetailTabs
+                subjects={subjects}
+                combinations={combinations}
+                teachersCount={s.teachersCount}
+                studentsCount={s.studentsCount}
+                studentRatio={s.studentRatio}
+                facilities={facilities}
+                feePrimary={s.feePrimary}
+                feeNursery={s.feeNursery}
+                gallery={gallery}
+              />
+
+              {s.description && (
+                <div className="school-profile-section">
+                  <h2 className="school-profile-h2">About this school</h2>
+                  <p className="school-profile-text">{s.description}</p>
+                </div>
+              )}
+
+              <div className="school-profile-section">
+                <h2 className="school-profile-h2">Contact &amp; location</h2>
+                <div className="school-profile-contact">
+                  {s.phone && <a href={`tel:${s.phone}`}><Phone className="h-5 w-5" /><span>{s.phone}</span></a>}
+                  {s.email && <a href={`mailto:${s.email}`}><Mail className="h-5 w-5" /><span>{s.email}</span></a>}
+                  {s.website && <a href={s.website} target="_blank" rel="noopener noreferrer"><Globe className="h-5 w-5" /><span>{s.website}</span></a>}
+                  <div><MapPin className="h-5 w-5" /><span>{s.region}{s.district ? `, ${s.district}` : ''}</span></div>
+                </div>
+              </div>
+
+              {s.sourceUrl && (
+                <p className="school-profile-source">
+                  <a href={s.sourceUrl} target="_blank" rel="noopener noreferrer">View original listing →</a>
+                </p>
+              )}
             </div>
           </div>
-        </div>
 
-        <div className="mt-8 rounded-xl bg-[#0f6b46] p-6 text-white">
-          <h2 className="sc-title">Studying for exams?</h2>
-          <p className="mt-1 text-sm text-emerald-50/80">Use free NECTA past papers and study notes from ZevPdf to prepare for your school&apos;s assessments.</p>
-          <div className="mt-4 flex flex-wrap gap-3">
-            <Link href="https://zevpdf.com/past-papers" className="rounded-lg bg-white px-4 py-2 text-sm font-bold text-[#0f6b46]">Past Papers</Link>
-            <Link href="https://zevpdf.com/notes" className="rounded-lg border border-white/60 px-4 py-2 text-sm font-bold">Study Notes</Link>
+          {/* Study CTA */}
+          <div className="sc-advert school-profile-cta">
+            <p><strong>Studying for exams?</strong><br />Use free NECTA past papers and study notes from ZevPdf to prepare for your school&apos;s assessments.</p>
+            <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+              <Link href="https://zevpdf.com/past-papers" className="sc-advert-btn">Past Papers</Link>
+              <Link href="https://zevpdf.com/notes" className="sc-btn sc-btn-outline" style={{ borderColor: '#fff' }}>Study Notes</Link>
+            </div>
           </div>
         </div>
       </div>

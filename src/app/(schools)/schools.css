@@ -176,3 +176,109 @@
 .sc-footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: 1.5rem; color: rgba(255,255,255,.4); font-size: .8rem; }
 @media (max-width: 900px) { .sc-footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .sc-footer-grid { grid-template-columns: 1fr; } }
+
+/* ── school detail profile ── */
+.school-profile-card {
+  background: #fff; border: 1.5px solid var(--border); overflow: hidden;
+}
+.school-profile-cover { height: 260px; position: relative; background: linear-gradient(135deg, var(--navy), var(--red-mid)); }
+.school-profile-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.school-profile-cover-fallback { height: 100%; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.55); }
+.school-profile-badge {
+  position: absolute; top: 14px; right: 14px; background: var(--gold); color: var(--dark);
+  font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+  padding: 5px 14px; border-radius: 100px;
+}
+.school-profile-body { padding: 2rem 2.2rem 2.4rem; }
+.school-profile-head { display: flex; gap: 1.2rem; align-items: flex-start; flex-wrap: wrap; }
+.school-profile-logo {
+  width: 76px; height: 76px; flex-shrink: 0; background: var(--navy-pale);
+  border: 1.5px solid var(--border); display: flex; align-items: center; justify-content: center;
+  color: var(--navy); overflow: hidden;
+}
+.school-profile-logo img { width: 100%; height: 100%; object-fit: cover; }
+.school-profile-name { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; color: var(--dark); line-height: 1.15; margin: .25rem 0 .5rem; }
+.school-profile-loc { display: flex; align-items: center; gap: .4rem; font-size: .9rem; color: var(--gray); flex-wrap: wrap; }
+.school-profile-meta { display: flex; flex-wrap: wrap; gap: 1.4rem; margin-top: 1.5rem; padding: 1rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.school-profile-meta span { display: inline-flex; align-items: center; gap: .45rem; font-size: .88rem; color: var(--mid); }
+.school-profile-meta svg { color: var(--navy); }
+.school-profile-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.3rem; }
+.school-profile-chip { background: var(--navy-pale); color: var(--navy); border: 1px solid var(--border); border-radius: 100px; padding: .35rem .9rem; font-size: .8rem; font-weight: 600; }
+.school-profile-section { margin-top: 2rem; }
+.school-profile-h2 { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 700; color: var(--dark); margin-bottom: .75rem; }
+.school-profile-text { color: var(--mid); line-height: 1.8; font-size: .95rem; }
+.school-profile-contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .8rem; }
+.school-profile-contact a, .school-profile-contact div {
+  display: flex; align-items: center; gap: .8rem; padding: 1rem; border: 1.5px solid var(--border);
+  text-decoration: none; color: var(--text); font-size: .9rem; transition: all .2s;
+}
+.school-profile-contact a:hover { border-color: var(--navy); background: var(--navy-pale); }
+.school-profile-contact svg { color: var(--navy); flex-shrink: 0; }
+.school-profile-source { margin-top: 1.5rem; font-size: .85rem; }
+.school-profile-source a { color: var(--navy); font-weight: 700; text-decoration: none; }
+.school-profile-source a:hover { text-decoration: underline; }
+.school-profile-cta { margin-top: 1.5rem; }
+@media (max-width: 640px) {
+  .school-profile-name { font-size: 1.6rem; }
+  .school-profile-body { padding: 1.5rem; }
+  .school-profile-cover { height: 180px; }
+}
+
+/* ── school detail tabs (all real details) ── */
+.school-tabs {
+  margin-top: 1.6rem; background: var(--surface); border: 1.5px solid var(--border);
+  border-radius: 12px; overflow: hidden;
+}
+.school-tabs-nav {
+  display: flex; gap: .35rem; flex-wrap: wrap; padding: .6rem .8rem 0;
+  background: #fff; border-bottom: 1px solid var(--border);
+}
+.school-tab-btn {
+  display: inline-flex; align-items: center; gap: .45rem; padding: .8rem 1.2rem;
+  background: none; border: none; border-bottom: 3px solid transparent;
+  font-family: inherit; font-size: .9rem; font-weight: 600; color: var(--gray); cursor: pointer;
+  transition: all .2s; border-radius: 8px 8px 0 0;
+}
+.school-tab-btn:hover { color: var(--navy); background: var(--navy-pale); }
+.school-tab-btn.active { color: var(--navy); border-bottom-color: var(--navy); background: var(--navy-pale); }
+.school-tab-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.school-tabs-panel { padding: 1.8rem 1.6rem; }
+.school-tab-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.8rem; }
+.school-tab-h3 { display: flex; align-items: center; gap: .4rem; font-family: 'Playfair Display', serif; font-size: 1.05rem; font-weight: 700; color: var(--dark); margin-bottom: .8rem; }
+.school-tab-h3 svg { color: var(--navy); }
+.school-tab-text { color: var(--mid); font-size: .9rem; line-height: 1.7; }
+.school-tab-fee { color: var(--navy); font-size: 1.15rem; font-weight: 700; }
+.school-tab-empty { color: var(--muted); font-size: .88rem; font-style: italic; line-height: 1.6; }
+.school-chip-list { display: flex; flex-wrap: wrap; gap: .45rem; }
+.school-photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: .6rem; }
+.school-photo-grid img { width: 100%; height: 130px; object-fit: cover; border: 1px solid var(--border); }
+.school-stats { display: flex; gap: 1.5rem; flex-wrap: wrap; grid-column: 1 / -1; padding: 1rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.school-stats div { display: flex; flex-direction: column; }
+.school-stats strong { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--navy); }
+.school-stats span { font-size: .78rem; color: var(--gray); }
+
+/* ── responsive header (fix horizontal overflow on mobile/tablet) ── */
+@media (max-width: 1023px) {
+  .sc-topbar { display: none; }
+  .sc-nav, .sc-header-actions { display: none !important; }
+  .sc-header-inner { justify-content: space-between; padding: .75rem 1rem; gap: 1rem; }
+  .sc-logo { font-size: 1.3rem; }
+  .sc-logo-icon { width: 34px; height: 34px; }
+  .sc-hero { min-height: 360px; }
+}
+
+@media (max-width: 640px) {
+  .sc-header-inner { padding: .65rem .9rem; }
+  .sc-search-box { width: 94%; padding: 4px 4px 4px 14px; flex-wrap: wrap; border-radius: 18px; gap: 6px; }
+  .sc-search-box .sb-input { flex-basis: 100%; padding: 6px 4px; }
+  .sc-search-box button { flex: 1; justify-content: center; }
+  .sc-feature-strip { padding: 1rem; gap: .5rem; overflow-x: auto; flex-wrap: nowrap; }
+  .sc-section { padding: 2.5rem 1rem; }
+  .sc-inner { padding: 0 1rem; }
+  .sc-advert { padding: 1.5rem; }
+  .sc-advert p { font-size: 1.1rem; }
+}
+
+/* Make the header action wrapper targetable without touching inline styles. */
+.sc-header-inner > div:last-of-type { flex-shrink: 0; }
+@media (max-width: 1023px) { .sc-header-inner > div:last-of-type { display: none; } }
