@@ -152,7 +152,7 @@ export function SiteFooter() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600 font-sans">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-sans">
           <div className="flex items-center gap-3">
             <span>© {year} {brand.siteName}. All rights reserved.</span>
             <span className="hidden sm:inline text-slate-700">•</span>

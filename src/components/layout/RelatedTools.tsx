@@ -106,7 +106,7 @@ export function RelatedTools({ currentTool, title = 'Recommended Tools' }: Relat
               <h4 className="font-semibold text-brand-dark group-hover:text-brand-red transition-colors">
                 {toolDisplayNames[slug] || slug}
               </h4>
-              <ArrowRight className="w-4 h-4 text-gray-400 group-hover:text-brand-red group-hover:translate-x-1 transition-all" />
+              <ArrowRight className="w-4 h-4 text-gray-500 group-hover:text-brand-red group-hover:translate-x-1 transition-all" />
             </div>
             <p className="text-xs text-gray-500 leading-relaxed">
               {toolDescriptions[slug] || ''}

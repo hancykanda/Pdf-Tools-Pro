@@ -18,7 +18,7 @@ export function PageHeader({ title, description, icon: Icon }: { title: string; 
         </div>
       )}
       <div>
-        <h1 className="font-display font-bold text-2xl text-brand-dark">{title}</h1>
+        <h1 className="font-display font-bold text-2xl text-green-800">{title}</h1>
         {description && <p className="text-gray-500 text-sm">{description}</p>}
       </div>
     </div>
@@ -58,9 +58,9 @@ export function UploadZone({
         input.click();
       }}
     >
-      <Icon className="w-12 h-12 text-gray-400 mx-auto mb-4" />
+      <Icon className="w-12 h-12 text-gray-500 mx-auto mb-4" />
       <p className="text-gray-700 font-medium mb-1">{title}</p>
-      <p className="text-gray-400 text-sm">{subtitle}</p>
+      <p className="text-gray-500 text-sm">{subtitle}</p>
     </div>
   );
 }
@@ -123,7 +123,7 @@ export function AuthLayout({ children, title, subtitle, href, linkText }: { chil
               PDF<span className="font-quintessential font-bold text-brand-red ml-1">Master</span>
             </span>
           </Link>
-          <h2 className="font-display font-bold text-3xl text-gray-900">{title}</h2>
+          <h2 className="font-display font-bold text-3xl text-green-800">{title}</h2>
           {subtitle && (
             <p className="mt-2 text-sm text-gray-600">
               {subtitle}{' '}

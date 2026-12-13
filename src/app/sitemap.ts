@@ -15,8 +15,8 @@ const TOOLS = [
   'scan-to-pdf', 'summarize-pdf', 'translate-pdf', 'pdf-to-markdown',
 ];
 
-/** Static pages with no DB record: use a fixed, honest build-independent date. */
-const STATIC_LASTMOD = new Date('2026-12-12T00:00:00.000Z');
+/** Static pages with no DB record: use the build timestamp as lastmod. */
+const STATIC_LASTMOD = new Date();
 
 function entry(path: string, lastModified: Date, changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'], priority: number): MetadataRoute.Sitemap[number] {
   return { url: `${SITE_URL}${path}`, lastModified, changeFrequency, priority };
@@ -37,19 +37,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       where: { title: { not: '' } },
       select: { id: true, level: true, subject: true, year: true, title: true, updatedAt: true, paperUrl: true },
       orderBy: { updatedAt: 'desc' },
-      take: 5000,
+      take: 10000,
     }).catch(() => []),
     prisma.resource.findMany({
       where: { published: true },
       select: { id: true, category: true, updatedAt: true },
       orderBy: { updatedAt: 'desc' },
-      take: 5000,
+      take: 10000,
     }).catch(() => []),
     prisma.school.findMany({
       where: { published: true },
       select: { slug: true, updatedAt: true },
       orderBy: { updatedAt: 'desc' },
-      take: 5000,
+      take: 10000,
     }).catch(() => []),
   ]);
 
@@ -77,7 +77,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       return entry(`${prefix}/${r.id}`, r.updatedAt, 'monthly', 0.6);
     }),
     ...SCHOOL_TYPES.map((t) => entry(`/schools/${schoolTypeSlug(t)}`, STATIC_LASTMOD, 'monthly', 0.6)),
-    entry('/schools/search', STATIC_LASTMOD, 'monthly', 0.6),
     ...schools.map((s) => entry(`/schools/school/${s.slug}`, s.updatedAt, 'monthly', 0.6)),
   ];
 }

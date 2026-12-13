@@ -61,11 +61,11 @@ function ProcessingModalContent({
           <div className="flex items-center justify-center w-9 h-9 bg-orange-500 text-white rounded-xl">
             <FileText className="w-5 h-5" />
           </div>
-          <span className="text-lg font-bold text-gray-900">PDF Master</span>
+          <span className="text-lg font-bold text-gray-900">ZevPdf</span>
         </div>
 
         {/* Big red spinner */}
-        <Spinner size={56} color="#e11d48" className="mb-5" />
+        <Spinner size={56} color="#15803d" className="mb-5" />
 
         <p className="font-display font-bold text-lg text-brand-dark">{message}</p>
         <p className="text-sm text-gray-500 mt-1 leading-relaxed">

@@ -4,18 +4,21 @@ import { useRef } from 'react';
 import { ReactNode } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, TrendingUp, ArrowUp, ArrowDown } from 'lucide-react';
+import { ToolInfoSection } from './ToolInfoSection';
 
 export function ToolPageShell({
   title,
   description,
   icon: Icon,
   popular,
+  slug,
   children,
 }: {
   title: string;
   description?: string;
   icon?: React.ComponentType<{ className?: string }>;
   popular?: boolean;
+  slug?: string;
   children: ReactNode;
 }) {
   return (
@@ -62,6 +65,7 @@ export function ToolPageShell({
       <main className="flex-grow py-8 sm:py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {children}
+          {slug && <ToolInfoSection slug={slug} />}
         </div>
       </main>
     </div>
@@ -124,7 +128,7 @@ export function ToolUploadZone({
         <Icon className="w-10 h-10" />
       </div>
       <p className="text-gray-700 font-semibold mb-1">{title}</p>
-      <p className="text-gray-400 text-sm">{subtitle}</p>
+      <p className="text-gray-500 text-sm">{subtitle}</p>
     </div>
   );
 }
@@ -216,7 +220,7 @@ export function FileItem({
         </div>
         <div className="overflow-hidden">
           <p className="text-sm font-semibold text-brand-dark truncate">{name}</p>
-          <p className="text-xs text-gray-400 mt-0.5">{size}</p>
+          <p className="text-xs text-gray-500 mt-0.5">{size}</p>
         </div>
       </div>
 
@@ -225,7 +229,7 @@ export function FileItem({
           <button
             onClick={onMoveUp}
             disabled={!canMoveUp}
-            className="p-1.5 text-gray-400 hover:text-brand-dark hover:bg-white rounded-lg border border-transparent disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
+            className="p-1.5 text-gray-500 hover:text-brand-dark hover:bg-white rounded-lg border border-transparent disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
             title="Move Up"
           >
             <ArrowUp className="w-4 h-4" />
@@ -235,7 +239,7 @@ export function FileItem({
           <button
             onClick={onMoveDown}
             disabled={!canMoveDown}
-            className="p-1.5 text-gray-400 hover:text-brand-dark hover:bg-white rounded-lg border border-transparent disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
+            className="p-1.5 text-gray-500 hover:text-brand-dark hover:bg-white rounded-lg border border-transparent disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
             title="Move Down"
           >
             <ArrowDown className="w-4 h-4" />
@@ -243,7 +247,7 @@ export function FileItem({
         )}
         <button
           onClick={onRemove}
-          className="p-1.5 text-gray-400 hover:text-red-600 hover:bg-white rounded-lg border border-transparent cursor-pointer"
+          className="p-1.5 text-gray-500 hover:text-red-600 hover:bg-white rounded-lg border border-transparent cursor-pointer"
           title="Remove"
         >
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
