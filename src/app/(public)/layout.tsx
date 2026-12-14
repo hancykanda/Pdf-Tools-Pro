@@ -15,7 +15,7 @@ export default async function PublicLayout({ children }: { children: React.React
 
   return (
     <BrandingProvider initial={branding}>
-      <div className="min-h-screen flex flex-col bg-[#fdf9fb] text-brand-dark">
+      <div className="min-h-screen flex flex-col overflow-x-clip bg-[#fdf9fb] text-brand-dark">
         <SiteHeader />
         <main className="flex-grow">{children}</main>
         <SiteFooter />

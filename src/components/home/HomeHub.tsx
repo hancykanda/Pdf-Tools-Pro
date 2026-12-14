@@ -61,10 +61,10 @@ function SectionHeading({ eyebrow, title, subtitle }: { eyebrow: string; title: 
 
 function ListCard({ heading, items, seeAll, empty }: { heading: string; items: HubItem[]; seeAll: string; empty: string }) {
   return (
-    <Card className="border-[#ecd8e1] shadow-sm transition-shadow hover:shadow-md">
-      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-        <CardTitle className="font-display text-xl text-[#2a0a1a]">{heading}</CardTitle>
-        <Button asChild variant="link" size="sm" className="h-auto p-0 text-[#5c0632]">
+    <Card className="min-w-0 border-[#ecd8e1] shadow-sm transition-shadow hover:shadow-md">
+      <CardHeader className="flex flex-row items-center justify-between gap-2 space-y-0 pb-2">
+        <CardTitle className="min-w-0 font-display text-xl text-[#2a0a1a]">{heading}</CardTitle>
+        <Button asChild variant="link" size="sm" className="h-auto shrink-0 p-0 text-[#5c0632]">
           <Link href={seeAll}>Ona vyote <ArrowRight className="h-3.5 w-3.5" /></Link>
         </Button>
       </CardHeader>
@@ -75,7 +75,7 @@ function ListCard({ heading, items, seeAll, empty }: { heading: string; items: H
           <ul className="divide-y divide-[#f3e6ec]">
             {items.map((it) => (
               <li key={it.href + it.title}>
-                <Link href={it.href} className="group flex items-center justify-between gap-3 py-2.5">
+                <Link href={it.href} className="group flex min-w-0 items-center justify-between gap-3 py-2.5">
                   <span className="min-w-0">
                     <span className="block truncate text-sm font-semibold text-[#2a0a1a] group-hover:text-[#5c0632]">{it.title}</span>
                     {it.subtitle && <span className="block truncate text-xs text-[#8a6b7b]">{it.subtitle}</span>}
