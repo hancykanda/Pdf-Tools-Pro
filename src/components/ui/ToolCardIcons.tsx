@@ -3,7 +3,7 @@ import React from 'react';
 const icon = (file: string, alt: string): React.FC<{ className?: string }> =>
   function ToolIcon({ className }) {
     // eslint-disable-next-line @next/next/no-img-element -- static brand SVGs served from /public
-    return <img src={`/ilovepdf-icons/${file}.svg`} alt={alt} className={className} />;
+    return <img src={`/ilovepdf-icons/${file}.svg`} alt={alt} width={40} height={40} loading="lazy" className={className} />;
   };
 
 export const MergePdfIcon = icon('merge-pdf', 'Merge PDF');

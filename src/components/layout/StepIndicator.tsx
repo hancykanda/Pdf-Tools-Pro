@@ -43,7 +43,7 @@ export function StepIndicator({
                   className={`
                     w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300
                     ${isActive ? 'bg-brand-red text-white shadow-lg shadow-red-500/20 scale-110' : ''}
-                    ${isCompleted ? 'bg-green-50 text-green-600' : ''}
+                    ${isCompleted ? 'bg-[#fbf2f5] text-[#5c0632]' : ''}
                     ${!isActive && !isCompleted ? 'bg-gray-100 text-gray-500' : ''}
                   `}
                 >
@@ -53,7 +53,7 @@ export function StepIndicator({
                   className={`
                     text-xs font-semibold transition-colors
                     ${isActive ? 'text-brand-dark' : ''}
-                    ${isCompleted ? 'text-green-600' : ''}
+                    ${isCompleted ? 'text-[#5c0632]' : ''}
                     ${!isActive && !isCompleted ? 'text-gray-500' : ''}
                   `}
                 >

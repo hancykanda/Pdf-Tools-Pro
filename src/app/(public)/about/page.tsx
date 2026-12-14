@@ -9,7 +9,7 @@ export default function AboutPage() {
   return (
     <PageContainer>
       <Section>
-        <h1 className="font-display font-extrabold text-4xl text-green-800 mb-6">About ZevPdf</h1>
+        <h1 className="font-display font-extrabold text-4xl text-[#450425] mb-6">About ZevPdf</h1>
         <div className="space-y-5 text-gray-600 text-lg leading-relaxed">
           <p>
             ZevPdf is a free online document platform built for students, teachers and professionals

@@ -10,7 +10,7 @@ type LogoProps = {
 };
 
 /**
- * Single-line text logo: "Pdf Master" — "Pdf" in red, "Master" in black
+ * Single-line text logo: "ZevPdf" — "Zev" in red, "Pdf" in black
  * (white on dark). No icon; just the wordmark.
  */
 export function Logo({
@@ -18,13 +18,13 @@ export function Logo({
   textClassName = 'text-2xl',
   onDark = false,
 }: LogoProps) {
-  const masterColor = onDark ? '#F8FAFC' : '#111827';
+  const pdfColor = onDark ? '#F8FAFC' : '#111827';
   return (
     <span
       className={`inline-flex items-center whitespace-nowrap font-extrabold tracking-tight leading-none ${textClassName} ${className}`}
     >
-      <span style={{ color: '#E11D48' }}>Pdf</span>
-      <span className="mx-0.5" style={{ color: masterColor }}>Master</span>
+      <span style={{ color: '#5c0632' }}>Zev</span>
+      <span style={{ color: pdfColor }}>Pdf</span>
     </span>
   );
 }

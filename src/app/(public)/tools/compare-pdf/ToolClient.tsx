@@ -74,7 +74,7 @@ function Segments({ segments, text, tone }: { segments?: DiffSegment[]; text: st
           <mark
             key={index}
             className={`rounded px-0.5 ${
-              tone === 'left' ? 'bg-red-200/80 text-red-900' : 'bg-green-200/80 text-green-900'
+              tone === 'left' ? 'bg-red-200/80 text-red-900' : 'bg-[#ecd8e1]/80 text-[#450425]'
             }`}
           >
             {segment.text}
@@ -161,9 +161,9 @@ export default function ComparePdfPage() {
 
   const rowTone = (type: DiffRow['type'], side: 'left' | 'right') => {
     if (type === 'unchanged') return 'bg-white';
-    if (type === 'changed') return side === 'left' ? 'bg-red-50/70' : 'bg-green-50/70';
+    if (type === 'changed') return side === 'left' ? 'bg-red-50/70' : 'bg-[#fbf2f5]/70';
     if (type === 'removed') return side === 'left' ? 'bg-red-50' : 'bg-gray-50/60';
-    return side === 'right' ? 'bg-green-50' : 'bg-gray-50/60';
+    return side === 'right' ? 'bg-[#fbf2f5]' : 'bg-gray-50/60';
   };
 
   return (
@@ -205,11 +205,11 @@ export default function ComparePdfPage() {
                           onFiles={pick(slot.setter, slot.label.toLowerCase())}
                         />
                       ) : (
-                        <div className="p-4 bg-green-50 border border-green-100 rounded-2xl">
+                        <div className="p-4 bg-[#fbf2f5] border border-[#ecd8e1] rounded-2xl">
                           <div className="flex items-center gap-3 min-w-0">
-                            <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0" />
+                            <CheckCircle2 className="w-5 h-5 text-[#5c0632] shrink-0" />
                             <div className="min-w-0">
-                              <p className="text-sm font-semibold text-green-700 truncate">{slot.file.name}</p>
+                              <p className="text-sm font-semibold text-[#5c0632] truncate">{slot.file.name}</p>
                               <p className="text-xs text-gray-500">{formatSize(slot.file.size)}</p>
                             </div>
                           </div>
@@ -343,7 +343,7 @@ export default function ComparePdfPage() {
                   </div>
 
                   <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-green-50 text-green-700">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#fbf2f5] text-[#5c0632]">
                       <Plus className="w-3.5 h-3.5" /> {diff.summary.added} added
                     </span>
                     <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-red-50 text-red-700">

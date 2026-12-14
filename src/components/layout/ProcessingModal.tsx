@@ -65,7 +65,7 @@ function ProcessingModalContent({
         </div>
 
         {/* Big red spinner */}
-        <Spinner size={56} color="#15803d" className="mb-5" />
+        <Spinner size={56} color="#5c0632" className="mb-5" />
 
         <p className="font-display font-bold text-lg text-brand-dark">{message}</p>
         <p className="text-sm text-gray-500 mt-1 leading-relaxed">

@@ -9,7 +9,7 @@ export default function DisclaimerPage() {
   return (
     <PageContainer>
       <Section>
-        <h1 className="font-display font-extrabold text-4xl text-green-800 mb-6">Disclaimer</h1>
+        <h1 className="font-display font-extrabold text-4xl text-[#450425] mb-6">Disclaimer</h1>
         <div className="space-y-5 text-gray-600 text-lg leading-relaxed">
           <p>
             The information and materials provided on ZevPdf are for general educational and

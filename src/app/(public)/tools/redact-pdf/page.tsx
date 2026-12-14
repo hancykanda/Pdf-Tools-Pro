@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
+import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import RedactPdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
@@ -8,4 +9,4 @@ export const metadata: Metadata = pageMetadata({
   path: '/tools/redact-pdf',
 });
 
-export default function Page() { return <RedactPdfPage />; }
+export default function Page() { return (<><RedactPdfPage /><ToolHowTo slug="redact-pdf" /></>); }

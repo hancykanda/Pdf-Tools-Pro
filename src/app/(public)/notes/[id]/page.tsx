@@ -5,8 +5,12 @@ import { ArrowLeft, Download } from 'lucide-react';
 import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
 import { LangSetter } from '@/components/seo/LangSetter';
+import { fetchResourceStaticParams } from '@/lib/publicStaticParams';
 
-export const dynamic = 'force-dynamic';
+
+export async function generateStaticParams() {
+  return fetchResourceStaticParams(1000);
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
@@ -35,7 +39,7 @@ export default async function ReadResourcePage({ params }: { params: Promise<{ i
         <ArrowLeft className="w-4 h-4 transform group-hover:-translate-x-1 transition-transform" /> Back to Notes
       </Link>
       <article className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 sm:p-10">
-        <h1 className="font-display font-extrabold text-3xl text-green-800 mb-3">{resource.title}</h1>
+        <h1 className="font-display font-extrabold text-3xl text-[#450425] mb-3">{resource.title}</h1>
         <p className="text-sm text-gray-500 mb-6">
           {resource.level.replace(/-/g, ' ')} · {resource.subject} · {resource.medium} medium
         </p>
@@ -48,9 +52,9 @@ export default async function ReadResourcePage({ params }: { params: Promise<{ i
         {resource.contentHtml ? (
           <div
             className="prose prose-gray max-w-none text-gray-800 leading-relaxed text-sm sm:text-base
-              [&_h1]:font-display [&_h1]:text-2xl [&_h1]:font-bold [&_h1]:text-green-800 [&_h1]:mt-8 [&_h1]:mb-3
-              [&_h2]:font-display [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-green-800 [&_h2]:mt-8 [&_h2]:mb-3
-              [&_h3]:font-display [&_h3]:text-lg [&_h3]:font-bold [&_h3]:text-green-800 [&_h3]:mt-6 [&_h3]:mb-2
+              [&_h1]:font-display [&_h1]:text-2xl [&_h1]:font-bold [&_h1]:text-[#450425] [&_h1]:mt-8 [&_h1]:mb-3
+              [&_h2]:font-display [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-[#450425] [&_h2]:mt-8 [&_h2]:mb-3
+              [&_h3]:font-display [&_h3]:text-lg [&_h3]:font-bold [&_h3]:text-[#450425] [&_h3]:mt-6 [&_h3]:mb-2
               [&_h4]:font-semibold [&_h4]:text-base [&_h4]:mt-5 [&_h4]:mb-2
               [&_p]:mb-4 [&_strong]:font-bold [&_b]:font-bold
               [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:mb-4 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:mb-4

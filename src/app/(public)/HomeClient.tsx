@@ -91,14 +91,14 @@ const tools = [
 ];
 
 const featureStats = [
-  { id: 'tools', title: '30+ PDF Tools', subtitle: 'Plus notes, books & papers', icon: Sliders, bg: 'bg-green-50 text-green-700', iconBg: 'bg-green-500/10' },
+  { id: 'tools', title: '30+ PDF Tools', subtitle: 'Plus notes, books & papers', icon: Sliders, bg: 'bg-[#fbf2f5] text-[#5c0632]', iconBg: 'bg-[#5c0632]/10' },
   { id: 'privacy', title: 'Private by design', subtitle: 'Files are not retained after processing', icon: ShieldCheck, bg: 'bg-emerald-50 text-emerald-600', iconBg: 'bg-emerald-500/10' },
   { id: 'uploads', title: 'No account needed', subtitle: 'Use the free tools as a guest', icon: LockKeyhole, bg: 'bg-blue-50 text-blue-600', iconBg: 'bg-blue-500/10' },
   { id: 'cost', title: 'Free to use', subtitle: 'Daily guest download allowance', icon: Sparkles, bg: 'bg-purple-50 text-purple-600', iconBg: 'bg-purple-500/10' },
 ];
 
 const whyFeatures = [
-  { id: 'private', title: 'Private by design', desc: 'Your files are sent to ZevPdf for processing and are not kept after the task finishes.', icon: LockKeyhole, iconBg: 'bg-green-50 text-green-600' },
+  { id: 'private', title: 'Private by design', desc: 'Your files are sent to ZevPdf for processing and are not kept after the task finishes.', icon: LockKeyhole, iconBg: 'bg-[#fbf2f5] text-[#5c0632]' },
   { id: 'ai', title: 'AI-Powered', desc: 'Smart document parsing, AI editing, OCR, and automated exam generation for educators.', icon: BrainCircuit, iconBg: 'bg-purple-50 text-purple-600' },
   { id: 'edu', title: 'Educator Focused', desc: 'Purpose-built tools for teachers: question banks, exam headers, lesson plans, and paper management.', icon: School, iconBg: 'bg-blue-50 text-blue-600' },
   { id: 'fast', title: 'Fast results', desc: 'Process your files online and download the result in a few steps.', icon: Zap, iconBg: 'bg-amber-50 text-amber-600' },
@@ -151,12 +151,12 @@ export default function HomeClient() {
 
           {/* Service links */}
           <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch justify-center gap-2 mb-8">
-            <Link href="/tools" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#1b5e20] text-white text-sm font-semibold hover:bg-[#144816] transition-colors">PDF Tools</Link>
-            <Link href="/past-papers" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#1b5e20] text-white text-sm font-semibold hover:bg-[#144816] transition-colors">Past Papers</Link>
-            <Link href="/notes" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#1b5e20] text-white text-sm font-semibold hover:bg-[#144816] transition-colors">Study Notes</Link>
-            <Link href="/books" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#1b5e20] text-white text-sm font-semibold hover:bg-[#144816] transition-colors">TIE Books</Link>
-            <Link href="/books-analysis" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#1b5e20] text-white text-sm font-semibold hover:bg-[#144816] transition-colors">Book Analysis</Link>
-            <Link href="/search" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#1b5e20] text-white text-sm font-semibold hover:bg-[#144816] transition-colors">Search</Link>
+            <Link href="/tools" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#5c0632] text-white text-sm font-semibold hover:bg-[#450425] transition-colors">PDF Tools</Link>
+            <Link href="/past-papers" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#5c0632] text-white text-sm font-semibold hover:bg-[#450425] transition-colors">Past Papers</Link>
+            <Link href="/notes" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#5c0632] text-white text-sm font-semibold hover:bg-[#450425] transition-colors">Study Notes</Link>
+            <Link href="/books" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#5c0632] text-white text-sm font-semibold hover:bg-[#450425] transition-colors">TIE Books</Link>
+            <Link href="/books-analysis" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#5c0632] text-white text-sm font-semibold hover:bg-[#450425] transition-colors">Book Analysis</Link>
+            <Link href="/search" className="flex items-center justify-center w-full sm:w-auto px-3 py-2.5 bg-[#5c0632] text-white text-sm font-semibold hover:bg-[#450425] transition-colors">Search</Link>
           </div>
 
           {/* Search */}

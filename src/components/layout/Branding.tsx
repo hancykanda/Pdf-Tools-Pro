@@ -6,14 +6,18 @@ export type Branding = {
   siteName: string;
   siteTagline: string;
   siteLogoUrl: string;
+  siteLogoLightUrl: string;
+  siteLogoDarkUrl: string;
   sitePrimaryColor: string;
 };
 
 const DEFAULT_BRANDING: Branding = {
-  siteName: 'PDF Master',
+  siteName: 'ZevPdf',
   siteTagline: 'Pro Document Platform',
   siteLogoUrl: '',
-  sitePrimaryColor: '#E11D48',
+  siteLogoLightUrl: '',
+  siteLogoDarkUrl: '',
+  sitePrimaryColor: '#5c0632',
 };
 
 const BrandingContext = React.createContext<Branding>(DEFAULT_BRANDING);
@@ -30,8 +34,12 @@ export function BrandingProvider({
   children: React.ReactNode;
 }) {
   const [branding, setBranding] = React.useState<Branding>({ ...DEFAULT_BRANDING, ...initial });
+  // When the server already provided branding (e.g. the public layout renders
+  // it), we do not refetch on mount — this avoids the wordmark → logo flash.
+  const hasServerBranding = React.useRef(initial != null);
 
   React.useEffect(() => {
+    if (hasServerBranding.current) return;
     let cancelled = false;
     fetch('/api/public/branding')
       .then((r) => (r.ok ? r.json() : null))

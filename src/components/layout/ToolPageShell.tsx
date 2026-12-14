@@ -185,7 +185,7 @@ export function ToolAlert({ type = 'error', children }: { type?: 'error' | 'succ
   return (
     <div
       className={`flex items-center gap-2 px-4 py-3 rounded-xl text-sm ${
-        type === 'error' ? 'bg-red-50 text-red-700' : 'bg-green-50 text-green-700'
+        type === 'error' ? 'bg-red-50 text-red-700' : 'bg-[#fbf2f5] text-[#5c0632]'
       }`}
     >
       {children}

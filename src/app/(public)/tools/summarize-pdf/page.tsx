@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
+import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import AISummarizerPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
@@ -8,4 +9,4 @@ export const metadata: Metadata = pageMetadata({
   path: '/tools/summarize-pdf',
 });
 
-export default function Page() { return <AISummarizerPage />; }
+export default function Page() { return (<><AISummarizerPage /><ToolHowTo slug="summarize-pdf" /></>); }

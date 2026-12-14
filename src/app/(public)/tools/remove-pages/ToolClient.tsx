@@ -172,11 +172,11 @@ function RemovePagesContent() {
                     onFiles={handleFiles}
                   />
                 ) : (
-                  <div className="flex items-center gap-3 p-4 bg-green-50 border border-green-100 rounded-2xl">
-                    <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0" />
+                  <div className="flex items-center gap-3 p-4 bg-[#fbf2f5] border border-[#ecd8e1] rounded-2xl">
+                    <CheckCircle2 className="w-5 h-5 text-[#5c0632] shrink-0" />
                     <div className="min-w-0 flex-1">
-                      <p className="text-sm font-semibold text-green-700 truncate">{file.name}</p>
-                      <p className="text-xs text-green-600/80 mt-0.5">
+                      <p className="text-sm font-semibold text-[#5c0632] truncate">{file.name}</p>
+                      <p className="text-xs text-[#5c0632]/80 mt-0.5">
                         {formatSize(file.size)}
                         {pageCount > 0 && ` · ${pageCount} page${pageCount === 1 ? '' : 's'}`}
                       </p>
@@ -333,8 +333,8 @@ function RemovePagesContent() {
           {step === 'download' && result && (
             <div className="space-y-6">
               <ToolCard className="text-center py-12 sm:py-16">
-                <div className="w-20 h-20 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <CheckCircle2 className="w-10 h-10 text-green-600" />
+                <div className="w-20 h-20 bg-[#fbf2f5] rounded-full flex items-center justify-center mx-auto mb-6">
+                  <CheckCircle2 className="w-10 h-10 text-[#5c0632]" />
                 </div>
                 <h2 className="font-display font-bold text-2xl sm:text-3xl text-brand-dark mb-3">Pages Removed!</h2>
                 <p className="text-gray-500 text-sm sm:text-base mb-8 max-w-md mx-auto leading-relaxed">

@@ -23,15 +23,15 @@ export default function BlogPage() {
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="group block border border-gray-200 rounded-xl p-6 hover:border-green-700 hover:shadow-md transition-all"
+              className="group block border border-gray-200 rounded-xl p-6 hover:border-[#c8a45c] hover:shadow-md transition-all"
             >
               <div className="flex items-center gap-3 text-xs text-gray-500 mb-3">
-                <span className="inline-flex items-center gap-1 text-green-700 font-semibold uppercase tracking-wide">
+                <span className="inline-flex items-center gap-1 text-[#5c0632] font-semibold uppercase tracking-wide">
                   <BookOpen className="w-4 h-4" /> {post.category}
                 </span>
                 <span className="inline-flex items-center gap-1"><Clock className="w-3.5 h-3.5" /> {post.readTime}</span>
               </div>
-              <h2 className="font-display text-xl font-bold text-brand-dark mb-2 group-hover:text-green-800 transition-colors">
+              <h2 className="font-display text-xl font-bold text-brand-dark mb-2 group-hover:text-[#450425] transition-colors">
                 {post.title}
               </h2>
               <p className="text-sm text-gray-600 leading-relaxed mb-4">{post.excerpt}</p>
@@ -39,7 +39,7 @@ export default function BlogPage() {
                 <span className="inline-flex items-center gap-1 text-xs text-gray-400">
                   <Calendar className="w-3.5 h-3.5" /> {post.date}
                 </span>
-                <span className="inline-flex items-center gap-1 text-sm font-semibold text-green-800">
+                <span className="inline-flex items-center gap-1 text-sm font-semibold text-[#450425]">
                   Read article <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </span>
               </div>

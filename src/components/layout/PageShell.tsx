@@ -18,7 +18,7 @@ export function PageHeader({ title, description, icon: Icon }: { title: string; 
         </div>
       )}
       <div>
-        <h1 className="font-display font-bold text-2xl text-green-800">{title}</h1>
+        <h1 className="font-display font-bold text-2xl text-[#450425]">{title}</h1>
         {description && <p className="text-gray-500 text-sm">{description}</p>}
       </div>
     </div>
@@ -101,7 +101,7 @@ export function Alert({ type = 'error', children }: { type?: 'error' | 'success'
   const styles =
     type === 'error'
       ? 'flex items-center gap-2 bg-red-50 text-red-700 px-4 py-3 rounded-xl text-sm'
-      : 'flex items-center gap-2 bg-green-50 text-green-700 px-4 py-3 rounded-xl text-sm';
+      : 'flex items-center gap-2 bg-[#fbf2f5] text-[#5c0632] px-4 py-3 rounded-xl text-sm';
 
   return <div className={styles}>{children}</div>;
 }
@@ -123,7 +123,7 @@ export function AuthLayout({ children, title, subtitle, href, linkText }: { chil
               PDF<span className="font-quintessential font-bold text-brand-red ml-1">Master</span>
             </span>
           </Link>
-          <h2 className="font-display font-bold text-3xl text-green-800">{title}</h2>
+          <h2 className="font-display font-bold text-3xl text-[#450425]">{title}</h2>
           {subtitle && (
             <p className="mt-2 text-sm text-gray-600">
               {subtitle}{' '}

@@ -63,7 +63,7 @@ const otherLinks = [
 export function SiteFooter() {
   const brand = useBranding();
   const logoSrc = brand.siteLogoDarkUrl || brand.siteLogoUrl;
-  const accent = brand.sitePrimaryColor || '#15803d';
+  const accent = brand.sitePrimaryColor || '#c8a45c';
   const year = new Date().getFullYear();
   const [showTop, setShowTop] = useState(false);
 
@@ -76,11 +76,11 @@ export function SiteFooter() {
 
   return (
     <>
-    <footer className="bg-slate-950 text-slate-400 border-t border-slate-800 relative overflow-hidden">
+    <footer className="bg-[#2a0a1a] text-white/70 border-t border-white/10 relative overflow-hidden">
       <div className="h-1 w-full bg-gradient-to-r from-brand-red to-brand-orange" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800/80">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10/80">
           {/* Brand Column */}
           <div className="lg:col-span-2 space-y-5">
              <Link href="/" className="flex items-center gap-2.5 group text-left">
@@ -91,12 +91,12 @@ export function SiteFooter() {
                  <Logo onDark textClassName="text-2xl" />
                )}
              </Link>
-            <p className="text-xs text-slate-400 max-w-sm leading-relaxed font-sans">
+            <p className="text-xs text-white/70 max-w-sm leading-relaxed font-sans">
               Professional PDF tools for everyone. Free tools for daily use, premium AI-powered workspace for educators.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-2">
-              <div className="inline-flex items-center gap-1.5 bg-slate-900 border border-slate-800 rounded-full px-3 py-1 text-[11px] font-medium text-amber-400">
+              <div className="inline-flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-full px-3 py-1 text-[11px] font-medium text-amber-400">
                 <Sparkles className="w-3 h-3 text-amber-400" />
                 <span>Document Engine</span>
               </div>
@@ -112,7 +112,7 @@ export function SiteFooter() {
             <ul className="space-y-2 text-xs font-sans">
               {tools.slice(0, 5).map((tool) => (
                 <li key={tool.name}>
-                  <Link href={tool.href} className="hover:text-brand-red text-slate-400 transition-colors">
+                  <Link href={tool.href} className="hover:text-[#e7cfa8] text-white/70 transition-colors">
                     {tool.name}
                   </Link>
                 </li>
@@ -127,11 +127,11 @@ export function SiteFooter() {
               <span>Converters & Security</span>
             </p>
             <ul className="space-y-2 text-xs font-sans">
-              <li><Link href="/tools/word-to-pdf" className="hover:text-emerald-400 text-slate-400 transition-colors">Word to PDF</Link></li>
-              <li><Link href="/tools/pdf-to-word" className="hover:text-emerald-400 text-slate-400 transition-colors">PDF to Word</Link></li>
-              <li><Link href="/tools/jpg-to-pdf" className="hover:text-emerald-400 text-slate-400 transition-colors">JPG to PDF</Link></li>
-              <li><Link href="/tools/pdf-to-jpg" className="hover:text-emerald-400 text-slate-400 transition-colors">PDF to JPG</Link></li>
-              <li><Link href="/tools/compress" className="hover:text-emerald-400 text-slate-400 transition-colors">Compress PDF</Link></li>
+              <li><Link href="/tools/word-to-pdf" className="hover:text-[#e7cfa8] text-white/70 transition-colors">Word to PDF</Link></li>
+              <li><Link href="/tools/pdf-to-word" className="hover:text-[#e7cfa8] text-white/70 transition-colors">PDF to Word</Link></li>
+              <li><Link href="/tools/jpg-to-pdf" className="hover:text-[#e7cfa8] text-white/70 transition-colors">JPG to PDF</Link></li>
+              <li><Link href="/tools/pdf-to-jpg" className="hover:text-[#e7cfa8] text-white/70 transition-colors">PDF to JPG</Link></li>
+              <li><Link href="/tools/compress" className="hover:text-[#e7cfa8] text-white/70 transition-colors">Compress PDF</Link></li>
             </ul>
           </div>
 
@@ -144,7 +144,7 @@ export function SiteFooter() {
             <ul className="space-y-2 text-xs font-sans">
               {otherLinks.map((link) => (
                 <li key={link.name}>
-                  <Link href={link.href} className="hover:text-indigo-400 text-slate-400 transition-colors">
+                  <Link href={link.href} className="hover:text-[#e7cfa8] text-white/70 transition-colors">
                     {link.name}
                   </Link>
                 </li>
@@ -154,11 +154,11 @@ export function SiteFooter() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-sans">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70 font-sans">
           <div className="flex items-center gap-3">
             <span>© {year} {brand.siteName}. All rights reserved.</span>
             <span className="hidden sm:inline text-slate-700">•</span>
-            <span className="hidden sm:inline text-slate-400">Crafted for Educators & Professionals</span>
+            <span className="hidden sm:inline text-white/70">Crafted for Educators & Professionals</span>
           </div>
 
           <div />
@@ -170,7 +170,7 @@ export function SiteFooter() {
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         aria-label="Scroll back to top"
         title="Back to top"
-        className="fixed bottom-5 right-5 z-50 p-3 rounded-full bg-[#1b5e20] text-white shadow-lg hover:bg-[#144816] transition-colors"
+        className="fixed bottom-5 right-5 z-50 p-3 rounded-full bg-[#5c0632] text-white shadow-lg hover:bg-[#450425] transition-colors"
       >
         <ArrowUp className="w-5 h-5" />
       </button>

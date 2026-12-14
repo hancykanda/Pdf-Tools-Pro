@@ -46,7 +46,7 @@ function passwordStrength(password: string): { label: string; score: number; col
   if (score <= 2) return { label: 'Weak', score, color: 'bg-red-500' };
   if (score <= 3) return { label: 'Fair', score, color: 'bg-amber-500' };
   if (score === 4) return { label: 'Good', score, color: 'bg-lime-500' };
-  return { label: 'Strong', score, color: 'bg-green-600' };
+  return { label: 'Strong', score, color: 'bg-[#5c0632]' };
 }
 
 export default function ProtectPdfPage() {
@@ -213,10 +213,10 @@ export default function ProtectPdfPage() {
                   />
                 ) : (
                   <div className="space-y-4">
-                    <div className="flex items-center justify-between p-4 bg-green-50 border border-green-100 rounded-2xl">
+                    <div className="flex items-center justify-between p-4 bg-[#fbf2f5] border border-[#ecd8e1] rounded-2xl">
                       <div className="flex items-center gap-3 min-w-0">
-                        <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0" />
-                        <span className="text-sm font-semibold text-green-700 truncate">{file.name}</span>
+                        <CheckCircle2 className="w-5 h-5 text-[#5c0632] shrink-0" />
+                        <span className="text-sm font-semibold text-[#5c0632] truncate">{file.name}</span>
                       </div>
                       <span className="text-xs text-gray-500 shrink-0">{formatSize(file.size)}</span>
                     </div>
@@ -400,8 +400,8 @@ export default function ProtectPdfPage() {
           {step === 'download' && (
             <div className="space-y-6">
               <ToolCard className="text-center py-12 sm:py-16">
-                <div className="w-20 h-20 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <CheckCircle2 className="w-10 h-10 text-green-600" />
+                <div className="w-20 h-20 bg-[#fbf2f5] rounded-full flex items-center justify-center mx-auto mb-6">
+                  <CheckCircle2 className="w-10 h-10 text-[#5c0632]" />
                 </div>
                 <h2 className="font-display font-bold text-2xl sm:text-3xl text-brand-dark mb-3">
                   PDF Protected Successfully!
@@ -414,14 +414,14 @@ export default function ProtectPdfPage() {
                   <span className="px-3 py-1.5 rounded-full bg-gray-100 text-gray-600 font-semibold">AES-256</span>
                   <span
                     className={`px-3 py-1.5 rounded-full font-semibold ${
-                      allowPrinting ? 'bg-green-50 text-green-700' : 'bg-red-50 text-red-700'
+                      allowPrinting ? 'bg-[#fbf2f5] text-[#5c0632]' : 'bg-red-50 text-red-700'
                     }`}
                   >
                     {allowPrinting ? 'Printing allowed' : 'Printing blocked'}
                   </span>
                   <span
                     className={`px-3 py-1.5 rounded-full font-semibold ${
-                      allowCopying ? 'bg-green-50 text-green-700' : 'bg-red-50 text-red-700'
+                      allowCopying ? 'bg-[#fbf2f5] text-[#5c0632]' : 'bg-red-50 text-red-700'
                     }`}
                   >
                     {allowCopying ? 'Copying allowed' : 'Copying blocked'}

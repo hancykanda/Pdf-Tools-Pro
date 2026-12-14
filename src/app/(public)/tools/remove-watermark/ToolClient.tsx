@@ -307,10 +307,10 @@ export default function RemoveWatermarkPage() {
                   />
                 ) : (
                   <div className="space-y-4">
-                    <div className="flex items-center justify-between p-4 bg-green-50 border border-green-100 rounded-2xl">
+                    <div className="flex items-center justify-between p-4 bg-[#fbf2f5] border border-[#ecd8e1] rounded-2xl">
                       <div className="flex items-center gap-3">
-                        <CheckCircle2 className="w-5 h-5 text-green-600" />
-                        <span className="text-sm font-semibold text-green-700">{file.name}</span>
+                        <CheckCircle2 className="w-5 h-5 text-[#5c0632]" />
+                        <span className="text-sm font-semibold text-[#5c0632]">{file.name}</span>
                       </div>
                       <span className="text-xs text-gray-500">{formatSize(file.size)}</span>
                     </div>
@@ -419,8 +419,8 @@ export default function RemoveWatermarkPage() {
                         onFiles={(files) => setLogo(files?.[0] || null)}
                       />
                     ) : (
-                      <div className="flex items-center justify-between p-3 bg-green-50 border border-green-100 rounded-xl">
-                        <span className="text-sm font-semibold text-green-700">{logo.name}</span>
+                      <div className="flex items-center justify-between p-3 bg-[#fbf2f5] border border-[#ecd8e1] rounded-xl">
+                        <span className="text-sm font-semibold text-[#5c0632]">{logo.name}</span>
                         <button
                           onClick={() => setLogo(null)}
                           className="text-xs font-semibold text-red-500 hover:text-red-700 cursor-pointer"
@@ -512,8 +512,8 @@ export default function RemoveWatermarkPage() {
           {step === 'download' && (
             <div className="space-y-6">
               <ToolCard className="text-center py-12 sm:py-16">
-                <div className="w-20 h-20 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <CheckCircle2 className="w-10 h-10 text-green-600" />
+                <div className="w-20 h-20 bg-[#fbf2f5] rounded-full flex items-center justify-center mx-auto mb-6">
+                  <CheckCircle2 className="w-10 h-10 text-[#5c0632]" />
                 </div>
                 <h2 className="font-display font-bold text-2xl sm:text-3xl text-brand-dark mb-3">
                   Cleaned File Ready!

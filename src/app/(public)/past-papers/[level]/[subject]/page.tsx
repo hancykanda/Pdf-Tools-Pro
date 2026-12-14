@@ -54,12 +54,12 @@ export default async function PastPaperSubjectPage({ params, searchParams }: Par
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <nav className="text-sm text-gray-500 mb-6" aria-label="Breadcrumb">
-        <Link href="/past-papers" className="hover:text-green-800">Past Papers</Link>
+        <Link href="/past-papers" className="hover:text-[#450425]">Past Papers</Link>
         <span className="mx-2">/</span>
-        <Link href={`/past-papers/${r.ls}`} className="hover:text-green-800">{r.level}</Link>
+        <Link href={`/past-papers/${r.ls}`} className="hover:text-[#450425]">{r.level}</Link>
         <span className="mx-2">/</span><span>{r.subject}</span>
       </nav>
-      <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-green-800 mb-3">
+      <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#450425] mb-3">
         {r.subject} Past Papers — {r.level}
       </h1>
       <p className="text-gray-600 mb-8 leading-relaxed">
@@ -68,7 +68,7 @@ export default async function PastPaperSubjectPage({ params, searchParams }: Par
       <ul className="space-y-3">
         {papers.map((p) => (
           <li key={p.id} className="bg-white border border-gray-200 rounded-lg p-4">
-            <a href={`/past-papers/${r.ls}/${r.ss}/${paperSlug(p.year, p.title)}`} className="font-semibold text-green-800 hover:underline">
+            <a href={`/past-papers/${r.ls}/${r.ss}/${paperSlug(p.year, p.title)}`} className="font-semibold text-[#450425] hover:underline">
               {p.year} — {p.title}
             </a>
             <p className="text-sm text-gray-500 mt-1">
@@ -80,9 +80,9 @@ export default async function PastPaperSubjectPage({ params, searchParams }: Par
       </ul>
       {totalPages > 1 && (
         <nav className="flex gap-4 mt-8" aria-label="Pagination">
-          {page > 1 && <a href={`/past-papers/${r.ls}/${r.ss}?page=${page - 1}`} className="text-green-800 font-semibold">Previous page</a>}
+          {page > 1 && <a href={`/past-papers/${r.ls}/${r.ss}?page=${page - 1}`} className="text-[#450425] font-semibold">Previous page</a>}
           <span className="text-gray-500">Page {page} of {totalPages}</span>
-          {page < totalPages && <a href={`/past-papers/${r.ls}/${r.ss}?page=${page + 1}`} className="text-green-800 font-semibold">Next page</a>}
+          {page < totalPages && <a href={`/past-papers/${r.ls}/${r.ss}?page=${page + 1}`} className="text-[#450425] font-semibold">Next page</a>}
         </nav>
       )}
     </div>

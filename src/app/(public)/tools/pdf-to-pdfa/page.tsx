@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
+import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import PdfToPdfaPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
@@ -8,4 +9,4 @@ export const metadata: Metadata = pageMetadata({
   path: '/tools/pdf-to-pdfa',
 });
 
-export default function Page() { return <PdfToPdfaPage />; }
+export default function Page() { return (<><PdfToPdfaPage /><ToolHowTo slug="pdf-to-pdfa" /></>); }

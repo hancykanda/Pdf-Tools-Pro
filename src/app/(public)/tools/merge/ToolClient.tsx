@@ -147,10 +147,10 @@ function MergePageContent() {
                   />
                 ) : (
                   <div className="space-y-4">
-                    <div className="flex items-center justify-between rounded-2xl border border-green-100 bg-green-50 p-4">
+                    <div className="flex items-center justify-between rounded-2xl border border-[#ecd8e1] bg-[#fbf2f5] p-4">
                       <div className="flex items-center gap-3">
-                        <CheckCircle2 className="w-5 h-5 text-green-600" />
-                        <span className="text-sm font-semibold text-green-700">
+                        <CheckCircle2 className="w-5 h-5 text-[#5c0632]" />
+                        <span className="text-sm font-semibold text-[#5c0632]">
                           {files.length} file{files.length !== 1 ? 's' : ''} selected
                         </span>
                       </div>
@@ -305,8 +305,8 @@ function MergePageContent() {
           {step === 'download' && result && (
             <div className="space-y-6">
               <ToolCard className="py-12 text-center sm:py-16">
-                <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-green-50">
-                  <CheckCircle2 className="w-10 h-10 text-green-600" />
+                <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-[#fbf2f5]">
+                  <CheckCircle2 className="w-10 h-10 text-[#5c0632]" />
                 </div>
                 <h2 className="font-display mb-3 text-2xl font-bold text-brand-dark sm:text-3xl">
                   PDFs Merged Successfully!

@@ -9,7 +9,7 @@ export default function TermsPage() {
   return (
     <PageContainer>
       <Section>
-        <h1 className="font-display font-extrabold text-4xl text-green-800 mb-6">Terms of Service</h1>
+        <h1 className="font-display font-extrabold text-4xl text-[#450425] mb-6">Terms of Service</h1>
 
         <p className="text-gray-600 text-lg leading-relaxed mb-4">
           Last updated: January 1, 2026

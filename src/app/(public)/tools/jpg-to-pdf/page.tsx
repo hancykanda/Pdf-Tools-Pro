@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
+import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import JpgToPdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
@@ -8,4 +9,4 @@ export const metadata: Metadata = pageMetadata({
   path: '/tools/jpg-to-pdf',
 });
 
-export default function Page() { return <JpgToPdfPage />; }
+export default function Page() { return (<><JpgToPdfPage /><ToolHowTo slug="jpg-to-pdf" /></>); }

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
+import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import UnlockPdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
@@ -8,4 +9,4 @@ export const metadata: Metadata = pageMetadata({
   path: '/tools/unlock-pdf',
 });
 
-export default function Page() { return <UnlockPdfPage />; }
+export default function Page() { return (<><UnlockPdfPage /><ToolHowTo slug="unlock-pdf" /></>); }

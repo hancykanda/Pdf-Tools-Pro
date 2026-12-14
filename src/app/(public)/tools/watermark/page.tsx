@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
+import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import WatermarkPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
@@ -8,4 +9,4 @@ export const metadata: Metadata = pageMetadata({
   path: '/tools/watermark',
 });
 
-export default function Page() { return <WatermarkPage />; }
+export default function Page() { return (<><WatermarkPage /><ToolHowTo slug="watermark" /></>); }

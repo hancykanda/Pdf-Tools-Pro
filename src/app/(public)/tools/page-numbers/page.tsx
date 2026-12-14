@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
+import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import PageNumbersPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
@@ -8,4 +9,4 @@ export const metadata: Metadata = pageMetadata({
   path: '/tools/page-numbers',
 });
 
-export default function Page() { return <PageNumbersPage />; }
+export default function Page() { return (<><PageNumbersPage /><ToolHowTo slug="page-numbers" /></>); }
