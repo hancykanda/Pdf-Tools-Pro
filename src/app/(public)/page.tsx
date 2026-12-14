@@ -4,6 +4,10 @@ import { pageMetadata } from '@/lib/seo';
 import { slugify, paperSlug } from '@/lib/slug';
 import { HomeHub, type HubItem } from '@/components/home/HomeHub';
 
+// The homepage renders live data and must always reference the current build's
+// hashed assets — never cache the HTML for long (prevents stale-CSS breakage).
+export const dynamic = 'force-dynamic';
+
 export const metadata: Metadata = {
   ...pageMetadata({
     title: 'ZevPDF - PDF Tools, Past Papers, Notes na Vitabu Bure',
