@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
+import { SchoolsCarousel, type CarouselSchool } from '@/components/schools/SchoolsCarousel';
 
 export type HubItem = { title: string; subtitle?: string; href: string };
 
@@ -19,6 +20,7 @@ type Props = {
   toolCards: { name: string; href: string; desc: string }[];
   schoolCount: number;
   counts: Counts;
+  schools: CarouselSchool[];
 };
 
 const services = [
@@ -91,7 +93,7 @@ function ListCard({ heading, items, seeAll, empty }: { heading: string; items: H
   );
 }
 
-export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount, counts }: Props) {
+export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount, counts, schools }: Props) {
   const stats = [
     { value: fmt(counts.papers), label: 'Past papers' },
     { value: fmt(counts.notes), label: 'Notes' },
@@ -181,6 +183,28 @@ export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount
               <p className="text-sm text-[#7a5a6a]">{s.label}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* SCHOOLS CAROUSEL */}
+      <section className="bg-[#fbf2f5] px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-16 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <Badge variant="secondary" className="mb-3 border-[#e6cfd9] bg-white uppercase tracking-[0.18em] text-[#a0134b]">Schools</Badge>
+              <h2 className="font-display text-3xl font-bold text-[#2a0a1a] sm:text-4xl">Explore schools in Tanzania</h2>
+              <p className="mt-2 text-sm text-[#7a5a6a]">Browse top-rated and popular schools from the directory.</p>
+            </div>
+            <Button asChild variant="outline" className="hidden rounded-xl border-[#d9beca] text-[#5c0632] hover:border-[#5c0632] hover:bg-white sm:inline-flex">
+              <Link href="/schools">Browse all schools <ArrowRight className="h-4 w-4" /></Link>
+            </Button>
+          </div>
+          <SchoolsCarousel schools={schools} />
+          <div className="mt-6 text-center sm:hidden">
+            <Button asChild variant="outline" className="rounded-xl border-[#d9beca] text-[#5c0632] hover:border-[#5c0632] hover:bg-white">
+              <Link href="/schools">Browse all schools <ArrowRight className="h-4 w-4" /></Link>
+            </Button>
+          </div>
         </div>
       </section>
 

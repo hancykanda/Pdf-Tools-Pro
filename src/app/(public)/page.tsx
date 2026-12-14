@@ -35,8 +35,12 @@ async function data(): Promise<{
   toolCards: typeof POPULAR_TOOLS;
   schoolCount: number;
   counts: { papers: number; notes: number; books: number; analyses: number; tools: number };
+  schools: {
+    slug: string; name: string; type: string; region: string; district: string | null;
+    logoUrl: string | null; coverUrl: string | null; ratingAvg: number; ratingCount: number;
+  }[];
 }> {
-  const [papers, notes, books, analyses, schoolCount, paperCount, noteCount, bookCount, analysisCount] = await Promise.all([
+  const [papers, notes, books, analyses, schoolCount, paperCount, noteCount, bookCount, analysisCount, schools] = await Promise.all([
     prisma.pastPaper
       .findMany({
         select: { level: true, subject: true, year: true, title: true },
@@ -58,6 +62,14 @@ async function data(): Promise<{
     prisma.resource.count({ where: { published: true, category: 'note' } }).catch(() => 0),
     prisma.resource.count({ where: { published: true, category: 'book' } }).catch(() => 0),
     prisma.resource.count({ where: { published: true, category: 'book_analysis' } }).catch(() => 0),
+    prisma.school
+      .findMany({
+        where: { published: true },
+        select: { slug: true, name: true, type: true, region: true, district: true, logoUrl: true, coverUrl: true, ratingAvg: true, ratingCount: true },
+        orderBy: [{ featured: 'desc' }, { ratingCount: 'desc' }, { ratingAvg: 'desc' }, { name: 'asc' }],
+        take: 12,
+      })
+      .catch(() => []),
   ]);
 
   return {
@@ -72,6 +84,7 @@ async function data(): Promise<{
     toolCards: POPULAR_TOOLS,
     schoolCount,
     counts: { papers: paperCount, notes: noteCount, books: bookCount, analyses: analysisCount, tools: POPULAR_TOOLS.length },
+    schools,
   };
 }
 
