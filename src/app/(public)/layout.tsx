@@ -1,6 +1,5 @@
 import SiteHeader from '@/components/layout/SiteHeader';
 import { SiteFooter } from '@/components/layout/SiteFooter';
-import { AdSlot } from '@/components/layout/AdSlot';
 import { BrandingProvider } from '@/components/layout/Branding';
 import { getSiteBranding } from '@/lib/settings';
 
@@ -18,20 +17,7 @@ export default async function PublicLayout({ children }: { children: React.React
     <BrandingProvider initial={branding}>
       <div className="min-h-screen flex flex-col bg-[#fdf9fb] text-brand-dark">
         <SiteHeader />
-
-        {/* Reserved ad space — activate with an AdSense unit after approval. */}
-        <div className="px-4 sm:px-6 lg:px-8 py-3">
-          <AdSlot format="banner" />
-        </div>
-
-        {/* Main Content */}
         <main className="flex-grow">{children}</main>
-
-        {/* Reserved ad space — activate with an AdSense unit after approval. */}
-        <div className="px-4 sm:px-6 lg:px-8 py-6">
-          <AdSlot format="responsive" />
-        </div>
-
         <SiteFooter />
       </div>
     </BrandingProvider>
