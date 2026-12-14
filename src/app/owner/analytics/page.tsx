@@ -10,7 +10,7 @@ export default async function OwnerAnalyticsPage() {
 
   const school = await prisma.school.findFirst({
     where: { ownerId: user.id },
-    select: { id: true, name: true, ratingAvg: true, ratingCount: true, viewCount: true },
+    select: { id: true, name: true, ratingAvg: true, ratingCount: true, viewCount: true, contactClicks: true },
   });
   if (!school) {
     return (
@@ -29,6 +29,7 @@ export default async function OwnerAnalyticsPage() {
 
   const stats = [
     { label: 'Profile views', value: school.viewCount, icon: Eye, sub: 'all time' },
+    { label: 'Contact clicks', value: school.contactClicks, icon: MessageSquare, sub: 'calls / email / website' },
     { label: 'Total ratings', value: school.ratingCount, icon: Star, sub: 'all time' },
     { label: 'Average rating', value: school.ratingCount ? school.ratingAvg.toFixed(1) : '—', icon: TrendingUp, sub: 'out of 5' },
     { label: 'Written reviews', value: reviews, icon: MessageSquare, sub: 'with comments' },

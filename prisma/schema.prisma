@@ -432,6 +432,7 @@ model School {
   ratingCount   Int      @default(0)
   // Lightweight analytics for the owner dashboard.
   viewCount     Int      @default(0)
+  contactClicks Int      @default(0)
   ratings       SchoolRating[]
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt

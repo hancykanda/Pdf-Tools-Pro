@@ -37,7 +37,10 @@ export async function getFeaturedSchools(limit = 6) {
   }).catch(() => []);
 }
 
-export async function getSchools(filters: { type?: string; region?: string; q?: string; page?: number }, pageSize = 12) {
+export async function getSchools(
+  filters: { type?: string; region?: string; q?: string; page?: number; sort?: string },
+  pageSize = 12,
+) {
   const where: Record<string, unknown> = { published: true };
   if (filters.type) where.type = filters.type;
   if (filters.region) where.region = filters.region;
@@ -49,12 +52,18 @@ export async function getSchools(filters: { type?: string; region?: string; q?: 
     ];
   }
   const page = Math.max(1, Number(filters.page) || 1);
+  const orderBy =
+    filters.sort === 'rating'
+      ? [{ ratingCount: 'desc' as const }, { ratingAvg: 'desc' as const }, { name: 'asc' as const }]
+      : filters.sort === 'newest'
+        ? [{ createdAt: 'desc' as const }]
+        : [{ featured: 'desc' as const }, { name: 'asc' as const }];
   const [total, items] = await Promise.all([
     prisma.school.count({ where }).catch(() => 0),
     prisma.school.findMany({
       where,
       select: CARD_FIELDS,
-      orderBy: [{ featured: 'desc' }, { name: 'asc' }],
+      orderBy,
       skip: (page - 1) * pageSize,
       take: pageSize,
     }).catch(() => []),

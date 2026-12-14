@@ -20,11 +20,11 @@ export const metadata: Metadata = {
 export default async function SchoolsSearchPage({
   searchParams,
 }: {
-  searchParams: Promise<{ q?: string; region?: string; type?: string; page?: string }>;
+  searchParams: Promise<{ q?: string; region?: string; type?: string; page?: string; sort?: string }>;
 }) {
   const params = await searchParams;
   const { items, total, page, totalPages } = await getSchools({
-    q: params.q, region: params.region, type: params.type, page: params.page ? Number(params.page) : 1,
+    q: params.q, region: params.region, type: params.type, sort: params.sort, page: params.page ? Number(params.page) : 1,
   });
   const regions = await getRegions();
 
@@ -33,6 +33,7 @@ export default async function SchoolsSearchPage({
     if (params.q) p.set('q', params.q);
     if (params.region) p.set('region', params.region);
     if (params.type) p.set('type', params.type);
+    if (params.sort) p.set('sort', params.sort);
     for (const [k, v] of Object.entries(extra)) {
       if (v === undefined || v === '') p.delete(k); else p.set(k, v);
     }
@@ -47,7 +48,7 @@ export default async function SchoolsSearchPage({
         <h1 className="sc-title mb-2">Find a school</h1>
         <p className="text-slate-600 mb-8">{total} schools found</p>
 
-        <form method="get" action="/schools/search" className="mb-8 grid gap-3 rounded-xl border border-slate-200 bg-white p-5 sm:grid-cols-4">
+        <form method="get" action="/schools/search" className="mb-8 grid gap-3 rounded-xl border border-slate-200 bg-white p-5 sm:grid-cols-5">
           <div className="relative sm:col-span-2">
             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input name="q" defaultValue={params.q} placeholder="School name or area" className="w-full rounded-lg border border-slate-200 py-2.5 pl-10 pr-3 text-sm outline-none focus:border-[#0f6b46]" />
@@ -60,7 +61,12 @@ export default async function SchoolsSearchPage({
             <option value="">All types</option>
             {SCHOOL_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
           </select>
-          <button type="submit" className="rounded-lg bg-[#0f6b46] px-5 py-2.5 text-sm font-bold text-white sm:col-span-4">Apply filters</button>
+          <select name="sort" defaultValue={params.sort || ''} className="rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none" aria-label="Sort results">
+            <option value="">Sort: Name (A–Z)</option>
+            <option value="rating">Sort: Top rated</option>
+            <option value="newest">Sort: Newest</option>
+          </select>
+          <button type="submit" className="rounded-lg bg-[#0f6b46] px-5 py-2.5 text-sm font-bold text-white sm:col-span-5">Apply filters</button>
         </form>
 
         {items.length === 0 ? (

@@ -8,6 +8,7 @@ import { breadcrumbJsonLd, JsonLd } from '@/components/seo/JsonLd';
 import { SchoolDetailTabs } from '@/components/schools/SchoolDetailTabs';
 import { StarRating } from '@/components/schools/StarRating';
 import { ViewTracker } from '@/components/schools/ViewTracker';
+import { TrackedContact } from '@/components/schools/TrackedContact';
 import { fetchSchoolStaticParams } from '@/lib/publicStaticParams';
 
 
@@ -163,9 +164,9 @@ export default async function SchoolDetailPage({ params }: Params) {
               <div className="school-profile-section">
                 <h2 className="school-profile-h2">Contact &amp; location</h2>
                 <div className="school-profile-contact">
-                  {s.phone && <a href={`tel:${s.phone}`}><Phone className="h-5 w-5" /><span>{s.phone}</span></a>}
-                  {s.email && <a href={`mailto:${s.email}`}><Mail className="h-5 w-5" /><span>{s.email}</span></a>}
-                  {s.website && <a href={s.website} target="_blank" rel="noopener noreferrer"><Globe className="h-5 w-5" /><span>{s.website}</span></a>}
+                  {s.phone && <TrackedContact slug={slug} href={`tel:${s.phone}`}><Phone className="h-5 w-5" /><span>{s.phone}</span></TrackedContact>}
+                  {s.email && <TrackedContact slug={slug} href={`mailto:${s.email}`}><Mail className="h-5 w-5" /><span>{s.email}</span></TrackedContact>}
+                  {s.website && <TrackedContact slug={slug} href={s.website} external><Globe className="h-5 w-5" /><span>{s.website}</span></TrackedContact>}
                   <div><MapPin className="h-5 w-5" /><span>{s.region}{s.district ? `, ${s.district}` : ''}</span></div>
                 </div>
               </div>
