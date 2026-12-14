@@ -62,13 +62,19 @@ async function data(): Promise<{
     prisma.resource.count({ where: { published: true, category: 'note' } }).catch(() => 0),
     prisma.resource.count({ where: { published: true, category: 'book' } }).catch(() => 0),
     prisma.resource.count({ where: { published: true, category: 'book_analysis' } }).catch(() => 0),
-    prisma.school
-      .findMany({
-        where: { published: true },
-        select: { slug: true, name: true, type: true, region: true, district: true, logoUrl: true, coverUrl: true, ratingAvg: true, ratingCount: true },
-        orderBy: [{ featured: 'desc' }, { ratingCount: 'desc' }, { ratingAvg: 'desc' }, { name: 'asc' }],
-        take: 12,
-      })
+    // Random sample on every request: a different mix of schools each visit.
+    // Schools that have a logo/cover are preferred so the cards always look complete.
+    prisma
+      .$queryRaw<{
+        slug: string; name: string; type: string; region: string; district: string | null;
+        logoUrl: string | null; coverUrl: string | null; ratingAvg: number; ratingCount: number;
+      }[]>`
+        SELECT slug, name, type, region, district, logoUrl, coverUrl, ratingAvg, ratingCount
+        FROM School
+        WHERE published = 1
+        ORDER BY (logoUrl IS NOT NULL OR coverUrl IS NOT NULL) DESC, RAND()
+        LIMIT 12
+      `
       .catch(() => []),
   ]);
 

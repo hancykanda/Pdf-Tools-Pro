@@ -193,7 +193,7 @@ export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount
             <div>
               <Badge variant="secondary" className="mb-3 border-[#e6cfd9] bg-white uppercase tracking-[0.18em] text-[#a0134b]">Schools</Badge>
               <h2 className="font-display text-3xl font-bold text-[#2a0a1a] sm:text-4xl">Explore schools in Tanzania</h2>
-              <p className="mt-2 text-sm text-[#7a5a6a]">Browse top-rated and popular schools from the directory.</p>
+              <p className="mt-2 text-sm text-[#7a5a6a]">A fresh mix of schools from the directory — new picks every time you visit.</p>
             </div>
             <Button asChild variant="outline" className="hidden rounded-xl border-[#d9beca] text-[#5c0632] hover:border-[#5c0632] hover:bg-white sm:inline-flex">
               <Link href="/schools">Browse all schools <ArrowRight className="h-4 w-4" /></Link>
