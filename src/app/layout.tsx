@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Providers } from '@/components/providers';
+import { dmSans, playfair } from './fonts';
 import './globals.css';
 
 const SITE_URL = 'https://zevpdf.com';
@@ -13,6 +14,12 @@ export const metadata: Metadata = {
   description: 'Get NECTA past papers, study notes and TIE books. Merge, compress and convert PDFs free. For Tanzanian students and teachers.',
   keywords: ['NECTA past papers', 'study notes', 'TIE books', 'merge PDF', 'compress PDF', 'convert PDF', 'Tanzania', 'teacher tools'],
   authors: [{ name: 'ZevPdf' }],
+  // AdSense site-verification meta tag: Google's lightweight ownership signal,
+  // equivalent to the ad code snippet for verification, with no blocking JS.
+  // Keep alongside /ads.txt (already published at the domain root).
+  other: {
+    'google-adsense-account': 'ca-pub-2242827694058170',
+  },
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -50,13 +57,11 @@ export default function RootLayout({
 }) {
   return (
     <Providers>
-      <html lang="en">
+      <html lang="en" className={`${dmSans.variable} ${playfair.variable}`}>
         <head>
-          <script
-            async
-            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2242827694058170"
-            crossOrigin="anonymous"
-          />
+          {/* AdSense is verified via the google-adsense-account meta tag above
+              and /ads.txt. The full loader is intentionally not injected until
+              ad units are actually placed, to keep the site fast. */}
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{

@@ -47,3 +47,38 @@ export function articleJsonLd({
     publisher: { '@type': 'Organization', name: 'ZevPdf' },
   };
 }
+
+export function howToJsonLd(tool: {
+  name: string;
+  description: string;
+  steps: { name: string; text: string }[];
+  supplies: string[];
+  totalTime: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: tool.name,
+    description: tool.description,
+    totalTime: tool.totalTime,
+    supply: tool.supplies,
+    step: tool.steps.map((s, i) => ({
+      '@type': 'HowToStep',
+      position: i + 1,
+      name: s.name,
+      text: s.text,
+    })),
+  };
+}
+
+export function faqJsonLd(faqs: { question: string; answer: string }[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  };
+}

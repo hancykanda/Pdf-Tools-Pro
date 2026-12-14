@@ -40,8 +40,8 @@
   --color-brand-red: #5c0632;
   --color-brand-orange: #c8a45c;
   --color-brand-gold: #c8a45c;
-  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
-  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: var(--font-dm-sans), 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-playfair), 'Playfair Display', Georgia, serif;
   --color-brand-dark: #2a0a1a;
   --color-brand-gray: #fbf2f5;
   --radius-lg: 0.75rem;
@@ -177,19 +177,19 @@ html {
   font-family: 'Quintessential', cursive;
 }
 
-/* Educational content pages: forest-green headings, clean readable sans */
+/* Educational content pages: burgundy headings, clean readable display font */
 main h1, main h2, main h3, main h4, main h5, main h6 {
-  color: #166534;
+  color: inherit;
   font-family: var(--font-display);
   font-weight: 700;
 }
 
-/* Reading article headings keep the same green treatment */
+/* Reading article headings inherit their section colour */
 .prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
-  color: #166534;
+  color: inherit;
   font-family: var(--font-display);
   font-weight: 700;
 }
 
-/* Links use orange accent on educational content */
-main a:hover { color: #ea580c; }
+/* Links use burgundy hover accent on educational content */
+main a:hover { color: #a0134b; }

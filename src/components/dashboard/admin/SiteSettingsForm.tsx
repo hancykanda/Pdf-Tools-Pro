@@ -38,6 +38,8 @@ type Settings = {
   siteName: string;
   siteTagline: string;
   siteLogoUrl: string;
+  siteLogoLightUrl: string;
+  siteLogoDarkUrl: string;
   sitePrimaryColor: string;
   defaultGateway: string;
   appUrl: string;
@@ -58,10 +60,12 @@ type Settings = {
 };
 
 const EMPTY: Settings = {
-  siteName: 'PDF Master',
+  siteName: 'ZevPdf',
   siteTagline: 'Pro Document Platform',
   siteLogoUrl: '',
-  sitePrimaryColor: '#E11D48',
+  siteLogoLightUrl: '',
+  siteLogoDarkUrl: '',
+  sitePrimaryColor: '#5c0632',
   defaultGateway: 'SONICPESA',
   appUrl: '',
   geminiApiKey: '',
@@ -80,6 +84,7 @@ export function SiteSettingsForm() {
   const [settings, setSettings] = React.useState<Settings>(EMPTY);
   const [loading, setLoading] = React.useState(true);
   const [saving, setSaving] = React.useState(false);
+  const [logoUploading, setLogoUploading] = React.useState<string | null>(null);
   // Typed key values (never pre-filled with the masked stored value).
   const [geminiKeyInput, setGeminiKeyInput] = React.useState('');
   const [groqKeyInput, setGroqKeyInput] = React.useState('');
@@ -150,11 +155,28 @@ export function SiteSettingsForm() {
     }));
   }
 
-  async function handleLogo(file: File | null) {
+  async function handleLogo(
+    file: File | null,
+    field: 'siteLogoUrl' | 'siteLogoLightUrl' | 'siteLogoDarkUrl',
+    label: string,
+  ) {
     if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => set('siteLogoUrl', String(reader.result));
-    reader.readAsDataURL(file);
+    setLogoUploading(field);
+    try {
+      const body = new FormData();
+      body.append('file', file);
+      const res = await fetch('/api/admin/settings/logo', { method: 'POST', body });
+      const data = await res.json().catch(() => null);
+      if (!res.ok || !data?.url) {
+        throw new Error(data?.error || `Upload failed (${res.status})`);
+      }
+      set(field, String(data.url));
+      toast(`${label} uploaded — click Save Changes to apply`, { variant: 'success' });
+    } catch (e) {
+      toast(e instanceof Error ? e.message : 'Logo upload failed', { variant: 'error' });
+    } finally {
+      setLogoUploading(null);
+    }
   }
 
   async function save() {
@@ -278,39 +300,42 @@ export function SiteSettingsForm() {
               </div>
             </div>
 
-            <div>
-              <Label>Site Logo</Label>
-              <div className="mt-2 flex items-center gap-4">
-                {settings.siteLogoUrl ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={settings.siteLogoUrl} alt="logo" className="h-12 w-auto object-contain border rounded-md p-1" />
-                ) : (
-                  <div className="h-12 w-32 border rounded-md flex items-center justify-center text-xs text-muted-foreground">
-                    No logo — text wordmark
-                  </div>
-                )}
-                <div className="flex gap-2">
-                  <Button variant="outline" size="sm" asChild>
-                    <label className="cursor-pointer">
-                      <Upload className="w-4 h-4" /> Upload
-                      <input
-                        type="file"
-                        accept="image/*"
-                        className="hidden"
-                        onChange={(e) => handleLogo(e.target.files?.[0] ?? null)}
-                      />
-                    </label>
-                  </Button>
-                  {settings.siteLogoUrl && (
-                    <Button variant="ghost" size="sm" onClick={() => set('siteLogoUrl', '')}>
-                      <Trash2 className="w-4 h-4" /> Remove
-                    </Button>
-                  )}
-                </div>
+            <div className="space-y-3">
+              <div>
+                <Label>Logos</Label>
+                <p className="text-xs text-muted-foreground mt-0.5">
+                  PNG, JPEG, WebP or GIF up to 2 MB each. Uploading replaces the current file.
+                  Changes apply across the public site and dashboard after saving.
+                </p>
               </div>
-              <p className="text-xs text-muted-foreground mt-2">
-                Stored as a data URL. For production, point this at a CDN/object-storage URL.
-              </p>
+
+              <LogoField
+                label="Default logo"
+                description="Used everywhere unless a light or dark variant is set."
+                value={settings.siteLogoUrl}
+                previewClassName="bg-[repeating-linear-gradient(45deg,#f8fafc_0_6px,#e2e8f0_6px_12px)]"
+                uploading={logoUploading === 'siteLogoUrl'}
+                onPick={(f) => void handleLogo(f, 'siteLogoUrl', 'Default logo')}
+                onRemove={() => set('siteLogoUrl', '')}
+              />
+              <LogoField
+                label="Light-background logo"
+                description="Shown in the header and dashboard sidebar (white backgrounds)."
+                value={settings.siteLogoLightUrl}
+                previewClassName="bg-white"
+                uploading={logoUploading === 'siteLogoLightUrl'}
+                onPick={(f) => void handleLogo(f, 'siteLogoLightUrl', 'Light logo')}
+                onRemove={() => set('siteLogoLightUrl', '')}
+              />
+              <LogoField
+                label="Dark-background logo"
+                description="Shown in the footer and other dark areas."
+                value={settings.siteLogoDarkUrl}
+                previewClassName="bg-slate-950"
+                uploading={logoUploading === 'siteLogoDarkUrl'}
+                onPick={(f) => void handleLogo(f, 'siteLogoDarkUrl', 'Dark logo')}
+                onRemove={() => set('siteLogoDarkUrl', '')}
+              />
             </div>
 
             <div>
@@ -715,6 +740,75 @@ function ApiKeyField({
       )}
 
       <p className="text-xs text-muted-foreground">{description}</p>
+    </div>
+  );
+}
+
+/** One logo slot: preview + upload/replace + remove. */
+function LogoField({
+  label,
+  description,
+  value,
+  previewClassName,
+  uploading,
+  onPick,
+  onRemove,
+}: {
+  label: string;
+  description: string;
+  value: string;
+  previewClassName: string;
+  uploading: boolean;
+  onPick: (file: File) => void;
+  onRemove: () => void;
+}) {
+  return (
+    <div className="rounded-xl border p-4">
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <div className="min-w-0">
+          <Label>{label}</Label>
+          <p className="text-xs text-muted-foreground mt-0.5">{description}</p>
+        </div>
+        <div className="flex gap-2 shrink-0">
+          <Button variant="outline" size="sm" asChild disabled={uploading}>
+            <label className={uploading ? 'cursor-wait opacity-60' : 'cursor-pointer'}>
+              {uploading ? (
+                <Loader2 className="w-4 h-4 animate-spin" />
+              ) : (
+                <Upload className="w-4 h-4" />
+              )}
+              {uploading ? 'Uploading…' : value ? 'Replace' : 'Upload'}
+              <input
+                type="file"
+                accept="image/png,image/jpeg,image/webp,image/gif"
+                className="hidden"
+                disabled={uploading}
+                onChange={(e) => {
+                  const f = e.target.files?.[0] ?? null;
+                  // Reset so choosing the same file again re-triggers onChange.
+                  e.target.value = '';
+                  if (f) onPick(f);
+                }}
+              />
+            </label>
+          </Button>
+          {value && (
+            <Button variant="ghost" size="sm" onClick={onRemove} disabled={uploading}>
+              <Trash2 className="w-4 h-4" /> Remove
+            </Button>
+          )}
+        </div>
+      </div>
+      <div
+        className={`mt-3 flex items-center justify-center rounded-lg border min-h-[64px] p-3 ${previewClassName}`}
+      >
+        {value ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={value} alt={label} className="h-12 w-auto object-contain" />
+        ) : (
+          <span className="text-xs text-muted-foreground">No image set</span>
+        )}
+      </div>
     </div>
   );
 }

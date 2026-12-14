@@ -27,6 +27,7 @@ type Plan = {
   currency: string;
   features: string;
   active: boolean;
+  dailyPastPaperDownloads: number;
 };
 
 function parseFeatures(raw: string): string[] {
@@ -152,6 +153,7 @@ export function PlansManager() {
           currency: plan.currency,
           active: plan.active,
           features: parseFeatures(plan.features),
+          dailyPastPaperDownloads: plan.dailyPastPaperDownloads,
         }),
       });
       if (!res.ok) throw new Error();
@@ -242,6 +244,17 @@ export function PlansManager() {
                 value={plan.priceMonthly}
                 onChange={(e) => update(plan.id, { priceMonthly: Number(e.target.value) })}
               />
+            </div>
+            <div>
+              <Label>Daily past-paper downloads</Label>
+              <Input
+                type="number"
+                min="0"
+                step="1"
+                value={plan.dailyPastPaperDownloads}
+                onChange={(e) => update(plan.id, { dailyPastPaperDownloads: Math.max(0, Number(e.target.value) || 0) })}
+              />
+              <p className="mt-1 text-xs text-muted-foreground">0 = default (10/day for signed-in users).</p>
             </div>
             <div className="md:col-span-2">
               <Label>Description</Label>
