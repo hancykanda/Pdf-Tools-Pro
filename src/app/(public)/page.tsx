@@ -34,8 +34,9 @@ async function data(): Promise<{
   analyses: HubItem[];
   toolCards: typeof POPULAR_TOOLS;
   schoolCount: number;
+  counts: { papers: number; notes: number; books: number; analyses: number; tools: number };
 }> {
-  const [papers, notes, books, analyses, schoolCount] = await Promise.all([
+  const [papers, notes, books, analyses, schoolCount, paperCount, noteCount, bookCount, analysisCount] = await Promise.all([
     prisma.pastPaper
       .findMany({
         select: { level: true, subject: true, year: true, title: true },
@@ -53,6 +54,10 @@ async function data(): Promise<{
       .findMany({ where: { published: true, category: 'book_analysis' }, select: { id: true, title: true, subject: true, level: true }, orderBy: { updatedAt: 'desc' }, take: 6 })
       .catch(() => []),
     prisma.school.count({ where: { published: true } }).catch(() => 0),
+    prisma.pastPaper.count().catch(() => 0),
+    prisma.resource.count({ where: { published: true, category: 'note' } }).catch(() => 0),
+    prisma.resource.count({ where: { published: true, category: 'book' } }).catch(() => 0),
+    prisma.resource.count({ where: { published: true, category: 'book_analysis' } }).catch(() => 0),
   ]);
 
   return {
@@ -66,6 +71,7 @@ async function data(): Promise<{
     analyses: analyses.map((r) => ({ title: r.title, subtitle: r.subject || r.level, href: `/notes/${r.id}` })),
     toolCards: POPULAR_TOOLS,
     schoolCount,
+    counts: { papers: paperCount, notes: noteCount, books: bookCount, analyses: analysisCount, tools: POPULAR_TOOLS.length },
   };
 }
 
