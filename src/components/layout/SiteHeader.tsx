@@ -26,7 +26,8 @@ const navAfter = [
 ];
 const allMobileLinks = [...navBefore, ...booksMenu, ...navAfter];
 
-const linkCls = 'px-3 py-2 text-sm font-medium text-white/85 hover:text-[#e7cfa8] transition-colors rounded-lg hover:bg-white/5';
+const linkCls =
+  'px-3 py-2 text-sm font-semibold text-[#3a2030] hover:text-[#5c0632] transition-colors rounded-lg hover:bg-[#fbf2f5]';
 
 export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -38,22 +39,20 @@ export default function SiteHeader() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 bg-[#5c0632] text-white border-b-2 border-[#c8a45c]/60 shadow-sm">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-[#ecd8e1]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 shrink-0" aria-label="ZevPdf home">
             {logoSrc ? (
-              <span className="rounded-lg bg-white px-2 py-1">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <Image src={logoHeader} alt={brand.siteName} width={140} height={36} priority className="h-7 sm:h-8 w-auto object-contain" />
-              </span>
+              // eslint-disable-next-line @next/next/no-img-element
+              <Image src={logoHeader} alt={brand.siteName} width={140} height={36} priority className="h-7 sm:h-8 w-auto object-contain" />
             ) : (
-              <Logo onDark textClassName="text-xl sm:text-2xl" />
+              <Logo />
             )}
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-1">
+          <nav className="hidden lg:flex items-center gap-0.5">
             {navBefore.map((link) => (
               <Link key={link.name} href={link.href} className={linkCls}>
                 {link.name}
@@ -70,7 +69,7 @@ export default function SiteHeader() {
                   <Link
                     key={link.name}
                     href={link.href}
-                    className="block rounded-lg px-3 py-2 text-sm font-medium text-[#2a0a1a] hover:bg-[#fbf2f5] hover:text-[#5c0632]"
+                    className="block rounded-lg px-3 py-2 text-sm font-semibold text-[#3a2030] hover:bg-[#fbf2f5] hover:text-[#5c0632]"
                   >
                     {link.name}
                   </Link>
@@ -86,16 +85,16 @@ export default function SiteHeader() {
           </nav>
 
           {/* Right Actions */}
-          <div className="hidden lg:flex items-center gap-3">
+          <div className="hidden lg:flex items-center gap-2">
             <Link href="/search" aria-label="Search" title="Search"
-              className="p-2 text-white/80 hover:text-[#e7cfa8] hover:bg-white/5 rounded-lg transition-colors">
+              className="p-2 text-[#5c2a45] hover:text-[#5c0632] hover:bg-[#fbf2f5] rounded-lg transition-colors">
               <Search className="w-5 h-5" />
             </Link>
             {isSignedIn ? (
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-2.5">
                 <Link
                   href="/dashboard"
-                  className="flex items-center gap-1.5 px-4 py-2 bg-[#c8a45c] text-[#2a0a1a] text-sm font-bold rounded-lg hover:bg-[#d8b878] transition-colors"
+                  className="flex items-center gap-1.5 px-4 py-2 bg-[#5c0632] text-white text-sm font-bold rounded-lg hover:bg-[#450425] transition-colors"
                 >
                   <LayoutDashboard className="w-4 h-4" />
                   Dashboard
@@ -104,12 +103,12 @@ export default function SiteHeader() {
               </div>
             ) : (
               <>
-                <Link href="/sign-in" className="text-sm font-medium text-white/85 hover:text-[#e7cfa8] transition-colors">
+                <Link href="/sign-in" className="px-3 py-2 text-sm font-semibold text-[#3a2030] hover:text-[#5c0632] transition-colors">
                   Log in
                 </Link>
                 <Link
                   href="/sign-up"
-                  className="px-4 py-2 bg-[#c8a45c] text-[#2a0a1a] text-sm font-bold rounded-lg hover:bg-[#d8b878] transition-colors"
+                  className="px-4 py-2 bg-[#5c0632] text-white text-sm font-bold rounded-lg hover:bg-[#450425] transition-colors shadow-sm"
                 >
                   Sign up free
                 </Link>
@@ -121,7 +120,7 @@ export default function SiteHeader() {
           <button
             type="button"
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden p-2 text-white/85 hover:text-white hover:bg-white/10 rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-[#c8a45c]"
+            className="lg:hidden p-2 text-[#5c0632] hover:bg-[#fbf2f5] rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-[#c8a45c]"
             aria-label="Toggle navigation menu"
             aria-expanded={mobileOpen}
             aria-controls="mobile-menu"
@@ -134,7 +133,7 @@ export default function SiteHeader() {
         {mobileOpen && (
           <div
             id="mobile-menu"
-            className="lg:hidden bg-[#5c0632] border-t border-white/10 animate-fade-in"
+            className="lg:hidden bg-white border-t border-[#ecd8e1] animate-fade-in"
             role="menu"
             aria-label="Mobile navigation menu"
           >
@@ -143,7 +142,7 @@ export default function SiteHeader() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="block px-3 py-2 text-sm font-medium text-white/90 rounded-lg hover:bg-white/10 hover:text-[#e7cfa8] transition-colors"
+                  className="block px-3 py-2 text-sm font-semibold text-[#3a2030] rounded-lg hover:bg-[#fbf2f5] hover:text-[#5c0632] transition-colors"
                   onClick={() => setMobileOpen(false)}
                   role="menuitem"
                 >
@@ -152,17 +151,17 @@ export default function SiteHeader() {
               ))}
 
               <Link href="/search" onClick={() => setMobileOpen(false)} role="menuitem"
-                className="flex items-center gap-2 px-3 py-2 text-sm font-medium text-white/90 rounded-lg hover:bg-white/10 hover:text-[#e7cfa8]">
+                className="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-[#3a2030] rounded-lg hover:bg-[#fbf2f5] hover:text-[#5c0632]">
                 <Search className="w-4 h-4" /> Search
               </Link>
 
-              <div className="my-3 border-t border-white/10" />
+              <div className="my-3 border-t border-[#ecd8e1]" />
 
               {isSignedIn ? (
                 <div className="space-y-2">
                   <Link
                     href="/dashboard"
-                    className="flex items-center justify-center gap-1.5 w-full px-4 py-2.5 bg-[#c8a45c] text-[#2a0a1a] text-sm font-bold rounded-lg hover:bg-[#d8b878] transition-colors mt-2"
+                    className="flex items-center justify-center gap-1.5 w-full px-4 py-2.5 bg-[#5c0632] text-white text-sm font-bold rounded-lg hover:bg-[#450425] transition-colors mt-2"
                     onClick={() => setMobileOpen(false)}
                     role="menuitem"
                   >
@@ -177,7 +176,7 @@ export default function SiteHeader() {
                 <>
                   <Link
                     href="/sign-in"
-                    className="block px-3 py-2 text-sm font-medium text-white/90 rounded-lg hover:bg-white/10 hover:text-[#e7cfa8] transition-colors"
+                    className="block px-3 py-2 text-sm font-semibold text-[#3a2030] rounded-lg hover:bg-[#fbf2f5] hover:text-[#5c0632] transition-colors"
                     onClick={() => setMobileOpen(false)}
                     role="menuitem"
                   >
@@ -185,7 +184,7 @@ export default function SiteHeader() {
                   </Link>
                   <Link
                     href="/sign-up"
-                    className="block w-full text-center px-4 py-2.5 bg-[#c8a45c] text-[#2a0a1a] text-sm font-bold rounded-lg hover:bg-[#d8b878] transition-colors mt-2"
+                    className="block w-full text-center px-4 py-2.5 bg-[#5c0632] text-white text-sm font-bold rounded-lg hover:bg-[#450425] transition-colors mt-2"
                     onClick={() => setMobileOpen(false)}
                     role="menuitem"
                   >
