@@ -41,13 +41,18 @@ export default async function SchoolTypePage({ params, searchParams }: Params) {
         ) : (
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {items.map((s) => (
-              <Link key={s.id} href={`/schools/school/${s.slug}`} className="group rounded-xl border border-slate-200 bg-white p-5 hover:border-[#0f6b46] hover:shadow-md transition-all">
-                <p className="text-xs font-semibold uppercase tracking-wide text-[#0f6b46]">{s.type}</p>
-                <h2 className="mt-1 font-display text-lg font-bold text-slate-900 group-hover:text-[#0f6b46]">{s.name}</h2>
-                <p className="mt-2 flex items-center gap-1 text-sm text-slate-500"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
-                {s.ratingCount > 0 && (
-                  <p className="mt-1 text-sm font-semibold text-amber-600">★ {s.ratingAvg.toFixed(1)} <span className="font-normal text-slate-400">({s.ratingCount})</span></p>
+              <Link key={s.id} href={`/schools/school/${s.slug}`} className="group flex gap-3 rounded-xl border border-slate-200 bg-white p-4 hover:border-[#0f6b46] hover:shadow-md transition-all">
+                {s.logoUrl && (
+                  <img src={s.logoUrl} alt={`${s.name} logo`} className="h-14 w-14 shrink-0 rounded-lg border border-slate-100 bg-white object-contain p-1" />
                 )}
+                <div className="min-w-0">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-[#0f6b46]">{s.type}</p>
+                  <h2 className="mt-1 font-display text-lg font-bold text-slate-900 group-hover:text-[#0f6b46]">{s.name}</h2>
+                  <p className="mt-2 flex items-center gap-1 text-sm text-slate-500"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
+                  {s.ratingCount > 0 && (
+                    <p className="mt-1 text-sm font-semibold text-amber-600">★ {s.ratingAvg.toFixed(1)} <span className="font-normal text-slate-400">({s.ratingCount})</span></p>
+                  )}
+                </div>
               </Link>
             ))}
           </div>

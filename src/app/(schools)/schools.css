@@ -128,6 +128,7 @@
 .sc-school-card:hover { box-shadow: 0 10px 30px rgba(92,6,50,.12); transform: translateY(-4px); border-color: var(--navy); }
 .sc-school-cover { height: 180px; display: flex; align-items: center; justify-content: center; font-size: 4rem; background: linear-gradient(135deg, var(--navy-pale), #f2dde7); position: relative; }
 .sc-school-cover img { width: 100%; height: 100%; object-fit: cover; }
+.sc-school-cover img.logo-img { object-fit: contain; padding: 1.5rem; background: #fff; }
 .sc-school-body { padding: 2rem 1.2rem 1.2rem; }
 .sc-school-type { font-size: .82rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--navy); margin-bottom: .4rem; }
 .sc-school-name { font-weight: 700; font-size: 1.15rem; color: var(--dark); margin-bottom: .5rem; }

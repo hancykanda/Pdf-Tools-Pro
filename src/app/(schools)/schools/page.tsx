@@ -86,7 +86,13 @@ export default async function SchoolsHomePage() {
               {featured.map((s) => (
                 <Link key={s.id} href={`/schools/school/${s.slug}`} className="sc-school-card">
                   <div className="sc-school-cover">
-                    {s.coverUrl ? <img src={s.coverUrl} alt="" /> : <School className="h-12 w-12" style={{ color: 'var(--navy)' }} />}
+                    {s.coverUrl ? (
+                      <img src={s.coverUrl} alt="" />
+                    ) : s.logoUrl ? (
+                      <img src={s.logoUrl} alt={`${s.name} logo`} className="logo-img" />
+                    ) : (
+                      <School className="h-12 w-12" style={{ color: 'var(--navy)' }} />
+                    )}
                   </div>
                   <div className="sc-school-body">
                     <p className="sc-school-type">{s.type}</p>
@@ -132,7 +138,13 @@ export default async function SchoolsHomePage() {
               {topRated.map((s) => (
                 <Link key={s.id} href={`/schools/school/${s.slug}`} className="sc-school-card">
                   <div className="sc-school-cover">
-                    {s.coverUrl ? <img src={s.coverUrl} alt="" /> : <School className="h-12 w-12" style={{ color: 'var(--navy)' }} />}
+                    {s.coverUrl ? (
+                      <img src={s.coverUrl} alt="" />
+                    ) : s.logoUrl ? (
+                      <img src={s.logoUrl} alt={`${s.name} logo`} className="logo-img" />
+                    ) : (
+                      <School className="h-12 w-12" style={{ color: 'var(--navy)' }} />
+                    )}
                   </div>
                   <div className="sc-school-body">
                     <p className="sc-school-type">{s.type}</p>
