@@ -47,7 +47,9 @@ const tools = [
 const otherLinks = [
   { name: 'Past Papers', href: '/past-papers' },
   { name: 'Notes', href: '/notes' },
+  { name: 'Books', href: '/books' },
   { name: 'Books Analysis', href: '/books-analysis' },
+  { name: 'Schools Directory', href: '/schools' },
   { name: 'About Us', href: '/about' },
   { name: 'Contact Us', href: '/contact' },
   { name: 'FAQ & Help', href: '/faq' },

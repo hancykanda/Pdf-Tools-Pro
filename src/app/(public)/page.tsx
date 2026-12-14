@@ -1,13 +1,68 @@
 import type { Metadata } from 'next';
-import HomeClient from './HomeClient';
+import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
+import { slugify, paperSlug } from '@/lib/slug';
+import { HomeHub, type HubItem } from '@/components/home/HomeHub';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'NECTA Past Papers, Notes & Free PDF Tools',
-  description: 'Get NECTA past papers, study notes and TIE books. Merge, compress and convert PDFs free. For Tanzanian students and teachers.',
+  title: 'ZevPDF - PDF Tools, Past Papers, Notes na Vitabu Bure',
+  description:
+    'Zana za PDF bure, NECTA past papers, notes, vitabu vya TIE na uchambuzi wa vitabu — pamoja na orodha ya shule Tanzania nzima. Haraka, salama, kwenye simu.',
   path: '/',
 });
 
-export default function HomePage() {
-  return <HomeClient />;
+const POPULAR_TOOLS = [
+  { name: 'Merge PDF', href: '/tools/merge', desc: 'Unganisha PDF kadhaa kuwa faili moja.' },
+  { name: 'Compress PDF', href: '/tools/compress', desc: 'Punguza ukubwa wa faili ya PDF.' },
+  { name: 'Split PDF', href: '/tools/split', desc: 'Gawanya PDF na uondoe kurasa.' },
+  { name: 'PDF to Word', href: '/tools/pdf-to-word', desc: 'Badilisha PDF kuwa Word inayohaririwa.' },
+  { name: 'JPG to PDF', href: '/tools/jpg-to-pdf', desc: 'Geuza picha kuwa PDF moja.' },
+  { name: 'PDF to JPG', href: '/tools/pdf-to-jpg', desc: 'Toa kurasa za PDF kama picha.' },
+];
+
+async function data(): Promise<{
+  papers: HubItem[];
+  notes: HubItem[];
+  books: HubItem[];
+  analyses: HubItem[];
+  toolCards: typeof POPULAR_TOOLS;
+  schoolCount: number;
+}> {
+  const [papers, notes, books, analyses, schoolCount] = await Promise.all([
+    prisma.pastPaper
+      .findMany({
+        select: { level: true, subject: true, year: true, title: true },
+        orderBy: [{ downloadCount: 'desc' }, { year: 'desc' }],
+        take: 6,
+      })
+      .catch(() => []),
+    prisma.resource
+      .findMany({ where: { published: true, category: 'note' }, select: { id: true, title: true, subject: true, level: true }, orderBy: { updatedAt: 'desc' }, take: 6 })
+      .catch(() => []),
+    prisma.resource
+      .findMany({ where: { published: true, category: 'book' }, select: { id: true, title: true, subject: true, level: true }, orderBy: { updatedAt: 'desc' }, take: 6 })
+      .catch(() => []),
+    prisma.resource
+      .findMany({ where: { published: true, category: 'book_analysis' }, select: { id: true, title: true, subject: true, level: true }, orderBy: { updatedAt: 'desc' }, take: 6 })
+      .catch(() => []),
+    prisma.school.count({ where: { published: true } }).catch(() => 0),
+  ]);
+
+  return {
+    papers: papers.map((p) => ({
+      title: `${p.year} ${p.subject}`,
+      subtitle: p.level,
+      href: `/past-papers/${slugify(p.level)}/${slugify(p.subject)}/${paperSlug(p.year, p.title)}`,
+    })),
+    notes: notes.map((r) => ({ title: r.title, subtitle: r.subject || r.level, href: `/notes/${r.id}` })),
+    books: books.map((r) => ({ title: r.title, subtitle: r.subject || r.level, href: `/notes/${r.id}` })),
+    analyses: analyses.map((r) => ({ title: r.title, subtitle: r.subject || r.level, href: `/notes/${r.id}` })),
+    toolCards: POPULAR_TOOLS,
+    schoolCount,
+  };
+}
+
+export default async function HomePage() {
+  const d = await data();
+  return <HomeHub {...d} />;
 }

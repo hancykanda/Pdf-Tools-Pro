@@ -4,23 +4,27 @@ import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 // Import Lucide icons directly to avoid module issues
-import { Menu as MenuIcon, X as XIcon, LayoutDashboard, Search } from 'lucide-react';
+import { Menu as MenuIcon, X as XIcon, LayoutDashboard, Search, ChevronDown } from 'lucide-react';
 import { authClient } from "@/lib/auth-client";
 import { useBranding } from '@/components/layout/Branding';
 import { Logo } from '@/components/layout/Logo';
 import logoHeader from '@/branding/logo-header.webp';
 import { UserButton } from "@daveyplate/better-auth-ui";
 
-const navLinks = [
+const navBefore = [
+  { name: 'PDF Tools', href: '/tools' },
   { name: 'Past Papers', href: '/past-papers' },
   { name: 'Notes', href: '/notes' },
+];
+const booksMenu = [
   { name: 'Books', href: '/books' },
   { name: 'Books Analysis', href: '/books-analysis' },
-  { name: 'Schools', href: '/schools' },
-  { name: 'PDF Tools', href: '/tools' },
-  { name: 'Blog', href: '/blog' },
-  { name: 'Pricing', href: '/pricing' },
 ];
+const navAfter = [
+  { name: 'Schools', href: '/schools' },
+  { name: 'Contact', href: '/contact' },
+];
+const allMobileLinks = [...navBefore, ...booksMenu, ...navAfter];
 
 export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -46,7 +50,39 @@ export default function SiteHeader() {
 
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-1">
-            {navLinks.map((link) => (
+            {navBefore.map((link) => (
+              <Link
+                key={link.name}
+                href={link.href}
+                className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-brand-red transition-colors rounded-lg hover:bg-brand-red/5"
+              >
+                {link.name}
+              </Link>
+            ))}
+
+            {/* Books dropdown */}
+            <div className="relative group">
+              <Link
+                href="/books"
+                className="inline-flex items-center gap-1 px-3 py-2 text-sm font-medium text-gray-700 hover:text-brand-red transition-colors rounded-lg hover:bg-brand-red/5"
+                aria-haspopup="true"
+              >
+                Books <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180" />
+              </Link>
+              <div className="invisible absolute left-0 top-full z-50 min-w-[190px] translate-y-1 rounded-xl border border-gray-100 bg-white p-1.5 opacity-0 shadow-lg transition-all group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                {booksMenu.map((link) => (
+                  <Link
+                    key={link.name}
+                    href={link.href}
+                    className="block rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-brand-red/5 hover:text-brand-red"
+                  >
+                    {link.name}
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            {navAfter.map((link) => (
               <Link
                 key={link.name}
                 href={link.href}
@@ -115,7 +151,7 @@ export default function SiteHeader() {
           >
             <div className="px-4 py-4 space-y-1">
               {/* Simple Links */}
-              {navLinks.map((link) => (
+              {allMobileLinks.map((link) => (
                 <Link
                   key={link.name}
                   href={link.href}
