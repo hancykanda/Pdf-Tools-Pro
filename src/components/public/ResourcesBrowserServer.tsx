@@ -58,7 +58,7 @@ export function ResourcesBrowserServer({
           title={title}
           description={
             analysisMode
-              ? 'Uchambuzi wa Vitabu — detailed analyses of plays, novels and poetry. Filter by type, class and subject, and read online.'
+              ? 'Books Analysis — detailed analyses of plays, novels and poetry. Filter by type, class and subject, and read online.'
               : 'Free study materials: TIE books, notes and literature readings. Filter by level, subject and medium.'
           }
           icon={BookOpen}

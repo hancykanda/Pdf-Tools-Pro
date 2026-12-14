@@ -10,21 +10,21 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   ...pageMetadata({
-    title: 'ZevPDF - PDF Tools, Past Papers, Notes na Vitabu Bure',
+    title: 'ZevPDF - Free PDF Tools, Past Papers, Notes and Books',
     description:
-      'Zana za PDF bure, NECTA past papers, notes, vitabu vya TIE na uchambuzi wa vitabu — pamoja na orodha ya shule Tanzania nzima. Haraka, salama, kwenye simu.',
+      'Free PDF tools, NECTA past papers, study notes, TIE books and literature analyses — plus a Tanzania schools directory. Fast, safe and works on any device.',
     path: '/',
   }),
-  title: { absolute: 'ZevPDF - PDF Tools, Past Papers, Notes na Vitabu Bure' },
+  title: { absolute: 'ZevPDF - Free PDF Tools, Past Papers, Notes and Books' },
 };
 
 const POPULAR_TOOLS = [
-  { name: 'Merge PDF', href: '/tools/merge', desc: 'Unganisha PDF kadhaa kuwa faili moja.' },
-  { name: 'Compress PDF', href: '/tools/compress', desc: 'Punguza ukubwa wa faili ya PDF.' },
-  { name: 'Split PDF', href: '/tools/split', desc: 'Gawanya PDF na uondoe kurasa.' },
-  { name: 'PDF to Word', href: '/tools/pdf-to-word', desc: 'Badilisha PDF kuwa Word inayohaririwa.' },
-  { name: 'JPG to PDF', href: '/tools/jpg-to-pdf', desc: 'Geuza picha kuwa PDF moja.' },
-  { name: 'PDF to JPG', href: '/tools/pdf-to-jpg', desc: 'Toa kurasa za PDF kama picha.' },
+  { name: 'Merge PDF', href: '/tools/merge', desc: 'Combine several PDFs into one file.' },
+  { name: 'Compress PDF', href: '/tools/compress', desc: 'Reduce the size of a PDF file.' },
+  { name: 'Split PDF', href: '/tools/split', desc: 'Split a PDF or remove pages.' },
+  { name: 'PDF to Word', href: '/tools/pdf-to-word', desc: 'Convert a PDF to editable Word.' },
+  { name: 'JPG to PDF', href: '/tools/jpg-to-pdf', desc: 'Turn images into a single PDF.' },
+  { name: 'PDF to JPG', href: '/tools/pdf-to-jpg', desc: 'Export PDF pages as images.' },
 ];
 
 async function data(): Promise<{

@@ -92,7 +92,7 @@ export function ResourcesBrowser({ defaultCategory = '', title = 'Resources', an
   return (
     <PageContainer>
       <Section>
-        <PageHeader title={title} description={analysisMode ? 'Uchambuzi wa Vitabu — detailed analyses of plays, novels and poetry. Filter by type, class and subject, and read online.' : 'Free study materials: TIE books, notes and literature readings. Filter by level, subject and medium.'} icon={BookOpen} />
+        <PageHeader title={title} description={analysisMode ? 'Books Analysis — detailed analyses of plays, novels and poetry. Filter by type, class and subject, and read online.' : 'Free study materials: TIE books, notes and literature readings. Filter by level, subject and medium.'} icon={BookOpen} />
         {error && <div className="mb-4"><Alert type="error">{error}</Alert></div>}
 
         <Card className="p-4 mb-6">
