@@ -30,14 +30,16 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ slu
     where: { schoolId: school.id, comment: { not: null } },
     orderBy: { createdAt: 'desc' },
     take: 20,
-    select: { score: true, comment: true, createdAt: true, user: { select: { name: true } } },
+    select: { id: true, score: true, comment: true, ownerReply: true, createdAt: true, user: { select: { name: true } } },
   });
 
   return NextResponse.json({
     ...agg,
     reviews: reviews.map((r) => ({
+      id: r.id,
       score: r.score,
       comment: r.comment,
+      ownerReply: r.ownerReply,
       createdAt: r.createdAt,
       author: r.user?.name?.split(' ')[0] || 'Parent',
     })),

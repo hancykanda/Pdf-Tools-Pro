@@ -5,7 +5,7 @@ import { Star, StarHalf, Loader2 } from 'lucide-react';
 
 type Dist = [number, number, number, number, number];
 type Rating = { average: number; count: number; distribution: Dist };
-type Review = { score: number; comment: string | null; createdAt: string; author: string };
+type Review = { id?: string; score: number; comment: string | null; ownerReply?: string | null; createdAt: string; author: string };
 
 const EMPTY: Rating = { average: 0, count: 0, distribution: [0, 0, 0, 0, 0] };
 
@@ -163,6 +163,11 @@ export function StarRating({
                 <span className="rating-review-stars">{'★'.repeat(r.score)}{'☆'.repeat(5 - r.score)}</span>
               </div>
               {r.comment && <p className="rating-review-text">{r.comment}</p>}
+              {r.ownerReply && (
+                <p className="rating-review-reply">
+                  <strong>School reply:</strong> {r.ownerReply}
+                </p>
+              )}
             </li>
           ))}
         </ul>

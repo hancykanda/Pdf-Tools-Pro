@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation';
 import { Star, ArrowLeft } from 'lucide-react';
 import { getCurrentUser } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
+import { ReplyBox } from '@/components/owner/ReplyBox';
 
 export default async function OwnerReviewsPage() {
   const user = await getCurrentUser();
@@ -26,7 +27,7 @@ export default async function OwnerReviewsPage() {
     where: { schoolId: school.id },
     orderBy: { createdAt: 'desc' },
     take: 100,
-    select: { score: true, comment: true, createdAt: true, user: { select: { name: true } } },
+    select: { id: true, score: true, comment: true, ownerReply: true, createdAt: true, user: { select: { name: true } } },
   });
 
   const dist = [0, 0, 0, 0, 0];
@@ -75,7 +76,13 @@ export default async function OwnerReviewsPage() {
               </span>
             </div>
             {r.comment && <p className="mt-2 text-sm text-slate-600">{r.comment}</p>}
+            {r.ownerReply && (
+              <p className="mt-2 rounded-lg bg-emerald-50 px-3 py-2 text-sm text-emerald-800">
+                <span className="font-semibold">Your reply:</span> {r.ownerReply}
+              </p>
+            )}
             <p className="mt-1 text-xs text-slate-400">{new Date(r.createdAt).toLocaleDateString()}</p>
+            <ReplyBox ratingId={r.id} initialReply={r.ownerReply} />
           </div>
         ))}
       </div>

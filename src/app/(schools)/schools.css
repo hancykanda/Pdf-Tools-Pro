@@ -417,3 +417,5 @@
 .rating-review-text { margin: .3rem 0 0; font-size: .86rem; color: var(--mid); line-height: 1.6; }
 .rating-card-badge { display: inline-flex; align-items: center; gap: 4px; font-size: .78rem; color: var(--mid); font-weight: 600; }
 .rating-card-badge .star { color: var(--gold); }
+.rating-review-reply { margin: .5rem 0 0; padding: .5rem .7rem; background: var(--navy-pale); border-left: 3px solid var(--navy); font-size: .84rem; color: var(--mid); border-radius: 4px; }
+.rating-review-reply strong { color: var(--dark); }
