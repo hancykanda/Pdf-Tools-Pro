@@ -75,6 +75,17 @@ export default async function SchoolDetailPage({ params }: Params) {
     url: s.website || undefined,
     image: s.coverUrl || s.logoUrl || undefined,
     description: s.description || undefined,
+    ...(s.ratingCount > 0
+      ? {
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: s.ratingAvg,
+            reviewCount: s.ratingCount,
+            bestRating: 5,
+            worstRating: 1,
+          },
+        }
+      : {}),
   };
 
   return (
