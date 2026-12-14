@@ -28,9 +28,32 @@ export function SchoolEditForm({ initial }: { initial: Initial }) {
   const [saving, setSaving] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
   const [err, setErr] = useState<string | null>(null);
+  const [uploading, setUploading] = useState<string | null>(null);
 
   function set<K extends keyof Initial>(k: K, v: string) {
     setForm((f) => ({ ...f, [k]: v }));
+  }
+
+  async function uploadImage(file: File, target: 'logoUrl' | 'coverUrl' | 'gallery') {
+    setUploading(target);
+    setErr(null);
+    try {
+      const fd = new FormData();
+      fd.append('file', file);
+      const res = await fetch('/api/owner/upload', { method: 'POST', body: fd });
+      const d = await res.json();
+      if (!res.ok) throw new Error(d.error || 'Upload failed');
+      if (target === 'gallery') {
+        setForm((f) => ({ ...f, gallery: (f.gallery ? f.gallery + '\n' : '') + d.url }));
+      } else {
+        set(target, d.url);
+      }
+      setMsg('Image uploaded.');
+    } catch (e) {
+      setErr(e instanceof Error ? e.message : 'Upload failed');
+    } finally {
+      setUploading(null);
+    }
   }
 
   async function save(e: React.FormEvent) {
@@ -122,10 +145,30 @@ export function SchoolEditForm({ initial }: { initial: Initial }) {
       <section className="rounded-2xl border border-slate-200 bg-white p-5">
         <h2 className="mb-4 font-display text-lg font-bold text-slate-900">Branding &amp; media</h2>
         <div className="grid gap-4 sm:grid-cols-2">
-          {field('Logo URL', 'logoUrl', { placeholder: 'https://…' })}
-          {field('Cover image URL', 'coverUrl', { placeholder: 'https://…' })}
+          <div>
+            {field('Logo URL', 'logoUrl', { placeholder: 'Upload or paste an image URL' })}
+            <div className="mt-2 flex items-center gap-3">
+              <input type="file" accept="image/*" onChange={(e) => e.target.files?.[0] && uploadImage(e.target.files[0], 'logoUrl')} className="text-xs" />
+              {uploading === 'logoUrl' && <Loader2 className="h-4 w-4 animate-spin text-[#0f6b46]" />}
+              {form.logoUrl && <img src={form.logoUrl} alt="logo preview" className="h-10 w-10 rounded object-contain border border-slate-200" />}
+            </div>
+          </div>
+          <div>
+            {field('Cover image URL', 'coverUrl', { placeholder: 'Upload or paste an image URL' })}
+            <div className="mt-2 flex items-center gap-3">
+              <input type="file" accept="image/*" onChange={(e) => e.target.files?.[0] && uploadImage(e.target.files[0], 'coverUrl')} className="text-xs" />
+              {uploading === 'coverUrl' && <Loader2 className="h-4 w-4 animate-spin text-[#0f6b46]" />}
+            </div>
+          </div>
         </div>
-        <div className="mt-4">{field('Gallery image URLs (one per line)', 'gallery', { textarea: true })}</div>
+        <div className="mt-4">
+          {field('Gallery image URLs (one per line)', 'gallery', { textarea: true })}
+          <div className="mt-2 flex items-center gap-3">
+            <input type="file" accept="image/*" multiple onChange={(e) => Array.from(e.target.files || []).forEach((f) => uploadImage(f, 'gallery'))} className="text-xs" />
+            {uploading === 'gallery' && <Loader2 className="h-4 w-4 animate-spin text-[#0f6b46]" />}
+            <span className="text-xs text-slate-500">Or upload images to add them to the gallery.</span>
+          </div>
+        </div>
       </section>
 
       <section className="rounded-2xl border border-slate-200 bg-white p-5">
