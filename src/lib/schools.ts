@@ -82,6 +82,15 @@ export async function getRegions() {
   return rows.map((r) => r.region);
 }
 
+export async function getTopRatedSchools(limit = 6) {
+  return prisma.school.findMany({
+    where: { published: true, ratingCount: { gt: 0 } },
+    select: CARD_FIELDS,
+    orderBy: [{ ratingAvg: 'desc' }, { ratingCount: 'desc' }],
+    take: limit,
+  }).catch(() => []);
+}
+
 export async function getCountsByType() {
   const rows = await prisma.school.groupBy({ by: ['type'], where: { published: true }, _count: { _all: true } }).catch(() => []);
   return new Map(rows.map((r) => [r.type, r._count._all]));

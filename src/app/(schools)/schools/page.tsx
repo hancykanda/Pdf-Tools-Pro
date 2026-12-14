@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { MapPin, GraduationCap, Search, ArrowRight, School, Sparkles, BookOpen, Award, Briefcase } from 'lucide-react';
 import { pageMetadata } from '@/lib/seo';
-import { getFeaturedSchools, getCountsByType, getRegions, SCHOOL_TYPES, schoolTypeSlug } from '@/lib/schools';
+import { getFeaturedSchools, getCountsByType, getRegions, getTopRatedSchools, SCHOOL_TYPES, schoolTypeSlug } from '@/lib/schools';
 import { JsonLd, breadcrumbJsonLd } from '@/components/seo/JsonLd';
 
 export const metadata: Metadata = pageMetadata({
@@ -24,10 +24,11 @@ const catIcons: Record<string, React.ReactNode> = {
 export const dynamic = 'force-dynamic';
 
 export default async function SchoolsHomePage() {
-  const [featured, counts, regions] = await Promise.all([
+  const [featured, counts, regions, topRated] = await Promise.all([
     getFeaturedSchools(6),
     getCountsByType(),
     getRegions(),
+    getTopRatedSchools(6),
   ]);
 
   return (
@@ -118,6 +119,33 @@ export default async function SchoolsHomePage() {
           </div>
         </div>
       </section>
+
+      {topRated.length > 0 && (
+        <section className="sc-section sc-section-light">
+          <div className="sc-inner">
+            <div className="sc-section-header">
+              <p className="sc-label">Parent rated</p>
+              <h2 className="sc-title">Top-rated schools</h2>
+              <p className="sc-sub">Ranked by real ratings from parents and students.</p>
+            </div>
+            <div className="sc-schools-grid">
+              {topRated.map((s) => (
+                <Link key={s.id} href={`/schools/school/${s.slug}`} className="sc-school-card">
+                  <div className="sc-school-cover">
+                    {s.coverUrl ? <img src={s.coverUrl} alt="" /> : <School className="h-12 w-12" style={{ color: 'var(--navy)' }} />}
+                  </div>
+                  <div className="sc-school-body">
+                    <p className="sc-school-type">{s.type}</p>
+                    <h3 className="sc-school-name">{s.name}</h3>
+                    <p className="sc-school-loc"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
+                    <p className="rating-card-badge"><span className="star">★</span> {s.ratingAvg.toFixed(1)} <span style={{ color: 'var(--muted)' }}>({s.ratingCount})</span></p>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ADVERT / OPPORTUNITIES */}
       <section className="sc-section sc-section-light" style={{ paddingTop: 0 }}>
