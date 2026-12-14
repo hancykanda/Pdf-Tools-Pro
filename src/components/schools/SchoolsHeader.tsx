@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { GraduationCap, Menu, X } from 'lucide-react';
 import { useState } from 'react';
+import { authClient } from '@/lib/auth-client';
 
 const links = [
   { href: '/schools', label: 'Home' },
@@ -15,9 +16,11 @@ const links = [
   { href: 'https://zevpdf.com/tools', label: 'PDF Tools' },
 ];
 
-export function SchoolsHeader({ user }: { user?: { role: string; name: string | null } | null }) {
+export function SchoolsHeader() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const { data: session } = authClient.useSession();
+  const user = session?.user as { role?: string; name?: string | null } | undefined;
   const dashboardHref = user?.role === 'SCHOOL_OWNER' ? '/owner' : '/dashboard';
 
   return (
