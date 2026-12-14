@@ -156,17 +156,29 @@ export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount
 
       {/* PAST PAPERS + NOTES */}
       <section className="px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-6xl gap-6 md:grid-cols-2">
-          <ListCard heading="Past Papers" items={papers} seeAll="/past-papers" empty="Past papers hazijapatikana kwa sasa." />
-          <ListCard heading="Notes" items={notes} seeAll="/notes" empty="Notes hazijapatikana kwa sasa." />
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-6 text-center">
+            <h2 className="font-display text-2xl font-extrabold text-brand-dark sm:text-3xl">Past Papers na Notes</h2>
+            <p className="mt-1 text-sm text-gray-500">Nenda mbioni na past papers na notes za hivi karibuni.</p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2">
+            <ListCard heading="Past Papers" items={papers} seeAll="/past-papers" empty="Past papers hazijapatikana kwa sasa." />
+            <ListCard heading="Notes" items={notes} seeAll="/notes" empty="Notes hazijapatikana kwa sasa." />
+          </div>
         </div>
       </section>
 
       {/* BOOKS + BOOKS ANALYSIS */}
       <section className="bg-gray-50 px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-6xl gap-6 md:grid-cols-2">
-          <ListCard heading="Vitabu (TIE Books)" items={books} seeAll="/books" empty="Vitabu havijapatikana kwa sasa." />
-          <ListCard heading="Books Analysis" items={analyses} seeAll="/books-analysis" empty="Uchambuzi wa vitabu haujapatikana kwa sasa." />
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-6 text-center">
+            <h2 className="font-display text-2xl font-extrabold text-brand-dark sm:text-3xl">Vitabu na Uchambuzi</h2>
+            <p className="mt-1 text-sm text-gray-500">Vitabu vya TIE na uchambuzi wa vitabu vya fasihi.</p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2">
+            <ListCard heading="Vitabu (TIE Books)" items={books} seeAll="/books" empty="Vitabu havijapatikana kwa sasa." />
+            <ListCard heading="Books Analysis" items={analyses} seeAll="/books-analysis" empty="Uchambuzi wa vitabu haujapatikana kwa sasa." />
+          </div>
         </div>
       </section>
 

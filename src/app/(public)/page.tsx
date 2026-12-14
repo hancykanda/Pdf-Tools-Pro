@@ -4,12 +4,15 @@ import { pageMetadata } from '@/lib/seo';
 import { slugify, paperSlug } from '@/lib/slug';
 import { HomeHub, type HubItem } from '@/components/home/HomeHub';
 
-export const metadata: Metadata = pageMetadata({
-  title: 'ZevPDF - PDF Tools, Past Papers, Notes na Vitabu Bure',
-  description:
-    'Zana za PDF bure, NECTA past papers, notes, vitabu vya TIE na uchambuzi wa vitabu — pamoja na orodha ya shule Tanzania nzima. Haraka, salama, kwenye simu.',
-  path: '/',
-});
+export const metadata: Metadata = {
+  ...pageMetadata({
+    title: 'ZevPDF - PDF Tools, Past Papers, Notes na Vitabu Bure',
+    description:
+      'Zana za PDF bure, NECTA past papers, notes, vitabu vya TIE na uchambuzi wa vitabu — pamoja na orodha ya shule Tanzania nzima. Haraka, salama, kwenye simu.',
+    path: '/',
+  }),
+  title: { absolute: 'ZevPDF - PDF Tools, Past Papers, Notes na Vitabu Bure' },
+};
 
 const POPULAR_TOOLS = [
   { name: 'Merge PDF', href: '/tools/merge', desc: 'Unganisha PDF kadhaa kuwa faili moja.' },
