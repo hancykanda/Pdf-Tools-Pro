@@ -24,6 +24,10 @@ import {
   CreditCard,
   FileStack,
   Trash2,
+  ClipboardCheck,
+  CalendarClock,
+  LineChart,
+  PlayCircle,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import type { SiteBranding } from '@/lib/settings';
@@ -48,7 +52,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 
-export type DashboardRole = 'ADMIN' | 'TEACHER' | 'STUDENT';
+export type DashboardRole = 'ADMIN' | 'TEACHER' | 'STUDENT' | 'SCHOOL_OWNER';
 
 export type DashboardUser = {
   name: string | null;
@@ -69,6 +73,16 @@ const commonNav: NavItem[] = [
   { name: 'Dashboard', href: '/dashboard', icon: LayoutDashboard },
   { name: 'Free Tools', href: '/tools', icon: Wrench },
   { name: 'Pricing', href: '/pricing', icon: Crown },
+];
+
+const studentNav: NavItem[] = [
+  { name: 'Student Hub', href: '/student', icon: GraduationCap },
+  { name: 'Past Papers', href: '/student/past-papers', icon: BookOpen },
+  { name: 'Notes', href: '/student/notes', icon: FileText },
+  { name: 'Practice Quizzes', href: '/student/quizzes', icon: ClipboardCheck },
+  { name: 'Digital Learning', href: '/student/videos', icon: PlayCircle },
+  { name: 'Study Planner', href: '/student/planner', icon: CalendarClock },
+  { name: 'My Progress', href: '/student/progress', icon: LineChart },
 ];
 
 const premiumNav: NavItem[] = [
@@ -92,6 +106,7 @@ const adminNav: NavItem[] = [
 ];
 
 function roleLabel(role: DashboardRole) {
+  if (role === 'SCHOOL_OWNER') return 'School Owner';
   return role.charAt(0) + role.slice(1).toLowerCase();
 }
 
@@ -172,15 +187,16 @@ function SidebarContent({
 }) {
   const premiumUnlocked = user.role === 'ADMIN' || (user.role === 'TEACHER' && user.subscriptionActive);
 
-  const siteName = branding?.siteName || 'PDF Master';
+  const siteName = branding?.siteName || 'ZevPdf';
+  const logoSrc = branding?.siteLogoLightUrl || branding?.siteLogoUrl || '';
 
   return (
     <div className="flex flex-col h-full">
       <div className="flex items-center gap-2 h-16 px-4 border-b">
         <Link href="/dashboard" className="flex items-center gap-2" onClick={onNavigate}>
-          {branding?.siteLogoUrl ? (
+          {logoSrc ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={branding.siteLogoUrl} alt={siteName} className="h-7 w-auto object-contain" />
+            <img src={logoSrc} alt={siteName} className="h-9 w-auto object-contain" />
           ) : (
             <Logo textClassName="text-xl" />
           )}
@@ -189,6 +205,10 @@ function SidebarContent({
 
       <nav className="flex-1 px-3 py-4 space-y-1 overflow-y-auto">
         <NavLinks items={commonNav} premiumUnlocked={premiumUnlocked} pathname={pathname} onNavigate={onNavigate} />
+        <div className="pt-4 pb-1 px-3 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+          Learning
+        </div>
+        <NavLinks items={studentNav} premiumUnlocked={premiumUnlocked} pathname={pathname} onNavigate={onNavigate} />
         <div className="pt-4 pb-1 px-3 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
           Premium Tools
         </div>
@@ -231,7 +251,7 @@ export function DashboardShell({
     .toUpperCase();
 
   const currentName =
-    [...commonNav, ...premiumNav, ...adminNav].find(
+    [...commonNav, ...studentNav, ...premiumNav, ...adminNav].find(
       (n) => pathname === n.href || pathname.startsWith(n.href + '/')
     )?.name ?? 'Dashboard';
 

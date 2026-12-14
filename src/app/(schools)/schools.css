@@ -392,3 +392,28 @@
 .necta-div-grid strong { display: block; font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--navy); }
 .necta-div-grid span { font-size: .7rem; color: var(--gray); }
 .necta-meta { margin: .8rem 0 0; font-size: .85rem; color: var(--mid); }
+
+/* ── Ratings & reviews ── */
+.rating-dist { margin: .8rem 0 0; display: flex; flex-direction: column; gap: 4px; max-width: 360px; }
+.rating-dist-row { display: flex; align-items: center; gap: 8px; font-size: .78rem; color: var(--mid); }
+.rating-dist-label { width: 26px; text-align: right; }
+.rating-dist-bar { flex: 1; height: 8px; background: var(--border); border-radius: 6px; overflow: hidden; }
+.rating-dist-bar > span { display: block; height: 100%; background: var(--gold); border-radius: 6px; }
+.rating-dist-count { width: 26px; }
+.rating-form { margin-top: 1rem; }
+.rating-form-label { display: block; font-size: .82rem; font-weight: 600; color: var(--dark); margin-bottom: .4rem; }
+.rating-textarea { width: 100%; border: 1px solid var(--border); border-radius: 8px; padding: .6rem .7rem; font: inherit; font-size: .88rem; resize: vertical; }
+.rating-textarea:focus { outline: 2px solid var(--navy); outline-offset: 1px; }
+.rating-form-actions { display: flex; align-items: center; gap: 12px; margin-top: .6rem; flex-wrap: wrap; }
+.rating-submit { background: var(--navy); color: #fff; border: 0; border-radius: 8px; padding: .55rem 1rem; font-size: .85rem; font-weight: 700; cursor: pointer; }
+.rating-submit:disabled { opacity: .6; cursor: default; }
+.rating-ok { color: #0f6b46; font-size: .82rem; font-weight: 600; }
+.rating-err { color: #b3261e; font-size: .82rem; font-weight: 600; }
+.rating-reviews { list-style: none; padding: 0; margin: 1.2rem 0 0; display: flex; flex-direction: column; gap: 10px; }
+.rating-review { border-top: 1px solid var(--border); padding-top: 10px; }
+.rating-review-head { display: flex; justify-content: space-between; gap: 10px; }
+.rating-review-author { font-weight: 700; font-size: .85rem; color: var(--dark); }
+.rating-review-stars { color: var(--gold); letter-spacing: 1px; }
+.rating-review-text { margin: .3rem 0 0; font-size: .86rem; color: var(--mid); line-height: 1.6; }
+.rating-card-badge { display: inline-flex; align-items: center; gap: 4px; font-size: .78rem; color: var(--mid); font-weight: 600; }
+.rating-card-badge .star { color: var(--gold); }

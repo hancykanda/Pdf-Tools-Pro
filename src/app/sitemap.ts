@@ -77,6 +77,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       return entry(`${prefix}/${r.id}`, r.updatedAt, 'monthly', 0.6);
     }),
     ...SCHOOL_TYPES.map((t) => entry(`/schools/${schoolTypeSlug(t)}`, STATIC_LASTMOD, 'monthly', 0.6)),
+    entry('/schools/for-schools', STATIC_LASTMOD, 'monthly', 0.5),
     ...schools.map((s) => entry(`/schools/school/${s.slug}`, s.updatedAt, 'monthly', 0.6)),
   ];
 }

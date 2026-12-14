@@ -1,0 +1,148 @@
+'use client';
+
+import { useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { Loader2, Check } from 'lucide-react';
+
+type Initial = {
+  tagline: string; description: string; phone: string; phone2: string; email: string;
+  website: string; facebookUrl: string; twitterUrl: string; address: string;
+  foundedYear: string; feePrimary: string; feeNursery: string; curriculum: string;
+  studentRatio: string; teachersCount: string; studentsCount: string;
+  logoUrl: string; coverUrl: string; gallery: string; subjects: string; combinations: string;
+};
+
+function lines(json: string | null | undefined): string {
+  if (!json) return '';
+  try {
+    const v = JSON.parse(json);
+    return Array.isArray(v) ? v.join('\n') : '';
+  } catch {
+    return '';
+  }
+}
+
+export function SchoolEditForm({ initial }: { initial: Initial }) {
+  const router = useRouter();
+  const [form, setForm] = useState(initial);
+  const [saving, setSaving] = useState(false);
+  const [msg, setMsg] = useState<string | null>(null);
+  const [err, setErr] = useState<string | null>(null);
+
+  function set<K extends keyof Initial>(k: K, v: string) {
+    setForm((f) => ({ ...f, [k]: v }));
+  }
+
+  async function save(e: React.FormEvent) {
+    e.preventDefault();
+    setSaving(true);
+    setMsg(null);
+    setErr(null);
+    try {
+      const res = await fetch('/api/owner/school', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          ...form,
+          gallery: form.gallery.split('\n').map((s) => s.trim()).filter(Boolean),
+          subjects: form.subjects.split('\n').map((s) => s.trim()).filter(Boolean),
+          combinations: form.combinations.split('\n').map((s) => s.trim()).filter(Boolean),
+        }),
+      });
+      const d = await res.json();
+      if (!res.ok) throw new Error(d.error || 'Could not save');
+      setMsg('Saved. Your public profile is updated.');
+      router.refresh();
+    } catch (e) {
+      setErr(e instanceof Error ? e.message : 'Could not save');
+    } finally {
+      setSaving(false);
+    }
+  }
+
+  const field = (label: string, key: keyof Initial, opts?: { textarea?: boolean; placeholder?: string; type?: string }) => (
+    <label className="block">
+      <span className="mb-1 block text-sm font-semibold text-slate-700">{label}</span>
+      {opts?.textarea ? (
+        <textarea
+          value={form[key]}
+          onChange={(e) => set(key, e.target.value)}
+          rows={4}
+          placeholder={opts?.placeholder}
+          className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-[#0f6b46] focus:outline-none"
+        />
+      ) : (
+        <input
+          type={opts?.type || 'text'}
+          value={form[key]}
+          onChange={(e) => set(key, e.target.value)}
+          placeholder={opts?.placeholder}
+          className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-[#0f6b46] focus:outline-none"
+        />
+      )}
+    </label>
+  );
+
+  return (
+    <form onSubmit={save} className="space-y-6">
+      <section className="rounded-2xl border border-slate-200 bg-white p-5">
+        <h2 className="mb-4 font-display text-lg font-bold text-slate-900">About</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {field('Tagline', 'tagline', { placeholder: 'A short motto or headline' })}
+          {field('Curriculum', 'curriculum', { placeholder: 'NECTA O-Level, NECTA A-Level' })}
+        </div>
+        <div className="mt-4">{field('Description', 'description', { textarea: true, placeholder: 'Tell parents about your school…' })}</div>
+      </section>
+
+      <section className="rounded-2xl border border-slate-200 bg-white p-5">
+        <h2 className="mb-4 font-display text-lg font-bold text-slate-900">Contact &amp; location</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {field('Phone', 'phone')}
+          {field('Second phone', 'phone2')}
+          {field('Email', 'email', { type: 'email' })}
+          {field('Website', 'website', { placeholder: 'https://…' })}
+          {field('Facebook URL', 'facebookUrl')}
+          {field('Twitter / X URL', 'twitterUrl')}
+          {field('Address / P.O. Box', 'address')}
+          {field('Founded year', 'foundedYear', { type: 'number' })}
+        </div>
+      </section>
+
+      <section className="rounded-2xl border border-slate-200 bg-white p-5">
+        <h2 className="mb-4 font-display text-lg font-bold text-slate-900">Fees &amp; class size</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {field('Primary fee', 'feePrimary', { placeholder: 'e.g. TSh 1,200,000 / year' })}
+          {field('Nursery / A-Level fee', 'feeNursery')}
+          {field('Teachers (count)', 'teachersCount', { type: 'number' })}
+          {field('Students (count)', 'studentsCount', { type: 'number' })}
+          {field('Student–teacher ratio', 'studentRatio', { placeholder: 'e.g. 1:25' })}
+        </div>
+      </section>
+
+      <section className="rounded-2xl border border-slate-200 bg-white p-5">
+        <h2 className="mb-4 font-display text-lg font-bold text-slate-900">Branding &amp; media</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {field('Logo URL', 'logoUrl', { placeholder: 'https://…' })}
+          {field('Cover image URL', 'coverUrl', { placeholder: 'https://…' })}
+        </div>
+        <div className="mt-4">{field('Gallery image URLs (one per line)', 'gallery', { textarea: true })}</div>
+      </section>
+
+      <section className="rounded-2xl border border-slate-200 bg-white p-5">
+        <h2 className="mb-4 font-display text-lg font-bold text-slate-900">Academics</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {field('Subjects (one per line)', 'subjects', { textarea: true })}
+          {field('A-Level combinations (one per line)', 'combinations', { textarea: true })}
+        </div>
+      </section>
+
+      <div className="sticky bottom-4 flex items-center gap-3 rounded-xl border border-slate-200 bg-white/95 p-3 shadow-sm backdrop-blur">
+        <button type="submit" disabled={saving} className="inline-flex items-center gap-2 rounded-lg bg-[#0f6b46] px-5 py-2.5 font-semibold text-white hover:bg-[#0b5436] disabled:opacity-60">
+          {saving ? <Loader2 className="h-4 w-4 animate-spin" /> : <Check className="h-4 w-4" />} {saving ? 'Saving…' : 'Save changes'}
+        </button>
+        {msg && <span className="text-sm font-semibold text-emerald-700">{msg}</span>}
+        {err && <span className="text-sm font-semibold text-red-600">{err}</span>}
+      </div>
+    </form>
+  );
+}

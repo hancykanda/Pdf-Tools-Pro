@@ -16,6 +16,11 @@ const ACCOUNT_TYPES = [
     title: 'Student',
     description: 'Use free PDF tools and access shared study materials.',
   },
+  {
+    value: 'SCHOOL_OWNER',
+    title: 'School Owner',
+    description: 'Claim and manage your school profile, gallery, fees and reviews in the ZevPdf Schools directory.',
+  },
 ] as const;
 
 type AccountType = (typeof ACCOUNT_TYPES)[number]['value'];
@@ -55,7 +60,7 @@ export function RoleSignUp() {
       return;
     }
 
-    router.push('/');
+    router.push(role === 'SCHOOL_OWNER' ? '/owner' : '/');
     router.refresh();
   }
 
@@ -64,7 +69,7 @@ export function RoleSignUp() {
       <div className="w-full max-w-md space-y-6">
         <div className="text-center">
           <h1 className="font-display font-bold text-2xl text-foreground">Create your account</h1>
-          <p className="text-sm text-muted-foreground mt-1">Choose how you&apos;ll use PDF Master.</p>
+          <p className="text-sm text-muted-foreground mt-1">Choose how you&apos;ll use ZevPdf.</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-5">
@@ -119,7 +124,7 @@ export function RoleSignUp() {
 
           <fieldset>
             <legend className="block text-sm font-medium text-foreground">Account type</legend>
-            <p className="text-xs text-muted-foreground mb-2">Select how you&apos;ll use PDF Master.</p>
+            <p className="text-xs text-muted-foreground mb-2">Select how you&apos;ll use ZevPdf.</p>
             <div className="grid grid-cols-2 gap-3">
               {ACCOUNT_TYPES.map((t) => {
                 const selected = role === t.value;

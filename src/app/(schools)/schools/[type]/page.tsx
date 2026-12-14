@@ -45,6 +45,9 @@ export default async function SchoolTypePage({ params, searchParams }: Params) {
                 <p className="text-xs font-semibold uppercase tracking-wide text-[#0f6b46]">{s.type}</p>
                 <h2 className="mt-1 font-display text-lg font-bold text-slate-900 group-hover:text-[#0f6b46]">{s.name}</h2>
                 <p className="mt-2 flex items-center gap-1 text-sm text-slate-500"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
+                {s.ratingCount > 0 && (
+                  <p className="mt-1 text-sm font-semibold text-amber-600">★ {s.ratingAvg.toFixed(1)} <span className="font-normal text-slate-400">({s.ratingCount})</span></p>
+                )}
               </Link>
             ))}
           </div>

@@ -11,6 +11,7 @@ enum UserRole {
   ADMIN
   TEACHER
   STUDENT
+  SCHOOL_OWNER
 }
 
 enum QuestionVisibility {
@@ -61,6 +62,8 @@ model User {
   videoLessons VideoLesson[] @relation("VideoUploader")
   quizAttempts QuizAttempt[]
   studyPlanItems StudyPlanItem[]
+  schoolRatings SchoolRating[]
+  ownedSchools  School[]      @relation("SchoolOwner")
 }
 
 model Plan {
@@ -419,10 +422,41 @@ model School {
   foundedYear   Int?
   featured      Boolean  @default(false)
   published     Boolean  @default(true)
+  // Ownership: a verified school owner can claim and manage this profile.
+  ownerId       String?
+  owner         User?    @relation("SchoolOwner", fields: [ownerId], references: [id], onDelete: SetNull)
+  ownerVerified Boolean  @default(false)
+  claimedAt     DateTime?
+  // Cached rating aggregate (kept in sync on every rating write).
+  ratingAvg     Float    @default(0)
+  ratingCount   Int      @default(0)
+  // Lightweight analytics for the owner dashboard.
+  viewCount     Int      @default(0)
+  ratings       SchoolRating[]
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 
   @@index([published, type])
   @@index([published, region])
   @@index([featured, published])
+  @@index([ownerId])
+}
+
+/// A single 1–5 star rating / optional review for a school.
+/// Logged-in users are deduped by userId; anonymous visitors by a deviceId cookie.
+model SchoolRating {
+  id        String   @id @default(cuid())
+  schoolId  String
+  userId    String?
+  deviceId  String?
+  score     Int
+  comment   String?  @db.Text
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  school    School   @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+  user      User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@unique([schoolId, userId])
+  @@unique([schoolId, deviceId])
+  @@index([schoolId, createdAt])
 }

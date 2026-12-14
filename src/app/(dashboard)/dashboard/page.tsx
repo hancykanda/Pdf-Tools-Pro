@@ -7,12 +7,17 @@ import {
   AlertCircle,
   Sparkles,
   FileText,
-  Wrench,
   ShieldCheck,
   Users,
   CreditCard,
+  BookOpen,
+  ClipboardCheck,
+  CalendarClock,
+  LineChart,
+  PlayCircle,
 } from 'lucide-react';
 import { getCurrentUser } from '@/lib/auth';
+import { prisma } from '@/lib/prisma';
 import { Button } from '@/components/ui/button';
 import {
   Card,
@@ -40,27 +45,81 @@ export default async function DashboardPage() {
     redirect('/sign-in');
   }
 
+  // School owners get their own dedicated console.
+  if (user.role === 'SCHOOL_OWNER') {
+    redirect('/owner');
+  }
+
   if (user.role === 'STUDENT') {
+    const [attemptAgg, openPlan, paperCount, noteCount, videoCount] = await Promise.all([
+      prisma.quizAttempt.aggregate({
+        where: { userId: user.id },
+        _count: { _all: true },
+        _avg: { score: true },
+      }),
+      prisma.studyPlanItem.count({ where: { userId: user.id, completed: false } }),
+      prisma.pastPaper.count(),
+      prisma.note.count({ where: { published: true } }),
+      prisma.videoLesson.count({ where: { published: true } }),
+    ]);
+
+    const quickLinks = [
+      { href: '/student/past-papers', label: 'Past papers', value: paperCount, icon: BookOpen },
+      { href: '/student/notes', label: 'Notes', value: noteCount, icon: FileText },
+      { href: '/student/videos', label: 'Video lessons', value: videoCount, icon: PlayCircle },
+      { href: '/student/quizzes', label: 'Practice quizzes', value: attemptAgg._count._all, icon: ClipboardCheck },
+      { href: '/student/planner', label: 'Open study tasks', value: openPlan, icon: CalendarClock },
+      {
+        href: '/student/progress',
+        label: 'Average score',
+        value: `${Math.round(attemptAgg._avg.score ?? 0)}%`,
+        icon: LineChart,
+      },
+    ];
+
     return (
-      <div className="max-w-5xl mx-auto">
-        <Card className="border-dashed">
-          <CardContent className="flex flex-col items-center justify-center text-center py-16">
-            <div className="flex items-center justify-center w-16 h-16 rounded-2xl bg-primary/10 text-primary mb-6">
-              <GraduationCap className="w-8 h-8" />
+      <div className="max-w-5xl mx-auto space-y-6">
+        <div>
+          <h1 className="font-display font-bold text-3xl text-foreground">
+            Welcome back{user.name ? `, ${user.name.split(' ')[0]}` : ''}
+          </h1>
+          <p className="text-muted-foreground mt-1">Keep going — your study hub is ready.</p>
+        </div>
+
+        <Card className="border-primary/30 bg-primary/5">
+          <CardContent className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 py-6">
+            <div className="flex items-center gap-3">
+              <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-primary text-white">
+                <GraduationCap className="w-5 h-5" />
+              </div>
+              <div>
+                <p className="font-semibold text-foreground">Student Hub</p>
+                <p className="text-sm text-muted-foreground">
+                  Past papers, notes, quizzes, videos, a study planner and your progress.
+                </p>
+              </div>
             </div>
-            <CardTitle className="text-2xl">Your student dashboard is coming soon</CardTitle>
-            <CardDescription className="mt-2 max-w-md">
-              We&apos;re building a dedicated space for students. In the meantime, explore our free
-              PDF tools below.
-            </CardDescription>
-            <Button asChild className="mt-6">
-              <Link href="/tools">
-                <Wrench className="w-4 h-4" />
-                Browse free tools
+            <Button asChild>
+              <Link href="/student">
+                Open Student Hub <ArrowRight className="w-4 h-4" />
               </Link>
             </Button>
           </CardContent>
         </Card>
+
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {quickLinks.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="rounded-2xl border border-border bg-card p-5 hover:border-primary/40 hover:shadow-md transition-all"
+            >
+              <item.icon className="w-5 h-5 text-primary" />
+              <p className="mt-3 text-2xl font-bold text-foreground">{item.value}</p>
+              <p className="text-sm text-muted-foreground">{item.label}</p>
+            </Link>
+          ))}
+        </div>
       </div>
     );
   }

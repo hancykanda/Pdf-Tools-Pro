@@ -41,6 +41,7 @@ export function SchoolsFooter() {
               <li><Link href="https://zevpdf.com/books-analysis">Book Analyses</Link></li>
               <li><Link href="https://zevpdf.com/tools">Free PDF Tools</Link></li>
               <li><Link href="https://zevpdf.com/blog">Education Blog</Link></li>
+              <li><Link href="/schools/for-schools">For School Owners</Link></li>
             </ul>
           </div>
 

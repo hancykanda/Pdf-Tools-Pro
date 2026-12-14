@@ -27,8 +27,8 @@ const PREMIUM_PAGES = [
 /** Any authenticated role may reach the dashboard shell. */
 const DASHBOARD_PAGES = ["/dashboard"];
 
-/** Free PDF tools — signed-in staff only (ADMIN | TEACHER). */
-const FREE_TOOL_PAGES = ["/tools"];
+/** Free PDF tools are public — no authentication required. */
+const FREE_TOOL_PAGES: string[] = [];
 
 function matches(pathname: string, prefixes: string[]): boolean {
   return prefixes.some((p) => pathname === p || pathname.startsWith(`${p}/`));
@@ -103,15 +103,7 @@ export default async function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
-  // 4. Free tools: staff only.
-  if (matches(pathname, FREE_TOOL_PAGES)) {
-    if (u.role === "ADMIN" || u.role === "TEACHER") {
-      return NextResponse.next();
-    }
-    return redirectTo(request, "/dashboard");
-  }
-
-  // 5. Premium pages + /api/premium/*: ADMIN, or TEACHER with active sub.
+  // 4. Premium pages + /api/premium/*: ADMIN, or TEACHER with active sub.
   if (premiumApi || matches(pathname, PREMIUM_PAGES)) {
     if (await canUsePremium(u.id, u.role)) {
       return NextResponse.next();
@@ -131,6 +123,7 @@ export const config = {
     "/api/admin/:path*",
     "/api/subscription/:path*",
     "/dashboard/:path*",
+    "/owner/:path*",
     "/ai-editor/:path*",
     "/ocr-organize/:path*",
     "/questions/:path*",
@@ -139,6 +132,5 @@ export const config = {
     "/exam-editor/:path*",
     "/lesson-plans/:path*",
     "/settings/:path*",
-    "/tools/:path*",
   ],
 };

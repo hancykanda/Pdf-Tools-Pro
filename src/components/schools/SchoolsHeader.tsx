@@ -11,12 +11,14 @@ const links = [
   { href: '/schools#categories', label: 'Browse by Category' },
   { href: 'https://zevpdf.com/past-papers', label: 'Past Papers' },
   { href: 'https://zevpdf.com/notes', label: 'Resources' },
-  { href: 'https://zevpdf.com/about', label: 'About' },
+  { href: '/schools/for-schools', label: 'For Schools' },
+  { href: 'https://zevpdf.com/tools', label: 'PDF Tools' },
 ];
 
-export function SchoolsHeader() {
+export function SchoolsHeader({ user }: { user?: { role: string; name: string | null } | null }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const dashboardHref = user?.role === 'SCHOOL_OWNER' ? '/owner' : '/dashboard';
 
   return (
     <>
@@ -24,8 +26,17 @@ export function SchoolsHeader() {
         <div className="sc-topbar-right" style={{ display: 'flex', gap: '1.5rem', alignItems: 'center' }}>
           <a href="https://zevpdf.com/past-papers">Past Papers &amp; Answers</a>
           <a href="https://zevpdf.com/tools">PDF Tools</a>
-          <a href="https://zevpdf.com/sign-in">Log In</a>
-          <a href="https://zevpdf.com/sign-up">Sign-Up</a>
+          {user ? (
+            <>
+              <a href={dashboardHref}>{user.role === 'SCHOOL_OWNER' ? 'Owner Console' : 'Dashboard'}</a>
+              <a href="/schools/for-schools">List your school</a>
+            </>
+          ) : (
+            <>
+              <a href="https://zevpdf.com/sign-in">Log In</a>
+              <a href="https://zevpdf.com/sign-up">Sign-Up</a>
+            </>
+          )}
         </div>
       </div>
       <header className="sc-header">

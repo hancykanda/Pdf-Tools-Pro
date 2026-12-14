@@ -162,7 +162,7 @@ export default async function SchoolsHomePage() {
           <h2>Is your school listed?</h2>
           <p>Reach parents and students across Tanzania. Get in touch to add your school to the directory.</p>
           <div className="sc-cta-buttons">
-            <Link href="https://zevpdf.com/contact" className="sc-btn-white">List Your School</Link>
+            <Link href="/schools/for-schools" className="sc-btn-white">List Your School</Link>
             <Link href="/schools/search" className="sc-btn-ghost">Browse Schools</Link>
           </div>
         </div>

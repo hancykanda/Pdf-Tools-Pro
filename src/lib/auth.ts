@@ -25,7 +25,7 @@ import type { User, UserRole } from "@prisma/client";
 
 export type AppUser = User & { subscriptionActive: boolean };
 
-const USER_ROLES: readonly UserRole[] = ["ADMIN", "TEACHER", "STUDENT"] as const;
+const USER_ROLES: readonly UserRole[] = ["ADMIN", "TEACHER", "STUDENT", "SCHOOL_OWNER"] as const;
 
 function isUserRole(value: unknown): value is UserRole {
   return typeof value === "string" && (USER_ROLES as readonly string[]).includes(value);
@@ -126,6 +126,7 @@ export const auth = betterAuth({
         transform: {
           input: (value) => {
             const v = typeof value === "string" ? value : DEFAULT_ROLE;
+            // Never allow self-assigned ADMIN. Only these public roles are valid.
             return v === "ADMIN" ? "STUDENT" : v;
           },
         },

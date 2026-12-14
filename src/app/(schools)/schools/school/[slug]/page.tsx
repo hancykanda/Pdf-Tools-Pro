@@ -7,6 +7,7 @@ import { getSchoolBySlug } from '@/lib/schools';
 import { breadcrumbJsonLd, JsonLd } from '@/components/seo/JsonLd';
 import { SchoolDetailTabs } from '@/components/schools/SchoolDetailTabs';
 import { StarRating } from '@/components/schools/StarRating';
+import { ViewTracker } from '@/components/schools/ViewTracker';
 import { fetchSchoolStaticParams } from '@/lib/publicStaticParams';
 
 
@@ -148,7 +149,8 @@ export default async function SchoolDetailPage({ params }: Params) {
                 nectaResults={s.nectaResults}
               />
               {/* Rating widget — no invented scores; visitors rate on their own device */}
-              <StarRating slug={slug} name={s.name} />
+              <StarRating slug={slug} name={s.name} initialAverage={s.ratingAvg} initialCount={s.ratingCount} />
+              <ViewTracker slug={slug} />
 
 
               {cleanDescription && (
