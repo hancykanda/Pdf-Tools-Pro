@@ -123,11 +123,7 @@ export default async function SchoolsHomePage() {
         <section className="sc-section sc-section-light">
           <div className="sc-inner">
             <div className="sc-section-top">
-              <div>
-                <p className="sc-label">New listings</p>
-                <h2 className="sc-title">Recently added schools</h2>
-                <p className="sc-sub">The latest profiles added to the directory.</p>
-              </div>
+              <h2 className="sc-title">Recently added schools</h2>
               <Link href="/schools/search?sort=newest" className="sc-viewall">View all <ArrowRight className="h-4 w-4" /></Link>
             </div>
             <RecentSchoolsCarousel schools={recent} />

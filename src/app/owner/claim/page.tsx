@@ -43,6 +43,8 @@ export default async function OwnerClaimPage({
     prisma.school.findFirst({ where: { ownerId: user.id }, select: { name: true, slug: true } }),
   ]);
 
+  const canClaim = !owned;
+
   return (
     <div className="mx-auto max-w-3xl">
       <Link href="/owner" className="mb-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#8a6b7b] hover:text-[#5c0632]">
@@ -142,7 +144,7 @@ export default async function OwnerClaimPage({
                 )
               ) : null}
             </div>
-            {!s.ownerId && (
+            {!s.ownerId && canClaim && (
               <div className="mt-3">
                 <ClaimButton slug={s.slug} name={s.name} website={s.website} />
               </div>
