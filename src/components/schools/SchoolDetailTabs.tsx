@@ -1,7 +1,10 @@
 'use client';
 
 import { useState } from 'react';
-import { ChevronDown, Check, X, BookOpen, Building2, Wallet, Images, Phone, Mail, Globe, MapPin, GraduationCap, Trophy } from 'lucide-react';
+import { ChevronDown, Check, X, Phone, Mail, Globe, MapPin, GraduationCap } from 'lucide-react';
+import { NectaTrend } from './NectaTrend';
+import { SchoolContactForms } from './SchoolContactForms';
+import { parseNectaResults } from '@/lib/necta';
 
 type Props = {
   description: string | null;
@@ -37,6 +40,18 @@ type Props = {
   gallery: string[];
   sourceUrl: string | null;
   nectaResults: string | null;
+  slug: string;
+  schoolName: string;
+  initialTab?: TabId;
+  transportRoutes: {
+    id: string;
+    name: string;
+    stops: string[];
+    fare: string | null;
+    pickup: string | null;
+    dropoff: string | null;
+    notes: string | null;
+  }[];
 };
 
 type ExamSummary = {
@@ -79,13 +94,14 @@ function FeaturePills({ features }: { features: string[] }) {
 }
 
 export function SchoolDetailTabs(props: Props) {
-  const [active, setActive] = useState<TabId>('basic');
+  const [active, setActive] = useState<TabId>(props.initialTab ?? 'basic');
   const [academicSub, setAcademicSub] = useState<'subjects' | 'combinations' | 'stats' | 'necta'>('subjects');
   const examSummaries: Record<string, ExamSummary> = (() => {
     if (!props.nectaResults) return {};
     try { return JSON.parse(props.nectaResults); } catch { return {}; }
   })();
-  const [facilitySub, setFacilitySub] = useState<'classrooms' | 'dormitories' | 'sports' | 'others'>('classrooms');
+  const [facilitySub, setFacilitySub] = useState<'classrooms' | 'dormitories' | 'sports' | 'transport' | 'others'>('classrooms');
+  const parsedNecta = parseNectaResults(props.nectaResults);
   const [feeSub, setFeeSub] = useState<'primary' | 'nursery'>('primary');
 
   const tabs: { id: TabId; label: string; caret?: boolean; disabled?: boolean }[] = [
@@ -94,11 +110,11 @@ export function SchoolDetailTabs(props: Props) {
     { id: 'facilities', label: 'Facilities', caret: true },
     { id: 'fee', label: 'Fee', caret: true },
     { id: 'gallery', label: 'Gallery' },
-    { id: 'apply', label: 'Apply', disabled: true },
+    { id: 'apply', label: 'Apply' },
   ];
 
   return (
-    <div className="school-tabs">
+    <div className="school-tabs" id="school-tabs">
       <div className="school-tabs-nav" role="tablist">
         {tabs.map((t) => (
           <button
@@ -176,6 +192,12 @@ export function SchoolDetailTabs(props: Props) {
             )}
             {academicSub === 'necta' && (
               Object.keys(examSummaries).length ? (
+                <div>
+                  {parsedNecta.length > 1 && (
+                    <div style={{ marginBottom: 18 }}>
+                      <NectaTrend schoolName={props.schoolName} results={parsedNecta} />
+                    </div>
+                  )}
                 <div className="necta-list">
                   {Object.values(examSummaries)
                     .sort((a, b) => b.year - a.year || a.type.localeCompare(b.type))
@@ -207,6 +229,7 @@ export function SchoolDetailTabs(props: Props) {
                       </div>
                     ))}
                 </div>
+                </div>
               ) : <Empty>No NECTA result summary has been published for this school&apos;s centre number.</Empty>
             )}
           </div>
@@ -216,13 +239,37 @@ export function SchoolDetailTabs(props: Props) {
         {active === 'facilities' && (
           <div>
             <div className="school-subnav">
-              {(['classrooms', 'dormitories', 'sports', 'others'] as const).map((s) => (
+              {(['classrooms', 'dormitories', 'sports', 'transport', 'others'] as const).map((s) => (
                 <button key={s} type="button" className={facilitySub === s ? 'active' : ''} onClick={() => setFacilitySub(s)}>
                   {s.charAt(0).toUpperCase() + s.slice(1)}
                 </button>
               ))}
             </div>
-            {facilitySub === 'others' ? (
+            {facilitySub === 'transport' ? (
+              props.transportRoutes.length ? (
+                <div className="school-transport">
+                  {props.transportRoutes.map((r) => (
+                    <div key={r.id} className="school-transport-route">
+                      <div className="school-transport-head">
+                        <h4>{r.name}</h4>
+                        {r.fare && <span className="school-transport-fare">{r.fare}</span>}
+                      </div>
+                      {r.stops.length > 0 && (
+                        <ol className="school-transport-stops">
+                          {r.stops.map((stop) => <li key={stop}>{stop}</li>)}
+                        </ol>
+                      )}
+                      <p className="school-transport-meta">
+                        {r.pickup && <>Pick-up: {r.pickup}</>}
+                        {r.pickup && r.dropoff && ' · '}
+                        {r.dropoff && <>Drop-off: {r.dropoff}</>}
+                      </p>
+                      {r.notes && <p className="school-transport-notes">{r.notes}</p>}
+                    </div>
+                  ))}
+                </div>
+              ) : <Empty>The school has not published transport routes yet.</Empty>
+            ) : facilitySub === 'others' ? (
               <div>
                 <h3 className="school-tab-h3">Services</h3>
                 <div className="school-chip-list">
@@ -268,7 +315,13 @@ export function SchoolDetailTabs(props: Props) {
 
         {/* APPLY */}
         {active === 'apply' && (
-          <Empty>Online application is handled on the original school directory. Use the link above.</Empty>
+          <div>
+            <h3 className="school-tab-h3">Apply to {props.schoolName}</h3>
+            <p className="school-tab-text" style={{ marginBottom: 14 }}>
+              Send an application straight to the school. You can also message them or ask for a call back.
+            </p>
+            <SchoolContactForms slug={props.slug} schoolName={props.schoolName} />
+          </div>
         )}
       </div>
     </div>

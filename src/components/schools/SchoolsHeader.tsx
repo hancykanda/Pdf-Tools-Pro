@@ -10,18 +10,22 @@ import logoSchools from '@/branding/logo-footer.webp';
 
 const primary = [
   { href: '/schools', label: 'Home' },
-  { href: '/schools/secondary', label: 'Find a School' },
+  { href: '/schools/search', label: 'Find a School' },
+  { href: '/schools/match', label: 'Match Me' },
   { href: '/schools#categories', label: 'Browse' },
 ];
 
 const resources = [
+  { href: '/schools/results', label: 'NECTA Results', note: 'Results by year, exam and school' },
+  { href: '/schools/rankings', label: 'School Rankings', note: 'Compare real NECTA performance' },
+  { href: '/schools/shortlist', label: 'Saved Shortlist', note: 'Schools you saved, ready to apply' },
   { href: 'https://zevpdf.com/past-papers', label: 'Past Papers & Answers', note: 'NECTA papers for every class' },
   { href: 'https://zevpdf.com/notes', label: 'Notes & Books', note: 'Study notes and TIE books' },
   { href: 'https://zevpdf.com/books-analysis', label: 'Book Analyses', note: 'Plays, novels and poetry' },
   { href: 'https://zevpdf.com/tools', label: 'Free PDF Tools', note: 'Merge, split, convert PDFs' },
 ];
 
-const trailing = [{ href: '/schools/for-schools', label: 'For Schools' }];
+const trailing = [{ href: '/schools/shortlist', label: 'Shortlist' }, { href: '/schools/for-schools', label: 'For Schools' }];
 
 export function SchoolsHeader() {
   const [open, setOpen] = useState(false);

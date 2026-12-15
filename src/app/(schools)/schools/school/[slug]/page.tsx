@@ -1,7 +1,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { MapPin, Phone, Mail, Globe, GraduationCap, CalendarDays, ArrowLeft } from 'lucide-react';
+import { MapPin, Phone, Mail, Globe, GraduationCap, CalendarDays, ArrowLeft, BadgeCheck, Share2, Star } from 'lucide-react';
+import { prisma } from '@/lib/prisma';
+import { getShortlistSlugs } from '@/lib/shortlist';
+import { ShortlistButton } from '@/components/schools/ShortlistButton';
 import { pageMetadata } from '@/lib/seo';
 import { getSchoolBySlug } from '@/lib/schools';
 import { breadcrumbJsonLd, JsonLd } from '@/components/seo/JsonLd';
@@ -16,7 +19,7 @@ export async function generateStaticParams() {
   return fetchSchoolStaticParams(1000);
 }
 
-type Params = { params: Promise<{ slug: string }> };
+type Params = { params: Promise<{ slug: string }>; searchParams: Promise<{ apply?: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
@@ -52,8 +55,9 @@ function parseFacilities(raw: string | null | undefined) {
   }
 }
 
-export default async function SchoolDetailPage({ params }: Params) {
+export default async function SchoolDetailPage({ params, searchParams }: Params) {
   const { slug } = await params;
+  const { apply } = await searchParams;
   const s = await getSchoolBySlug(slug);
   if (!s) notFound();
   const cleanDescription = s.description
@@ -64,6 +68,29 @@ export default async function SchoolDetailPage({ params }: Params) {
   const combinations = parseArr(s.combinations);
   const gallery = parseArr(s.gallery);
   const facilities = parseFacilities(s.facilities);
+
+  const [transportRows, similar, savedSlugs] = await Promise.all([
+    prisma.schoolTransportRoute
+      .findMany({ where: { schoolId: s.id, active: true }, orderBy: [{ sortOrder: 'asc' }, { createdAt: 'asc' }] })
+      .catch(() => []),
+    prisma.school
+      .findMany({
+        where: { published: true, NOT: { id: s.id }, OR: [{ region: s.region }, { type: s.type }] },
+        orderBy: [{ ratingCount: 'desc' }, { ratingAvg: 'desc' }],
+        take: 4,
+        select: { slug: true, name: true, type: true, region: true, district: true, logoUrl: true, coverUrl: true, ratingAvg: true, ratingCount: true, verified: true },
+      })
+      .catch(() => []),
+    getShortlistSlugs().catch(() => [] as string[]),
+  ]);
+  const transportRoutes = transportRows.map((r) => {
+    let stops: string[] = [];
+    try { stops = JSON.parse(r.stops); } catch { stops = []; }
+    return { id: r.id, name: r.name, stops: Array.isArray(stops) ? stops : [], fare: r.fare, pickup: r.pickup, dropoff: r.dropoff, notes: r.notes };
+  });
+  const isSaved = savedSlugs.includes(s.slug);
+  const shareUrl = `https://zevpdf.com/schools/school/${slug}`;
+  const whatsapp = `https://wa.me/?text=${encodeURIComponent(`${s.name} — ${s.type} in ${s.region}${s.district ? `, ${s.district}` : ''}. See the full profile on ZevPdf: ${shareUrl}`)}`;
 
   const schema = {
     '@context': 'https://schema.org',
@@ -107,7 +134,7 @@ export default async function SchoolDetailPage({ params }: Params) {
           </Link>
 
           <div className="school-profile-card">
-            {/* Cover — only when the school actually has one */}
+            {/* Cover — real cover only; the logo already shows in the header below */}
             {s.coverUrl && (
               <div className="school-profile-cover">
                 <img src={s.coverUrl} alt={s.name} />
@@ -121,15 +148,26 @@ export default async function SchoolDetailPage({ params }: Params) {
                 <div className="school-profile-logo">
                   {s.logoUrl ? <img src={s.logoUrl} alt={`${s.name} logo`} /> : <GraduationCap className="h-8 w-8" />}
                 </div>
-                <div style={{ flex: 1 }}>
+                <div style={{ flex: 1, minWidth: 0 }}>
                   <p className="sc-label">{s.type}</p>
-                  <h1 className="school-profile-name">{s.name}</h1>
+                  <h1 className="school-profile-name">
+                    {s.name}
+                    {s.verified && <span className="school-badge verified"><BadgeCheck className="h-3.5 w-3.5" /> Verified</span>}
+                    {s.sponsoredUntil && s.sponsoredUntil > new Date() && <span className="school-badge sponsored">Sponsored</span>}
+                  </h1>
                   <p className="school-profile-loc"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
                 </div>
               </div>
 
-              <div className="school-profile-meta">
+              <div className="school-profile-meta school-profile-actions">
                 {s.foundedYear && <span><CalendarDays className="h-4 w-4" /> Founded {s.foundedYear}</span>}
+                <ShortlistButton slug={s.slug} saved={isSaved} />
+                <a className="sc-share-wa" href={whatsapp} target="_blank" rel="noopener noreferrer">
+                  <Share2 className="h-4 w-4" /> Share on WhatsApp
+                </a>
+                <a className="sc-share-wa is-apply" href={`/schools/school/${slug}?apply=1#school-tabs`}>
+                  Apply now
+                </a>
               </div>
 
               {/* Features are shown once, inside the Basic Info tab */}
@@ -159,6 +197,10 @@ export default async function SchoolDetailPage({ params }: Params) {
                 gallery={gallery}
                 sourceUrl={s.sourceUrl}
                 nectaResults={s.nectaResults}
+                slug={s.slug}
+                schoolName={s.name}
+                initialTab={apply ? 'apply' : undefined}
+                transportRoutes={transportRoutes}
               />
               {/* Rating widget — no invented scores; visitors rate on their own device */}
               <StarRating slug={slug} name={s.name} initialAverage={s.ratingAvg} initialCount={s.ratingCount} />
@@ -184,6 +226,29 @@ export default async function SchoolDetailPage({ params }: Params) {
 
             </div>
           </div>
+
+          {similar.length > 0 && (
+            <section className="school-profile-section" style={{ marginTop: 28 }}>
+              <h2 className="school-profile-h2">Similar schools</h2>
+              <div className="school-similar-grid">
+                {similar.map((x) => (
+                  <Link key={x.slug} href={`/schools/school/${x.slug}`} className="school-similar-card">
+                    <span className="school-similar-media">
+                      {x.coverUrl ? <img src={x.coverUrl} alt="" loading="lazy" /> : x.logoUrl ? <img src={x.logoUrl} alt={`${x.name} logo`} loading="lazy" className="is-logo" /> : <GraduationCap className="h-6 w-6" />}
+                    </span>
+                    <span className="school-similar-body">
+                      <span className="school-similar-type">{x.type}</span>
+                      <span className="school-similar-name">{x.name}</span>
+                      <span className="school-similar-loc">{x.region}{x.district ? `, ${x.district}` : ''}</span>
+                      {x.ratingCount > 0 && (
+                        <span className="school-similar-rating"><Star className="h-3.5 w-3.5" /> {x.ratingAvg.toFixed(1)} <em>({x.ratingCount})</em></span>
+                      )}
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Study CTA */}
           <div className="sc-advert school-profile-cta">

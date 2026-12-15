@@ -65,6 +65,7 @@ model User {
   schoolRatings SchoolRating[]
   ownedSchools  School[]      @relation("SchoolOwner")
   schoolClaims  SchoolClaim[]
+  shortlists    Shortlist[]
 }
 
 model Plan {
@@ -431,11 +432,21 @@ model School {
   // Cached rating aggregate (kept in sync on every rating write).
   ratingAvg     Float    @default(0)
   ratingCount   Int      @default(0)
+  // Directory trust signals. `verified` is set by an admin after checking the
+  // profile against the school's own records; `sponsoredUntil` powers clearly
+  // labelled sponsored placement (never mixed into organic ranking).
+  verified       Boolean   @default(false)
+  verifiedAt     DateTime?
+  sponsoredUntil DateTime?
   // Lightweight analytics for the owner dashboard.
   viewCount     Int      @default(0)
   contactClicks Int      @default(0)
   ratings       SchoolRating[]
   claims        SchoolClaim[]
+  transportRoutes SchoolTransportRoute[]
+  inquiries     SchoolInquiry[]
+  applications  SchoolApplication[]
+  shortlistItems ShortlistItem[]
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 
@@ -574,4 +585,97 @@ model SeoRun {
   opportunities Int      @default(0)
   published     Int      @default(0)
   notes         String?  @db.Text
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Schools directory: shortlists, leads, applications, transport
+// ─────────────────────────────────────────────────────────────────────────────
+
+/// A saved list of schools. Anonymous visitors get a token in a cookie so the
+/// list can be shared by link; signed-in users can attach it to their account.
+model Shortlist {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  userId    String?
+  name      String   @default("My shortlist")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user      User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  items     ShortlistItem[]
+
+  @@index([userId])
+}
+
+model ShortlistItem {
+  id          String   @id @default(cuid())
+  shortlistId String
+  schoolId    String
+  note        String?  @db.Text
+  createdAt   DateTime @default(now())
+  shortlist   Shortlist @relation(fields: [shortlistId], references: [id], onDelete: Cascade)
+  school      School    @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+
+  @@unique([shortlistId, schoolId])
+  @@index([schoolId])
+}
+
+/// A parent/student message to a school. `kind` is "inquiry" or "callback".
+/// Delivered to the school owner console; optionally emailed when SMTP is set.
+model SchoolInquiry {
+  id            String   @id @default(cuid())
+  schoolId      String
+  kind          String   @default("inquiry") // inquiry | callback
+  name          String
+  email         String
+  phone         String?
+  message       String?  @db.Text
+  preferredTime String?
+  source        String?  // school profile | shortlist | matcher | natural search
+  status        String   @default("NEW") // NEW | RESPONDED | CLOSED | SPAM
+  ipHash        String?
+  createdAt     DateTime @default(now())
+  school        School   @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+
+  @@index([schoolId, status, createdAt])
+}
+
+/// An application submitted through ZevPdf. One submission can create several
+/// rows (one per school) so parents apply to many schools from a single profile.
+model SchoolApplication {
+  id          String   @id @default(cuid())
+  schoolId    String
+  studentName String
+  parentName  String
+  email       String
+  phone       String
+  dob         String?
+  sex         String?
+  level       String?
+  year        String?
+  notes       String?  @db.Text
+  status      String   @default("NEW") // NEW | REVIEWING | OFFERED | DECLINED | CLOSED
+  ipHash      String?
+  createdAt   DateTime @default(now())
+  school      School   @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+
+  @@index([schoolId, status, createdAt])
+}
+
+/// A bus/transport route offered by a school, shown on the profile.
+model SchoolTransportRoute {
+  id        String   @id @default(cuid())
+  schoolId  String
+  name      String
+  stops     String   @db.Text @default("[]") // JSON array of stop names
+  fare      String?
+  pickup    String?
+  dropoff   String?
+  notes     String?  @db.Text
+  active    Boolean  @default(true)
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  school    School   @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+
+  @@index([schoolId, sortOrder])
 }

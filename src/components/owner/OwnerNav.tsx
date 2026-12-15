@@ -3,13 +3,14 @@
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useState } from 'react';
-import { LayoutDashboard, School, Star, TrendingUp, ExternalLink, LogOut, Menu, X } from 'lucide-react';
+import { Inbox, LayoutDashboard, School, Star, TrendingUp, ExternalLink, LogOut, Menu, X } from 'lucide-react';
 import { authClient } from '@/lib/auth-client';
 
 const LINKS = [
   { href: '/owner', label: 'Overview', icon: LayoutDashboard },
   { href: '/owner/school', label: 'My School', icon: School },
   { href: '/owner/reviews', label: 'Reviews', icon: Star },
+  { href: '/owner/leads', label: 'Leads', icon: Inbox },
   { href: '/owner/analytics', label: 'Analytics', icon: TrendingUp },
 ];
 

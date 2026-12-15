@@ -4,6 +4,8 @@ import { blogPosts } from '@/lib/blogPosts';
 import { SITE_URL } from '@/lib/seo';
 import { paperSlug, slugify } from '@/lib/slug';
 import { schoolTypeSlug, SCHOOL_TYPES } from '@/lib/schools';
+import { getLocationPaths } from '@/lib/geo';
+import { getResultYears } from '@/lib/nectaResults';
 
 export const revalidate = 3600;
 
@@ -26,7 +28,7 @@ function entry(path: string, lastModified: Date, changeFrequency: MetadataRoute.
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages = [
-    '/', '/past-papers', '/notes', '/books', '/books-analysis', '/tools',
+    '/schools/match', '/schools/rankings', '/schools/results', '/', '/past-papers', '/notes', '/books', '/books-analysis', '/tools',
     '/pricing', '/about', '/contact', '/faq', '/privacy', '/terms',
     '/cookies', '/disclaimer', '/blog', '/search', '/schools', '/learn',
   ];
@@ -64,6 +66,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const paperLastmod = latestPaper._max.updatedAt ?? STATIC_LASTMOD;
   const resourceLastmod = latestResource._max.updatedAt ?? STATIC_LASTMOD;
 
+  const [locationPaths, resultYears] = await Promise.all([
+    getLocationPaths().catch(() => []),
+    getResultYears().catch(() => []),
+  ]);
   const paperPaths = new Set<string>();
   for (const p of papers) {
     const level = encodeURIComponent(p.level.toLowerCase().replace(/\s+/g, '-'));
@@ -88,5 +94,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...SCHOOL_TYPES.map((t) => entry(`/schools/${schoolTypeSlug(t)}`, STATIC_LASTMOD, 'monthly', 0.6)),
     entry('/schools/for-schools', STATIC_LASTMOD, 'monthly', 0.5),
     ...schools.map((s) => entry(`/schools/school/${s.slug}`, s.updatedAt, 'monthly', 0.6)),
+    ...locationPaths.map((p) => entry(p.path, p.lastModified, 'weekly', 0.65)),
+    ...resultYears.flatMap((y) => {
+      const rows = [entry(`/schools/results/${y.year}`, STATIC_LASTMOD, 'daily', 0.75)];
+      if (y.csee > 0) rows.push(entry(`/schools/results/${y.year}/csee`, STATIC_LASTMOD, 'daily', 0.75));
+      if (y.acsee > 0) rows.push(entry(`/schools/results/${y.year}/acsee`, STATIC_LASTMOD, 'daily', 0.75));
+      return rows;
+    }),
   ];
 }
