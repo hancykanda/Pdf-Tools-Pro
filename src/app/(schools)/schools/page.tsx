@@ -47,7 +47,7 @@ export default async function SchoolsHomePage() {
                 <span className="sc-hs-label">School or location</span>
                 <span className="sc-hs-control">
                   <Search className="h-[18px] w-[18px] sc-hs-icon" aria-hidden="true" />
-                  <input name="q" type="search" placeholder="e.g. Marian Boys or Arusha" aria-label="School name or location" />
+                  <input name="q" type="search" placeholder="School name or town" aria-label="School name or location" />
                 </span>
               </label>
               <label className="sc-hs-field">
@@ -125,7 +125,7 @@ export default async function SchoolsHomePage() {
             <p className="sc-sub">Schools grouped by level and type.</p>
           </div>
           <div className="sc-cat-grid">
-            {SCHOOL_TYPES.map((type) => (
+            {SCHOOL_TYPES.filter((type) => (counts.get(type) || 0) > 0).map((type) => (
               <Link key={type} href={`/schools/${schoolTypeSlug(type)}`} className="sc-cat-card">
                 <div className="sc-cat-icon">{catIcons[type] || <GraduationCap className="h-6 w-6" />}</div>
                 <p className="sc-cat-name">{type}</p>
