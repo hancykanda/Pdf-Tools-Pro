@@ -24,15 +24,15 @@ export default async function OwnerOverview() {
 
   if (!school) {
     return (
-      <div className="mx-auto max-w-2xl rounded-2xl border border-slate-200 bg-white p-8 text-center">
-        <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-[#0f6b46]/10 text-[#0f6b46]">
+      <div className="mx-auto max-w-2xl rounded-2xl border border-[#ecd8e1] bg-white p-8 text-center">
+        <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-[#fbf2f5] text-[#5c0632]">
           <School className="h-7 w-7" />
         </div>
-        <h1 className="font-display text-2xl font-bold text-slate-900">Welcome, {firstName(user.name)}</h1>
-        <p className="mt-2 text-slate-600">
+        <h1 className="font-display text-2xl font-bold text-[#2a0a1a]">Welcome, {firstName(user.name)}</h1>
+        <p className="mt-2 text-[#5c2a45]">
           Claim your school profile to edit details, respond to reviews, and see how many parents are viewing your listing.
         </p>
-        <Link href="/owner/claim" className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#0f6b46] px-5 py-3 font-semibold text-white hover:bg-[#0b5436]">
+        <Link href="/owner/claim" className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#5c0632] px-5 py-3 font-semibold text-white hover:bg-[#450425]">
           Claim your school <ArrowRight className="h-4 w-4" />
         </Link>
       </div>
@@ -64,17 +64,17 @@ export default async function OwnerOverview() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-wide text-[#0f6b46]">{school.type}</p>
-          <h1 className="font-display text-2xl font-bold text-slate-900">{school.name}</h1>
-          <p className="text-sm text-slate-500">{school.region}{school.district ? `, ${school.district}` : ''}</p>
+          <p className="text-sm font-semibold uppercase tracking-wide text-[#5c0632]">{school.type}</p>
+          <h1 className="font-display text-2xl font-bold text-[#2a0a1a]">{school.name}</h1>
+          <p className="text-sm text-[#8a6b7b]">{school.region}{school.district ? `, ${school.district}` : ''}</p>
         </div>
         <div className="flex items-center gap-2">
           {school.ownerVerified ? (
-            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
+            <span className="inline-flex items-center gap-1 rounded-full bg-[#f7edd8] px-3 py-1 text-xs font-semibold text-[#8a6a25]">
               <BadgeCheck className="h-4 w-4" /> Verified owner
             </span>
           ) : (
-            <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">
+            <span className="inline-flex items-center gap-1 rounded-full bg-[#fdf6e7] px-3 py-1 text-xs font-semibold text-[#8a6a25]">
               <AlertTriangle className="h-4 w-4" /> Pending verification
             </span>
           )}
@@ -83,32 +83,32 @@ export default async function OwnerOverview() {
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {stats.map((s) => (
-          <div key={s.label} className="rounded-2xl border border-slate-200 bg-white p-5">
+          <div key={s.label} className="rounded-2xl border border-[#ecd8e1] bg-white p-5">
             <div className="flex items-center justify-between">
-              <p className="text-sm font-medium text-slate-500">{s.label}</p>
-              <s.icon className="h-4 w-4 text-[#0f6b46]" />
+              <p className="text-sm font-medium text-[#8a6b7b]">{s.label}</p>
+              <s.icon className="h-4 w-4 text-[#5c0632]" />
             </div>
-            <p className="mt-2 font-display text-2xl font-bold text-slate-900">{s.value}</p>
-            <p className="text-xs text-slate-400">{s.sub}</p>
+            <p className="mt-2 font-display text-2xl font-bold text-[#2a0a1a]">{s.value}</p>
+            <p className="text-xs text-[#a98b9a]">{s.sub}</p>
           </div>
         ))}
       </div>
 
       <div className="grid gap-4 md:grid-cols-3">
-        <Link href="/owner/school" className="group rounded-2xl border border-slate-200 bg-white p-5 hover:border-[#0f6b46] hover:shadow-sm">
-          <Pencil className="h-5 w-5 text-[#0f6b46]" />
-          <p className="mt-3 font-semibold text-slate-900 group-hover:text-[#0f6b46]">Edit profile</p>
-          <p className="text-sm text-slate-500">Update description, contacts, fees, gallery and more.</p>
+        <Link href="/owner/school" className="group rounded-2xl border border-[#ecd8e1] bg-white p-5 hover:border-[#5c0632] hover:shadow-sm">
+          <Pencil className="h-5 w-5 text-[#5c0632]" />
+          <p className="mt-3 font-semibold text-[#2a0a1a] group-hover:text-[#5c0632]">Edit profile</p>
+          <p className="text-sm text-[#8a6b7b]">Update description, contacts, fees, gallery and more.</p>
         </Link>
-        <Link href="/owner/reviews" className="group rounded-2xl border border-slate-200 bg-white p-5 hover:border-[#0f6b46] hover:shadow-sm">
-          <Star className="h-5 w-5 text-[#0f6b46]" />
-          <p className="mt-3 font-semibold text-slate-900 group-hover:text-[#0f6b46]">See reviews</p>
-          <p className="text-sm text-slate-500">Read what parents and students say about your school.</p>
+        <Link href="/owner/reviews" className="group rounded-2xl border border-[#ecd8e1] bg-white p-5 hover:border-[#5c0632] hover:shadow-sm">
+          <Star className="h-5 w-5 text-[#5c0632]" />
+          <p className="mt-3 font-semibold text-[#2a0a1a] group-hover:text-[#5c0632]">See reviews</p>
+          <p className="text-sm text-[#8a6b7b]">Read what parents and students say about your school.</p>
         </Link>
-        <a href={`https://zevpdf.com/schools/school/${school.slug}`} className="group rounded-2xl border border-slate-200 bg-white p-5 hover:border-[#0f6b46] hover:shadow-sm">
-          <Eye className="h-5 w-5 text-[#0f6b46]" />
-          <p className="mt-3 font-semibold text-slate-900 group-hover:text-[#0f6b46]">View public profile</p>
-          <p className="text-sm text-slate-500">Open your live listing in the directory.</p>
+        <a href={`https://zevpdf.com/schools/school/${school.slug}`} className="group rounded-2xl border border-[#ecd8e1] bg-white p-5 hover:border-[#5c0632] hover:shadow-sm">
+          <Eye className="h-5 w-5 text-[#5c0632]" />
+          <p className="mt-3 font-semibold text-[#2a0a1a] group-hover:text-[#5c0632]">View public profile</p>
+          <p className="text-sm text-[#8a6b7b]">Open your live listing in the directory.</p>
         </a>
       </div>
     </div>

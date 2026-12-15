@@ -14,9 +14,9 @@ export default async function OwnerAnalyticsPage() {
   });
   if (!school) {
     return (
-      <div className="mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-8 text-center">
-        <p className="text-slate-700">Claim your school to see analytics.</p>
-        <Link href="/owner/claim" className="mt-4 inline-block rounded-lg bg-[#0f6b46] px-4 py-2 font-semibold text-white">Claim a school</Link>
+      <div className="mx-auto max-w-xl rounded-2xl border border-[#ecd8e1] bg-white p-8 text-center">
+        <p className="text-[#5c2a45]">Claim your school to see analytics.</p>
+        <Link href="/owner/claim" className="mt-4 inline-block rounded-lg bg-[#5c0632] px-4 py-2 font-semibold text-white">Claim a school</Link>
       </div>
     );
   }
@@ -38,21 +38,21 @@ export default async function OwnerAnalyticsPage() {
 
   return (
     <div className="mx-auto max-w-4xl">
-      <Link href="/owner" className="mb-4 inline-flex items-center gap-1.5 text-sm font-semibold text-slate-500 hover:text-[#0f6b46]">
+      <Link href="/owner" className="mb-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#8a6b7b] hover:text-[#5c0632]">
         <ArrowLeft className="h-4 w-4" /> Back to overview
       </Link>
-      <h1 className="font-display text-2xl font-bold text-slate-900">Analytics — {school.name}</h1>
-      <p className="mt-1 text-slate-600">How parents are finding and rating your school.</p>
+      <h1 className="font-display text-2xl font-bold text-[#2a0a1a]">Analytics — {school.name}</h1>
+      <p className="mt-1 text-[#5c2a45]">How parents are finding and rating your school.</p>
 
       <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {stats.map((s) => (
-          <div key={s.label} className="rounded-2xl border border-slate-200 bg-white p-5">
+          <div key={s.label} className="rounded-2xl border border-[#ecd8e1] bg-white p-5">
             <div className="flex items-center justify-between">
-              <p className="text-sm font-medium text-slate-500">{s.label}</p>
-              <s.icon className="h-4 w-4 text-[#0f6b46]" />
+              <p className="text-sm font-medium text-[#8a6b7b]">{s.label}</p>
+              <s.icon className="h-4 w-4 text-[#5c0632]" />
             </div>
-            <p className="mt-2 font-display text-3xl font-bold text-slate-900">{s.value}</p>
-            <p className="text-xs text-slate-400">{s.sub}</p>
+            <p className="mt-2 font-display text-3xl font-bold text-[#2a0a1a]">{s.value}</p>
+            <p className="text-xs text-[#a98b9a]">{s.sub}</p>
           </div>
         ))}
       </div>

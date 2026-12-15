@@ -4,6 +4,8 @@ import { MapPin, GraduationCap, Search, ArrowRight, School, Sparkles, BookOpen, 
 import { pageMetadata } from '@/lib/seo';
 import { getFeaturedSchools, getCountsByType, getRegions, getTopRatedSchools, getRecentSchools, SCHOOL_TYPES, schoolTypeSlug } from '@/lib/schools';
 import { JsonLd, breadcrumbJsonLd } from '@/components/seo/JsonLd';
+import { SchoolCard } from '@/components/schools/SchoolCard';
+import { RecentSchoolsCarousel } from '@/components/schools/RecentSchoolsCarousel';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Find Schools in Tanzania by Level and Region',
@@ -23,40 +25,13 @@ const catIcons: Record<string, React.ReactNode> = {
 
 export const dynamic = 'force-dynamic';
 
-type SchoolCardData = Awaited<ReturnType<typeof getRecentSchools>>[number];
-
-function SchoolCard({ s }: { s: SchoolCardData }) {
-  return (
-    <Link href={`/schools/school/${s.slug}`} className="sc-school-card">
-      <div className="sc-school-cover">
-        {s.coverUrl ? (
-          <img src={s.coverUrl} alt="" loading="lazy" />
-        ) : s.logoUrl ? (
-          <img src={s.logoUrl} alt={`${s.name} logo`} className="logo-img" loading="lazy" />
-        ) : (
-          <School className="h-10 w-10" style={{ color: 'var(--navy)' }} aria-hidden="true" />
-        )}
-      </div>
-      <div className="sc-school-body">
-        <p className="sc-school-type">{s.type}</p>
-        <h3 className="sc-school-name">{s.name}</h3>
-        <p className="sc-school-loc"><MapPin className="h-4 w-4" aria-hidden="true" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
-        {s.ratingCount > 0 && (
-          <p className="rating-card-badge"><span className="star">★</span> {s.ratingAvg.toFixed(1)} <span style={{ color: 'var(--muted)' }}>({s.ratingCount})</span></p>
-        )}
-      </div>
-      <span className="sc-school-arrow" aria-hidden="true"><ArrowRight className="h-4 w-4" /></span>
-    </Link>
-  );
-}
-
 export default async function SchoolsHomePage() {
   const [featured, counts, regions, topRated, recent] = await Promise.all([
     getFeaturedSchools(6),
     getCountsByType(),
     getRegions(),
     getTopRatedSchools(6),
-    getRecentSchools(6),
+    getRecentSchools(8),
   ]);
 
   return (
@@ -65,10 +40,9 @@ export default async function SchoolsHomePage() {
 
       {/* HERO */}
       <section className="sc-hero">
-        <div style={{ width: '100%', maxWidth: 900, padding: '3rem 1rem 3.5rem' }}>
-          <p className="sc-label" style={{ color: 'var(--gold-light)' }}>ZevPdf Schools</p>
+        <div style={{ width: '100%', maxWidth: 900, padding: '2.25rem 1rem 2.5rem' }}>
           <h1>Find the <em>Perfect School</em><br />for Your Child</h1>
-          <p>Explore schools across Tanzania by level, region and curriculum — then use ZevPdf&apos;s free past papers and study notes to prepare.</p>
+          <p>Explore schools across Tanzania!</p>
           <form action="/schools/search" method="get" className="sc-hero-search" role="search" aria-label="Search schools">
             <div className="sc-hs-fields">
               <label className="sc-hs-field sc-hs-grow">
@@ -88,12 +62,6 @@ export default async function SchoolsHomePage() {
                 </span>
               </label>
               <button type="submit" className="sc-hs-submit"><Search className="h-4 w-4" /> Search</button>
-            </div>
-            <div className="sc-hs-quick">
-              <span>Popular:</span>
-              <Link href="/schools/secondary">Secondary</Link>
-              <Link href="/schools/nursery-primary">Nursery &amp; Primary</Link>
-              <Link href="/schools#categories">All categories</Link>
             </div>
           </form>
         </div>
@@ -121,7 +89,7 @@ export default async function SchoolsHomePage() {
               <Link href="/schools/search" className="see-all" style={{ color: 'var(--navy)', fontWeight: 700, fontSize: 13 }}>View all →</Link>
             </div>
             <div className="sc-schools-grid">
-              {featured.map((s) => <SchoolCard key={s.id} s={s} />)}
+              {featured.map((s) => <SchoolCard key={s.slug} school={s} />)}
             </div>
           </div>
         </section>
@@ -162,9 +130,7 @@ export default async function SchoolsHomePage() {
               </div>
               <Link href="/schools/search?sort=newest" className="sc-viewall">View all <ArrowRight className="h-4 w-4" /></Link>
             </div>
-            <div className="sc-schools-grid">
-              {recent.map((s) => <SchoolCard key={s.id} s={s} />)}
-            </div>
+            <RecentSchoolsCarousel schools={recent} />
           </div>
         </section>
       )}

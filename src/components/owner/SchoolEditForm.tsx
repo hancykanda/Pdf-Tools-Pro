@@ -85,14 +85,14 @@ export function SchoolEditForm({ initial }: { initial: Initial }) {
 
   const field = (label: string, key: keyof Initial, opts?: { textarea?: boolean; placeholder?: string; type?: string }) => (
     <label className="block">
-      <span className="mb-1 block text-sm font-semibold text-slate-700">{label}</span>
+      <span className="mb-1 block text-sm font-semibold text-[#5c2a45]">{label}</span>
       {opts?.textarea ? (
         <textarea
           value={form[key]}
           onChange={(e) => set(key, e.target.value)}
           rows={4}
           placeholder={opts?.placeholder}
-          className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-[#0f6b46] focus:outline-none"
+          className="w-full rounded-lg border border-[#dcc3cf] px-3 py-2 text-sm focus:border-[#5c0632] focus:outline-none"
         />
       ) : (
         <input
@@ -100,7 +100,7 @@ export function SchoolEditForm({ initial }: { initial: Initial }) {
           value={form[key]}
           onChange={(e) => set(key, e.target.value)}
           placeholder={opts?.placeholder}
-          className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-[#0f6b46] focus:outline-none"
+          className="w-full rounded-lg border border-[#dcc3cf] px-3 py-2 text-sm focus:border-[#5c0632] focus:outline-none"
         />
       )}
     </label>
@@ -108,8 +108,8 @@ export function SchoolEditForm({ initial }: { initial: Initial }) {
 
   return (
     <form onSubmit={save} className="space-y-6">
-      <section className="rounded-2xl border border-slate-200 bg-white p-5">
-        <h2 className="mb-4 font-display text-lg font-bold text-slate-900">About</h2>
+      <section className="rounded-2xl border border-[#ecd8e1] bg-white p-5">
+        <h2 className="mb-4 font-display text-lg font-bold text-[#2a0a1a]">About</h2>
         <div className="grid gap-4 sm:grid-cols-2">
           {field('Tagline', 'tagline', { placeholder: 'A short motto or headline' })}
           {field('Curriculum', 'curriculum', { placeholder: 'NECTA O-Level, NECTA A-Level' })}
@@ -117,8 +117,8 @@ export function SchoolEditForm({ initial }: { initial: Initial }) {
         <div className="mt-4">{field('Description', 'description', { textarea: true, placeholder: 'Tell parents about your school…' })}</div>
       </section>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-5">
-        <h2 className="mb-4 font-display text-lg font-bold text-slate-900">Contact &amp; location</h2>
+      <section className="rounded-2xl border border-[#ecd8e1] bg-white p-5">
+        <h2 className="mb-4 font-display text-lg font-bold text-[#2a0a1a]">Contact &amp; location</h2>
         <div className="grid gap-4 sm:grid-cols-2">
           {field('Phone', 'phone')}
           {field('Second phone', 'phone2')}
@@ -131,8 +131,8 @@ export function SchoolEditForm({ initial }: { initial: Initial }) {
         </div>
       </section>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-5">
-        <h2 className="mb-4 font-display text-lg font-bold text-slate-900">Fees &amp; class size</h2>
+      <section className="rounded-2xl border border-[#ecd8e1] bg-white p-5">
+        <h2 className="mb-4 font-display text-lg font-bold text-[#2a0a1a]">Fees &amp; class size</h2>
         <div className="grid gap-4 sm:grid-cols-2">
           {field('Primary fee', 'feePrimary', { placeholder: 'e.g. TSh 1,200,000 / year' })}
           {field('Nursery / A-Level fee', 'feeNursery')}
@@ -142,22 +142,22 @@ export function SchoolEditForm({ initial }: { initial: Initial }) {
         </div>
       </section>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-5">
-        <h2 className="mb-4 font-display text-lg font-bold text-slate-900">Branding &amp; media</h2>
+      <section className="rounded-2xl border border-[#ecd8e1] bg-white p-5">
+        <h2 className="mb-4 font-display text-lg font-bold text-[#2a0a1a]">Branding &amp; media</h2>
         <div className="grid gap-4 sm:grid-cols-2">
           <div>
             {field('Logo URL', 'logoUrl', { placeholder: 'Upload or paste an image URL' })}
             <div className="mt-2 flex items-center gap-3">
               <input type="file" accept="image/*" onChange={(e) => e.target.files?.[0] && uploadImage(e.target.files[0], 'logoUrl')} className="text-xs" />
-              {uploading === 'logoUrl' && <Loader2 className="h-4 w-4 animate-spin text-[#0f6b46]" />}
-              {form.logoUrl && <img src={form.logoUrl} alt="logo preview" className="h-10 w-10 rounded object-contain border border-slate-200" />}
+              {uploading === 'logoUrl' && <Loader2 className="h-4 w-4 animate-spin text-[#5c0632]" />}
+              {form.logoUrl && <img src={form.logoUrl} alt="logo preview" className="h-10 w-10 rounded object-contain border border-[#ecd8e1]" />}
             </div>
           </div>
           <div>
             {field('Cover image URL', 'coverUrl', { placeholder: 'Upload or paste an image URL' })}
             <div className="mt-2 flex items-center gap-3">
               <input type="file" accept="image/*" onChange={(e) => e.target.files?.[0] && uploadImage(e.target.files[0], 'coverUrl')} className="text-xs" />
-              {uploading === 'coverUrl' && <Loader2 className="h-4 w-4 animate-spin text-[#0f6b46]" />}
+              {uploading === 'coverUrl' && <Loader2 className="h-4 w-4 animate-spin text-[#5c0632]" />}
             </div>
           </div>
         </div>
@@ -165,26 +165,26 @@ export function SchoolEditForm({ initial }: { initial: Initial }) {
           {field('Gallery image URLs (one per line)', 'gallery', { textarea: true })}
           <div className="mt-2 flex items-center gap-3">
             <input type="file" accept="image/*" multiple onChange={(e) => Array.from(e.target.files || []).forEach((f) => uploadImage(f, 'gallery'))} className="text-xs" />
-            {uploading === 'gallery' && <Loader2 className="h-4 w-4 animate-spin text-[#0f6b46]" />}
-            <span className="text-xs text-slate-500">Or upload images to add them to the gallery.</span>
+            {uploading === 'gallery' && <Loader2 className="h-4 w-4 animate-spin text-[#5c0632]" />}
+            <span className="text-xs text-[#8a6b7b]">Or upload images to add them to the gallery.</span>
           </div>
         </div>
       </section>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-5">
-        <h2 className="mb-4 font-display text-lg font-bold text-slate-900">Academics</h2>
+      <section className="rounded-2xl border border-[#ecd8e1] bg-white p-5">
+        <h2 className="mb-4 font-display text-lg font-bold text-[#2a0a1a]">Academics</h2>
         <div className="grid gap-4 sm:grid-cols-2">
           {field('Subjects (one per line)', 'subjects', { textarea: true })}
           {field('A-Level combinations (one per line)', 'combinations', { textarea: true })}
         </div>
       </section>
 
-      <div className="sticky bottom-4 flex items-center gap-3 rounded-xl border border-slate-200 bg-white/95 p-3 shadow-sm backdrop-blur">
-        <button type="submit" disabled={saving} className="inline-flex items-center gap-2 rounded-lg bg-[#0f6b46] px-5 py-2.5 font-semibold text-white hover:bg-[#0b5436] disabled:opacity-60">
+      <div className="sticky bottom-4 flex items-center gap-3 rounded-xl border border-[#ecd8e1] bg-white/95 p-3 shadow-sm backdrop-blur">
+        <button type="submit" disabled={saving} className="inline-flex items-center gap-2 rounded-lg bg-[#5c0632] px-5 py-2.5 font-semibold text-white hover:bg-[#450425] disabled:opacity-60">
           {saving ? <Loader2 className="h-4 w-4 animate-spin" /> : <Check className="h-4 w-4" />} {saving ? 'Saving…' : 'Save changes'}
         </button>
-        {msg && <span className="text-sm font-semibold text-emerald-700">{msg}</span>}
-        {err && <span className="text-sm font-semibold text-red-600">{err}</span>}
+        {msg && <span className="text-sm font-semibold text-[#8a6a25]">{msg}</span>}
+        {err && <span className="text-sm font-semibold text-[#b0243f]">{err}</span>}
       </div>
     </form>
   );

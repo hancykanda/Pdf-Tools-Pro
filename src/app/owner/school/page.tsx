@@ -22,9 +22,9 @@ export default async function OwnerSchoolPage() {
 
   if (!school) {
     return (
-      <div className="mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-8 text-center">
-        <p className="text-slate-700">You haven&apos;t claimed a school yet.</p>
-        <Link href="/owner/claim" className="mt-4 inline-block rounded-lg bg-[#0f6b46] px-4 py-2 font-semibold text-white hover:bg-[#0b5436]">
+      <div className="mx-auto max-w-xl rounded-2xl border border-[#ecd8e1] bg-white p-8 text-center">
+        <p className="text-[#5c2a45]">You haven&apos;t claimed a school yet.</p>
+        <Link href="/owner/claim" className="mt-4 inline-block rounded-lg bg-[#5c0632] px-4 py-2 font-semibold text-white hover:bg-[#450425]">
           Claim your school
         </Link>
       </div>
@@ -34,15 +34,15 @@ export default async function OwnerSchoolPage() {
   return (
     <div className="mx-auto max-w-3xl">
       <div className="mb-4 flex items-center justify-between">
-        <Link href="/owner" className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-500 hover:text-[#0f6b46]">
+        <Link href="/owner" className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#8a6b7b] hover:text-[#5c0632]">
           <ArrowLeft className="h-4 w-4" /> Back to overview
         </Link>
-        <a href={`https://zevpdf.com/schools/school/${school.slug}`} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0f6b46]">
+        <a href={`https://zevpdf.com/schools/school/${school.slug}`} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#5c0632]">
           View public profile <ExternalLink className="h-4 w-4" />
         </a>
       </div>
-      <h1 className="font-display text-2xl font-bold text-slate-900">Edit {school.name}</h1>
-      <p className="mb-5 mt-1 text-slate-600">Changes appear on your public profile immediately.</p>
+      <h1 className="font-display text-2xl font-bold text-[#2a0a1a]">Edit {school.name}</h1>
+      <p className="mb-5 mt-1 text-[#5c2a45]">Changes appear on your public profile immediately.</p>
       <SchoolEditForm
         initial={{
           tagline: school.tagline || '',

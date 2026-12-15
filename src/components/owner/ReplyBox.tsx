@@ -36,9 +36,9 @@ export function ReplyBox({ ratingId, initialReply }: { ratingId: string; initial
 
   if (!open) {
     return (
-      <button onClick={() => setOpen(true)} className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#0f6b46] hover:underline">
+      <button onClick={() => setOpen(true)} className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#5c0632] hover:underline">
         <Reply className="h-3.5 w-3.5" /> {initialReply ? 'Edit reply' : 'Reply publicly'}
-        {saved && <span className="text-emerald-600">· saved</span>}
+        {saved && <span className="text-[#8a6a25]">· saved</span>}
       </button>
     );
   }
@@ -51,13 +51,13 @@ export function ReplyBox({ ratingId, initialReply }: { ratingId: string; initial
         rows={3}
         maxLength={1000}
         placeholder="Thank you for your feedback…"
-        className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-[#0f6b46] focus:outline-none"
+        className="w-full rounded-lg border border-[#dcc3cf] px-3 py-2 text-sm focus:border-[#5c0632] focus:outline-none"
       />
       <div className="mt-2 flex items-center gap-2">
-        <button onClick={submit} disabled={saving} className="inline-flex items-center gap-1.5 rounded-lg bg-[#0f6b46] px-3 py-1.5 text-sm font-semibold text-white disabled:opacity-60">
+        <button onClick={submit} disabled={saving} className="inline-flex items-center gap-1.5 rounded-lg bg-[#5c0632] px-3 py-1.5 text-sm font-semibold text-white disabled:opacity-60">
           {saving && <Loader2 className="h-4 w-4 animate-spin" />} Publish reply
         </button>
-        <button onClick={() => setOpen(false)} className="text-sm font-semibold text-slate-500">Cancel</button>
+        <button onClick={() => setOpen(false)} className="text-sm font-semibold text-[#8a6b7b]">Cancel</button>
       </div>
     </div>
   );

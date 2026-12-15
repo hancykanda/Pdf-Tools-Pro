@@ -64,6 +64,7 @@ model User {
   studyPlanItems StudyPlanItem[]
   schoolRatings SchoolRating[]
   ownedSchools  School[]      @relation("SchoolOwner")
+  schoolClaims  SchoolClaim[]
 }
 
 model Plan {
@@ -434,6 +435,7 @@ model School {
   viewCount     Int      @default(0)
   contactClicks Int      @default(0)
   ratings       SchoolRating[]
+  claims        SchoolClaim[]
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 
@@ -441,6 +443,31 @@ model School {
   @@index([published, region])
   @@index([featured, published])
   @@index([ownerId])
+}
+
+/// A request from a school owner to manage a school profile.
+/// Ownership is only attached to the school after the claim is approved
+/// (either automatically via a matching school-domain email or manually by an admin).
+model SchoolClaim {
+  id           String   @id @default(cuid())
+  schoolId     String
+  userId       String
+  status       String   @default("PENDING") // PENDING | APPROVED | REJECTED
+  role         String?
+  workEmail    String
+  phone        String?
+  note         String?  @db.Text
+  evidenceUrl  String?
+  method       String?  // domain | manual
+  reviewerNote String?
+  reviewedAt   DateTime?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  school       School   @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([schoolId, userId])
+  @@index([status, createdAt])
 }
 
 /// A single 1–5 star rating / optional review for a school.
