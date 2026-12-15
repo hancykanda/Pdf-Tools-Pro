@@ -767,3 +767,27 @@
 .school-similar-rating { display: inline-flex; align-items: center; gap: .2rem; font-size: .72rem; font-weight: 700; color: var(--dark); }
 .school-similar-rating svg { color: var(--gold); fill: var(--gold); }
 .school-similar-rating em { font-style: normal; font-weight: 500; color: var(--muted); }
+
+/* ── verified schools band ── */
+.sc-verified-band {
+  display: flex; align-items: center; gap: .9rem;
+  margin-top: 1.5rem; padding: .9rem 1.1rem;
+  border: 1.5px solid #e2c6d3; border-radius: 14px;
+  background: linear-gradient(120deg, #fdf9fb, #fbf2f5);
+  text-decoration: none; color: var(--dark); transition: all .2s;
+}
+.sc-verified-band:hover { border-color: var(--gold); box-shadow: 0 10px 26px rgba(92,6,50,.1); }
+.sc-verified-band-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: #fff; color: #1f7a4d; flex-shrink: 0; }
+.sc-verified-band strong { display: block; font-size: .92rem; color: var(--dark); }
+.sc-verified-band span span, .sc-verified-band > span:last-of-type span { display: block; font-size: .78rem; color: var(--muted); }
+.sc-verified-band > svg { margin-left: auto; color: var(--gold); flex-shrink: 0; }
+@media (max-width: 600px) { .sc-verified-band { align-items: flex-start; } .sc-verified-band strong { font-size: .86rem; } }
+
+.sc-card-sponsored {
+  position: absolute; right: 12px; bottom: 12px;
+  padding: .26rem .55rem; border-radius: 999px;
+  background: rgba(42,10,26,.78); backdrop-filter: blur(6px);
+  color: #f2dfae; font-size: .6rem; font-weight: 800;
+  letter-spacing: .08em; text-transform: uppercase;
+  border: 1px solid rgba(200,164,92,.55);
+}

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { MapPin, GraduationCap, Search, ArrowRight, School, Sparkles, BookOpen, Award, Briefcase } from 'lucide-react';
+import { MapPin, GraduationCap, Search, ArrowRight, School, Sparkles, BookOpen, Award, Briefcase, BadgeCheck } from 'lucide-react';
 import { pageMetadata } from '@/lib/seo';
 import { getFeaturedSchools, getCountsByType, getRegions, getTopRatedSchools, getRecentSchools, SCHOOL_TYPES, schoolTypeSlug } from '@/lib/schools';
 import { JsonLd, breadcrumbJsonLd } from '@/components/seo/JsonLd';
@@ -128,6 +128,17 @@ export default async function SchoolsHomePage() {
           </div>
         </div>
       </section>
+
+      <div className="sc-inner">
+        <Link href="/schools/verified" className="sc-verified-band">
+          <span className="sc-verified-band-icon"><BadgeCheck className="h-5 w-5" /></span>
+          <span>
+            <strong>Verified schools</strong>
+            <span>Profiles checked against the school’s own records before the badge is granted.</span>
+          </span>
+          <ArrowRight className="h-4 w-4" />
+        </Link>
+      </div>
 
       {/* RECOMMENDED */}
       {recommended.items.length > 0 && recommended.basedOn && (

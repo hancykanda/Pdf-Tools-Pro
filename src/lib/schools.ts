@@ -24,7 +24,7 @@ export function typeFromSlug(slug: string): SchoolType | null {
 
 const CARD_FIELDS = {
   id: true, slug: true, name: true, type: true, region: true, district: true,
-  logoUrl: true, coverUrl: true, description: true, foundedYear: true, featured: true,
+  logoUrl: true, coverUrl: true, description: true, foundedYear: true, featured: true, verified: true, sponsoredUntil: true,
   ratingAvg: true, ratingCount: true,
 } as const;
 

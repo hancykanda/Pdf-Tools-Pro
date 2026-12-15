@@ -13,6 +13,7 @@ export type SchoolCardSchool = {
   ratingAvg: number;
   ratingCount: number;
   verified?: boolean;
+  sponsoredUntil?: Date | string | null;
 };
 
 function initials(name: string) {
@@ -64,6 +65,9 @@ export function SchoolCard({ school: s }: { school: SchoolCardSchool }) {
           )}
 
           {s.verified && <span className="sc-card-verified" title="Verified by ZevPdf">Verified</span>}
+          {s.sponsoredUntil && new Date(s.sponsoredUntil) > new Date() && (
+            <span className="sc-card-sponsored" title="Sponsored placement">Sponsored</span>
+          )}
         </div>
 
         <div className="sc-card-body">

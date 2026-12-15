@@ -5,6 +5,7 @@ import { getCurrentUser } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 import { AdminNav } from '@/components/dashboard/AdminNav';
 import { AdminSchoolTrustActions } from '@/components/dashboard/admin-school-trust-actions';
+import { AdminSponsorshipActions } from '@/components/dashboard/admin-sponsorship-actions';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 
@@ -34,7 +35,7 @@ export default async function AdminSchoolsPage({
       }
     : {};
 
-  const [schools, total, verifiedCount, sponsoredCount] = await Promise.all([
+  const [schools, total, verifiedCount, sponsoredCount, sponsorshipRequests] = await Promise.all([
     prisma.school.findMany({
       where,
       orderBy: [{ verified: 'asc' }, { name: 'asc' }],
@@ -49,6 +50,15 @@ export default async function AdminSchoolsPage({
     prisma.school.count({ where }),
     prisma.school.count({ where: { verified: true } }),
     prisma.school.count({ where: { sponsoredUntil: { gt: new Date() } } }),
+    prisma.schoolSponsorship.findMany({
+      where: { status: 'PENDING' },
+      orderBy: { createdAt: 'asc' },
+      take: 50,
+      select: {
+        id: true, package: true, price: true, phone: true, note: true, createdAt: true,
+        school: { select: { name: true, slug: true, region: true } },
+      },
+    }),
   ]);
 
   const totalPages = Math.max(1, Math.ceil(total / perPage));
@@ -78,6 +88,34 @@ export default async function AdminSchoolsPage({
           <p className="font-display text-2xl font-bold">{total}</p>
         </div>
       </div>
+
+      <Card>
+        <CardHeader>
+          <CardTitle>Sponsorship requests ({sponsorshipRequests.length})</CardTitle>
+          <CardDescription>Approve only after mobile-money payment is confirmed. Approving starts the placement immediately.</CardDescription>
+        </CardHeader>
+        <CardContent>
+          {sponsorshipRequests.length === 0 ? (
+            <p className="py-6 text-center text-sm text-muted-foreground">No sponsorship requests waiting.</p>
+          ) : (
+            <div className="space-y-3">
+              {sponsorshipRequests.map((r) => (
+                <div key={r.id} className="flex flex-wrap items-start justify-between gap-3 rounded-xl border p-4">
+                  <div className="min-w-0">
+                    <Link href={`/schools/school/${r.school.slug}`} className="font-semibold text-foreground hover:text-primary">{r.school.name}</Link>
+                    <p className="text-xs text-muted-foreground">
+                      {r.school.region} · {r.package} days · {r.price ?? 'price not set'} · requested {r.createdAt.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}
+                    </p>
+                    {r.phone && <p className="text-xs text-muted-foreground">Phone: {r.phone}</p>}
+                    {r.note && <p className="mt-1 text-sm">{r.note}</p>}
+                  </div>
+                  <AdminSponsorshipActions id={r.id} />
+                </div>
+              ))}
+            </div>
+          )}
+        </CardContent>
+      </Card>
 
       <Card>
         <CardHeader>

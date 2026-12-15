@@ -444,6 +444,7 @@ model School {
   ratings       SchoolRating[]
   claims        SchoolClaim[]
   transportRoutes SchoolTransportRoute[]
+  sponsorshipRequests SchoolSponsorship[]
   inquiries     SchoolInquiry[]
   applications  SchoolApplication[]
   shortlistItems ShortlistItem[]
@@ -678,4 +679,25 @@ model SchoolTransportRoute {
   school    School   @relation(fields: [schoolId], references: [id], onDelete: Cascade)
 
   @@index([schoolId, sortOrder])
+}
+
+/// A school owner's request for sponsored placement. Sponsored profiles are
+/// always labelled "Sponsored" and never change organic ranking.
+model SchoolSponsorship {
+  id          String   @id @default(cuid())
+  schoolId    String
+  requestedBy String
+  package     String   @default("30")   // 30 | 90 days
+  price       String?
+  phone       String?
+  note        String?  @db.Text
+  status      String   @default("PENDING") // PENDING | APPROVED | REJECTED
+  startsAt    DateTime?
+  endsAt      DateTime?
+  reviewedAt  DateTime?
+  createdAt   DateTime @default(now())
+  school      School   @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+
+  @@index([schoolId, status])
+  @@index([status, createdAt])
 }

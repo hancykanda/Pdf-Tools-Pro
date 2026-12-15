@@ -4,6 +4,7 @@ import { School, Star, Eye, Pencil, ArrowRight, BadgeCheck, AlertTriangle } from
 import { getCurrentUser } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 import { FeatureSchoolCard } from '@/components/owner/FeatureSchoolCard';
+import { SponsorshipCard } from '@/components/owner/SponsorshipCard';
 
 function firstName(name: string | null) {
   return (name || 'there').split(' ')[0];
@@ -17,7 +18,7 @@ export default async function OwnerOverview() {
     where: { ownerId: user.id },
     select: {
       id: true, slug: true, name: true, type: true, region: true, district: true,
-      ratingAvg: true, ratingCount: true, viewCount: true, ownerVerified: true, featured: true,
+      ratingAvg: true, ratingCount: true, viewCount: true, ownerVerified: true, featured: true, sponsoredUntil: true,
       description: true, phone: true, email: true, website: true, logoUrl: true, coverUrl: true,
       gallery: true, feePrimary: true, feeNursery: true,
     },
@@ -39,6 +40,12 @@ export default async function OwnerOverview() {
       </div>
     );
   }
+
+  const sponsorshipRequest = await prisma.schoolSponsorship.findFirst({
+    where: { schoolId: school.id, status: 'PENDING' },
+    orderBy: { createdAt: 'desc' },
+    select: { package: true, price: true, createdAt: true },
+  }).catch(() => null);
 
   const [reviewCount, recentViews] = await Promise.all([
     prisma.schoolRating.count({ where: { schoolId: school.id, comment: { not: null } } }),
@@ -96,6 +103,11 @@ export default async function OwnerOverview() {
       </div>
 
       <FeatureSchoolCard featured={school.featured} verified={school.ownerVerified} />
+
+      <SponsorshipCard
+        sponsoredUntil={school.sponsoredUntil ? school.sponsoredUntil.toISOString() : null}
+        pending={sponsorshipRequest ? { package: sponsorshipRequest.package, price: sponsorshipRequest.price, createdAt: sponsorshipRequest.createdAt.toISOString() } : null}
+      />
 
       <div className="grid gap-4 md:grid-cols-3">
         <Link href="/owner/school" className="group rounded-2xl border border-[#ecd8e1] bg-white p-5 hover:border-[#5c0632] hover:shadow-sm">

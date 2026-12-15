@@ -93,6 +93,10 @@ export default async function RegionLocationPage({ params, searchParams }: Param
         </nav>
         <h1 className="loc-title">Schools in {canonical}</h1>
         <p className="loc-intro">{intro}</p>
+        <p className="loc-intro" lang="sw">
+          Kiswahili: Shule {summary.total} zimeorodheshwa {canonical}
+          {summary.boarding > 0 ? `, zikiwemo ${summary.boarding} za bweni` : ''}.
+        </p>
         <LocationChips chips={chips} current={basePath} />
       </section>
 

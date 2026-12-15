@@ -111,6 +111,9 @@ export default async function BestTypeRegionPage({ params, searchParams }: Param
         </nav>
         <h1 className="loc-title">Best {label} schools in {canonical}</h1>
         <p className="loc-intro">{intro}</p>
+        <p className="loc-intro" lang="sw">
+          Kiswahili: Shule bora za {label} {canonical} zimepangwa kwa hakiki za wazazi na matokeo ya NECTA.
+        </p>
         <LocationChips chips={chips} current={basePath} />
       </section>
 

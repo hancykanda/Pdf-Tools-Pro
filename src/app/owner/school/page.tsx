@@ -5,6 +5,7 @@ import { getCurrentUser } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 import { SchoolEditForm } from '@/components/owner/SchoolEditForm';
 import { TransportRoutesEditor } from '@/components/owner/TransportRoutesEditor';
+import { BadgeEmbedCard } from '@/components/owner/BadgeEmbedCard';
 
 export default async function OwnerSchoolPage() {
   const user = await getCurrentUser();
@@ -13,7 +14,7 @@ export default async function OwnerSchoolPage() {
   const school = await prisma.school.findFirst({
     where: { ownerId: user.id },
     select: {
-      id: true, slug: true, name: true, tagline: true, description: true, phone: true, phone2: true,
+      id: true, slug: true, name: true, verified: true, tagline: true, description: true, phone: true, phone2: true,
       email: true, website: true, facebookUrl: true, twitterUrl: true, address: true,
       foundedYear: true, feePrimary: true, feeNursery: true, curriculum: true, studentRatio: true,
       teachersCount: true, studentsCount: true, logoUrl: true, coverUrl: true,
@@ -77,6 +78,9 @@ export default async function OwnerSchoolPage() {
           combinations: jsonLines(school.combinations),
         }}
       />
+      <div className="mt-5">
+        <BadgeEmbedCard slug={school.slug} name={school.name} verified={school.verified} />
+      </div>
       <div className="mt-5">
         <TransportRoutesEditor
           initial={transport.map((r) => ({

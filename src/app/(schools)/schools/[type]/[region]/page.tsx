@@ -110,6 +110,9 @@ export default async function TypeRegionLocationPage({ params, searchParams }: P
         </nav>
         <h1 className="loc-title">{type} schools in {canonical}</h1>
         <p className="loc-intro">{intro}</p>
+        <p className="loc-intro" lang="sw">
+          Kiswahili: Shule za aina ya {type} zilizoorodheshwa {canonical} ni {typeSummary.total}.
+        </p>
         <LocationChips chips={chips} current={basePath} />
       </section>
 

@@ -92,6 +92,9 @@ export default async function BoardingRegionLocationPage({ params, searchParams 
         </nav>
         <h1 className="loc-title">Boarding schools in {canonical}</h1>
         <p className="loc-intro">{intro}</p>
+        <p className="loc-intro" lang="sw">
+          Kiswahili: Shule za bweni zilizoorodheshwa {canonical} ni {summary.boarding}.
+        </p>
         <LocationChips chips={chips} current={basePath} />
       </section>
 
