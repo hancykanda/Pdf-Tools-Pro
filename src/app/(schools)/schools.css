@@ -188,12 +188,13 @@
 .sc-sub { color: var(--gray); font-size: .95rem; margin-top: .5rem; }
 
 /* ── categories ── */
-.sc-cat-grid { width: 100%; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
-.sc-cat-card { display: flex; align-items: center; gap: 1rem; background: #fff; border: 1.5px solid var(--border); border-radius: 14px; padding: 1.1rem 1.25rem; text-align: left; text-decoration: none; color: var(--dark); transition: all .25s; min-width: 0; }
+.sc-cat-grid { width: 100%; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 340px)); justify-content: center; gap: 1rem; }
+.sc-cat-card { display: flex; align-items: center; gap: .9rem; background: #fff; border: 1.5px solid var(--border); border-radius: 14px; padding: 1rem 1.1rem; text-align: left; text-decoration: none; color: var(--dark); transition: all .25s; min-width: 0; }
 .sc-cat-card:hover { border-color: var(--gold); transform: translateY(-2px); box-shadow: 0 10px 26px rgba(92,6,50,.1); }
 .sc-cat-icon { width: 52px; height: 52px; flex-shrink: 0; background: var(--navy-pale); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 24px; }
-.sc-cat-name { font-weight: 700; font-size: 1rem; margin: 0 0 .15rem; }
-.sc-cat-count { color: var(--gray); font-size: .8rem; margin: 0; }
+.sc-cat-name { font-weight: 700; font-size: .98rem; margin: 0 0 .1rem; }
+.sc-cat-desc { color: var(--gray); font-size: .76rem; line-height: 1.4; margin: 0 0 .3rem; }
+.sc-cat-count { color: var(--navy); font-size: .74rem; font-weight: 700; margin: 0; }
 .sc-cat-arrow { margin-left: auto; flex-shrink: 0; color: var(--gold); transition: transform .2s; }
 .sc-cat-card:hover .sc-cat-arrow { transform: translateX(3px); }
 
@@ -801,3 +802,4 @@
 .cmp-rating em { font-style: normal; font-weight: 500; color: var(--muted); }
 .necta-actions { display: flex; flex-direction: column; align-items: flex-end; gap: .25rem; }
 @media (max-width: 620px) { .necta-actions { align-items: flex-start; } }
+.sc-cat-body { min-width: 0; }

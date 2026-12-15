@@ -6,7 +6,7 @@ import { SchoolCard, type SchoolCardSchool } from './SchoolCard';
 
 const AUTOPLAY_MS = 5000;
 
-export function RecentSchoolsCarousel({ schools }: { schools: SchoolCardSchool[] }) {
+export function RecentSchoolsCarousel({ schools, label = 'Recently added schools' }: { schools: SchoolCardSchool[]; label?: string }) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
   const [maxIndex, setMaxIndex] = useState(0);
@@ -93,7 +93,7 @@ export function RecentSchoolsCarousel({ schools }: { schools: SchoolCardSchool[]
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
       aria-roledescription="carousel"
-      aria-label="Recently added schools"
+      aria-label={label}
     >
       <div className="sc-carousel-head">
         <div className="sc-carousel-dots" role="tablist" aria-label="Slide">

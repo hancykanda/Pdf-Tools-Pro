@@ -16,6 +16,16 @@ export const metadata: Metadata = pageMetadata({
   path: '/schools',
 });
 
+const catDescriptions: Record<string, string> = {
+  'Nursery & Primary': 'Nursery, pre-primary and primary schools',
+  Secondary: 'O-Level and A-Level secondary schools',
+  Vocational: 'Vocational training centres and colleges',
+  University: 'Universities and higher learning institutions',
+  International: 'International and English-medium schools',
+  Boarding: 'Schools that offer boarding facilities',
+  Religious: 'Faith-based schools and seminaries',
+};
+
 const catIcons: Record<string, React.ReactNode> = {
   'Nursery & Primary': '🧒',
   Secondary: '🎓',
@@ -118,8 +128,9 @@ export default async function SchoolsHomePage() {
             {SCHOOL_TYPES.filter((type) => (counts.get(type) || 0) > 0).map((type) => (
               <Link key={type} href={`/schools/${schoolTypeSlug(type)}`} className="sc-cat-card">
                 <div className="sc-cat-icon">{catIcons[type] || <GraduationCap className="h-6 w-6" />}</div>
-                <div>
+                <div className="sc-cat-body">
                   <p className="sc-cat-name">{type}</p>
+                  {catDescriptions[type] && <p className="sc-cat-desc">{catDescriptions[type]}</p>}
                   <p className="sc-cat-count">{counts.get(type) || 0} schools</p>
                 </div>
                 <ArrowRight className="sc-cat-arrow h-5 w-5" />
@@ -145,16 +156,10 @@ export default async function SchoolsHomePage() {
         <section className="sc-section">
           <div className="sc-inner">
             <div className="sc-section-top">
-              <div>
-                <p className="sc-label">For you</p>
-                <h2 className="sc-title">Schools you may like</h2>
-                <p className="sc-sub">Based on {recommended.basedOn.name} — {recommended.basedOn.reason.toLowerCase()}.</p>
-              </div>
+              <h2 className="sc-title">Schools you may like</h2>
               <Link href="/schools/shortlist" className="sc-viewall">Your shortlist <ArrowRight className="h-4 w-4" /></Link>
             </div>
-            <div className="sc-schools-grid">
-              {recommended.items.map((s) => <SchoolCard key={s.slug} school={s} />)}
-            </div>
+            <RecentSchoolsCarousel schools={recommended.items} label="Schools you may like" />
           </div>
         </section>
       )}
