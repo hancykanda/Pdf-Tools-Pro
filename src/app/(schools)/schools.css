@@ -195,13 +195,19 @@
 .sc-sub { color: var(--gray); font-size: .95rem; margin-top: .5rem; }
 
 /* ── categories ── */
-.sc-cat-grid { width: 100%; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
-.sc-cat-card { flex: 0 1 220px; background: #fff; border: 1.5px solid var(--border); padding: 1.5rem 1rem; text-align: center; text-decoration: none; color: var(--dark); transition: all .25s; }
-.sc-cat-card:hover { border-color: var(--navy); transform: translateY(-4px); box-shadow: 0 8px 24px rgba(92,6,50,.12); }
-.sc-cat-icon { width: 52px; height: 52px; background: var(--navy-pale); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 26px; }
-.sc-cat-name { font-weight: 700; font-size: .9rem; margin-bottom: .3rem; }
-.sc-cat-count { color: var(--gray); font-size: .78rem; }
-@media (max-width: 560px) { .sc-cat-card { flex: 1 1 calc(50% - .5rem); } }
+.sc-cat-grid { width: 100%; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+.sc-cat-card { display: flex; align-items: center; gap: 1rem; background: #fff; border: 1.5px solid var(--border); border-radius: 14px; padding: 1.1rem 1.25rem; text-align: left; text-decoration: none; color: var(--dark); transition: all .25s; min-width: 0; }
+.sc-cat-card:hover { border-color: var(--gold); transform: translateY(-2px); box-shadow: 0 10px 26px rgba(92,6,50,.1); }
+.sc-cat-icon { width: 52px; height: 52px; flex-shrink: 0; background: var(--navy-pale); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 24px; }
+.sc-cat-name { font-weight: 700; font-size: 1rem; margin: 0 0 .15rem; }
+.sc-cat-count { color: var(--gray); font-size: .8rem; margin: 0; }
+.sc-cat-arrow { margin-left: auto; flex-shrink: 0; color: var(--gold); transition: transform .2s; }
+.sc-cat-card:hover .sc-cat-arrow { transform: translateX(3px); }
+
+.sc-section-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: .5rem; }
+.sc-viewall { display: inline-flex; align-items: center; gap: .35rem; font-size: .82rem; font-weight: 700; color: var(--navy); text-decoration: none; white-space: nowrap; padding-bottom: .2rem; }
+.sc-viewall:hover { color: var(--red-dark); }
+@media (max-width: 600px) { .sc-section-top { flex-direction: column; align-items: flex-start; } }
 
 /* ── feature strip ── */
 .sc-feature-strip { background: var(--navy); padding: 1.5rem 2rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
@@ -210,19 +216,20 @@
 .sc-feature-pill.hot { border-color: var(--gold); }
 
 /* ── featured schools grid ── */
-.sc-schools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
-.sc-school-card { background: #fff; overflow: hidden; border: 1.5px solid var(--border); transition: all .25s; text-decoration: none; color: inherit; display: block; }
-.sc-school-card:hover { box-shadow: 0 10px 30px rgba(92,6,50,.12); transform: translateY(-4px); border-color: var(--navy); }
-.sc-school-cover { height: 180px; display: flex; align-items: center; justify-content: center; font-size: 4rem; background: linear-gradient(135deg, var(--navy-pale), #f2dde7); position: relative; }
+.sc-schools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+.sc-school-card { background: #fff; overflow: hidden; border: 1.5px solid var(--border); border-radius: 14px; transition: all .25s; text-decoration: none; color: inherit; display: flex; align-items: stretch; min-width: 0; }
+.sc-school-card:hover { box-shadow: 0 10px 30px rgba(92,6,50,.12); transform: translateY(-3px); border-color: var(--gold); }
+.sc-school-cover { width: 38%; min-width: 118px; max-width: 168px; min-height: 158px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 3rem; background: linear-gradient(135deg, var(--navy-pale), #f2dde7); position: relative; }
 .sc-school-cover img { width: 100%; height: 100%; object-fit: cover; }
-.sc-school-cover img.logo-img { object-fit: contain; padding: 1.5rem; background: #fff; }
-.sc-school-body { padding: 2rem 1.2rem 1.2rem; }
-.sc-school-type { font-size: .82rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--navy); margin-bottom: .4rem; }
-.sc-school-name { font-weight: 700; font-size: 1.15rem; color: var(--dark); margin-bottom: .5rem; }
-.sc-school-loc { color: var(--gray); font-size: .83rem; display: flex; align-items: center; gap: .3rem; }
+.sc-school-cover img.logo-img { object-fit: contain; padding: 1rem; background: #fff; }
+.sc-school-body { padding: 1.1rem 1.15rem; display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+.sc-school-type { font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--red-mid); margin-bottom: .35rem; }
+.sc-school-name { font-weight: 700; font-size: 1.02rem; line-height: 1.3; color: var(--dark); margin: 0 0 .45rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sc-school-loc { color: var(--gray); font-size: .8rem; display: flex; align-items: center; gap: .3rem; margin: 0; }
+.sc-school-loc svg { flex-shrink: 0; color: var(--gold); }
+.sc-school-body .rating-card-badge { margin-top: .4rem; }
 .sc-empty { border: 1.5px dashed var(--border); background: #fff; padding: 3rem; text-align: center; color: var(--muted); }
-@media (max-width: 900px) { .sc-schools-grid { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 600px) { .sc-schools-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .sc-schools-grid { grid-template-columns: 1fr; } .sc-school-cover { width: 34%; min-width: 104px; min-height: 140px; } }
 
 /* ── promo / advert band ── */
 .sc-advert { background: var(--navy); padding: 26px 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; border-left: 5px solid var(--gold); }

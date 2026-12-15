@@ -91,6 +91,15 @@ export async function getTopRatedSchools(limit = 6) {
   }).catch(() => []);
 }
 
+export async function getRecentSchools(limit = 6) {
+  return prisma.school.findMany({
+    where: { published: true },
+    select: CARD_FIELDS,
+    orderBy: { createdAt: 'desc' },
+    take: limit,
+  }).catch(() => []);
+}
+
 export async function getCountsByType() {
   const rows = await prisma.school.groupBy({ by: ['type'], where: { published: true }, _count: { _all: true } }).catch(() => []);
   return new Map(rows.map((r) => [r.type, r._count._all]));

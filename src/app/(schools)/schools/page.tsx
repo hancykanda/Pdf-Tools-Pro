@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { MapPin, GraduationCap, Search, ArrowRight, School, Sparkles, BookOpen, Award, Briefcase } from 'lucide-react';
 import { pageMetadata } from '@/lib/seo';
-import { getFeaturedSchools, getCountsByType, getRegions, getTopRatedSchools, SCHOOL_TYPES, schoolTypeSlug } from '@/lib/schools';
+import { getFeaturedSchools, getCountsByType, getRegions, getTopRatedSchools, getRecentSchools, SCHOOL_TYPES, schoolTypeSlug } from '@/lib/schools';
 import { JsonLd, breadcrumbJsonLd } from '@/components/seo/JsonLd';
 
 export const metadata: Metadata = pageMetadata({
@@ -23,12 +23,39 @@ const catIcons: Record<string, React.ReactNode> = {
 
 export const dynamic = 'force-dynamic';
 
+type SchoolCardData = Awaited<ReturnType<typeof getRecentSchools>>[number];
+
+function SchoolCard({ s }: { s: SchoolCardData }) {
+  return (
+    <Link href={`/schools/school/${s.slug}`} className="sc-school-card">
+      <div className="sc-school-cover">
+        {s.coverUrl ? (
+          <img src={s.coverUrl} alt="" loading="lazy" />
+        ) : s.logoUrl ? (
+          <img src={s.logoUrl} alt={`${s.name} logo`} className="logo-img" loading="lazy" />
+        ) : (
+          <School className="h-10 w-10" style={{ color: 'var(--navy)' }} aria-hidden="true" />
+        )}
+      </div>
+      <div className="sc-school-body">
+        <p className="sc-school-type">{s.type}</p>
+        <h3 className="sc-school-name">{s.name}</h3>
+        <p className="sc-school-loc"><MapPin className="h-4 w-4" aria-hidden="true" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
+        {s.ratingCount > 0 && (
+          <p className="rating-card-badge"><span className="star">★</span> {s.ratingAvg.toFixed(1)} <span style={{ color: 'var(--muted)' }}>({s.ratingCount})</span></p>
+        )}
+      </div>
+    </Link>
+  );
+}
+
 export default async function SchoolsHomePage() {
-  const [featured, counts, regions, topRated] = await Promise.all([
+  const [featured, counts, regions, topRated, recent] = await Promise.all([
     getFeaturedSchools(6),
     getCountsByType(),
     getRegions(),
     getTopRatedSchools(6),
+    getRecentSchools(6),
   ]);
 
   return (
@@ -93,24 +120,7 @@ export default async function SchoolsHomePage() {
               <Link href="/schools/search" className="see-all" style={{ color: 'var(--navy)', fontWeight: 700, fontSize: 13 }}>View all →</Link>
             </div>
             <div className="sc-schools-grid">
-              {featured.map((s) => (
-                <Link key={s.id} href={`/schools/school/${s.slug}`} className="sc-school-card">
-                  <div className="sc-school-cover">
-                    {s.coverUrl ? (
-                      <img src={s.coverUrl} alt="" />
-                    ) : s.logoUrl ? (
-                      <img src={s.logoUrl} alt={`${s.name} logo`} className="logo-img" />
-                    ) : (
-                      <School className="h-12 w-12" style={{ color: 'var(--navy)' }} />
-                    )}
-                  </div>
-                  <div className="sc-school-body">
-                    <p className="sc-school-type">{s.type}</p>
-                    <h3 className="sc-school-name">{s.name}</h3>
-                    <p className="sc-school-loc"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
-                  </div>
-                </Link>
-              ))}
+              {featured.map((s) => <SchoolCard key={s.id} s={s} />)}
             </div>
           </div>
         </section>
@@ -128,16 +138,38 @@ export default async function SchoolsHomePage() {
             {SCHOOL_TYPES.filter((type) => (counts.get(type) || 0) > 0).map((type) => (
               <Link key={type} href={`/schools/${schoolTypeSlug(type)}`} className="sc-cat-card">
                 <div className="sc-cat-icon">{catIcons[type] || <GraduationCap className="h-6 w-6" />}</div>
-                <p className="sc-cat-name">{type}</p>
-                <p className="sc-cat-count">{counts.get(type) || 0} schools</p>
+                <div>
+                  <p className="sc-cat-name">{type}</p>
+                  <p className="sc-cat-count">{counts.get(type) || 0} schools</p>
+                </div>
+                <ArrowRight className="sc-cat-arrow h-5 w-5" />
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {topRated.length > 0 && (
+      {/* RECENTLY ADDED */}
+      {recent.length > 0 && (
         <section className="sc-section sc-section-light">
+          <div className="sc-inner">
+            <div className="sc-section-top">
+              <div>
+                <p className="sc-label">New listings</p>
+                <h2 className="sc-title">Recently added schools</h2>
+                <p className="sc-sub">The latest profiles added to the directory.</p>
+              </div>
+              <Link href="/schools/search?sort=newest" className="sc-viewall">View all <ArrowRight className="h-4 w-4" /></Link>
+            </div>
+            <div className="sc-schools-grid">
+              {recent.map((s) => <SchoolCard key={s.id} s={s} />)}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {topRated.length > 0 && (
+        <section className="sc-section">
           <div className="sc-inner">
             <div className="sc-section-header">
               <p className="sc-label">Parent rated</p>
@@ -145,25 +177,7 @@ export default async function SchoolsHomePage() {
               <p className="sc-sub">Ranked by real ratings from parents and students.</p>
             </div>
             <div className="sc-schools-grid">
-              {topRated.map((s) => (
-                <Link key={s.id} href={`/schools/school/${s.slug}`} className="sc-school-card">
-                  <div className="sc-school-cover">
-                    {s.coverUrl ? (
-                      <img src={s.coverUrl} alt="" />
-                    ) : s.logoUrl ? (
-                      <img src={s.logoUrl} alt={`${s.name} logo`} className="logo-img" />
-                    ) : (
-                      <School className="h-12 w-12" style={{ color: 'var(--navy)' }} />
-                    )}
-                  </div>
-                  <div className="sc-school-body">
-                    <p className="sc-school-type">{s.type}</p>
-                    <h3 className="sc-school-name">{s.name}</h3>
-                    <p className="sc-school-loc"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
-                    <p className="rating-card-badge"><span className="star">★</span> {s.ratingAvg.toFixed(1)} <span style={{ color: 'var(--muted)' }}>({s.ratingCount})</span></p>
-                  </div>
-                </Link>
-              ))}
+              {topRated.map((s) => <SchoolCard key={s.id} s={s} />)}
             </div>
           </div>
         </section>
