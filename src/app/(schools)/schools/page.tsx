@@ -64,7 +64,7 @@ export default async function SchoolsHomePage() {
 
       {/* HERO */}
       <section className="sc-hero">
-        <div style={{ maxWidth: 780, padding: '3rem 1rem 3.5rem' }}>
+        <div style={{ width: '100%', maxWidth: 900, padding: '3rem 1rem 3.5rem' }}>
           <p className="sc-label" style={{ color: 'var(--gold-light)' }}>ZevPdf Schools</p>
           <h1>Find the <em>Perfect School</em><br />for Your Child</h1>
           <p>Explore schools across Tanzania by level, region and curriculum — then use ZevPdf&apos;s free past papers and study notes to prepare.</p>
@@ -176,8 +176,29 @@ export default async function SchoolsHomePage() {
               <h2 className="sc-title">Top-rated schools</h2>
               <p className="sc-sub">Ranked by real ratings from parents and students.</p>
             </div>
-            <div className="sc-schools-grid">
-              {topRated.map((s) => <SchoolCard key={s.id} s={s} />)}
+            <div className="sc-rank-list">
+              {topRated.map((s, i) => (
+                <Link key={s.id} href={`/schools/school/${s.slug}`} className="sc-rank-row">
+                  <span className="sc-rank-num">{i + 1}</span>
+                  <span className="sc-rank-logo">
+                    {s.logoUrl ? (
+                      <img src={s.logoUrl} alt={`${s.name} logo`} loading="lazy" />
+                    ) : (
+                      <School className="h-6 w-6" style={{ color: 'var(--navy)' }} aria-hidden="true" />
+                    )}
+                  </span>
+                  <span className="sc-rank-main">
+                    <span className="sc-rank-name">{s.name}</span>
+                    <span className="sc-rank-meta">{s.type} · {s.region}{s.district ? `, ${s.district}` : ''}</span>
+                  </span>
+                  <span className="sc-rank-score">
+                    <span className="star" aria-hidden="true">★</span>
+                    <strong>{s.ratingAvg.toFixed(1)}</strong>
+                    <em>({s.ratingCount})</em>
+                  </span>
+                  <span className="sc-rank-cta">View school <ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
+                </Link>
+              ))}
             </div>
           </div>
         </section>
