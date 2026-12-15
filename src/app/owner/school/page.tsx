@@ -4,6 +4,7 @@ import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { getCurrentUser } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 import { SchoolEditForm } from '@/components/owner/SchoolEditForm';
+import { TransportRoutesEditor } from '@/components/owner/TransportRoutesEditor';
 
 export default async function OwnerSchoolPage() {
   const user = await getCurrentUser();
@@ -12,13 +13,21 @@ export default async function OwnerSchoolPage() {
   const school = await prisma.school.findFirst({
     where: { ownerId: user.id },
     select: {
-      slug: true, name: true, tagline: true, description: true, phone: true, phone2: true,
+      id: true, slug: true, name: true, tagline: true, description: true, phone: true, phone2: true,
       email: true, website: true, facebookUrl: true, twitterUrl: true, address: true,
       foundedYear: true, feePrimary: true, feeNursery: true, curriculum: true, studentRatio: true,
       teachersCount: true, studentsCount: true, logoUrl: true, coverUrl: true,
       gallery: true, subjects: true, combinations: true,
     },
   });
+
+  const transport = school
+    ? await prisma.schoolTransportRoute.findMany({
+        where: { schoolId: school.id },
+        orderBy: [{ sortOrder: 'asc' }, { createdAt: 'asc' }],
+        select: { name: true, stops: true, fare: true, pickup: true, dropoff: true, notes: true },
+      })
+    : [];
 
   if (!school) {
     return (
@@ -68,6 +77,18 @@ export default async function OwnerSchoolPage() {
           combinations: jsonLines(school.combinations),
         }}
       />
+      <div className="mt-5">
+        <TransportRoutesEditor
+          initial={transport.map((r) => ({
+            name: r.name,
+            stops: (() => { try { const v = JSON.parse(r.stops); return Array.isArray(v) ? v : []; } catch { return []; } })(),
+            fare: r.fare || '',
+            pickup: r.pickup || '',
+            dropoff: r.dropoff || '',
+            notes: r.notes || '',
+          }))}
+        />
+      </div>
     </div>
   );
 }
