@@ -64,8 +64,26 @@ Until this is configured the bot runs on public data only (autocomplete + on-pag
 `scripts/seo/generate.ts` uses `GROQ_API_KEY` first, then `GEMINI_API_KEY`.
 `/api/schools/match` uses `generateWithGemini`. Both degrade gracefully to deterministic output when a key is missing or a quota is exhausted — matches still rank, explanations become rule-based.
 
+## Sponsorship flow
+
+1. Owner console → **Sponsored placement** card → choose 30 days (TZS 50,000) or 90 days (TZS 120,000), add phone/notes, request.
+2. Admin → `/dashboard/admin/schools` → **Sponsorship requests** → approve after mobile-money payment is confirmed. Approving extends `School.sponsoredUntil` (stacks on top of an active window).
+3. Sponsored profiles show a “Sponsored” label on the profile and cards; organic ranking is untouched.
+
+## Backlink program
+
+- Every school has an embeddable SVG badge: `/api/schools/{slug}/badge`.
+- Owner console → **My School** → “Website badge” → copy the HTML snippet; it links back to the profile.
+- `/schools/verified` lists only checked profiles.
+
+## Swahili
+
+- NECTA results pages carry a real-data Kiswahili summary.
+- Region, type×region, boarding and “best” pages include a Kiswahili summary line with real counts.
+- All other UI copy is English for now.
+
 ## Known gaps (next)
 
-- Sponsorship checkout (payment) — today an admin sets the 30-day window.
-- Swahili copy beyond NECTA results pages.
-- Search Console verification still pending (bot reports "GSC not configured").
+- Search Console verification still pending (bot reports “GSC not configured”).
+- Sponsorship payment is confirmed manually; wiring SonicPesa to a sponsorship webhook is the next step.
+- Site-wide Swahili toggle (only summaries today).
