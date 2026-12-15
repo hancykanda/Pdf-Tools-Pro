@@ -620,3 +620,12 @@
   .sc-rank-score { margin-top: .1rem; }
   .sc-rank-score strong { font-size: .95rem; }
 }
+
+/* ── school card trailing arrow ── */
+.sc-school-arrow {
+  display: flex; align-items: center; justify-content: center; width: 34px; height: 34px;
+  margin: 0 1rem 0 auto; align-self: center; flex-shrink: 0;
+  border: 1px solid var(--border); border-radius: 999px; color: var(--navy); transition: all .2s;
+}
+.sc-school-card:hover .sc-school-arrow { background: var(--navy); border-color: var(--navy); color: #fff; }
+@media (max-width: 600px) { .sc-school-arrow { display: none; } }

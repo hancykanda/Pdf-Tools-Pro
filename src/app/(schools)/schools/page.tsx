@@ -45,6 +45,7 @@ function SchoolCard({ s }: { s: SchoolCardData }) {
           <p className="rating-card-badge"><span className="star">★</span> {s.ratingAvg.toFixed(1)} <span style={{ color: 'var(--muted)' }}>({s.ratingCount})</span></p>
         )}
       </div>
+      <span className="sc-school-arrow" aria-hidden="true"><ArrowRight className="h-4 w-4" /></span>
     </Link>
   );
 }
