@@ -1,6 +1,8 @@
 import Link from 'next/link';
-import { GraduationCap, MapPin, Mail } from 'lucide-react';
+import Image from 'next/image';
+import { MapPin, Mail } from 'lucide-react';
 import { SCHOOL_TYPES, schoolTypeSlug } from '@/lib/schools';
+import logoSchools from '@/branding/logo-footer.webp';
 
 export function SchoolsFooter() {
   return (
@@ -13,9 +15,8 @@ export function SchoolsFooter() {
 
         <div className="sc-footer-grid">
           <div className="sc-footer-brand">
-            <Link href="/schools" className="sc-logo" style={{ marginBottom: '1rem' }}>
-              <span className="sc-logo-icon"><GraduationCap className="h-5 w-5" /></span>
-              <span style={{ color: '#fff' }}>ZevPdf <span style={{ color: 'var(--gold-light)' }}>Schools</span></span>
+            <Link href="/schools" className="sc-logo" style={{ marginBottom: '1rem' }} aria-label="ZevPdf Schools home">
+              <Image src={logoSchools} alt="ZevPdf Schools" width={168} height={36} className="sc-logo-img sc-logo-img-lg" />
             </Link>
             <p>Tanzania&apos;s school directory — find primary, secondary, vocational and international schools, plus free study resources from ZevPdf.</p>
             <div className="sc-footer-contact" style={{ color: 'rgba(255,255,255,.75)', fontSize: '.83rem', lineHeight: 1.6 }}>

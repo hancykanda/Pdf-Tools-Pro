@@ -1,10 +1,12 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { GraduationCap, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import { authClient } from '@/lib/auth-client';
+import logoSchools from '@/branding/logo-footer.webp';
 
 const links = [
   { href: '/schools', label: 'Home' },
@@ -44,9 +46,8 @@ export function SchoolsHeader() {
       </div>
       <header className="sc-header">
         <div className="sc-header-inner">
-          <Link href="/schools" className="sc-logo">
-            <span className="sc-logo-icon"><GraduationCap className="h-5 w-5" /></span>
-            <span style={{ color: '#fff' }}>ZevPdf <span style={{ color: 'var(--gold-light)' }}>Schools</span></span>
+          <Link href="/schools" className="sc-logo" aria-label="ZevPdf Schools home">
+            <Image src={logoSchools} alt="ZevPdf Schools" width={150} height={32} priority className="sc-logo-img" />
           </Link>
           <nav className="sc-nav" aria-label="Schools navigation">
             <ul>
