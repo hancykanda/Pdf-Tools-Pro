@@ -128,6 +128,7 @@ export default async function SchoolsSearchPage({
           </div>
 
           <div className="sc-filter-actions">
+            <p className="sc-filter-hint">Tip: search by school name, town or region.</p>
             <button type="submit" className="sc-filter-submit"><Search className="h-4 w-4" /> Show results</button>
           </div>
         </form>

@@ -527,7 +527,8 @@
 .sc-filter-field:focus-within .sc-filter-control { border-color: var(--gold); background: #fff; box-shadow: 0 0 0 3px rgba(200,164,92,.18); }
 .sc-filter-control input, .sc-filter-control select { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: transparent; font-family: inherit; font-size: .9rem; color: var(--text); }
 .sc-filter-control select { cursor: pointer; }
-.sc-filter-actions { display: flex; justify-content: flex-end; margin-top: 1rem; }
+.sc-filter-actions { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; }
+.sc-filter-hint { margin: 0; font-size: .8rem; color: var(--muted); }
 .sc-filter-submit { display: inline-flex; align-items: center; gap: .5rem; height: 44px; padding: 0 1.6rem; border: 0; border-radius: 10px; background: var(--navy); color: #fff; font-family: inherit; font-size: .9rem; font-weight: 700; cursor: pointer; box-shadow: 0 6px 16px rgba(92,6,50,.22); transition: all .2s; }
 .sc-filter-submit:hover { background: var(--red-dark); transform: translateY(-1px); }
 
@@ -577,7 +578,8 @@
   .sc-search-hero { padding: 1.5rem 0; }
   .sc-filter-grid { grid-template-columns: 1fr 1fr; }
   .sc-filter-wide { grid-column: 1 / -1; }
-  .sc-filter-actions { justify-content: stretch; }
+  .sc-filter-actions { flex-direction: column-reverse; align-items: stretch; }
+  .sc-filter-hint { text-align: center; }
   .sc-filter-submit { width: 100%; justify-content: center; }
   .sc-results-grid { grid-template-columns: 1fr; gap: .75rem; }
 }
