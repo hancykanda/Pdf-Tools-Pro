@@ -45,10 +45,16 @@ export default async function ShortlistPage() {
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link
-                href={`/schools/apply?list=${list.token}`}
+                href="/schools/compare"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#5c0632] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#450425]"
               >
-                Apply to all <ArrowRight className="h-4 w-4" />
+                Compare side by side <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link
+                href={`/schools/apply?list=${list.token}`}
+                className="inline-flex items-center gap-2 rounded-xl border border-[#ecd8e1] bg-white px-5 py-2.5 text-sm font-semibold text-[#5c0632] hover:border-[#c8a45c]"
+              >
+                Apply to all
               </Link>
               <ShareShortlist token={list.token} />
             </div>

@@ -208,7 +208,10 @@ export function SchoolDetailTabs(props: Props) {
                             <h4 className="necta-title">{exam.title}</h4>
                             <p className="necta-school">{exam.schoolName} · Centre {exam.centre}{exam.region ? ` · ${exam.region}` : ''}</p>
                           </div>
-                          <a href={exam.sourceUrl} target="_blank" rel="noopener noreferrer" className="necta-link">View full results on NECTA →</a>
+                          <div className="necta-actions">
+                            <a href={`/schools/results/${exam.year}/${exam.type}/${props.slug}`} className="necta-link">Full results page →</a>
+                            <a href={exam.sourceUrl} target="_blank" rel="noopener noreferrer" className="necta-link">View on NECTA →</a>
+                          </div>
                         </div>
                         {exam.divisions && (
                           <div className="necta-div-grid">

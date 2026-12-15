@@ -34,7 +34,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ];
 
   // Real lastmod dates from the database — no `new Date()` fabricated freshness.
-  const [latestPaper, latestResource, papers, resources, schools, articles] = await Promise.all([
+  const [latestPaper, latestResource, papers, resources, schools, resultSchools, articles] = await Promise.all([
     prisma.pastPaper.aggregate({ _max: { updatedAt: true } }).catch(() => ({ _max: { updatedAt: null } })),
     prisma.resource.aggregate({ _max: { updatedAt: true } }).catch(() => ({ _max: { updatedAt: null } })),
     prisma.pastPaper.findMany({
@@ -55,6 +55,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       orderBy: { updatedAt: 'desc' },
       take: 10000,
     }).catch(() => []),
+    prisma.school.findMany({
+      where: { published: true, nectaResults: { not: null } },
+      select: { slug: true, nectaResults: true },
+      take: 3000,
+    }).catch(() => []),
     prisma.seoArticle.findMany({
       where: { status: 'PUBLISHED' },
       select: { slug: true, updatedAt: true },
@@ -70,6 +75,22 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     getLocationPaths().catch(() => []),
     getResultYears().catch(() => []),
   ]);
+  const perSchoolResultPages: MetadataRoute.Sitemap = [];
+  for (const row of resultSchools) {
+    try {
+      const parsed = JSON.parse(row.nectaResults ?? '{}') as Record<string, { year?: number; type?: string }>;
+      for (const value of Object.values(parsed)) {
+        if (!value || typeof value !== 'object') continue;
+        const year = Number(value.year);
+        const type = String(value.type ?? '').toLowerCase();
+        if (!year || (type !== 'csee' && type !== 'acsee')) continue;
+        perSchoolResultPages.push(entry(`/schools/results/${year}/${type}/${row.slug}`, STATIC_LASTMOD, 'monthly', 0.6));
+      }
+    } catch {
+      // malformed JSON: skip that school
+    }
+  }
+
   const paperPaths = new Set<string>();
   for (const p of papers) {
     const level = encodeURIComponent(p.level.toLowerCase().replace(/\s+/g, '-'));
@@ -95,6 +116,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry('/schools/for-schools', STATIC_LASTMOD, 'monthly', 0.5),
     ...schools.map((s) => entry(`/schools/school/${s.slug}`, s.updatedAt, 'monthly', 0.6)),
     ...locationPaths.map((p) => entry(p.path, p.lastModified, 'weekly', 0.65)),
+    ...perSchoolResultPages,
     ...resultYears.flatMap((y) => {
       const rows = [entry(`/schools/results/${y.year}`, STATIC_LASTMOD, 'daily', 0.75)];
       if (y.csee > 0) rows.push(entry(`/schools/results/${y.year}/csee`, STATIC_LASTMOD, 'daily', 0.75));

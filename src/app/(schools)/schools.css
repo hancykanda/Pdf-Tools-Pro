@@ -791,3 +791,13 @@
   letter-spacing: .08em; text-transform: uppercase;
   border: 1px solid rgba(200,164,92,.55);
 }
+
+/* ── compare table ── */
+.cmp-yes { display: inline-flex; align-items: center; gap: .3rem; font-weight: 700; color: #1f7a4d; font-size: .8rem; }
+.cmp-no { color: var(--muted); font-size: .8rem; }
+.cmp-muted { font-style: normal; color: var(--muted); font-size: .76rem; }
+.cmp-rating { display: inline-flex; align-items: center; gap: .3rem; font-weight: 700; color: var(--dark); font-size: .82rem; }
+.cmp-rating svg { color: var(--gold); fill: var(--gold); }
+.cmp-rating em { font-style: normal; font-weight: 500; color: var(--muted); }
+.necta-actions { display: flex; flex-direction: column; align-items: flex-end; gap: .25rem; }
+@media (max-width: 620px) { .necta-actions { align-items: flex-start; } }
