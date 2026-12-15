@@ -21,6 +21,7 @@ const items = [
   { name: 'Overview', href: '/dashboard/admin', icon: LayoutDashboard },
   { name: 'Site Settings', href: '/dashboard/admin/settings', icon: Settings },
   { name: 'Users', href: '/dashboard/admin/users', icon: Users },
+  { name: 'Schools', href: '/dashboard/admin/schools', icon: School },
   { name: 'School Owners', href: '/dashboard/admin/owners', icon: School },
   { name: 'SEO Bot', href: '/dashboard/admin/seo', icon: TrendingUp },
   { name: 'Plans', href: '/dashboard/admin/plans', icon: CreditCard },

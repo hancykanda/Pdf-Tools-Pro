@@ -320,7 +320,7 @@ export function SchoolDetailTabs(props: Props) {
             <p className="school-tab-text" style={{ marginBottom: 14 }}>
               Send an application straight to the school. You can also message them or ask for a call back.
             </p>
-            <SchoolContactForms slug={props.slug} schoolName={props.schoolName} />
+            <SchoolContactForms slug={props.slug} schoolName={props.schoolName} defaultMode="apply" />
           </div>
         )}
       </div>

@@ -9,8 +9,8 @@ const input =
   'mt-1 w-full rounded-lg border border-[#dcc3cf] bg-white px-3 py-2 text-sm text-[#2a0a1a] focus:border-[#5c0632] focus:outline-none focus:ring-2 focus:ring-[#5c0632]/15';
 const label = 'block text-xs font-semibold text-[#5c2a45]';
 
-export function SchoolContactForms({ slug, schoolName }: { slug: string; schoolName: string }) {
-  const [mode, setMode] = useState<Mode>('inquiry');
+export function SchoolContactForms({ slug, schoolName, defaultMode = 'inquiry' }: { slug: string; schoolName: string; defaultMode?: Mode }) {
+  const [mode, setMode] = useState<Mode>(defaultMode);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [done, setDone] = useState<string | null>(null);

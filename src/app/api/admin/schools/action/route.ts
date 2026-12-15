@@ -18,16 +18,25 @@ export async function POST(req: NextRequest) {
   }
   const schoolId = typeof body.schoolId === 'string' ? body.schoolId : '';
   const action = typeof body.action === 'string' ? body.action : '';
-  if (!schoolId || !['verify', 'unverify', 'unclaim'].includes(action)) {
+  if (!schoolId || !['verify', 'unverify', 'unclaim', 'verify-listing', 'unverify-listing', 'sponsor', 'unsponsor'].includes(action)) {
     return NextResponse.json({ error: 'schoolId and valid action required' }, { status: 400 });
   }
 
+  const sponsorUntil = new Date(Date.now() + 30 * 24 * 60 * 60 * 1000);
   const data =
     action === 'verify'
       ? { ownerVerified: true }
       : action === 'unverify'
         ? { ownerVerified: false }
-        : { ownerId: null, ownerVerified: false, claimedAt: null };
+        : action === 'unclaim'
+          ? { ownerId: null, ownerVerified: false, claimedAt: null }
+          : action === 'verify-listing'
+            ? { verified: true, verifiedAt: new Date() }
+            : action === 'unverify-listing'
+              ? { verified: false, verifiedAt: null }
+              : action === 'sponsor'
+                ? { sponsoredUntil: sponsorUntil }
+                : { sponsoredUntil: null };
 
   await prisma.school.update({ where: { id: schoolId }, data });
   return NextResponse.json({ ok: true });

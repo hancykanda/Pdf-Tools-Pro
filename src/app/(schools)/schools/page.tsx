@@ -6,6 +6,9 @@ import { getFeaturedSchools, getCountsByType, getRegions, getTopRatedSchools, ge
 import { JsonLd, breadcrumbJsonLd } from '@/components/seo/JsonLd';
 import { SchoolCard } from '@/components/schools/SchoolCard';
 import { RecentSchoolsCarousel } from '@/components/schools/RecentSchoolsCarousel';
+import { cookies } from 'next/headers';
+import { getCurrentShortlist } from '@/lib/shortlist';
+import { getRecommendations, parseViewed, VIEWED_COOKIE } from '@/lib/personalize';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Find Schools in Tanzania by Level and Region',
@@ -26,13 +29,21 @@ const catIcons: Record<string, React.ReactNode> = {
 export const dynamic = 'force-dynamic';
 
 export default async function SchoolsHomePage() {
-  const [featured, counts, regions, topRated, recent] = await Promise.all([
+  const [featured, counts, regions, topRated, recent, cookieStore, shortlist] = await Promise.all([
     getFeaturedSchools(6),
     getCountsByType(),
     getRegions(),
     getTopRatedSchools(6),
     getRecentSchools(8),
+    cookies(),
+    getCurrentShortlist(),
   ]);
+  const viewed = parseViewed(cookieStore.get(VIEWED_COOKIE)?.value);
+  const recommended = await getRecommendations({
+    viewed,
+    saved: shortlist?.items.map((s) => s.slug) ?? [],
+    limit: 4,
+  });
 
   return (
     <>
@@ -117,6 +128,25 @@ export default async function SchoolsHomePage() {
           </div>
         </div>
       </section>
+
+      {/* RECOMMENDED */}
+      {recommended.items.length > 0 && recommended.basedOn && (
+        <section className="sc-section">
+          <div className="sc-inner">
+            <div className="sc-section-top">
+              <div>
+                <p className="sc-label">For you</p>
+                <h2 className="sc-title">Schools you may like</h2>
+                <p className="sc-sub">Based on {recommended.basedOn.name} — {recommended.basedOn.reason.toLowerCase()}.</p>
+              </div>
+              <Link href="/schools/shortlist" className="sc-viewall">Your shortlist <ArrowRight className="h-4 w-4" /></Link>
+            </div>
+            <div className="sc-schools-grid">
+              {recommended.items.map((s) => <SchoolCard key={s.slug} school={s} />)}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* RECENTLY ADDED */}
       {recent.length > 0 && (
