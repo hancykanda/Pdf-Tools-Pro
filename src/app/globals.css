@@ -193,3 +193,29 @@ main h1, main h2, main h3, main h4, main h5, main h6 {
 
 /* Links use burgundy hover accent on educational content */
 main a:hover { color: #a0134b; }
+
+/* Auto-published /learn article body */
+.learn-prose { font-size: 1.02rem; line-height: 1.75; }
+.learn-prose > * + * { margin-top: 1.1rem; }
+.learn-prose h2 {
+  font-family: 'Bree Serif', ui-serif, serif;
+  font-size: 1.5rem; font-weight: 700; color: #2a0a1a;
+  margin-top: 2.2rem; margin-bottom: .75rem; line-height: 1.3;
+}
+.learn-prose h3 {
+  font-size: 1.15rem; font-weight: 700; color: #2a0a1a;
+  margin-top: 1.6rem; margin-bottom: .5rem;
+}
+.learn-prose ul, .learn-prose ol { padding-left: 1.35rem; }
+.learn-prose ul { list-style: disc; }
+.learn-prose ol { list-style: decimal; }
+.learn-prose li + li { margin-top: .4rem; }
+.learn-prose a { color: #5c0632; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.learn-prose a:hover { color: #a0134b; }
+.learn-prose strong { color: #2a0a1a; }
+.learn-prose blockquote {
+  border-left: 3px solid #c8a45c; background: #fdf9fb; padding: .75rem 1rem; color: #5c2a45;
+}
+.learn-prose table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.learn-prose th, .learn-prose td { border: 1px solid #ecd8e1; padding: .5rem .65rem; text-align: left; }
+.learn-prose th { background: #fbf2f5; color: #2a0a1a; font-weight: 700; }

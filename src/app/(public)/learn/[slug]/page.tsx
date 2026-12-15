@@ -1,0 +1,169 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { ArrowLeft, ArrowRight, BookOpen, Clock, Calendar } from 'lucide-react';
+import { prisma } from '@/lib/prisma';
+import { pageMetadata } from '@/lib/seo';
+import { JsonLd, articleJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/seo/JsonLd';
+
+export const revalidate = 300;
+
+type Params = { params: Promise<{ slug: string }> };
+
+async function getArticle(slug: string) {
+  return prisma.seoArticle
+    .findFirst({ where: { slug, status: 'PUBLISHED' } })
+    .catch(() => null);
+}
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { slug } = await params;
+  const article = await getArticle(slug);
+  if (!article) {
+    return pageMetadata({ title: 'Guide not found', description: 'This guide could not be found on ZevPdf.', path: '/learn' });
+  }
+  return {
+    ...pageMetadata({
+      title: article.metaTitle || article.title,
+      description: article.metaDescription || article.excerpt,
+      path: `/learn/${slug}`,
+      type: 'article',
+    }),
+    keywords: [article.primaryKeyword, ...article.secondaryKeywords.split(',').map((k) => k.trim())].filter(Boolean),
+  };
+}
+
+export default async function LearnArticlePage({ params }: Params) {
+  const { slug } = await params;
+  const article = await getArticle(slug);
+  if (!article) notFound();
+
+  const faqs = ((): { question: string; answer: string }[] => {
+    try {
+      const parsed = JSON.parse(article.faq || '[]');
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  })();
+
+  const related = await prisma.seoArticle
+    .findMany({
+      where: { status: 'PUBLISHED', category: article.category, NOT: { id: article.id } },
+      orderBy: { publishedAt: 'desc' },
+      take: 4,
+      select: { slug: true, title: true, excerpt: true, category: true, wordCount: true },
+    })
+    .catch(() => []);
+
+  const published = article.publishedAt.toISOString();
+  const updated = article.updatedAt.toISOString();
+
+  return (
+    <article className="bg-white">
+      <JsonLd
+        data={[
+          articleJsonLd({
+            headline: article.h1,
+            description: article.metaDescription || article.excerpt,
+            datePublished: published,
+            author: 'ZevPdf Team',
+            path: `/learn/${slug}`,
+          }),
+          breadcrumbJsonLd([
+            { name: 'Home', path: '/' },
+            { name: 'Learn', path: '/learn' },
+            { name: article.title, path: `/learn/${slug}` },
+          ]),
+          ...(faqs.length ? [faqJsonLd(faqs)] : []),
+        ]}
+      />
+
+      <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
+        <Link href="/learn" className="mb-8 inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#450425]">
+          <ArrowLeft className="h-4 w-4" /> Back to all guides
+        </Link>
+
+        <div className="mb-4 flex flex-wrap items-center gap-4 text-xs text-gray-500">
+          <span className="inline-flex items-center gap-1 font-semibold uppercase tracking-wide text-[#5c0632]">
+            <BookOpen className="h-4 w-4" /> {article.category}
+          </span>
+          <span className="inline-flex items-center gap-1">
+            <Clock className="h-3.5 w-3.5" /> {Math.max(1, Math.round(article.wordCount / 220))} min read
+          </span>
+          <span className="inline-flex items-center gap-1">
+            <Calendar className="h-3.5 w-3.5" />
+            <time dateTime={published}>
+              {article.publishedAt.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
+            </time>
+          </span>
+          {updated !== published && <span>Updated {article.updatedAt.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</span>}
+        </div>
+
+        <h1 className="mb-5 font-display text-3xl font-extrabold leading-tight text-brand-dark sm:text-4xl">{article.h1}</h1>
+        <p className="mb-10 text-lg leading-relaxed text-gray-500">{article.excerpt}</p>
+
+        <div
+          className="learn-prose max-w-none text-gray-700"
+          dangerouslySetInnerHTML={{ __html: article.body }}
+        />
+
+        {faqs.length > 0 && (
+          <section className="mt-14">
+            <h2 className="mb-4 font-display text-2xl font-bold text-brand-dark">Frequently asked questions</h2>
+            <div className="space-y-3">
+              {faqs.map((f, i) => (
+                <details key={i} className="group rounded-xl border border-gray-200 p-4 open:border-[#c8a45c]">
+                  <summary className="cursor-pointer list-none font-semibold text-brand-dark">
+                    {f.question}
+                  </summary>
+                  <p className="mt-2 text-sm leading-relaxed text-gray-600">{f.answer}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {related.length > 0 && (
+          <section className="mt-14 border-t border-gray-100 pt-8">
+            <h2 className="mb-4 font-display text-xl font-bold text-brand-dark">Related guides</h2>
+            <div className="grid gap-4 sm:grid-cols-2">
+              {related.map((r) => (
+                <Link
+                  key={r.slug}
+                  href={`/learn/${r.slug}`}
+                  className="group block rounded-xl border border-gray-200 p-5 transition-all hover:border-[#c8a45c] hover:shadow-sm"
+                >
+                  <span className="text-xs font-semibold uppercase tracking-wide text-[#5c0632]">{r.category}</span>
+                  <h3 className="mt-1 font-display text-base font-bold text-brand-dark group-hover:text-[#450425]">{r.title}</h3>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
+
+        <div className="mt-12 rounded-xl border border-[#ecd8e1] bg-[#fbf2f5] p-6">
+          <h2 className="mb-2 font-display text-lg font-bold text-brand-dark">Keep going</h2>
+          <p className="mb-4 text-sm text-gray-700">
+            Practise with real NECTA past papers, revise with study notes and TIE books, or use the free PDF tools to
+            prepare your own revision material.
+          </p>
+          <div className="flex flex-wrap gap-3 text-sm font-semibold">
+            <Link href="/past-papers" className="inline-flex items-center gap-1 text-[#450425] hover:underline">
+              Past papers <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link href="/notes" className="inline-flex items-center gap-1 text-[#450425] hover:underline">
+              Study notes <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link href="/books" className="inline-flex items-center gap-1 text-[#450425] hover:underline">
+              TIE books <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link href="/tools" className="inline-flex items-center gap-1 text-[#450425] hover:underline">
+              PDF tools <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}

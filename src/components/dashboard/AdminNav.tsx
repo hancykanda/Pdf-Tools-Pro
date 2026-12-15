@@ -11,6 +11,7 @@ import {
   FileStack,
   Trash2,
   School,
+  TrendingUp,
   ChevronLeft,
   ChevronRight,
 } from 'lucide-react';
@@ -21,6 +22,7 @@ const items = [
   { name: 'Site Settings', href: '/dashboard/admin/settings', icon: Settings },
   { name: 'Users', href: '/dashboard/admin/users', icon: Users },
   { name: 'School Owners', href: '/dashboard/admin/owners', icon: School },
+  { name: 'SEO Bot', href: '/dashboard/admin/seo', icon: TrendingUp },
   { name: 'Plans', href: '/dashboard/admin/plans', icon: CreditCard },
   { name: 'Subscriptions', href: '/dashboard/admin/subscriptions', icon: FileStack },
   { name: 'Content', href: '/dashboard/admin/content', icon: Trash2 },

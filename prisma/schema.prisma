@@ -490,3 +490,88 @@ model SchoolRating {
   @@unique([schoolId, deviceId])
   @@index([schoolId, createdAt])
 }
+
+// ─────────────────────────────────────────────────────────────────────────────
+// SEO keyword bot
+// ─────────────────────────────────────────────────────────────────────────────
+
+/// A keyword the daily bot is tracking: harvested from Google autocomplete and
+/// Search Console, then scored for opportunity. `term` is the canonical text.
+model SeoKeyword {
+  id           String   @id @default(cuid())
+  term         String   @unique
+  intent       String   @default("informational")
+  sources      String   @db.Text  @default("") // CSV: seed, autocomplete, gsc, related
+  clicks       Int      @default(0) // Search Console, last 28 days
+  impressions  Int      @default(0)
+  ctr          Float    @default(0)
+  position     Float?   // average position, last 28 days
+  bestPosition Float?
+  volume       Int?     // demand proxy (autocomplete breadth)
+  difficulty   Int?     // competition proxy 0-100
+  score        Float    @default(0) // opportunity score, higher = better
+  status       String   @default("NEW") // NEW | TARGETED | PUBLISHED | IGNORED
+  targetPath   String?
+  note         String?  @db.Text
+  lastSeenAt   DateTime @default(now())
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  metrics      SeoKeywordMetric[]
+  articles     SeoArticle[]
+
+  @@index([status, score])
+  @@index([score])
+}
+
+/// Daily snapshot of Search Console metrics for a keyword.
+model SeoKeywordMetric {
+  id          String   @id @default(cuid())
+  keywordId   String
+  date        DateTime @db.Date
+  clicks      Int      @default(0)
+  impressions Int      @default(0)
+  ctr         Float    @default(0)
+  position    Float?
+  keyword     SeoKeyword @relation(fields: [keywordId], references: [id], onDelete: Cascade)
+
+  @@unique([keywordId, date])
+  @@index([date])
+}
+
+/// An article generated and auto-published by the bot and rendered at /learn/[slug].
+model SeoArticle {
+  id                String   @id @default(cuid())
+  slug              String   @unique
+  title             String
+  metaTitle         String
+  metaDescription   String
+  h1                String
+  excerpt           String   @db.Text
+  body              String   @db.LongText // sanitised HTML (h2/h3/p/ul/ol/li/table/strong/em/a)
+  faq               String   @db.Text @default("[]") // JSON: [{question, answer}]
+  primaryKeywordId  String?
+  primaryKeyword    String
+  secondaryKeywords String   @db.Text @default("") // CSV
+  wordCount         Int      @default(0)
+  category          String   @default("Guide")
+  status            String   @default("PUBLISHED") // PUBLISHED | RETIRED
+  views             Int      @default(0)
+  publishedAt       DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  primaryKeywordRec SeoKeyword? @relation(fields: [primaryKeywordId], references: [id], onDelete: SetNull)
+
+  @@index([status, publishedAt])
+}
+
+/// One row per daily bot run, for the admin dashboard and ntfy report.
+model SeoRun {
+  id            String   @id @default(cuid())
+  runDate       DateTime @unique @db.Date
+  startedAt     DateTime @default(now())
+  finishedAt    DateTime?
+  keywordsFound Int      @default(0)
+  newKeywords   Int      @default(0)
+  opportunities Int      @default(0)
+  published     Int      @default(0)
+  notes         String?  @db.Text
+}

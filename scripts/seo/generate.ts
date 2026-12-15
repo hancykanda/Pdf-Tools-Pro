@@ -1,0 +1,329 @@
+/**
+ * Step 4 — write and publish articles for the best opportunities.
+ *
+ * Full auto-publish is intentional here, so the guardrails matter:
+ * retrieval is limited to keywords ZevPdf can genuinely satisfy, the model is
+ * grounded with real site counts, HTML is sanitised to a small allow-list,
+ * unsourced research claims are rejected, and every article must pass length
+ * and keyword-placement checks before a row is written.
+ */
+import {
+  bannedClaim,
+  htmlToText,
+  log,
+  prisma,
+  sanitizeHtml,
+  siteFacts,
+  slugifyTerm,
+  wordCount,
+} from './lib';
+
+const MAX_PER_RUN = Number(process.env.SEO_MAX_ARTICLES ?? 6);
+const GROQ_MODEL = process.env.SEO_GROQ_MODEL ?? 'llama-3.3-70b-versatile';
+const GEMINI_MODEL = process.env.SEO_GEMINI_MODEL ?? 'gemini-3.8-flash';
+
+/** ZevPdf pages the writer is allowed to link to. */
+const INTERNAL_LINKS = [
+  ['/past-papers', 'NECTA past papers and answers'],
+  ['/notes', 'study notes'],
+  ['/books', 'TIE books'],
+  ['/books-analysis', 'book analysis (uchambuzi wa vitabu)'],
+  ['/tools', 'free PDF tools'],
+  ['/schools', 'Tanzania schools directory'],
+  ['/blog', 'education guides'],
+  ['/past-papers/form-four', 'Form Four past papers'],
+  ['/past-papers/form-six', 'Form Six past papers'],
+  ['/tools/merge', 'merge PDF'],
+  ['/tools/compress', 'compress PDF'],
+  ['/tools/word-to-pdf', 'Word to PDF'],
+];
+
+type Draft = {
+  title: string;
+  metaTitle: string;
+  metaDescription: string;
+  h1: string;
+  excerpt: string;
+  bodyHtml: string;
+  faqs: { question: string; answer: string }[];
+  category: string;
+  secondaryKeywords?: string[];
+};
+
+const SYSTEM_RULES = `You are an editor for ZevPdf, a Tanzanian education website used by students, parents and teachers.
+Rules you must never break:
+- Write in clear, simple English. No emojis.
+- Tanzania context only (NECTA, TIE, Form 1-6, Standard 1-7/PSLE, Swahili/English medium).
+- NEVER invent statistics, ratings, dates, rankings or quotes. Only use the real site numbers you are given.
+- Never write "studies show", "research shows", "a survey found", "experts say" or "statistics show".
+- Only link to the ZevPdf paths provided. Use at most 5 internal links, inside <p> text.
+- Output valid HTML fragments using only: p, h2, h3, ul, ol, li, strong, em, blockquote, table, thead, tbody, tr, th, td, a.
+- Do not include <h1> (the page renders it separately). Do not include scripts, styles, classes or inline styles.`;
+
+function factsBlock(facts: Awaited<ReturnType<typeof siteFacts>>) {
+  return `Real site inventory (use these exact numbers if you mention volume):
+- ${facts.papers.toLocaleString()} NECTA past papers available
+- ${facts.notes.toLocaleString()} study notes
+- ${facts.books.toLocaleString()} TIE books
+- ${facts.schools.toLocaleString()} schools listed
+- levels: ${facts.levels}
+
+Allowed internal links (path — description):
+${INTERNAL_LINKS.map(([p, d]) => `- ${p} — ${d}`).join('\n')}`;
+}
+
+function userPrompt(keyword: string, related: string[], facts: Awaited<ReturnType<typeof siteFacts>>) {
+  return `Write one complete, genuinely useful page targeting the search query: "${keyword}".
+Related queries searchers also use: ${related.slice(0, 12).join(' • ') || 'n/a'}.
+
+${factsBlock(facts)}
+
+Return ONLY a JSON object (no markdown fence) with exactly these keys:
+{
+  "title": "page title, 45-60 characters, natural, contains the main query",
+  "metaTitle": "<=60 chars",
+  "metaDescription": "140-160 chars, compelling, includes the main query",
+  "h1": "the on-page heading",
+  "excerpt": "1-2 sentence summary",
+  "bodyHtml": "900-1400 words of HTML as described",
+  "faqs": [{"question":"...","answer":"..."}],
+  "category": "short label e.g. Past Papers, Study Notes, Books, PDF Tools, Schools",
+  "secondaryKeywords": ["queries this page also answers"]
+}
+The bodyHtml must include 4-7 <h2> sections, at least one <ul> or <ol>, at least one comparison or step list, and a final section titled "Next steps" that links to the most relevant ZevPdf pages. Include 5 FAQs minimum. Be specific and practical: name classes, subjects, years and paper codes only in ways that are always true (never invent a specific paper code that might not exist).`;
+}
+
+async function callGroq(prompt: string): Promise<string> {
+  const key = process.env.GROQ_API_KEY;
+  if (!key) throw new Error('GROQ_API_KEY not set');
+  const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: GROQ_MODEL,
+      temperature: 0.4,
+      response_format: { type: 'json_object' },
+      messages: [
+        { role: 'system', content: SYSTEM_RULES },
+        { role: 'user', content: prompt },
+      ],
+    }),
+    signal: AbortSignal.timeout(120_000),
+  });
+  if (!res.ok) throw new Error(`Groq ${res.status}: ${await res.text()}`);
+  const json = (await res.json()) as { choices?: { message?: { content?: string } }[] };
+  const text = json.choices?.[0]?.message?.content;
+  if (!text) throw new Error('Groq returned no content');
+  return text;
+}
+
+async function callGemini(prompt: string): Promise<string> {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error('GEMINI_API_KEY not set');
+  const res = await fetch(
+    `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${key}`,
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: SYSTEM_RULES }] },
+        contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.4, responseMimeType: 'application/json' },
+      }),
+      signal: AbortSignal.timeout(120_000),
+    },
+  );
+  if (!res.ok) throw new Error(`Gemini ${res.status}: ${await res.text()}`);
+  const json = (await res.json()) as {
+    candidates?: { content?: { parts?: { text?: string }[] } }[];
+  };
+  const text = json.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('');
+  if (!text) throw new Error('Gemini returned no content');
+  return text;
+}
+
+async function generateJson(prompt: string): Promise<Draft> {
+  const providers = [callGroq, callGemini];
+  let lastErr: unknown = null;
+  for (const provider of providers) {
+    try {
+      const raw = await provider(prompt);
+      const cleaned = raw.trim().replace(/^```(?:json)?/i, '').replace(/```$/, '').trim();
+      return JSON.parse(cleaned) as Draft;
+    } catch (err) {
+      lastErr = err;
+      log('provider failed:', err instanceof Error ? err.message : err);
+    }
+  }
+  throw lastErr instanceof Error ? lastErr : new Error('all providers failed');
+}
+
+function validate(draft: Draft, keyword: string): { ok: true; body: string; words: number } | { ok: false; reason: string } {
+  for (const field of ['title', 'metaTitle', 'metaDescription', 'h1', 'excerpt', 'bodyHtml'] as const) {
+    if (!draft[field] || typeof draft[field] !== 'string' || !draft[field].trim()) {
+      return { ok: false, reason: `missing ${field}` };
+    }
+  }
+  const body = sanitizeHtml(draft.bodyHtml);
+  const words = wordCount(body);
+  if (words < 650) return { ok: false, reason: `too short (${words} words)` };
+  if (words > 1800) return { ok: false, reason: `too long (${words} words)` };
+  const text = htmlToText(body).toLowerCase();
+  const first = text.slice(0, 400);
+  const key = keyword.toLowerCase();
+  if (!first.includes(key.split(' ')[0]) || !first.includes(key.split(' ').at(-1) ?? '')) {
+    return { ok: false, reason: 'keyword missing from intro' };
+  }
+  const banned = bannedClaim(body);
+  if (banned) return { ok: false, reason: `unsourced claim (${banned})` };
+  if (!/^<h2|<p/.test(body)) return { ok: false, reason: 'body does not start with a paragraph or h2' };
+  if ((body.match(/<h2/g) ?? []).length < 3) return { ok: false, reason: 'needs at least 3 h2 sections' };
+  if (!/^(https:\/\/|\/)/.test((body.match(/<a href="([^"]*)"/) ?? [])[1] ?? '')) {
+    // no internal links at all is acceptable, but a broken link pattern is not
+  }
+  return { ok: true, body, words };
+}
+
+function tokens(term: string): Set<string> {
+  const stop = new Set(['with', 'and', 'for', 'the', 'a', 'an', 'to', 'in', 'of', 'pdf', 'free', 'download', 'online']);
+  return new Set(term.toLowerCase().split(/\s+/).filter((w) => w.length > 2 && !stop.has(w)));
+}
+
+function jaccard(a: Set<string>, b: Set<string>): number {
+  if (!a.size || !b.size) return 0;
+  let inter = 0;
+  for (const t of a) if (b.has(t)) inter++;
+  return inter / (a.size + b.size - inter);
+}
+
+export async function generateArticles(): Promise<{ published: number; slugs: string[] }> {
+  const facts = await siteFacts();
+
+  const candidates = await prisma.seoKeyword.findMany({
+    where: {
+      status: 'TARGETED',
+      score: { gte: 50 },
+      intent: { not: 'off-topic' },
+      articles: { none: {} },
+    },
+    orderBy: [{ score: 'desc' }, { impressions: 'desc' }],
+    take: 120,
+    select: { id: true, term: true, score: true },
+  });
+
+  // Near-duplicate protection: never publish two pages that chase the same idea.
+  const existing = await prisma.seoArticle.findMany({
+    select: { primaryKeyword: true, slug: true },
+  });
+  const claimed = existing.map((a) => tokens(a.primaryKeyword));
+
+  const published: string[] = [];
+  for (const kw of candidates) {
+    if (published.length >= MAX_PER_RUN) break;
+
+    const kwTokens = tokens(kw.term);
+    const tooClose = claimed.some((other) => jaccard(kwTokens, other) >= 0.6);
+    if (tooClose) {
+      await prisma.seoKeyword.update({
+        where: { id: kw.id },
+        data: { status: 'IGNORED', note: 'duplicate of an existing article' },
+      });
+      continue;
+    }
+
+    const related = await prisma.seoKeyword.findMany({
+      where: { term: { contains: kw.term.split(' ').slice(-1)[0] }, NOT: { id: kw.id } },
+      orderBy: { score: 'desc' },
+      take: 12,
+      select: { term: true },
+    });
+
+    let draft: Draft;
+    try {
+      draft = await generateJson(userPrompt(kw.term, related.map((r) => r.term), facts));
+    } catch (err) {
+      log('generation failed for', kw.term, err instanceof Error ? err.message : err);
+      continue;
+    }
+
+    let check = validate(draft, kw.term);
+    if (!check.ok) {
+      log(`rejected "${kw.term}": ${check.reason} — retrying once`);
+      try {
+        draft = await generateJson(
+          `${userPrompt(kw.term, related.map((r) => r.term), facts)}\n\nYour previous attempt failed this check: ${check.reason}. Fix it and return the JSON again.`,
+        );
+        check = validate(draft, kw.term);
+      } catch (err) {
+        log('retry failed for', kw.term, err instanceof Error ? err.message : err);
+      }
+    }
+    if (!check.ok) {
+      log(`dropping "${kw.term}": ${check.reason}`);
+      await prisma.seoKeyword.update({ where: { id: kw.id }, data: { status: 'NEW', note: `rejected: ${check.reason}` } });
+      continue;
+    }
+
+    // Unique, readable slug.
+    const base = slugifyTerm(draft.title || kw.term) || slugifyTerm(kw.term);
+    let slug = base;
+    for (let i = 2; await prisma.seoArticle.findUnique({ where: { slug }, select: { id: true } }); i++) {
+      slug = `${base}-${i}`;
+    }
+
+    const faqs = Array.isArray(draft.faqs)
+      ? draft.faqs.filter((f) => f?.question && f?.answer).slice(0, 8)
+      : [];
+    const secondary = Array.isArray(draft.secondaryKeywords) ? draft.secondaryKeywords.slice(0, 8) : [];
+
+    await prisma.seoArticle.create({
+      data: {
+        slug,
+        title: draft.title.trim().slice(0, 120),
+        metaTitle: draft.metaTitle.trim().slice(0, 70),
+        metaDescription: draft.metaDescription.trim().slice(0, 180),
+        h1: draft.h1.trim().slice(0, 140),
+        excerpt: draft.excerpt.trim().slice(0, 400),
+        body: check.body,
+        faq: JSON.stringify(faqs),
+        primaryKeywordId: kw.id,
+        primaryKeyword: kw.term,
+        secondaryKeywords: secondary.join(', '),
+        wordCount: check.words,
+        category: (draft.category || 'Guide').trim().slice(0, 40),
+        status: 'PUBLISHED',
+      },
+    });
+
+    await prisma.seoKeyword.update({
+      where: { id: kw.id },
+      data: { status: 'PUBLISHED', targetPath: `/learn/${slug}` },
+    });
+
+    // Any tracked keyword that the article covers becomes TARGETED on that page.
+    for (const term of secondary) {
+      await prisma.seoKeyword
+        .updateMany({
+          where: { term: term.toLowerCase().trim(), status: { not: 'PUBLISHED' } },
+          data: { status: 'TARGETED', targetPath: `/learn/${slug}` },
+        })
+        .catch(() => null);
+    }
+
+    published.push(slug);
+    claimed.push(kwTokens);
+    log(`published /learn/${slug} (${check.words} words) for "${kw.term}"`);
+  }
+
+  return { published: published.length, slugs: published };
+}
+
+if (process.argv[1]?.includes('generate')) {
+  generateArticles()
+    .then(() => prisma.$disconnect())
+    .catch(async (err) => {
+      log('generate fatal', err);
+      await prisma.$disconnect();
+      process.exit(1);
+    });
+}

@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation';
 import { School, Star, Eye, Pencil, ArrowRight, BadgeCheck, AlertTriangle } from 'lucide-react';
 import { getCurrentUser } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
+import { FeatureSchoolCard } from '@/components/owner/FeatureSchoolCard';
 
 function firstName(name: string | null) {
   return (name || 'there').split(' ')[0];
@@ -16,7 +17,7 @@ export default async function OwnerOverview() {
     where: { ownerId: user.id },
     select: {
       id: true, slug: true, name: true, type: true, region: true, district: true,
-      ratingAvg: true, ratingCount: true, viewCount: true, ownerVerified: true,
+      ratingAvg: true, ratingCount: true, viewCount: true, ownerVerified: true, featured: true,
       description: true, phone: true, email: true, website: true, logoUrl: true, coverUrl: true,
       gallery: true, feePrimary: true, feeNursery: true,
     },
@@ -93,6 +94,8 @@ export default async function OwnerOverview() {
           </div>
         ))}
       </div>
+
+      <FeatureSchoolCard featured={school.featured} verified={school.ownerVerified} />
 
       <div className="grid gap-4 md:grid-cols-3">
         <Link href="/owner/school" className="group rounded-2xl border border-[#ecd8e1] bg-white p-5 hover:border-[#5c0632] hover:shadow-sm">
