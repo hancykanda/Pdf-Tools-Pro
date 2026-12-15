@@ -1,10 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { MapPin, Search } from 'lucide-react';
+import { ArrowRight, MapPin, RotateCcw, School, Search, Star } from 'lucide-react';
 import { pageMetadata } from '@/lib/seo';
-import { getSchools, getRegions, SCHOOL_TYPES, schoolTypeSlug } from '@/lib/schools';
-import { breadcrumbJsonLd } from '@/components/seo/JsonLd';
-import { JsonLd } from '@/components/seo/JsonLd';
+import { getSchools, getRegions, SCHOOL_TYPES } from '@/lib/schools';
+import { breadcrumbJsonLd, JsonLd } from '@/components/seo/JsonLd';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,6 +15,14 @@ export const metadata: Metadata = {
   }),
   robots: { index: false, follow: true },
 };
+
+function pageWindow(page: number, totalPages: number): number[] {
+  const span = 5;
+  let start = Math.max(1, page - Math.floor(span / 2));
+  const end = Math.min(totalPages, start + span - 1);
+  start = Math.max(1, end - span + 1);
+  return Array.from({ length: end - start + 1 }, (_, i) => start + i);
+}
 
 export default async function SchoolsSearchPage({
   searchParams,
@@ -41,50 +48,136 @@ export default async function SchoolsSearchPage({
     return `/schools/search${s ? `?${s}` : ''}`;
   };
 
+  const chips = [
+    params.q ? { label: `“${params.q}”`, href: query({ q: '', page: '' }) } : null,
+    params.region ? { label: params.region, href: query({ region: '', page: '' }) } : null,
+    params.type ? { label: params.type, href: query({ type: '', page: '' }) } : null,
+  ].filter(Boolean) as { label: string; href: string }[];
+
+  const from = total === 0 ? 0 : (page - 1) * 12 + 1;
+  const to = Math.min(total, page * 12);
+
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Schools', path: '/schools' }, { name: 'Search', path: '/schools/search' }])} />
-      <div className="sc-inner py-10">
-        <h1 className="sc-title mb-2">Find a school</h1>
-        <p className="text-slate-600 mb-8">{total} schools found</p>
 
-        <form method="get" action="/schools/search" className="mb-8 grid gap-3 rounded-xl border border-slate-200 bg-white p-5 sm:grid-cols-5">
-          <div className="relative sm:col-span-2">
-            <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input name="q" defaultValue={params.q} placeholder="School name or area" className="w-full rounded-lg border border-slate-200 py-2.5 pl-10 pr-3 text-sm outline-none focus:border-[#0f6b46]" />
+      <section className="sc-search-hero">
+        <div className="sc-inner">
+          <nav className="sc-crumbs" aria-label="Breadcrumb">
+            <Link href="/schools">Schools</Link>
+            <span aria-hidden="true">/</span>
+            <span>Search</span>
+          </nav>
+          <h1 className="sc-search-title">Find a school</h1>
+          <p className="sc-search-sub">
+            {total} {total === 1 ? 'school' : 'schools'} in the directory — filter by name, region or type.
+          </p>
+        </div>
+      </section>
+
+      <div className="sc-inner sc-search-body">
+        <form method="get" action="/schools/search" className="sc-filter-card" role="search">
+          <div className="sc-filter-head">
+            <h2 className="sc-filter-title">Filters</h2>
+            {(chips.length > 0 || params.sort) && (
+              <Link href="/schools/search" className="sc-filter-reset">
+                <RotateCcw className="h-3.5 w-3.5" /> Clear all
+              </Link>
+            )}
           </div>
-          <select name="region" defaultValue={params.region || ''} className="rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none">
-            <option value="">All regions</option>
-            {regions.map((r) => <option key={r} value={r}>{r}</option>)}
-          </select>
-          <select name="type" defaultValue={params.type || ''} className="rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none">
-            <option value="">All types</option>
-            {SCHOOL_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
-          </select>
-          <select name="sort" defaultValue={params.sort || ''} className="rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none" aria-label="Sort results">
-            <option value="">Sort: Name (A–Z)</option>
-            <option value="rating">Sort: Top rated</option>
-            <option value="newest">Sort: Newest</option>
-          </select>
-          <button type="submit" className="rounded-lg bg-[#0f6b46] px-5 py-2.5 text-sm font-bold text-white sm:col-span-5">Apply filters</button>
+
+          <div className="sc-filter-grid">
+            <label className="sc-filter-field sc-filter-wide">
+              <span>School or area</span>
+              <span className="sc-filter-control">
+                <Search className="h-4 w-4" aria-hidden="true" />
+                <input name="q" type="search" defaultValue={params.q} placeholder="e.g. Marian Boys or Arusha" />
+              </span>
+            </label>
+
+            <label className="sc-filter-field">
+              <span>Region</span>
+              <span className="sc-filter-control">
+                <select name="region" defaultValue={params.region || ''}>
+                  <option value="">All regions</option>
+                  {regions.map((r) => <option key={r} value={r}>{r}</option>)}
+                </select>
+              </span>
+            </label>
+
+            <label className="sc-filter-field">
+              <span>School type</span>
+              <span className="sc-filter-control">
+                <select name="type" defaultValue={params.type || ''}>
+                  <option value="">All types</option>
+                  {SCHOOL_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
+                </select>
+              </span>
+            </label>
+
+            <label className="sc-filter-field">
+              <span>Sort by</span>
+              <span className="sc-filter-control">
+                <select name="sort" defaultValue={params.sort || ''}>
+                  <option value="">Name (A–Z)</option>
+                  <option value="rating">Top rated</option>
+                  <option value="newest">Newest</option>
+                </select>
+              </span>
+            </label>
+          </div>
+
+          <div className="sc-filter-actions">
+            <button type="submit" className="sc-filter-submit"><Search className="h-4 w-4" /> Show results</button>
+          </div>
         </form>
 
+        <div className="sc-results-bar">
+          <p>
+            {total === 0 ? 'No schools found' : <>Showing <strong>{from}–{to}</strong> of <strong>{total}</strong> schools</>}
+          </p>
+          {chips.length > 0 && (
+            <ul className="sc-chips">
+              {chips.map((c) => (
+                <li key={c.label}>
+                  <Link href={c.href}>{c.label} <span aria-hidden="true">×</span></Link>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+
         {items.length === 0 ? (
-          <div className="rounded-xl border border-dashed border-slate-300 bg-white p-12 text-center text-slate-500">No schools match these filters yet.</div>
+          <div className="sc-search-empty">
+            <School className="h-9 w-9" aria-hidden="true" />
+            <h2>No schools match these filters</h2>
+            <p>Try a different spelling, a wider region, or clear the filters to browse all schools.</p>
+            <Link href="/schools/search" className="sc-btn sc-btn-gold">Clear filters</Link>
+          </div>
         ) : (
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="sc-results-grid">
             {items.map((s) => (
-              <Link key={s.id} href={`/schools/school/${s.slug}`} className="group flex gap-3 rounded-xl border border-slate-200 bg-white p-4 hover:border-[#0f6b46] hover:shadow-md transition-all">
-                {s.logoUrl && (
-                  <img src={s.logoUrl} alt={`${s.name} logo`} className="h-14 w-14 shrink-0 rounded-lg border border-slate-100 bg-white object-contain p-1" />
-                )}
-                <div className="min-w-0">
-                  <p className="text-xs font-semibold uppercase tracking-wide text-[#0f6b46]">{s.type}</p>
-                  <h2 className="mt-1 font-display text-lg font-bold text-slate-900 group-hover:text-[#0f6b46]">{s.name}</h2>
-                  <p className="mt-2 flex items-center gap-1 text-sm text-slate-500"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
-                  {s.ratingCount > 0 && (
-                    <p className="mt-1 text-sm font-semibold text-amber-600">★ {s.ratingAvg.toFixed(1)} <span className="font-normal text-slate-400">({s.ratingCount})</span></p>
+              <Link key={s.id} href={`/schools/school/${s.slug}`} className="sc-result-card">
+                <div className="sc-result-media">
+                  {s.logoUrl ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={s.logoUrl} alt={`${s.name} logo`} loading="lazy" />
+                  ) : (
+                    <School className="h-8 w-8" aria-hidden="true" />
                   )}
+                </div>
+                <div className="sc-result-body">
+                  <span className="sc-result-type">{s.type}</span>
+                  <h2 className="sc-result-name">{s.name}</h2>
+                  <p className="sc-result-loc"><MapPin className="h-4 w-4" aria-hidden="true" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
+                  <div className="sc-result-foot">
+                    {s.ratingCount > 0 ? (
+                      <span className="sc-result-rating"><Star className="h-4 w-4" aria-hidden="true" /> {s.ratingAvg.toFixed(1)} <em>({s.ratingCount})</em></span>
+                    ) : (
+                      <span className="sc-result-norating">No ratings yet</span>
+                    )}
+                    <span className="sc-result-cta">View profile <ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
+                  </div>
                 </div>
               </Link>
             ))}
@@ -92,10 +185,29 @@ export default async function SchoolsSearchPage({
         )}
 
         {totalPages > 1 && (
-          <nav className="mt-8 flex items-center gap-4" aria-label="Pagination">
-            {page > 1 && <Link href={query({ page: String(page - 1) })} className="font-semibold text-[#0f6b46]">Previous</Link>}
-            <span className="text-sm text-slate-500">Page {page} of {totalPages}</span>
-            {page < totalPages && <Link href={query({ page: String(page + 1) })} className="font-semibold text-[#0f6b46]">Next</Link>}
+          <nav className="sc-pagination" aria-label="Pagination">
+            {page > 1 ? (
+              <Link href={query({ page: String(page - 1) })} className="sc-page sc-page-nav">Previous</Link>
+            ) : (
+              <span className="sc-page sc-page-nav disabled">Previous</span>
+            )}
+            <div className="sc-page-numbers">
+              {pageWindow(page, totalPages).map((n) => (
+                <Link
+                  key={n}
+                  href={query({ page: String(n) })}
+                  className={`sc-page${n === page ? ' current' : ''}`}
+                  aria-current={n === page ? 'page' : undefined}
+                >
+                  {n}
+                </Link>
+              ))}
+            </div>
+            {page < totalPages ? (
+              <Link href={query({ page: String(page + 1) })} className="sc-page sc-page-nav">Next</Link>
+            ) : (
+              <span className="sc-page sc-page-nav disabled">Next</span>
+            )}
           </nav>
         )}
       </div>

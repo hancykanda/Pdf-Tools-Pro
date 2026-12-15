@@ -38,19 +38,35 @@ export default async function SchoolsHomePage() {
       {/* HERO */}
       <section className="sc-hero">
         <div style={{ maxWidth: 780, padding: '3rem 1rem 3.5rem' }}>
-          <p className="sc-label" style={{ color: '#bfe6d0' }}>ZevPdf Schools</p>
+          <p className="sc-label" style={{ color: 'var(--gold-light)' }}>ZevPdf Schools</p>
           <h1>Find the <em>Perfect School</em><br />for Your Child</h1>
           <p>Explore schools across Tanzania by level, region and curriculum — then use ZevPdf&apos;s free past papers and study notes to prepare.</p>
-          <form action="/schools/search" method="get" className="sc-search-box">
-            <div className="sb-input">
-              <Search className="h-5 w-5" style={{ color: 'var(--navy)', flexShrink: 0 }} />
-              <input name="q" type="search" placeholder="Search school name or region..." />
+          <form action="/schools/search" method="get" className="sc-hero-search" role="search" aria-label="Search schools">
+            <div className="sc-hs-fields">
+              <label className="sc-hs-field sc-hs-grow">
+                <span className="sc-hs-label">School or location</span>
+                <span className="sc-hs-control">
+                  <Search className="h-[18px] w-[18px] sc-hs-icon" aria-hidden="true" />
+                  <input name="q" type="search" placeholder="e.g. Marian Boys or Arusha" aria-label="School name or location" />
+                </span>
+              </label>
+              <label className="sc-hs-field">
+                <span className="sc-hs-label">Region</span>
+                <span className="sc-hs-control">
+                  <select name="region" defaultValue="" aria-label="Region">
+                    <option value="">All regions</option>
+                    {regions.map((r) => <option key={r} value={r}>{r}</option>)}
+                  </select>
+                </span>
+              </label>
+              <button type="submit" className="sc-hs-submit"><Search className="h-4 w-4" /> Search</button>
             </div>
-            <select name="region" defaultValue="">
-              <option value="">All Regions</option>
-              {regions.map((r) => <option key={r} value={r}>{r}</option>)}
-            </select>
-            <button type="submit"><Search className="h-4 w-4" /> Search</button>
+            <div className="sc-hs-quick">
+              <span>Popular:</span>
+              <Link href="/schools/secondary">Secondary</Link>
+              <Link href="/schools/nursery-primary">Nursery &amp; Primary</Link>
+              <Link href="/schools#categories">All categories</Link>
+            </div>
           </form>
         </div>
       </section>
@@ -65,23 +81,17 @@ export default async function SchoolsHomePage() {
       </div>
 
       {/* FEATURED INSTITUTIONS */}
-      <section className="sc-section sc-section-light">
-        <div className="sc-inner">
-          <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', marginBottom: 14 }}>
-            <div>
-              <p className="sc-label">Discover</p>
-              <h2 className="sc-title">Featured Institutions</h2>
-              <p className="sc-sub">Explore schools listed on ZevPdf Schools.</p>
+      {featured.length > 0 && (
+        <section className="sc-section sc-section-light">
+          <div className="sc-inner">
+            <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', marginBottom: 14 }}>
+              <div>
+                <p className="sc-label">Discover</p>
+                <h2 className="sc-title">Featured Institutions</h2>
+                <p className="sc-sub">Explore schools listed on ZevPdf Schools.</p>
+              </div>
+              <Link href="/schools/search" className="see-all" style={{ color: 'var(--navy)', fontWeight: 700, fontSize: 13 }}>View all →</Link>
             </div>
-            <Link href="/schools/search" className="see-all" style={{ color: 'var(--navy)', fontWeight: 700, fontSize: 13 }}>View all →</Link>
-          </div>
-          {featured.length === 0 ? (
-            <div className="sc-empty">
-              <School className="h-8 w-8" style={{ margin: '0 auto 12px', color: 'var(--navy)' }} />
-              <p style={{ margin: 0 }}>No featured schools have been listed yet.</p>
-              <p style={{ fontSize: '.85rem', marginTop: 6 }}>Schools can be added by the site owner — no sample listings are shown here.</p>
-            </div>
-          ) : (
             <div className="sc-schools-grid">
               {featured.map((s) => (
                 <Link key={s.id} href={`/schools/school/${s.slug}`} className="sc-school-card">
@@ -102,9 +112,9 @@ export default async function SchoolsHomePage() {
                 </Link>
               ))}
             </div>
-          )}
-        </div>
-      </section>
+          </div>
+        </section>
+      )}
 
       {/* CATEGORIES */}
       <section className="sc-section" id="categories">

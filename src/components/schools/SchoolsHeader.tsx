@@ -3,77 +3,152 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Menu, X } from 'lucide-react';
-import { useState } from 'react';
+import { ChevronDown, Menu, Search, X } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
 import { authClient } from '@/lib/auth-client';
 import logoSchools from '@/branding/logo-footer.webp';
 
-const links = [
+const primary = [
   { href: '/schools', label: 'Home' },
   { href: '/schools/secondary', label: 'Find a School' },
-  { href: '/schools#categories', label: 'Browse by Category' },
-  { href: 'https://zevpdf.com/past-papers', label: 'Past Papers' },
-  { href: 'https://zevpdf.com/notes', label: 'Resources' },
-  { href: '/schools/for-schools', label: 'For Schools' },
-  { href: 'https://zevpdf.com/tools', label: 'PDF Tools' },
+  { href: '/schools#categories', label: 'Browse' },
 ];
+
+const resources = [
+  { href: 'https://zevpdf.com/past-papers', label: 'Past Papers & Answers', note: 'NECTA papers for every class' },
+  { href: 'https://zevpdf.com/notes', label: 'Notes & Books', note: 'Study notes and TIE books' },
+  { href: 'https://zevpdf.com/books-analysis', label: 'Book Analyses', note: 'Plays, novels and poetry' },
+  { href: 'https://zevpdf.com/tools', label: 'Free PDF Tools', note: 'Merge, split, convert PDFs' },
+];
+
+const trailing = [{ href: '/schools/for-schools', label: 'For Schools' }];
 
 export function SchoolsHeader() {
   const [open, setOpen] = useState(false);
+  const [resOpen, setResOpen] = useState(false);
   const pathname = usePathname();
   const { data: session } = authClient.useSession();
   const user = session?.user as { role?: string; name?: string | null } | undefined;
   const dashboardHref = user?.role === 'SCHOOL_OWNER' ? '/owner' : '/dashboard';
+  const dropdownRef = useRef<HTMLLIElement>(null);
+
+  useEffect(() => {
+    function onClick(e: MouseEvent) {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) setResOpen(false);
+    }
+    function onKey(e: KeyboardEvent) {
+      if (e.key === 'Escape') setResOpen(false);
+    }
+    document.addEventListener('mousedown', onClick);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('mousedown', onClick);
+      document.removeEventListener('keydown', onKey);
+    };
+  }, []);
+
+  useEffect(() => {
+    setOpen(false);
+    setResOpen(false);
+  }, [pathname]);
 
   return (
-    <>
-      <div className="sc-topbar">
-        <div className="sc-topbar-right" style={{ display: 'flex', gap: '1.5rem', alignItems: 'center' }}>
-          <a href="https://zevpdf.com/past-papers">Past Papers &amp; Answers</a>
-          <a href="https://zevpdf.com/tools">PDF Tools</a>
+    <header className="sc-header">
+      <div className="sc-header-inner">
+        <Link href="/schools" className="sc-logo" aria-label="ZevPdf Schools home">
+          <Image src={logoSchools} alt="ZevPdf Schools" width={150} height={32} priority className="sc-logo-img" />
+        </Link>
+
+        <nav className="sc-nav" aria-label="Schools navigation">
+          <ul>
+            {primary.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className={pathname === l.href ? 'active' : ''}>{l.label}</Link>
+              </li>
+            ))}
+
+            <li className="sc-nav-dropdown" ref={dropdownRef}>
+              <button
+                type="button"
+                className={`sc-nav-dropbtn${resOpen ? ' open' : ''}`}
+                aria-expanded={resOpen}
+                aria-haspopup="true"
+                onClick={() => setResOpen((v) => !v)}
+              >
+                Resources <ChevronDown className="h-3.5 w-3.5" />
+              </button>
+              {resOpen && (
+                <div className="sc-nav-menu" role="menu">
+                  {resources.map((r) => (
+                    <a key={r.href} href={r.href} role="menuitem" className="sc-nav-menu-item">
+                      <span className="sc-nav-menu-label">{r.label}</span>
+                      <span className="sc-nav-menu-note">{r.note}</span>
+                    </a>
+                  ))}
+                </div>
+              )}
+            </li>
+
+            {trailing.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className={pathname === l.href ? 'active' : ''}>{l.label}</Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <div className="sc-header-actions">
+          <Link href="/schools/search" className="sc-icon-btn" aria-label="Search schools">
+            <Search className="h-[18px] w-[18px]" />
+          </Link>
           {user ? (
-            <>
-              <a href={dashboardHref}>{user.role === 'SCHOOL_OWNER' ? 'Owner Console' : 'Dashboard'}</a>
-              <a href="/schools/for-schools">List your school</a>
-            </>
+            <Link href={dashboardHref} className="sc-auth-link">
+              {user.role === 'SCHOOL_OWNER' ? 'Owner console' : 'Dashboard'}
+            </Link>
           ) : (
             <>
-              <a href="https://zevpdf.com/sign-in">Log In</a>
-              <a href="https://zevpdf.com/sign-up">Sign-Up</a>
+              <a href="https://zevpdf.com/sign-in" className="sc-auth-link">Log in</a>
+              <Link href="/schools/for-schools" className="sc-btn sc-btn-gold">List your school</Link>
             </>
           )}
         </div>
+
+        <button
+          type="button"
+          className="sc-menu-btn"
+          onClick={() => setOpen(!open)}
+          aria-label={open ? 'Close menu' : 'Open menu'}
+          aria-expanded={open}
+        >
+          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+        </button>
       </div>
-      <header className="sc-header">
-        <div className="sc-header-inner">
-          <Link href="/schools" className="sc-logo" aria-label="ZevPdf Schools home">
-            <Image src={logoSchools} alt="ZevPdf Schools" width={150} height={32} priority className="sc-logo-img" />
-          </Link>
-          <nav className="sc-nav" aria-label="Schools navigation">
-            <ul>
-              {links.map((l) => (
-                <li key={l.href}>
-                  <Link href={l.href} className={pathname === l.href ? 'active' : ''}>{l.label}</Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <div className="sc-header-actions" style={{ display: 'flex', gap: '.7rem', alignItems: 'center' }}>
-            <Link href="https://zevpdf.com/tools" className="sc-btn sc-btn-outline">Free PDF Tools</Link>
-            <Link href="/schools/search" className="sc-btn sc-btn-primary">Find a School</Link>
+
+      {open && (
+        <nav className="sc-mobile-nav" aria-label="Mobile navigation">
+          {[...primary, { href: '/schools/for-schools', label: 'For Schools' }].map((l) => (
+            <Link key={l.href} href={l.href} onClick={() => setOpen(false)}>{l.label}</Link>
+          ))}
+
+          <p className="sc-mobile-label">Resources</p>
+          {resources.map((r) => (
+            <a key={r.href} href={r.href}>{r.label}</a>
+          ))}
+
+          <div className="sc-mobile-auth">
+            {user ? (
+              <Link href={dashboardHref} onClick={() => setOpen(false)}>
+                {user.role === 'SCHOOL_OWNER' ? 'Owner console' : 'Dashboard'}
+              </Link>
+            ) : (
+              <a href="https://zevpdf.com/sign-in">Log in</a>
+            )}
+            <Link href="/schools/for-schools" className="sc-btn sc-btn-gold" onClick={() => setOpen(false)}>
+              List your school
+            </Link>
           </div>
-          <button className="md:hidden p-2 text-white" onClick={() => setOpen(!open)} aria-label="Toggle menu">
-            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
-        </div>
-        {open && (
-          <nav className="md:hidden" style={{ padding: '0 1rem 1rem', display: 'flex', flexDirection: 'column', gap: '.5rem' }}>
-            {links.map((l) => (
-              <Link key={l.href} href={l.href} style={{ color: '#fff', fontSize: '.9rem' }} onClick={() => setOpen(false)}>{l.label}</Link>
-            ))}
-          </nav>
-        )}
-      </header>
-    </>
+        </nav>
+      )}
+    </header>
   );
 }
