@@ -613,8 +613,10 @@
 .sc-rank-cta { display: inline-flex; align-items: center; gap: .3rem; flex-shrink: 0; font-size: .8rem; font-weight: 700; color: var(--navy); white-space: nowrap; }
 @media (max-width: 720px) {
   .sc-rank-cta { display: none; }
-  .sc-rank-row { padding: .7rem .8rem; gap: .7rem; }
+  .sc-rank-row { padding: .7rem .8rem; gap: .7rem; align-items: flex-start; }
   .sc-rank-logo { width: 46px; height: 46px; }
   .sc-rank-num { display: none; }
+  .sc-rank-name { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .sc-rank-score { margin-top: .1rem; }
   .sc-rank-score strong { font-size: .95rem; }
 }
