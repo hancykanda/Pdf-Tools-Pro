@@ -609,3 +609,27 @@
     display: none;
   }
 }
+
+/* ── results by region ── */
+.res-regions {
+  margin-top: 2rem;
+}
+.res-regions h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #5c0632;
+  margin-bottom: 0.65rem;
+}
+.res-cell-rank {
+  width: 2.25rem;
+  color: #8a6b7b;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+.res-cell-sub {
+  display: block;
+  font-size: 0.74rem;
+  color: #8a6b7b;
+  font-weight: 500;
+}

@@ -57,7 +57,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }).catch(() => []),
     prisma.school.findMany({
       where: { published: true, nectaResults: { not: null } },
-      select: { slug: true, nectaResults: true },
+      select: { slug: true, region: true, nectaResults: true },
       take: 3000,
     }).catch(() => []),
     prisma.seoArticle.findMany({
@@ -76,6 +76,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     getResultYears().catch(() => []),
   ]);
   const perSchoolResultPages: MetadataRoute.Sitemap = [];
+  const regionResultPaths = new Set<string>();
   for (const row of resultSchools) {
     try {
       const parsed = JSON.parse(row.nectaResults ?? '{}') as Record<string, { year?: number; type?: string }>;
@@ -85,6 +86,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         const type = String(value.type ?? '').toLowerCase();
         if (!year || (type !== 'csee' && type !== 'acsee')) continue;
         perSchoolResultPages.push(entry(`/schools/results/${year}/${type}/${row.slug}`, STATIC_LASTMOD, 'monthly', 0.6));
+        if (row.region) {
+          regionResultPaths.add(`/schools/results/${year}/${type}/region/${slugify(row.region)}`);
+        }
       }
     } catch {
       // malformed JSON: skip that school
@@ -132,6 +136,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...schools.map((s) => entry(`/schools/school/${s.slug}`, s.updatedAt, 'monthly', 0.6)),
     ...locationPaths.map((p) => entry(p.path, p.lastModified, 'weekly', 0.65)),
     ...perSchoolResultPages,
+    ...[...regionResultPaths].map((path) => entry(path, STATIC_LASTMOD, 'weekly', 0.65)),
     ...resultYears.flatMap((y) => {
       const rows = [entry(`/schools/results/${y.year}`, STATIC_LASTMOD, 'daily', 0.75)];
       if (y.csee > 0) rows.push(entry(`/schools/results/${y.year}/csee`, STATIC_LASTMOD, 'daily', 0.75));

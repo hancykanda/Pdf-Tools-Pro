@@ -7,11 +7,13 @@ import {
   divisionOneRate,
   examForm,
   examTypeLabel,
+  getResultRegions,
   getResultsForYear,
   gradeFromGpaLabel,
   isExamType,
   totalCandidates,
 } from '@/lib/nectaResults';
+import { regionToSlug } from '@/lib/geo';
 import '../../results.css';
 
 export const dynamic = 'force-dynamic';
@@ -62,6 +64,8 @@ export default async function ResultsTypePage({ params, searchParams }: Params) 
     requestedPage,
   );
   if (total === 0) notFound();
+
+  const regions = await getResultRegions(year, rawType);
 
   const label = examTypeLabel(rawType);
   const short = rawType.toUpperCase();
@@ -220,6 +224,24 @@ export default async function ResultsTypePage({ params, searchParams }: Params) 
           <strong>lower-is-better</strong> and Division I rate is the share of candidates placed in
           Division I.
         </p>
+
+        {regions.length > 0 && (
+          <section className="res-regions" aria-label={`${short} ${year} results by region`}>
+            <h2>{short} {year} results by region</h2>
+            <div className="res-year-types">
+              {regions.map((r) => (
+                <Link
+                  key={r.region}
+                  href={`/schools/results/${year}/${rawType}/region/${regionToSlug(r.region)}`}
+                  className="res-chip"
+                >
+                  {r.region}
+                  <span className="res-chip-count">({r.count})</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
       </div>
     </>
   );

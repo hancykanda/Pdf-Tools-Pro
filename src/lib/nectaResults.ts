@@ -356,3 +356,56 @@ export async function getSchoolResult(
   const rows = await getSchoolResults(schoolSlug);
   return rows.find((row) => row.result.year === year && row.result.type === type) ?? null;
 }
+
+/** Regions (with result counts) that sat a given exam type in a given year. */
+export async function getResultRegions(
+  year: number,
+  type: string,
+): Promise<{ region: string; count: number }[]> {
+  const schools = await loadAllSchools();
+  const byRegion = new Map<string, number>();
+  for (const school of schools) {
+    for (const result of parseResults(school.nectaResults)) {
+      if (result.year !== year || result.type !== type) continue;
+      const region = school.region || 'Unknown';
+      byRegion.set(region, (byRegion.get(region) ?? 0) + 1);
+    }
+  }
+  return [...byRegion.entries()]
+    .map(([region, count]) => ({ region, count }))
+    .sort((a, b) => b.count - a.count || a.region.localeCompare(b.region));
+}
+
+/**
+ * Every school in one region that sat a given exam type in a given year,
+ * ranked best-first by centre GPA (lower is better). Schools with no usable
+ * GPA sort last, then by name. No paid placement and no invented scores.
+ */
+export async function getResultsByRegion(
+  year: number,
+  type: string,
+  region: string,
+): Promise<{ items: ResultRow[]; total: number; ranked: number }> {
+  const schools = await loadAllSchools();
+  const matched: ResultRow[] = [];
+  for (const school of schools) {
+    if (school.region.toLowerCase() !== region.toLowerCase()) continue;
+    for (const result of parseResults(school.nectaResults)) {
+      if (result.year !== year || result.type !== type) continue;
+      matched.push(toRow(school, result));
+    }
+  }
+
+  const ranked = matched.filter((r) => r.result.gpa !== null).length;
+  matched.sort((a, b) => {
+    const ag = a.result.gpa;
+    const bg = b.result.gpa;
+    if (ag === null && bg === null) return a.name.localeCompare(b.name);
+    if (ag === null) return 1;
+    if (bg === null) return -1;
+    return ag - bg || a.name.localeCompare(b.name);
+  });
+
+  return { items: matched, total: matched.length, ranked };
+}
+
