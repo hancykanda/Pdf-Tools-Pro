@@ -119,12 +119,18 @@ export default function RootLayout({
             }}
           />
           <Script
-            id="gtm-gtag"
+            id="ga4-loader"
+            src="https://www.googletagmanager.com/gtag/js?id=G-Q31ZXPPEC1"
+            strategy="afterInteractive"
+          />
+          <Script
+            id="ga4-init"
             strategy="afterInteractive"
             dangerouslySetInnerHTML={{
               __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());`,
+gtag('js', new Date());
+gtag('config', 'G-Q31ZXPPEC1');`,
             }}
           />
           {children}
