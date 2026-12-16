@@ -103,6 +103,18 @@ Five wedges, in priority order:
 | Median profile TTFB | ~0.17 s | < 0.3 s |
 | Bilingual coverage | results summaries only | 4 core templates |
 
+## Week 1 progress
+
+- **Swahili template set shipped.** `/sw/schools` (hub), `/sw/schools/region` (region index),
+  `/sw/schools/region/[region]`, `/sw/schools/region/[region]/[district]`, `/sw/schools/[type]`,
+  `/sw/schools/[type]/[region]` and `/sw/schools/boarding/[region]`. Each carries `hreflang`
+  (`en` / `sw` / `x-default`) paired with its English counterpart; interface chrome is translated,
+  published facts (names, fees, NECTA figures) are never altered.
+- **District pages shipped** in both languages: region → district counts, district links on each
+  region page, and 158 Swahili URLs now in the sitemap (12,997 total).
+
+Next: results-season pages (per-centre coverage + year hub at release), then the badge/backlink program.
+
 ## Guardrails
 
 - Never invent ratings, fees, rankings or "best" claims. "Best" pages state their method and only
