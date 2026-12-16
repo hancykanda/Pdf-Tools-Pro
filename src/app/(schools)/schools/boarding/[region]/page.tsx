@@ -37,10 +37,12 @@ export async function generateMetadata({ params }: { params: Promise<{ region: s
     });
   }
   const summary = await getRegionSummary(canonical);
+  const path = `/schools/boarding/${regionToSlug(canonical)}`;
   return pageMetadata({
     title: `Boarding schools in ${canonical}`,
     description: `Browse ${summary.boarding} boarding schools in ${canonical}, Tanzania, with locations, fees and published parent ratings.`,
-    path: `/schools/boarding/${regionToSlug(canonical)}`,
+    path,
+    languages: { en: path, sw: `/sw${path}`, 'x-default': path },
   });
 }
 

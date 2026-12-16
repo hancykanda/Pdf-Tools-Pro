@@ -56,6 +56,36 @@ export function regionToSlug(region: string): string {
   return slugify(region);
 }
 
+/** Canonical district name → URL slug, e.g. "Kinondoni" → "kinondoni". */
+export function districtToSlug(district: string): string {
+  return slugify(district);
+}
+
+/** Resolve a district slug within a region to the canonical spelling, or null. */
+export async function districtFromSlug(region: string, slug: string): Promise<string | null> {
+  const wanted = (slug || '').trim().toLowerCase();
+  if (!wanted) return null;
+  const rows = await prisma.school
+    .findMany({ where: { published: true, region }, select: { district: true }, distinct: ['district'] })
+    .catch(() => [] as { district: string | null }[]);
+  return rows.find((r) => r.district && districtToSlug(r.district) === wanted)?.district ?? null;
+}
+
+/** Districts (with school counts) inside one region, biggest first. */
+export async function listDistrictsInRegion(region: string): Promise<{ district: string; slug: string; count: number }[]> {
+  const rows = (await prisma.school
+    .groupBy({
+      by: ['district'],
+      where: { published: true, region, district: { not: null } },
+      _count: { _all: true },
+    })
+    .catch(() => [])) as { district: string | null; _count: { _all: number } }[];
+  return rows
+    .filter((r): r is { district: string; _count: { _all: number } } => !!r.district)
+    .map((r) => ({ district: r.district, slug: districtToSlug(r.district), count: r._count._all }))
+    .sort((a, b) => b.count - a.count || a.district.localeCompare(b.district));
+}
+
 /** Resolve a region slug to the canonical database spelling, or null. */
 export async function regionFromSlug(slug: string): Promise<string | null> {
   const wanted = (slug || '').trim().toLowerCase();
@@ -94,6 +124,16 @@ export async function listRegionsWithCounts(): Promise<RegionWithCount[]> {
   return rows
     .map((r) => ({ region: r.region, slug: regionToSlug(r.region), count: r._count._all }))
     .sort((a, b) => a.region.localeCompare(b.region));
+}
+
+/** Every school type with its published school count, biggest first. */
+export async function listTypesWithCounts(): Promise<{ type: string; count: number }[]> {
+  const rows = (await prisma.school
+    .groupBy({ by: ['type'], where: { published: true }, _count: { _all: true } })
+    .catch(() => [])) as { type: string; _count: { _all: number } }[];
+  return rows
+    .map((r) => ({ type: r.type, count: r._count._all }))
+    .sort((a, b) => b.count - a.count || a.type.localeCompare(b.type));
 }
 
 export type RegionSummary = {
@@ -213,12 +253,14 @@ function buildReason(school: { ratingAvg: number; ratingCount: number; nectaResu
  */
 export async function getLocationSchools({
   region,
+  district,
   type,
   boarding,
   page,
   perPage = LOCATION_PAGE_SIZE,
 }: {
   region: string;
+  district?: string;
   type?: string;
   boarding?: boolean;
   page?: number;
@@ -229,6 +271,7 @@ export async function getLocationSchools({
   const current = parseLocationPage(page);
 
   const where: Record<string, unknown> = { published: true, region: canonical };
+  if (district) where.district = district;
   if (type) where.type = type;
   if (boarding) where.features = { contains: 'Boarding' };
 
@@ -340,7 +383,7 @@ function isKnownType(type: string): boolean {
  * school, with a real lastmod derived from the newest matching row.
  */
 export async function getLocationPaths(): Promise<LocationPath[]> {
-  const [regionRows, typeRegionRows, boardingRows, bestRows] = await Promise.all([
+  const [regionRows, typeRegionRows, boardingRows, bestRows, districtRows] = await Promise.all([
     prisma.school
       .groupBy({ by: ['region'], where: { published: true }, _count: { _all: true }, _max: { updatedAt: true } })
       .catch(() => [] as (GroupedRow & { region: string })[]),
@@ -366,8 +409,15 @@ export async function getLocationPaths(): Promise<LocationPath[]> {
         _max: { updatedAt: true },
       })
       .catch(() => [] as (GroupedRow & { type: string; region: string })[]),
+    prisma.school
+      .groupBy({
+        by: ['region', 'district'],
+        where: { published: true, district: { not: null } },
+        _count: { _all: true },
+        _max: { updatedAt: true },
+      })
+      .catch(() => [] as (GroupedRow & { region: string; district: string | null })[]),
   ]);
-
   const now = new Date();
   const stamp = (d: Date | null) => d ?? now;
   const paths: LocationPath[] = [];
@@ -389,6 +439,13 @@ export async function getLocationPaths(): Promise<LocationPath[]> {
     if (!isKnownType(r.type)) continue;
     paths.push({
       path: `/schools/best/${schoolTypeSlug(r.type)}/${regionToSlug(r.region)}`,
+      lastModified: stamp(r._max.updatedAt),
+    });
+  }
+  for (const r of districtRows) {
+    if (!r.district) continue;
+    paths.push({
+      path: `/schools/region/${regionToSlug(r.region)}/${districtToSlug(r.district)}`,
       lastModified: stamp(r._max.updatedAt),
     });
   }

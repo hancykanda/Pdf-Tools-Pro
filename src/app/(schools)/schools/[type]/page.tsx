@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: `${type} Schools in Tanzania`,
     description: `Browse ${type} schools in Tanzania by region and location on the ZevPdf Schools directory.`,
     path: `/schools/${slug}`,
+    languages: { en: `/schools/${slug}`, sw: `/sw/schools/${slug}`, 'x-default': `/schools/${slug}` },
   });
 }
 

@@ -6,6 +6,7 @@ import {
   getLocationSchools,
   getNearbyRegions,
   getRegionSummary,
+  listDistrictsInRegion,
   locationNavChips,
   parseLocationPage,
   regionFromSlug,
@@ -15,6 +16,7 @@ import { schoolTypeSlug } from '@/lib/schools';
 import { breadcrumbJsonLd, JsonLd } from '@/components/seo/JsonLd';
 import {
   LocationChips,
+  LocationDistricts,
   LocationEmpty,
   LocationLinks,
   LocationPagination,
@@ -37,10 +39,12 @@ export async function generateMetadata({ params }: { params: Promise<{ region: s
     });
   }
   const summary = await getRegionSummary(canonical);
+  const path = `/schools/region/${regionToSlug(canonical)}`;
   return pageMetadata({
     title: `Schools in ${canonical}`,
     description: `Browse ${summary.total} schools in ${canonical}, Tanzania — by level, type and boarding status, with links to each school profile.`,
-    path: `/schools/region/${regionToSlug(canonical)}`,
+    path,
+    languages: { en: path, sw: `/sw${path}`, 'x-default': path },
   });
 }
 
@@ -57,6 +61,8 @@ export default async function RegionLocationPage({ params, searchParams }: Param
     getLocationSchools({ region: canonical, page: currentPage }),
     getNearbyRegions(canonical, 6),
   ]);
+
+  const districts = await listDistrictsInRegion(canonical);
 
   const basePath = `/schools/region/${regionToSlug(canonical)}`;
   const chips = locationNavChips({ region: canonical, types: summary.types, boarding: summary.boarding > 0 });
@@ -118,6 +124,7 @@ export default async function RegionLocationPage({ params, searchParams }: Param
       )}
 
       <LocationLinks nearby={nearby} categories={categories} />
+      <LocationDistricts region={canonical} districts={districts} />
     </div>
   );
 }

@@ -91,8 +91,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
-  const paperPaths = new Set<string>();
-  for (const p of papers) {
+  const paperPaths = new Set<string>();  for (const p of papers) {
     const level = encodeURIComponent(p.level.toLowerCase().replace(/\s+/g, '-'));
     const subject = encodeURIComponent(p.subject.toLowerCase().replace(/\s+/g, '-'));
     if (level && subject && p.paperUrl) {
@@ -100,6 +99,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       paperPaths.add(`/past-papers/${level}/${subject}`);
       paperPaths.add(`/past-papers/${level}/${subject}/${paperSlug(p.year, p.title)}`);
     }
+  }
+
+  // Swahili mirrors: only pages that actually exist under /sw/*.
+  const swPaths: MetadataRoute.Sitemap = [];
+  for (const p of locationPaths) {
+    const rest = p.path.replace(/^\/schools\//, '');
+    const seg = rest.split('/');
+    let ok = false;
+    if (rest.startsWith('boarding/')) ok = true;
+    else if (rest.startsWith('region/')) ok = seg.length <= 3; // region/ or region/{r}/{d}
+    else if (seg[0] && SCHOOL_TYPES.some((t) => schoolTypeSlug(t) === seg[0])) ok = seg.length === 2;
+    if (ok) swPaths.push(entry(`/sw${p.path}`, p.lastModified, 'weekly', 0.55));
   }
 
   return [
@@ -113,6 +124,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       return entry(`${prefix}/${r.id}`, r.updatedAt, 'monthly', 0.6);
     }),
     ...SCHOOL_TYPES.map((t) => entry(`/schools/${schoolTypeSlug(t)}`, STATIC_LASTMOD, 'monthly', 0.6)),
+    ...SCHOOL_TYPES.map((t) => entry(`/sw/schools/${schoolTypeSlug(t)}`, STATIC_LASTMOD, 'monthly', 0.5)),
+    entry('/sw/schools', STATIC_LASTMOD, 'weekly', 0.6),
+    entry('/sw/schools/region', STATIC_LASTMOD, 'weekly', 0.6),
+    ...swPaths,
     entry('/schools/for-schools', STATIC_LASTMOD, 'monthly', 0.5),
     ...schools.map((s) => entry(`/schools/school/${s.slug}`, s.updatedAt, 'monthly', 0.6)),
     ...locationPaths.map((p) => entry(p.path, p.lastModified, 'weekly', 0.65)),

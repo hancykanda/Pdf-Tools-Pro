@@ -42,10 +42,12 @@ export async function generateMetadata({ params }: { params: Promise<{ type: str
     });
   }
   const summary = await getRegionSummary(canonical, type);
+  const path = `/schools/${schoolTypeSlug(type)}/${regionToSlug(canonical)}`;
   return pageMetadata({
     title: `${type} schools in ${canonical}`,
     description: `Browse ${summary.total} ${type.toLowerCase()} schools in ${canonical}, Tanzania, with locations, fees and published parent ratings.`,
-    path: `/schools/${schoolTypeSlug(type)}/${regionToSlug(canonical)}`,
+    path,
+    languages: { en: path, sw: `/sw${path}`, 'x-default': path },
   });
 }
 

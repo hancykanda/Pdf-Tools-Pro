@@ -16,18 +16,29 @@ export function pageMetadata({
   path,
   type = 'website',
   locale = 'en_US',
+  languages,
 }: {
   title: string;
   description: string;
   path: string;
   type?: 'website' | 'article';
   locale?: string;
+  languages?: Record<string, string>;
 }): Metadata {
   const canonical = path === '/' ? SITE_URL : `${SITE_URL}${path}`;
   return {
     title,
     description,
-    alternates: { canonical },
+    alternates: {
+      canonical,
+      ...(languages
+        ? {
+            languages: Object.fromEntries(
+              Object.entries(languages).map(([code, p]) => [code, `${SITE_URL}${p}`]),
+            ),
+          }
+        : {}),
+    },
     openGraph: {
       title,
       description,
