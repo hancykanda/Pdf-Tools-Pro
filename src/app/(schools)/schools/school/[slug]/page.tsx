@@ -9,6 +9,7 @@ import { pageMetadata } from '@/lib/seo';
 import { getSchoolBySlug } from '@/lib/schools';
 import { breadcrumbJsonLd, JsonLd } from '@/components/seo/JsonLd';
 import { SchoolDetailTabs } from '@/components/schools/SchoolDetailTabs';
+import { BadgeEmbedCard } from '@/components/owner/BadgeEmbedCard';
 import { StarRating } from '@/components/schools/StarRating';
 import { ViewTracker } from '@/components/schools/ViewTracker';
 import { TrackedContact } from '@/components/schools/TrackedContact';
@@ -223,6 +224,8 @@ export default async function SchoolDetailPage({ params, searchParams }: Params)
                   <div><MapPin className="h-5 w-5" /><span>{s.region}{s.district ? `, ${s.district}` : ''}</span></div>
                 </div>
               </div>
+
+              <BadgeEmbedCard slug={s.slug} name={s.name} verified={s.verified} />
 
             </div>
           </div>

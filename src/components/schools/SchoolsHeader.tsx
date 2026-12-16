@@ -27,10 +27,37 @@ const resources = [
 
 const trailing = [{ href: '/schools/shortlist', label: 'Shortlist' }, { href: '/schools/for-schools', label: 'For Schools' }];
 
+const swResources: Record<string, { label: string; note: string }> = {
+  '/schools/results': { label: 'Matokeo ya NECTA', note: 'Matokeo kwa mwaka, mtihani na shule' },
+  '/schools/rankings': { label: 'Orodha ya Shule', note: 'Linganisha ufaulu halisi wa NECTA' },
+  '/schools/shortlist': { label: 'Orodha Yangu', note: 'Shule ulizohifadhi, tayari kuomba' },
+  'https://zevpdf.com/past-papers': { label: 'Mitihani ya Nyuma', note: 'Mitihani ya NECTA kwa kila darasa' },
+  'https://zevpdf.com/notes': { label: 'Notisi na Vitabu', note: 'Notisi za masomo na vitabu vya TIE' },
+  'https://zevpdf.com/books-analysis': { label: 'Uchambuzi wa Vitabu', note: 'Tamthiliya, riwaya na mashairi' },
+  'https://zevpdf.com/tools': { label: 'Zana za PDF', note: 'Unganisha, gawanya, badilisha PDF' },
+};
+
 export function SchoolsHeader() {
   const [open, setOpen] = useState(false);
   const [resOpen, setResOpen] = useState(false);
   const pathname = usePathname();
+  const isSw = pathname?.startsWith('/sw') ?? false;
+  const primaryNav = isSw
+    ? [
+        { href: '/sw/schools', label: 'Mwanzo' },
+        { href: '/schools/search', label: 'Tafuta Shule' },
+        { href: '/schools/match', label: 'Nilinganishe' },
+        { href: '/sw/schools/region', label: 'Vinjari' },
+      ]
+    : primary;
+  const resourcesNav = isSw
+    ? resources.map((r) => ({ ...r, ...(swResources[r.href] ?? {}) }))
+    : resources;
+  const trailingNav = isSw
+    ? [{ href: '/schools/shortlist', label: 'Orodha' }, { href: '/schools/for-schools', label: 'Kwa Shule' }]
+    : trailing;
+  const resourcesLabel = isSw ? 'Rasilimali' : 'Resources';
+  const listLabel = isSw ? 'Sajili shule yako' : 'List your school';
   const { data: session } = authClient.useSession();
   const user = session?.user as { role?: string; name?: string | null } | undefined;
   const dashboardHref = user?.role === 'SCHOOL_OWNER' ? '/owner' : '/dashboard';
@@ -65,7 +92,7 @@ export function SchoolsHeader() {
 
         <nav className="sc-nav" aria-label="Schools navigation">
           <ul>
-            {primary.map((l) => (
+            {primaryNav.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className={pathname === l.href ? 'active' : ''}>{l.label}</Link>
               </li>
@@ -79,11 +106,11 @@ export function SchoolsHeader() {
                 aria-haspopup="true"
                 onClick={() => setResOpen((v) => !v)}
               >
-                Resources <ChevronDown className="h-3.5 w-3.5" />
+                {resourcesLabel} <ChevronDown className="h-3.5 w-3.5" />
               </button>
               {resOpen && (
                 <div className="sc-nav-menu" role="menu">
-                  {resources.map((r) => (
+                  {resourcesNav.map((r) => (
                     <a key={r.href} href={r.href} role="menuitem" className="sc-nav-menu-item">
                       <span className="sc-nav-menu-label">{r.label}</span>
                       <span className="sc-nav-menu-note">{r.note}</span>
@@ -93,7 +120,7 @@ export function SchoolsHeader() {
               )}
             </li>
 
-            {trailing.map((l) => (
+            {trailingNav.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className={pathname === l.href ? 'active' : ''}>{l.label}</Link>
               </li>
@@ -112,7 +139,7 @@ export function SchoolsHeader() {
           ) : (
             <>
               <a href="https://zevpdf.com/sign-in" className="sc-auth-link">Log in</a>
-              <Link href="/schools/for-schools" className="sc-btn sc-btn-gold">List your school</Link>
+              <Link href="/schools/for-schools" className="sc-btn sc-btn-gold">{listLabel}</Link>
             </>
           )}
         </div>
@@ -130,12 +157,12 @@ export function SchoolsHeader() {
 
       {open && (
         <nav className="sc-mobile-nav" aria-label="Mobile navigation">
-          {[...primary, { href: '/schools/for-schools', label: 'For Schools' }].map((l) => (
+          {[...primaryNav, { href: '/schools/for-schools', label: trailingNav[1]?.label ?? 'For Schools' }].map((l) => (
             <Link key={l.href} href={l.href} onClick={() => setOpen(false)}>{l.label}</Link>
           ))}
 
-          <p className="sc-mobile-label">Resources</p>
-          {resources.map((r) => (
+          <p className="sc-mobile-label">{resourcesLabel}</p>
+          {resourcesNav.map((r) => (
             <a key={r.href} href={r.href}>{r.label}</a>
           ))}
 
@@ -148,7 +175,7 @@ export function SchoolsHeader() {
               <a href="https://zevpdf.com/sign-in">Log in</a>
             )}
             <Link href="/schools/for-schools" className="sc-btn sc-btn-gold" onClick={() => setOpen(false)}>
-              List your school
+              {listLabel}
             </Link>
           </div>
         </nav>

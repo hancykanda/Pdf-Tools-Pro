@@ -58,6 +58,7 @@ export default async function ForSchoolsPage() {
             <li>Search for your school and claim the listing.</li>
             <li>Update your profile, fees, gallery and academics.</li>
             <li>Read and learn from parent reviews as they come in.</li>
+            <li>Add your free <Link href="/schools/badge" style={{ color: 'var(--navy)', fontWeight: 600, textDecoration: 'underline' }}>website badge</Link> to link parents back to your profile.</li>
           </ol>
           <p style={{ marginTop: '1.2rem', color: 'var(--mid)', display: 'flex', gap: 8, alignItems: 'center' }}>
             <CheckCircle2 className="h-4 w-4" style={{ color: 'var(--navy)' }} /> Free to claim and manage. No hidden fees.
