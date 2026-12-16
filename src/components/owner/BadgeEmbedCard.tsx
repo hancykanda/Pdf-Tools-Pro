@@ -7,7 +7,7 @@ export function BadgeEmbedCard({ slug, name, verified }: { slug: string; name: s
   const [copied, setCopied] = useState(false);
   const src = `https://zevpdf.com/api/schools/${slug}/badge`;
   const href = `https://zevpdf.com/schools/school/${slug}`;
-  const snippet = `<a href="${href}" title="${name} on ZevPdf"><img src="${src}" alt="${name} on ZevPdf" width="260" height="64" loading="lazy"></a>`;
+  const snippet = `<a href="${href}" title="${name} on ZevPdf"><img src="${src}" alt="${name} on ZevPdf" width="320" height="76" loading="lazy"></a>`;
 
   async function copy() {
     try {
@@ -30,7 +30,7 @@ export function BadgeEmbedCard({ slug, name, verified }: { slug: string; name: s
 
       <div className="mt-4 flex flex-wrap items-center gap-4">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt={`${name} on ZevPdf`} width={260} height={64} className="rounded-xl" />
+        <img src={src} alt={`${name} on ZevPdf`} width={320} height={76} className="rounded-xl" />
         <button
           type="button"
           onClick={copy}

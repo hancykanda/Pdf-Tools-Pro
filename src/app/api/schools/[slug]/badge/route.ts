@@ -17,16 +17,20 @@ export async function GET(_req: NextRequest, ctx: { params: Promise<{ slug: stri
     return new Response('Not found', { status: 404 });
   }
 
-  const label = school.verified ? 'Verified school' : 'Listed school';
-  const name = school.name.length > 26 ? `${school.name.slice(0, 25)}…` : school.name;
-  const accent = school.verified ? '#c8a45c' : '#ecd8e1';
+  const verified = school.verified;
+  const name = school.name.length > 24 ? `${school.name.slice(0, 23)}…` : school.name;
+  const subtitle = verified ? 'Verified on ZevPdf' : 'Listed on ZevPdf';
 
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64" role="img" aria-label="${escapeXml(school.name)} on ZevPdf">
-  <rect x="1" y="1" width="258" height="62" rx="12" fill="#2a0a1a" stroke="${accent}" stroke-width="2"/>
-  <text x="16" y="26" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#c8a45c">ZevPdf</text>
-  <text x="16" y="45" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="11" fill="#ffffff" opacity="0.85">${escapeXml(label)}</text>
-  <text x="16" y="58" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="10" fill="#ffffff" opacity="0.62">${escapeXml(name)}</text>
-  ${school.verified ? '<path d="M226 22l4 4 8-9" fill="none" stroke="#c8a45c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>' : ''}
+  const circleFill = verified ? '#c8a45c' : '#f1e3ea';
+  const checkStroke = verified ? '#2a0a1a' : '#5c0632';
+
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="320" height="76" viewBox="0 0 320 76" role="img" aria-label="${escapeXml(school.name)} — ${escapeXml(subtitle)}">
+  <title>${escapeXml(school.name)} — ${escapeXml(subtitle)}</title>
+  <rect x="1" y="1" width="318" height="74" rx="14" fill="#fffdf8" stroke="#5c0632" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="38" cy="38" r="20" fill="${circleFill}"/>
+  <path d="M29 38.5l6 6 13 -15" fill="none" stroke="${checkStroke}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="36" font-family="'DM Sans','Segoe UI',system-ui,-apple-system,sans-serif" font-size="14.5" font-weight="700" fill="#2a0a1a">${escapeXml(name)}</text>
+  <text x="70" y="55" font-family="'DM Sans','Segoe UI',system-ui,-apple-system,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#8a6b7b">${escapeXml(subtitle.toUpperCase())}</text>
 </svg>`;
 
   return new Response(svg, {
