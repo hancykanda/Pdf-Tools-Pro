@@ -29,8 +29,8 @@ export async function GET(_req: NextRequest, ctx: { params: Promise<{ slug: stri
   <rect x="1" y="1" width="318" height="74" rx="14" fill="#fffdf8" stroke="#5c0632" stroke-opacity="0.14" stroke-width="1.5"/>
   <circle cx="38" cy="38" r="20" fill="${circleFill}"/>
   <path d="M29 38.5l6 6 13 -15" fill="none" stroke="${checkStroke}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="70" y="36" font-family="'DM Sans','Segoe UI',system-ui,-apple-system,sans-serif" font-size="14.5" font-weight="700" fill="#2a0a1a">${escapeXml(name)}</text>
-  <text x="70" y="55" font-family="'DM Sans','Segoe UI',system-ui,-apple-system,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#8a6b7b">${escapeXml(subtitle.toUpperCase())}</text>
+  <text x="70" y="36" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="14.5" font-weight="700" fill="#2a0a1a">${escapeXml(name)}</text>
+  <text x="70" y="55" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#8a6b7b">${escapeXml(subtitle.toUpperCase())}</text>
 </svg>`;
 
   return new Response(svg, {

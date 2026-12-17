@@ -53,7 +53,7 @@
 }
 
 .match-title {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-size: clamp(1.7rem, 5vw, 2.5rem);
   font-weight: 900;
   line-height: 1.15;
@@ -296,7 +296,7 @@
 }
 
 .match-results-title {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-size: 1.4rem;
   font-weight: 900;
   color: var(--m-ink);
@@ -377,7 +377,7 @@
 }
 
 .match-name {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-size: 1.1rem;
   font-weight: 700;
   color: var(--m-ink);
@@ -506,7 +506,7 @@
 }
 
 .match-empty h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   color: var(--m-ink);
   font-size: 1.2rem;
   margin: 0 0 0.4rem;

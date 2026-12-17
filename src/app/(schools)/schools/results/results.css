@@ -44,7 +44,7 @@
 }
 
 .res-title {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-size: clamp(1.6rem, 3.4vw, 2.4rem);
   font-weight: 900;
   line-height: 1.12;
@@ -148,7 +148,7 @@
 
 /* ── section headings ── */
 .res-section-title {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-size: 1.3rem;
   color: #5c0632;
   margin: 0 0 0.85rem;
@@ -182,7 +182,7 @@
 
 .res-year-num {
   display: block;
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-size: 1.5rem;
   font-weight: 900;
   color: #5c0632;
@@ -243,7 +243,7 @@
 .res-table thead th {
   background: #fdf9fb;
   color: #5c0632;
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-weight: 700;
   font-size: 0.8rem;
   letter-spacing: 0.02em;
@@ -370,7 +370,7 @@
 }
 
 .res-card-title {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-size: 1.05rem;
   color: #5c0632;
   margin: 0 0 0.85rem;
@@ -431,7 +431,7 @@
 }
 
 .res-div-count {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-weight: 700;
   color: #5c0632;
   font-variant-numeric: tabular-nums;
@@ -526,7 +526,7 @@
 }
 
 .res-empty h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   color: #5c0632;
   margin: 0 0 0.5rem;
 }
@@ -615,7 +615,7 @@
   margin-top: 2rem;
 }
 .res-regions h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-size: 1.25rem;
   font-weight: 800;
   color: #5c0632;

@@ -42,7 +42,7 @@
 }
 
 .rk-title {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-size: clamp(1.7rem, 3.4vw, 2.5rem);
   font-weight: 900;
   line-height: 1.1;
@@ -162,7 +162,7 @@
 .rk-table thead th {
   background: #fdf9fb;
   color: #5c0632;
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-weight: 700;
   font-size: 0.8rem;
   letter-spacing: 0.02em;
@@ -194,7 +194,7 @@
 }
 
 .rk-cell-rank {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-weight: 700;
   font-size: 1.05rem;
   color: #5c0632;
@@ -295,7 +295,7 @@
 }
 
 .rk-empty h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   color: #5c0632;
   margin: 0 0 0.5rem;
 }

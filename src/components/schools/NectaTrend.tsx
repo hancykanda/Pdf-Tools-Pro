@@ -148,7 +148,7 @@ export function NectaTrend({ schoolName, results, compact = false }: Props) {
       >
         <span
           style={{
-            fontFamily: "'Playfair Display', serif",
+            fontFamily: "var(--font-inter), Inter, system-ui, sans-serif",
             fontWeight: 700,
             color: C.burgundy,
             fontSize: compact ? '0.95rem' : '1.05rem',

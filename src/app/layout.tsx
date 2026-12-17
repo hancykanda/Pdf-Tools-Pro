@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import { Providers } from '@/components/providers';
-import { dmSans, playfair } from './fonts';
+import { inter } from './fonts';
 import './globals.css';
 
 const SITE_URL = 'https://zevpdf.com';
@@ -58,7 +58,7 @@ export default function RootLayout({
 }) {
   return (
     <Providers>
-      <html lang="en" className={`${dmSans.variable} ${playfair.variable}`}>
+      <html lang="en" className={inter.variable}>
         <head>
           {/* AdSense is verified via the google-adsense-account meta tag above
               and /ads.txt. The full loader is intentionally not injected until

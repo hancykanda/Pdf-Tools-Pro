@@ -16,9 +16,6 @@ export const metadata: Metadata = {
 export default function SchoolsLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="sc-root min-h-screen flex flex-col bg-white">
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
       <SchoolsHeader />
       <main className="flex-grow">{children}</main>
       <SchoolsFooter />
