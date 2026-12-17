@@ -19,6 +19,10 @@ import {
 } from './lib';
 
 const MAX_PER_RUN = Number(process.env.SEO_MAX_ARTICLES ?? 6);
+/** Hard wall-clock budget for the generation step, so a provider outage can never hang the cron. */
+const RUN_DEADLINE_MS = Number(process.env.SEO_GEN_DEADLINE_MS ?? 20 * 60 * 1000);
+/** Stop after this many consecutive provider failures — almost always an outage, not bad content. */
+const MAX_CONSECUTIVE_FAILURES = Number(process.env.SEO_MAX_FAILURES ?? 5);
 const GROQ_MODEL = process.env.SEO_GROQ_MODEL ?? 'llama-3.3-70b-versatile';
 const GEMINI_MODEL = process.env.SEO_GEMINI_MODEL ?? 'gemini-3.8-flash';
 
@@ -108,7 +112,7 @@ async function callGroq(prompt: string): Promise<string> {
         { role: 'user', content: prompt },
       ],
     }),
-    signal: AbortSignal.timeout(120_000),
+    signal: AbortSignal.timeout(60_000),
   });
   if (!res.ok) throw new Error(`Groq ${res.status}: ${await res.text()}`);
   const json = (await res.json()) as { choices?: { message?: { content?: string } }[] };
@@ -130,7 +134,7 @@ async function callGemini(prompt: string): Promise<string> {
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
         generationConfig: { temperature: 0.4, responseMimeType: 'application/json' },
       }),
-      signal: AbortSignal.timeout(120_000),
+      signal: AbortSignal.timeout(60_000),
     },
   );
   if (!res.ok) throw new Error(`Gemini ${res.status}: ${await res.text()}`);
@@ -197,6 +201,11 @@ function jaccard(a: Set<string>, b: Set<string>): number {
 }
 
 export async function generateArticles(): Promise<{ published: number; slugs: string[] }> {
+  if (!process.env.GROQ_API_KEY && !process.env.GEMINI_API_KEY) {
+    log('generation skipped: no AI provider configured (GROQ_API_KEY and GEMINI_API_KEY both empty)');
+    return { published: 0, slugs: [] };
+  }
+
   const facts = await siteFacts();
 
   const candidates = await prisma.seoKeyword.findMany({
@@ -218,8 +227,18 @@ export async function generateArticles(): Promise<{ published: number; slugs: st
   const claimed = existing.map((a) => tokens(a.primaryKeyword));
 
   const published: string[] = [];
+  const startedAt = Date.now();
+  let consecutiveFailures = 0;
   for (const kw of candidates) {
     if (published.length >= MAX_PER_RUN) break;
+    if (Date.now() - startedAt > RUN_DEADLINE_MS) {
+      log(`generation stopping: ${Math.round(RUN_DEADLINE_MS / 60000)}-minute budget reached (published ${published.length})`);
+      break;
+    }
+    if (consecutiveFailures >= MAX_CONSECUTIVE_FAILURES) {
+      log(`generation stopping: ${consecutiveFailures} consecutive provider failures (likely outage)`);
+      break;
+    }
 
     const kwTokens = tokens(kw.term);
     const tooClose = claimed.some((other) => jaccard(kwTokens, other) >= 0.6);
@@ -242,9 +261,11 @@ export async function generateArticles(): Promise<{ published: number; slugs: st
     try {
       draft = await generateJson(userPrompt(kw.term, related.map((r) => r.term), facts));
     } catch (err) {
+      consecutiveFailures++;
       log('generation failed for', kw.term, err instanceof Error ? err.message : err);
       continue;
     }
+    consecutiveFailures = 0;
 
     let check = validate(draft, kw.term);
     if (!check.ok) {
