@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import {
   FileText, BookOpen, Library, BookMarked, GraduationCap, School, Wrench,
-  Search, ArrowRight, Zap, ShieldCheck, Smartphone, Gift, Sparkles, CheckCircle2,
+  Search, ArrowRight, Zap, ShieldCheck, Smartphone, Gift, CheckCircle2,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -105,20 +105,17 @@ export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount
     <>
       {/* HERO */}
       <section className="relative overflow-hidden border-b border-[#ecd8e1] bg-gradient-to-b from-[#fbf2f5] to-white">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-24">
-          <div>
-            <Badge variant="secondary" className="rounded-full border-[#e6cfd9] bg-white px-3 py-1 text-xs font-semibold text-[#5c0632]">
-              <Sparkles className="h-3.5 w-3.5 text-[#c8a45c]" /> Education &amp; PDF — free, all in one place
-            </Badge>
-            <h1 className="mt-5 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#2a0a1a] sm:text-5xl lg:text-6xl">
+        <div className="mx-auto max-w-5xl px-4 py-10 text-center sm:px-6 lg:py-12">
+          <div className="mx-auto max-w-3xl">
+            <h1 className="font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#2a0a1a] sm:text-5xl lg:text-6xl">
               PDF Tools, Past Papers, Notes and Books,{' '}
               <span className="bg-gradient-to-r from-[#5c0632] to-[#a0134b] bg-clip-text text-transparent">Free</span>
             </h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-[#5c2a45] sm:text-lg">
+            <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-[#5c2a45] sm:text-lg">
               ZevPdf is one hub for education and PDF services: PDF tools, NECTA past papers, notes, TIE books and a schools directory.
             </p>
 
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-6 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-center">
               <Button asChild size="lg" className="h-12 rounded-xl bg-[#5c0632] px-6 text-base shadow-sm hover:bg-[#450425]">
                 <Link href="/tools"><Wrench className="h-4 w-4" /> Use PDF Tools</Link>
               </Button>
@@ -127,7 +124,7 @@ export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount
               </Button>
             </div>
 
-            <form action="/search" method="get" className="relative mt-6 max-w-xl">
+            <form action="/search" method="get" className="relative mx-auto mt-5 max-w-xl text-left">
               <Search className="absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-[#8a6b7b]" />
               <Input
                 name="q"
@@ -138,7 +135,7 @@ export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount
               />
             </form>
 
-            <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-[#7a5a6a]">
+            <div className="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-[#7a5a6a]">
               <span className="inline-flex items-center gap-1.5"><CheckCircle2 className="h-4 w-4 text-[#5c0632]" /> No sign-up</span>
               <span className="inline-flex items-center gap-1.5"><CheckCircle2 className="h-4 w-4 text-[#5c0632]" /> Secure files</span>
               <span className="inline-flex items-center gap-1.5"><CheckCircle2 className="h-4 w-4 text-[#5c0632]" /> Phone &amp; desktop</span>
@@ -146,7 +143,7 @@ export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount
           </div>
 
           {/* Quick access */}
-          <Card className="rounded-3xl border-[#ecd8e1] shadow-xl">
+          <Card className="mx-auto mt-8 max-w-2xl rounded-3xl border-[#ecd8e1] text-left shadow-xl">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-3">
               <CardTitle className="font-display text-lg text-[#2a0a1a]">Start here</CardTitle>
               <Badge className="rounded-full bg-[#fbf2f5] text-[#a0134b] hover:bg-[#fbf2f5]">Free</Badge>
