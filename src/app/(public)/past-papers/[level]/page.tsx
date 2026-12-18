@@ -18,8 +18,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const years = await prisma.pastPaper.findMany({ where: { level }, select: { year: true }, distinct: ['year'], orderBy: { year: 'desc' } }).catch(() => []);
   const ys = years.map((y) => y.year);
   const yearLabel = ys.length ? (ys.length === 1 ? String(ys[0]) : `${ys[ys.length - 1]}–${ys[0]}`) : '';
+  const nowYear = new Date().getFullYear();
+  const recentYear = ys.includes(nowYear) ? nowYear : ys[0];
   return pageMetadata({
-    title: `${level} Past Papers — Free PDF & Marking Schemes`,
+    title: `${level} Past Papers${recentYear ? ` ${recentYear}` : ''} — Free PDF & Marking Schemes`,
     description: `Download ${count} ${level} past papers with marking schemes${yearLabel ? ` (${yearLabel})` : ''}. Free NECTA PDFs by subject and year on ZevPdf.`,
     path: `/past-papers/${levelSlug}`,
   });
