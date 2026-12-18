@@ -14,6 +14,7 @@ export const metadata: Metadata = pageMetadata({
   title: 'Find Schools in Tanzania by Level and Region',
   description: 'Explore nurseries, primary, secondary, vocational schools, colleges and universities across Tanzania — all in one place.',
   path: '/schools',
+  languages: { en: '/schools', sw: '/sw/schools', 'x-default': '/schools' },
 });
 
 const catDescriptions: Record<string, string> = {

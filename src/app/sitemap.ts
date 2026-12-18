@@ -30,7 +30,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages = [
     '/schools/match', '/schools/rankings', '/schools/results', '/schools/verified', '/schools/badge', '/', '/past-papers', '/notes', '/books', '/books-analysis', '/tools',
     '/pricing', '/about', '/contact', '/faq', '/privacy', '/terms',
-    '/cookies', '/disclaimer', '/blog', '/search', '/schools', '/learn',
+    '/cookies', '/disclaimer', '/blog', '/schools', '/learn',
   ];
 
   // Real lastmod dates from the database — no `new Date()` fabricated freshness.
@@ -123,10 +123,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...blogPosts.map((post) => entry(`/blog/${post.slug}`, new Date(post.date), 'monthly', 0.7)),
     ...articles.map((a) => entry(`/learn/${a.slug}`, a.updatedAt, 'weekly', 0.7)),
     ...[...paperPaths].map((path) => entry(path, paperLastmod, 'monthly', 0.7)),
-    ...resources.map((r) => {
-      const prefix = r.category === 'book_analysis' ? '/books-analysis' : r.category === 'book' ? '/books' : '/notes';
-      return entry(`${prefix}/${r.id}`, r.updatedAt, 'monthly', 0.6);
-    }),
+    // Every resource (note, book, book_analysis) is served by /notes/[id] —
+    // /books/{id} and /books-analysis/{id} do not exist and used to 404.
+    ...resources.map((r) => entry(`/notes/${r.id}`, r.updatedAt, 'monthly', 0.6)),
     ...SCHOOL_TYPES.map((t) => entry(`/schools/${schoolTypeSlug(t)}`, STATIC_LASTMOD, 'monthly', 0.6)),
     ...SCHOOL_TYPES.map((t) => entry(`/sw/schools/${schoolTypeSlug(t)}`, STATIC_LASTMOD, 'monthly', 0.5)),
     entry('/sw/schools', STATIC_LASTMOD, 'weekly', 0.6),

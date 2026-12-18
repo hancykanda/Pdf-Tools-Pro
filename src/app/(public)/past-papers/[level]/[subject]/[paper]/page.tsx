@@ -17,10 +17,24 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const r = await resolve(params);
   if (!r) return pageMetadata({ title: 'Past paper not found', description: 'This past paper could not be found.', path: '/past-papers' });
   const p = r.paper;
-  const facts = `${p.year} ${p.subject} ${p.level} NECTA past paper. ${p.markingSchemeUrl ? 'Marking scheme available.' : 'No marking scheme available.'}`;
+  // Include the specific paper title so siblings (same year/subject/level) don't
+  // share an identical <title> and meta description.
+  const exam = (p.title || '').replace(/\s+/g, ' ').trim();
+  // Keep both the start and the END of the exam name: the distinguishing school/
+  // centre is usually at the end (e.g. "…Temeke Temuce" vs "…Chalinze DC").
+  const short = (text: string, max = 40) => {
+    if (text.length <= max) return text;
+    const head = Math.ceil((max - 1) * 0.55);
+    const tail = max - 1 - head;
+    return `${text.slice(0, head)}…${text.slice(-tail)}`;
+  };
+  const examShort = short(exam, 40);
+  const sizeKb = Math.max(0, Math.round((p.paperSize || 0) / 1024));
+  const title = `${p.subject} ${p.level} ${p.year}${examShort ? ` — ${examShort}` : ' Past Paper'}`;
+  const description = `${p.year} ${p.subject} past paper for ${p.level}${examShort ? ` — ${examShort}` : ''}. Download the PDF${p.markingSchemeUrl ? ' and marking scheme' : ''} free on ZevPdf${sizeKb ? ` · ${sizeKb} KB` : ''}.`;
   return pageMetadata({
-    title: `${p.year} ${p.subject} ${p.level} Past Paper`,
-    description: facts,
+    title,
+    description: description.slice(0, 160),
     path: `/past-papers/${r.ls}/${r.ss}/${r.ps}`,
   });
 }
@@ -46,6 +60,7 @@ export default async function PastPaperPage({ params }: Params) {
   const r = await resolve(params);
   if (!r) notFound();
   const p = r.paper;
+  const exam = (p.title || '').trim();
 
   // Related papers: same subject, closest years, to improve crawl depth.
   const related = await prisma.pastPaper.findMany({
@@ -82,6 +97,21 @@ export default async function PastPaperPage({ params }: Params) {
         )}
       </div>
       <p className="text-xs text-gray-500 mt-4">Downloads are subject to the daily guest or account limit.</p>
+      <section className="mt-8">
+        <h2 className="font-display text-xl font-bold text-[#450425] mb-2">About this {p.subject} paper</h2>
+        <p className="text-gray-600 leading-relaxed">
+          This is the {p.year} {p.subject} paper for {p.level}{exam ? ` — ${exam}` : ''}. Practising with the real
+          paper is the most reliable way to learn the question style and to time yourself before the exam.
+          Browse more{' '}
+          <Link href={`/past-papers/${r.ls}/${r.ss}`} className="text-[#5c0632] underline">
+            {p.subject} {p.level} past papers
+          </Link>{' '}
+          or see all{' '}
+          <Link href={`/past-papers/${r.ls}`} className="text-[#5c0632] underline">
+            {p.level} papers
+          </Link>.
+        </p>
+      </section>
       {related.length > 0 && (
         <div className="mt-10">
           <h2 className="font-display text-xl font-bold text-[#450425] mb-4">Related papers</h2>
