@@ -26,8 +26,8 @@ const MAX_CONSECUTIVE_FAILURES = Number(process.env.SEO_MAX_FAILURES ?? 5);
 const GROQ_MODEL = process.env.SEO_GROQ_MODEL ?? 'llama-3.3-70b-versatile';
 const GEMINI_MODEL = process.env.SEO_GEMINI_MODEL ?? 'gemini-3.8-flash';
 // DeepSeek (OpenAI-compatible, e.g. tokenharbor.ai) is the preferred writer.
-const DEEPSEEK_MODEL = process.env.SEO_DEEPSEEK_MODEL ?? process.env.DEEPSEEK_MODEL ?? 'deepseek-v4.1-flash';
-const DEEPSEEK_BASE = (process.env.SEO_DEEPSEEK_BASE_URL ?? process.env.DEEPSEEK_BASE_URL ?? 'https://api.tokenharbor.ai/v1').replace(/\/+$/, '');
+const DEEPSEEK_MODEL = process.env.SEO_DEEPSEEK_MODEL ?? process.env.DEEPSEEK_MODEL ?? 'deepseek-v4.1-flash:free';
+const DEEPSEEK_BASE = (process.env.SEO_DEEPSEEK_BASE_URL ?? process.env.DEEPSEEK_BASE_URL ?? 'https://tokenharbor.ai/v1').replace(/\/+$/, '');
 
 /** ZevPdf pages the writer is allowed to link to. */
 const INTERNAL_LINKS = [
