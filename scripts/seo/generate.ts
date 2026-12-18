@@ -25,6 +25,9 @@ const RUN_DEADLINE_MS = Number(process.env.SEO_GEN_DEADLINE_MS ?? 20 * 60 * 1000
 const MAX_CONSECUTIVE_FAILURES = Number(process.env.SEO_MAX_FAILURES ?? 5);
 const GROQ_MODEL = process.env.SEO_GROQ_MODEL ?? 'llama-3.3-70b-versatile';
 const GEMINI_MODEL = process.env.SEO_GEMINI_MODEL ?? 'gemini-3.8-flash';
+// DeepSeek (OpenAI-compatible, e.g. tokenharbor.ai) is the preferred writer.
+const DEEPSEEK_MODEL = process.env.SEO_DEEPSEEK_MODEL ?? process.env.DEEPSEEK_MODEL ?? 'deepseek-v4.1-flash';
+const DEEPSEEK_BASE = (process.env.SEO_DEEPSEEK_BASE_URL ?? process.env.DEEPSEEK_BASE_URL ?? 'https://api.tokenharbor.ai/v1').replace(/\/+$/, '');
 
 /** ZevPdf pages the writer is allowed to link to. */
 const INTERNAL_LINKS = [
@@ -146,8 +149,32 @@ async function callGemini(prompt: string): Promise<string> {
   return text;
 }
 
+async function callDeepSeek(prompt: string): Promise<string> {
+  const key = process.env.DEEPSEEK_API_KEY ?? process.env.TOKENHARBOR_API_KEY;
+  if (!key) throw new Error('DEEPSEEK_API_KEY not set');
+  const res = await fetch(`${DEEPSEEK_BASE}/chat/completions`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: DEEPSEEK_MODEL,
+      temperature: 0.4,
+      response_format: { type: 'json_object' },
+      messages: [
+        { role: 'system', content: SYSTEM_RULES },
+        { role: 'user', content: prompt },
+      ],
+    }),
+    signal: AbortSignal.timeout(120_000),
+  });
+  if (!res.ok) throw new Error(`DeepSeek ${res.status}: ${await res.text()}`);
+  const json = (await res.json()) as { choices?: { message?: { content?: string } }[] };
+  const text = json.choices?.[0]?.message?.content;
+  if (!text) throw new Error('DeepSeek returned no content');
+  return text;
+}
+
 async function generateJson(prompt: string): Promise<Draft> {
-  const providers = [callGroq, callGemini];
+  const providers = [callDeepSeek, callGroq, callGemini];
   let lastErr: unknown = null;
   for (const provider of providers) {
     try {
@@ -201,8 +228,8 @@ function jaccard(a: Set<string>, b: Set<string>): number {
 }
 
 export async function generateArticles(): Promise<{ published: number; slugs: string[] }> {
-  if (!process.env.GROQ_API_KEY && !process.env.GEMINI_API_KEY) {
-    log('generation skipped: no AI provider configured (GROQ_API_KEY and GEMINI_API_KEY both empty)');
+  if (!process.env.DEEPSEEK_API_KEY && !process.env.TOKENHARBOR_API_KEY && !process.env.GROQ_API_KEY && !process.env.GEMINI_API_KEY) {
+    log('generation skipped: no AI provider configured (DEEPSEEK/GROQ/GEMINI keys all empty)');
     return { published: 0, slugs: [] };
   }
 
