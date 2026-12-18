@@ -15,9 +15,12 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const level = fromSlug(levelSlug, levels.map((l) => l.level));
   if (!level) return pageMetadata({ title: 'Past papers not found', description: 'This class could not be found.', path: '/past-papers' });
   const count = await prisma.pastPaper.count({ where: { level } }).catch(() => 0);
+  const years = await prisma.pastPaper.findMany({ where: { level }, select: { year: true }, distinct: ['year'], orderBy: { year: 'desc' } }).catch(() => []);
+  const ys = years.map((y) => y.year);
+  const yearLabel = ys.length ? (ys.length === 1 ? String(ys[0]) : `${ys[ys.length - 1]}–${ys[0]}`) : '';
   return pageMetadata({
-    title: `${level} NECTA Past Papers by Subject`,
-    description: `Browse ${count} ${level} NECTA past papers and marking schemes by subject and year on ZevPdf.`,
+    title: `${level} Past Papers — Free PDF & Marking Schemes`,
+    description: `Download ${count} ${level} past papers with marking schemes${yearLabel ? ` (${yearLabel})` : ''}. Free NECTA PDFs by subject and year on ZevPdf.`,
     path: `/past-papers/${levelSlug}`,
   });
 }
@@ -28,9 +31,12 @@ export default async function PastPaperLevelPage({ params }: Params) {
   const level = fromSlug(levelSlug, levels.map((l) => l.level));
   if (!level) notFound();
 
-  const subjects = await prisma.pastPaper.groupBy({
-    by: ['subject'], where: { level }, _count: { _all: true }, orderBy: { subject: 'asc' },
-  });
+  const [subjects, yearRows] = await Promise.all([
+    prisma.pastPaper.groupBy({ by: ['subject'], where: { level }, _count: { _all: true }, orderBy: { subject: 'asc' } }),
+    prisma.pastPaper.findMany({ where: { level }, select: { year: true }, distinct: ['year'], orderBy: { year: 'desc' } }),
+  ]);
+  const yl = yearRows.map((y) => y.year);
+  const yearLabel = yl.length ? (yl.length === 1 ? String(yl[0]) : `${yl[yl.length - 1]}–${yl[0]}`) : '';
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -39,10 +45,11 @@ export default async function PastPaperLevelPage({ params }: Params) {
         <span className="mx-2">/</span><span>{level}</span>
       </nav>
       <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#450425] mb-3">
-        {level} NECTA Past Papers
+        {level} Past Papers
       </h1>
       <p className="text-gray-600 mb-8 leading-relaxed">
-        Browse {subjects.length} subjects with past papers and marking schemes for {level}. Select a subject to see papers by year.
+        Free {level} past papers with marking schemes{yearLabel ? ` from ${yearLabel}` : ''}, grouped by subject.
+        Pick a subject to download papers by year — no sign-up needed.
       </p>
       <ul className="grid gap-3 sm:grid-cols-2">
         {subjects.map((s) => (

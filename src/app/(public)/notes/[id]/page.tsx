@@ -16,10 +16,11 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const r = await prisma.resource.findUnique({ where: { id }, select: { title: true, subject: true, level: true } }).catch(() => null);
   if (!r) return pageMetadata({ title: 'Resource not found', description: 'This study resource could not be found on ZevPdf.', path: '/notes' });
-  const detail = [r.subject, r.level.replace(/-/g, ' ')].filter(Boolean).join(' — ');
+  const levelLabel = r.level.replace(/-/g, ' ');
+  const subject = r.subject?.trim();
   return pageMetadata({
-    title: r.title,
-    description: `Read ${r.title}${detail ? ` (${detail})` : ''} online on ZevPdf. Free study notes and TIE books for Tanzanian students.`,
+    title: subject ? `${r.title} — ${subject} Notes` : `${r.title} — Study Notes`,
+    description: `Free ${subject ? `${subject} ` : ''}study notes${levelLabel ? ` for ${levelLabel}` : ''}: ${r.title}. Read online or download the PDF on ZevPdf.`,
     path: `/notes/${id}`,
   });
 }

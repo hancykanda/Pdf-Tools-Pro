@@ -24,10 +24,15 @@ async function resolve(params: Params['params']) {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const r = await resolve(params);
   if (!r) return pageMetadata({ title: 'Past papers not found', description: 'This paper list could not be found.', path: '/past-papers' });
-  const count = await prisma.pastPaper.count({ where: { level: r.level, subject: r.subject } }).catch(() => 0);
+  const [count, years] = await Promise.all([
+    prisma.pastPaper.count({ where: { level: r.level, subject: r.subject } }).catch(() => 0),
+    prisma.pastPaper.findMany({ where: { level: r.level, subject: r.subject }, select: { year: true }, distinct: ['year'], orderBy: { year: 'desc' } }).catch(() => []),
+  ]);
+  const ys = years.map((y) => y.year);
+  const yearLabel = ys.length ? (ys.length === 1 ? String(ys[0]) : `${ys[ys.length - 1]}–${ys[0]}`) : '';
   return pageMetadata({
-    title: `${r.subject} ${r.level} Past Papers`,
-    description: `Browse ${count} ${r.subject} NECTA past papers for ${r.level}, with year, file type, size and marking scheme availability.`,
+    title: `${r.subject} ${r.level} Past Papers — Free PDF`,
+    description: `Download ${count} ${r.subject} ${r.level} past papers${yearLabel ? ` (${yearLabel})` : ''} with marking schemes where available. Free PDFs on ZevPdf.`,
     path: `/past-papers/${r.ls}/${r.ss}`,
   });
 }

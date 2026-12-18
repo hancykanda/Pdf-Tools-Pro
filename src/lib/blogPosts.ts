@@ -13,12 +13,12 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
   {
     slug: 'how-to-study-for-necta-exams',
-    title: 'How to Study for NECTA Exams: A Practical Guide',
+    title: 'Effective Study Strategies for NECTA Exams (2026 Guide)',
     category: 'Study Tips',
     date: '2026-01-15',
     readTime: '6 min read',
     author: 'ZevPdf Team',
-    excerpt: 'A simple, proven study plan for NECTA candidates — from building a timetable to practising with past papers.',
+    excerpt: 'A practical list of effective study strategies for NECTA exams — build a timetable, practise past papers, fix weak topics and prepare for exam day.',
     body: [
       'Preparing for NECTA exams can feel overwhelming, but the students who do best are rarely the ones who study the longest. They are the ones who study with a clear plan. The good news is that a strong preparation routine is simple to build and does not require expensive materials.',
       'Start by collecting your resources. Download the relevant past papers and study notes for your class and subject, then skim the syllabus to see which topics carry the most weight. Having everything in one place prevents the common mistake of studying random chapters and missing high-value material.',
