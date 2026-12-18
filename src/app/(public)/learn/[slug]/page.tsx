@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import { ArrowLeft, ArrowRight, BookOpen, Clock, Calendar } from 'lucide-react';
 import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
@@ -10,7 +10,24 @@ export const revalidate = 300;
 
 type Params = { params: Promise<{ slug: string }> };
 
+/** Collapse mangled slugs (spaces, %20, repeated dashes) to the canonical form. */
+function normalizeSlug(raw: string): string {
+  let s = raw;
+  try { s = decodeURIComponent(s); } catch { /* keep raw */ }
+  return s
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
 async function getArticle(slug: string) {
+  const normalized = normalizeSlug(slug);
+  const bySlug = await prisma.seoArticle
+    .findFirst({ where: { slug: normalized, status: 'PUBLISHED' } })
+    .catch(() => null);
+  if (bySlug || normalized === slug) return bySlug;
   return prisma.seoArticle
     .findFirst({ where: { slug, status: 'PUBLISHED' } })
     .catch(() => null);
@@ -26,7 +43,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     ...pageMetadata({
       title: article.metaTitle || article.title,
       description: article.metaDescription || article.excerpt,
-      path: `/learn/${slug}`,
+      path: `/learn/${normalizeSlug(slug)}`,
       type: 'article',
     }),
     keywords: [article.primaryKeyword, ...article.secondaryKeywords.split(',').map((k) => k.trim())].filter(Boolean),
@@ -37,6 +54,9 @@ export default async function LearnArticlePage({ params }: Params) {
   const { slug } = await params;
   const article = await getArticle(slug);
   if (!article) notFound();
+
+  const canonicalSlug = normalizeSlug(slug);
+  if (canonicalSlug !== slug) permanentRedirect(`/learn/${canonicalSlug}`);
 
   const faqs = ((): { question: string; answer: string }[] => {
     try {
