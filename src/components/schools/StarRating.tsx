@@ -100,7 +100,7 @@ export function StarRating({
           <span className="rating-outof">out of 5</span>
         </div>
 
-        <div className="rating-stars" onMouseLeave={() => setHover(null)}>
+        <div className={`rating-stars${score ? '' : ' rating-stars--twinkle'}`} onMouseLeave={() => setHover(null)}>
           {[1, 2, 3, 4, 5].map((i) => (
             <button
               key={i}
