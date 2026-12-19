@@ -911,3 +911,51 @@
   .rating-input-stars .rating-star { width: 34px; height: 34px; }
   .rating-form { padding: 1.15rem 1.05rem; border-radius: 16px; }
 }
+
+/* ── eye-catching sequential star light-up wave (invites rating) ── */
+@keyframes ratingStarWave {
+  0%, 6%, 100% {
+    color: #d7dcdc;
+    fill: transparent;
+    transform: translateY(0) scale(1);
+    filter: none;
+  }
+  16% {
+    color: #e8a317;
+    fill: #f2b01e;
+    transform: translateY(-8px) scale(1.3);
+    filter: drop-shadow(0 5px 10px rgba(232, 163, 23, 0.95));
+  }
+  28% {
+    color: #e8a317;
+    fill: #f2b01e;
+    transform: translateY(0) scale(1.08);
+    filter: drop-shadow(0 0 7px rgba(232, 163, 23, 0.7));
+  }
+  56% {
+    color: #e8a317;
+    fill: #f2b01e;
+    transform: translateY(0) scale(1);
+    filter: drop-shadow(0 0 4px rgba(232, 163, 23, 0.45));
+  }
+  72%, 100% {
+    color: #d7dcdc;
+    fill: transparent;
+    transform: translateY(0) scale(1);
+    filter: none;
+  }
+}
+.rating-stars--twinkle .rating-star {
+  transform-origin: center;
+  animation: ratingStarWave 3s ease-in-out infinite;
+}
+.rating-stars--twinkle .rating-star-btn:nth-child(1) .rating-star { animation-delay: 0s; }
+.rating-stars--twinkle .rating-star-btn:nth-child(2) .rating-star { animation-delay: 0.18s; }
+.rating-stars--twinkle .rating-star-btn:nth-child(3) .rating-star { animation-delay: 0.36s; }
+.rating-stars--twinkle .rating-star-btn:nth-child(4) .rating-star { animation-delay: 0.54s; }
+.rating-stars--twinkle .rating-star-btn:nth-child(5) .rating-star { animation-delay: 0.72s; }
+.rating-stars--twinkle:hover .rating-star,
+.rating-stars--twinkle:focus-within .rating-star { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .rating-stars--twinkle .rating-star { animation: none; }
+}
