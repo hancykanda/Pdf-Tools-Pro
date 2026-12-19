@@ -14,6 +14,9 @@ import { generateArticles } from './generate';
 
 export async function daily(): Promise<void> {
   const runDate = todayUtc();
+  // The bot can run more than once per day: keep the day's published total cumulative.
+  const existingRun = await prisma.seoRun.findUnique({ where: { runDate }, select: { published: true } });
+  const prevPublished = existingRun?.published ?? 0;
   const run = await prisma.seoRun.upsert({
     where: { runDate },
     create: { runDate },
@@ -68,6 +71,7 @@ export async function daily(): Promise<void> {
     prisma.seoKeyword.aggregate({ _sum: { impressions: true } }),
   ]);
 
+  const cumulativePublished = prevPublished + published;
   await prisma.seoRun.update({
     where: { id: run.id },
     data: {
@@ -75,7 +79,7 @@ export async function daily(): Promise<void> {
       keywordsFound,
       newKeywords,
       opportunities,
-      published,
+      published: cumulativePublished,
       notes: notes.join(' | ').slice(0, 4000),
     },
   });
@@ -83,7 +87,7 @@ export async function daily(): Promise<void> {
   const lines = [
     `New keywords: ${newKeywords} (tracked: ${keywordsFound})`,
     `Open opportunities: ${opportunities}`,
-    `Auto-published today: ${published} (total ${totalArticles})`,
+    `Auto-published today: ${cumulativePublished} (+${published} this run, total ${totalArticles})`,
     `GSC 28d: ${clicks7._sum.clicks ?? 0} clicks / ${impressions7._sum.impressions ?? 0} impressions`,
     topWins.length
       ? `Top targets: ${topWins.map((w) => `${w.term}${w.position ? ` (pos ${w.position.toFixed(1)})` : ''}`).join('; ')}`
