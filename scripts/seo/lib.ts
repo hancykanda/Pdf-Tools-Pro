@@ -176,17 +176,23 @@ export function sanitizeHtml(input: string): string {
   let html = input.replace(/<script[\s\S]*?<\/script>/gi, '');
   html = html.replace(/<style[\s\S]*?<\/style>/gi, '');
   html = html.replace(/<!--[\s\S]*?-->/g, '');
-  // Drop links that are not site-relative or https.
-  html = html.replace(/<a\b[^>]*href=["']([^"']*)["'][^>]*>/gi, (_m, href: string) =>
-    /^(https:\/\/|\/)/i.test(href) ? `<a href="${href}" rel="noopener">` : '<a>',
-  );
-  // Remove attributes from the remaining tags (keeps class/style/on* out).
-  html = html.replace(/<([a-zA-Z0-9]+)(\s[^>]*)?>/g, (m, tag: string) => {
+  // Keep only allowed tags, and strip attributes — EXCEPT a safe href on <a>
+  // (site-relative or https only). Dropping href here would remove every
+  // internal link from published articles.
+  html = html.replace(/<([a-zA-Z0-9]+)(\s[^>]*)?>/g, (_m, tag: string, attrs?: string) => {
     const name = tag.toLowerCase();
     if (!ALLOWED_TAGS.has(name)) return '';
+    if (name === 'a') {
+      const hm = (attrs || '').match(/href\s*=\s*["']([^"']*)["']/i);
+      const href = hm ? hm[1].trim() : '';
+      if (/^(https:\/\/|\/)/i.test(href) && !/[\s"'<>]/.test(href)) {
+        return `<a href="${href}" rel="noopener">`;
+      }
+      return '<a>';
+    }
     return `<${name}>`;
   });
-  html = html.replace(/<\/([a-zA-Z0-9]+)\s*>/g, (m, tag: string) => {
+  html = html.replace(/<\/([a-zA-Z0-9]+)\s*>/g, (_m, tag: string) => {
     const name = tag.toLowerCase();
     return ALLOWED_TAGS.has(name) ? `</${name}>` : '';
   });
