@@ -77,58 +77,78 @@ export function StarRating({
   const full = Math.floor(display);
   const half = display % 1 >= 0.5;
   const maxDist = Math.max(1, ...rating.distribution);
+  const verdict =
+    rating.count === 0
+      ? 'Not rated yet'
+      : rating.average >= 4.5
+        ? 'Excellent'
+        : rating.average >= 3.5
+          ? 'Very good'
+          : rating.average >= 2.5
+            ? 'Good'
+            : rating.average >= 1.5
+              ? 'Fair'
+              : 'Poor';
+  const positive =
+    rating.count > 0 ? Math.round(((rating.distribution[3] + rating.distribution[4]) / rating.count) * 100) : 0;
 
   return (
     <div className="rating-widget" aria-label={`Rating for ${name}`}>
-      <div className="rating-summary">
-        <div className="rating-score">{rating.count > 0 ? rating.average.toFixed(1) : '—'}</div>
-        <div style={{ flex: 1 }}>
-          <div className="rating-stars" onMouseLeave={() => setHover(null)}>
-            {[1, 2, 3, 4, 5].map((i) => (
-              <button
-                key={i}
-                type="button"
-                className="rating-star-btn"
-                onMouseEnter={() => setHover(i)}
-                onFocus={() => setHover(i)}
-                onBlur={() => setHover(null)}
-                onClick={() => submit(i)}
-                disabled={saving}
-                aria-label={`Rate ${i} star${i > 1 ? 's' : ''}`}
-              >
-                {half && i === full + 1 ? (
-                  <StarHalf className="rating-star half" />
-                ) : (
-                  <Star className={`rating-star ${i <= full ? 'filled' : ''}`} />
-                )}
-              </button>
-            ))}
-            {saving && <Loader2 className="h-4 w-4 animate-spin" style={{ marginLeft: 6 }} />}
-          </div>
-          <p className="rating-meta">
-            {rating.count > 0
-              ? `${rating.average.toFixed(1)} out of 5 · ${rating.count} ${rating.count === 1 ? 'rating' : 'ratings'}${
-                  score ? ` · your rating: ${score}★` : ''
-                }`
-              : 'Not yet rated — be the first to rate this school.'}
-          </p>
+      <div className="rating-card">
+        <div className="rating-headline">
+          <span className="rating-big">{rating.count > 0 ? rating.average.toFixed(1) : '—'}</span>
+          <span className="rating-outof">out of 5</span>
         </div>
-      </div>
 
-      {/* Distribution */}
-      {rating.count > 0 && (
-        <div className="rating-dist">
-          {[5, 4, 3, 2, 1].map((s) => (
-            <div className="rating-dist-row" key={s}>
-              <span className="rating-dist-label">{s}★</span>
-              <span className="rating-dist-bar">
-                <span style={{ width: `${(rating.distribution[s - 1] / maxDist) * 100}%` }} />
-              </span>
-              <span className="rating-dist-count">{rating.distribution[s - 1]}</span>
-            </div>
+        <div className="rating-stars" onMouseLeave={() => setHover(null)}>
+          {[1, 2, 3, 4, 5].map((i) => (
+            <button
+              key={i}
+              type="button"
+              className="rating-star-btn"
+              onMouseEnter={() => setHover(i)}
+              onFocus={() => setHover(i)}
+              onBlur={() => setHover(null)}
+              onClick={() => submit(i)}
+              disabled={saving}
+              aria-label={`Rate ${i} star${i > 1 ? 's' : ''}`}
+            >
+              {half && i === full + 1 ? (
+                <StarHalf className="rating-star half" />
+              ) : (
+                <Star className={`rating-star ${i <= full ? 'filled' : ''}`} />
+              )}
+            </button>
           ))}
+          {saving && <Loader2 className="h-4 w-4 animate-spin" style={{ marginLeft: 6 }} />}
         </div>
-      )}
+
+        <p className="rating-verdict">
+          <strong>{verdict}</strong>
+          {rating.count > 0 ? ` · ${rating.count} ${rating.count === 1 ? 'review' : 'reviews'}` : ''}
+          {score ? ` · your rating: ${score}★` : ''}
+        </p>
+
+        {rating.count > 0 && (
+          <div className="rating-dist">
+            {[5, 4, 3, 2, 1].map((s) => (
+              <div className="rating-dist-row" key={s}>
+                <span className="rating-dist-label">{s} star{s === 1 ? '' : 's'}</span>
+                <span className="rating-dist-bar">
+                  <span style={{ width: `${(rating.distribution[s - 1] / maxDist) * 100}%` }} />
+                </span>
+                <span className="rating-dist-count">{rating.distribution[s - 1]}</span>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {rating.count > 0 && (
+          <p className="rating-pct">
+            <strong>{positive}%</strong> of reviewers gave 4 or 5 stars.
+          </p>
+        )}
+      </div>
 
       {/* Optional written review */}
       <div className="rating-form">

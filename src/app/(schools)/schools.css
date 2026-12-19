@@ -803,3 +803,44 @@
 .necta-actions { display: flex; flex-direction: column; align-items: flex-end; gap: .25rem; }
 @media (max-width: 620px) { .necta-actions { align-items: flex-start; } }
 .sc-cat-body { min-width: 0; }
+
+/* ── rating summary card (big score + distribution) ── */
+.rating-widget { margin-top: 1.5rem; padding: 0; background: none; border: 0; }
+.rating-card {
+  background: #f5f7f8;
+  border: 1px solid #e4eaea;
+  border-radius: 18px;
+  padding: 1.5rem 1.4rem;
+}
+.rating-headline { display: flex; align-items: baseline; gap: .45rem; }
+.rating-big {
+  font-family: var(--font-display);
+  font-size: 3.4rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--dark);
+}
+.rating-outof { font-size: .98rem; color: var(--mid); }
+.rating-stars { display: flex; gap: .18rem; margin-top: .55rem; }
+.rating-star { width: 30px; height: 30px; color: #d7dcdc; stroke-width: 1.4; }
+.rating-star.filled { color: #e8a317; fill: #e8a317; stroke: #cf8f0c; filter: none; }
+.rating-star.half { color: #e8a317; fill: #e8a317; stroke: #cf8f0c; }
+.rating-star-btn { padding: 0; }
+.rating-star-btn:hover { transform: scale(1.12); }
+.rating-verdict { margin: .6rem 0 0; font-size: .95rem; color: var(--dark); }
+.rating-verdict strong { font-weight: 700; }
+.rating-dist { margin: .9rem 0 0; display: flex; flex-direction: column; gap: 9px; max-width: none; }
+.rating-dist-row { display: flex; align-items: center; gap: 10px; font-size: .86rem; color: #4c5a5a; }
+.rating-dist-label { width: 58px; text-align: left; flex-shrink: 0; }
+.rating-dist-bar { flex: 1; height: 12px; background: #e7eded; border-radius: 6px; overflow: hidden; }
+.rating-dist-bar > span { display: block; height: 100%; background: var(--navy); border-radius: 6px; }
+.rating-dist-count { width: 26px; text-align: right; font-weight: 700; color: var(--dark); font-variant-numeric: tabular-nums; }
+.rating-pct { margin: .95rem 0 0; padding-top: .75rem; border-top: 1px solid #e1e8e8; font-size: .9rem; color: #4c5a5a; }
+.rating-pct strong { color: var(--dark); font-weight: 700; }
+@media (max-width: 560px) {
+  .rating-big { font-size: 2.8rem; }
+  .rating-star { width: 26px; height: 26px; }
+  .rating-card { padding: 1.2rem 1.05rem; border-radius: 16px; }
+  .rating-dist-label { width: 52px; }
+}
