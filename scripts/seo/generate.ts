@@ -317,7 +317,7 @@ export async function generateArticles(): Promise<{ published: number; slugs: st
       articles: { none: {} },
     },
     orderBy: [{ score: 'desc' }, { impressions: 'desc' }],
-    take: 120,
+    take: 2500,
     select: { id: true, term: true, score: true },
   });
 
@@ -327,10 +327,19 @@ export async function generateArticles(): Promise<{ published: number; slugs: st
   });
   const claimed = existing.map((a) => tokens(a.primaryKeyword));
 
+  // Reserve up to 2 slots per run for PDF-tool guides (the highest-intent
+  // transactional keywords) so tool pages keep getting supporting content.
+  const toolCandidates = candidates.filter((k) => toolHint(k.term) !== '');
+  const ordered = [
+    ...toolCandidates.slice(0, 2),
+    ...candidates.filter((k) => toolHint(k.term) === ''),
+    ...toolCandidates.slice(2),
+  ];
+
   const published: string[] = [];
   const startedAt = Date.now();
   let consecutiveFailures = 0;
-  for (const kw of candidates) {
+  for (const kw of ordered) {
     if (published.length >= MAX_PER_RUN) break;
     if (Date.now() - startedAt > RUN_DEADLINE_MS) {
       log(`generation stopping: ${Math.round(RUN_DEADLINE_MS / 60000)}-minute budget reached (published ${published.length})`);
