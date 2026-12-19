@@ -30,6 +30,7 @@ export async function POST(request: NextRequest) {
         currency: typeof body.currency === 'string' && body.currency ? body.currency : 'TZS',
         features: JSON.stringify(features),
         active: body.active !== false,
+        dailyPastPaperDownloads: Math.max(0, Number(body.dailyPastPaperDownloads) || 0),
       },
     });
     return NextResponse.json({ plan });
@@ -55,6 +56,9 @@ export async function PATCH(request: NextRequest) {
     if (typeof body.priceMonthly === 'number') data.priceMonthly = body.priceMonthly;
     if (typeof body.currency === 'string') data.currency = body.currency;
     if (typeof body.active === 'boolean') data.active = body.active;
+    if (body.dailyPastPaperDownloads !== undefined) {
+      data.dailyPastPaperDownloads = Math.max(0, Number(body.dailyPastPaperDownloads) || 0);
+    }
     if (Array.isArray(body.features)) {
       data.features = JSON.stringify(body.features.filter((f: unknown) => typeof f === 'string'));
     }

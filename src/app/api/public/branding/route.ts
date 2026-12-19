@@ -10,7 +10,7 @@ export async function GET() {
     return NextResponse.json(branding);
   } catch {
     return NextResponse.json({
-      siteName: 'PDF Master',
+      siteName: 'ZevPdf',
       siteTagline: 'Pro Document Platform',
       siteLogoUrl: '',
       sitePrimaryColor: '#E11D48',

@@ -41,6 +41,9 @@ export async function POST(request: NextRequest) {
       OR: [{ visibility: 'PUBLIC' }, { userId: user.id }],
       subject: subject.trim(),
     };
+    if (className?.trim()) {
+      where.classLevel = className.trim();
+    }
     if (topicList.length > 0) {
       where.topic = { in: topicList };
     }

@@ -4,7 +4,7 @@ test.describe('Critical Flows', () => {
   test.describe('Homepage', () => {
     test('loads the homepage', async ({ page }) => {
       await page.goto('/');
-      await expect(page).toHaveTitle(/PDF Master/);
+      await expect(page).toHaveTitle(/ZevPdf/);
       await expect(page.locator('h1')).toBeVisible();
     });
 

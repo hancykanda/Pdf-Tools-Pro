@@ -58,6 +58,8 @@ export async function PUT(request: NextRequest) {
     if (typeof body.siteName === 'string') patch.siteName = body.siteName;
     if (typeof body.siteTagline === 'string') patch.siteTagline = body.siteTagline;
     if (typeof body.siteLogoUrl === 'string') patch.siteLogoUrl = body.siteLogoUrl;
+    if (typeof body.siteLogoLightUrl === 'string') patch.siteLogoLightUrl = body.siteLogoLightUrl;
+    if (typeof body.siteLogoDarkUrl === 'string') patch.siteLogoDarkUrl = body.siteLogoDarkUrl;
     if (typeof body.sitePrimaryColor === 'string') patch.sitePrimaryColor = body.sitePrimaryColor;
     if (typeof body.defaultGateway === 'string') patch.defaultGateway = body.defaultGateway;
     if (typeof body.geminiApiKey === 'string') patch.geminiApiKey = body.geminiApiKey;

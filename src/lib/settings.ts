@@ -37,6 +37,10 @@ export type SiteSettings = {
   siteTagline: string;
   /** Data URL or absolute URL for the site logo. Empty = use the text wordmark. */
   siteLogoUrl: string;
+  /** Optional logo used on light backgrounds (header). Falls back to siteLogoUrl. */
+  siteLogoLightUrl: string;
+  /** Optional logo used on dark backgrounds (footer). Falls back to siteLogoUrl. */
+  siteLogoDarkUrl: string;
   sitePrimaryColor: string;
   defaultGateway: string;
   /** Public origin (https://…) used to build gateway webhook + redirect URLs. */
@@ -65,9 +69,11 @@ export const DEFAULT_FREE_TRIAL: FreeTrialSettings = {
 };
 
 export const DEFAULT_SITE_SETTINGS: SiteSettings = {
-  siteName: 'PDF Master',
+  siteName: 'ZevPdf',
   siteTagline: 'Pro Document Platform',
   siteLogoUrl: '',
+  siteLogoLightUrl: '',
+  siteLogoDarkUrl: '',
   sitePrimaryColor: '#E11D48',
   defaultGateway: 'SONICPESA',
   appUrl: '',
@@ -163,6 +169,8 @@ export async function getSiteSettings(): Promise<SiteSettings> {
     siteName: rows.siteName ?? DEFAULT_SITE_SETTINGS.siteName,
     siteTagline: rows.siteTagline ?? DEFAULT_SITE_SETTINGS.siteTagline,
     siteLogoUrl: rows.siteLogoUrl ?? DEFAULT_SITE_SETTINGS.siteLogoUrl,
+    siteLogoLightUrl: rows.siteLogoLightUrl ?? DEFAULT_SITE_SETTINGS.siteLogoLightUrl,
+    siteLogoDarkUrl: rows.siteLogoDarkUrl ?? DEFAULT_SITE_SETTINGS.siteLogoDarkUrl,
     sitePrimaryColor: rows.sitePrimaryColor ?? DEFAULT_SITE_SETTINGS.sitePrimaryColor,
     defaultGateway: rows.defaultGateway ?? DEFAULT_SITE_SETTINGS.defaultGateway,
     appUrl: rows.appUrl ?? DEFAULT_SITE_SETTINGS.appUrl,
@@ -196,6 +204,12 @@ export async function updateSiteSettings(input: SiteSettingsInput): Promise<Site
   }
   if (typeof input.siteLogoUrl === 'string') {
     updates.push({ key: 'siteLogoUrl', value: input.siteLogoUrl.slice(0, 2_000_000) });
+  }
+  if (typeof input.siteLogoLightUrl === 'string') {
+    updates.push({ key: 'siteLogoLightUrl', value: input.siteLogoLightUrl.slice(0, 2_000_000) });
+  }
+  if (typeof input.siteLogoDarkUrl === 'string') {
+    updates.push({ key: 'siteLogoDarkUrl', value: input.siteLogoDarkUrl.slice(0, 2_000_000) });
   }
   if (typeof input.sitePrimaryColor === 'string') {
     updates.push({ key: 'sitePrimaryColor', value: input.sitePrimaryColor.slice(0, 32) });
@@ -275,7 +289,10 @@ export async function updateSiteSettings(input: SiteSettingsInput): Promise<Site
   return getSiteSettings();
 }
 
-export type SiteBranding = Pick<SiteSettings, 'siteName' | 'siteTagline' | 'siteLogoUrl' | 'sitePrimaryColor'>;
+export type SiteBranding = Pick<
+  SiteSettings,
+  'siteName' | 'siteTagline' | 'siteLogoUrl' | 'siteLogoLightUrl' | 'siteLogoDarkUrl' | 'sitePrimaryColor'
+>;
 
 /** Lightweight branding subset used by public + dashboard shells. */
 export async function getSiteBranding(): Promise<SiteBranding> {
@@ -284,6 +301,8 @@ export async function getSiteBranding(): Promise<SiteBranding> {
     siteName: s.siteName,
     siteTagline: s.siteTagline,
     siteLogoUrl: s.siteLogoUrl,
+    siteLogoLightUrl: s.siteLogoLightUrl,
+    siteLogoDarkUrl: s.siteLogoDarkUrl,
     sitePrimaryColor: s.sitePrimaryColor,
   };
 }
