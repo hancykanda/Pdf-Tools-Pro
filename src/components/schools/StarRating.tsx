@@ -63,7 +63,6 @@ export function StarRating({
       setScore(value);
       setRating({ average: d.average ?? value, count: d.count ?? 1, distribution: d.distribution ?? [0, 0, 0, 0, 0] });
       setMessage('Thanks! Your rating was saved.');
-      // Refresh reviews list.
       const fresh = await fetch(`/api/schools/${slug}/rating`).then((r) => (r.ok ? r.json() : null));
       if (fresh) setReviews(Array.isArray(fresh.reviews) ? fresh.reviews : []);
     } catch (e) {
@@ -73,9 +72,16 @@ export function StarRating({
     }
   }
 
-  const display = hover ?? (rating.average > 0 ? Math.round(rating.average * 2) / 2 : 0);
-  const full = Math.floor(display);
-  const half = display % 1 >= 0.5;
+  // Read-only summary stars reflect the published average.
+  const avgHalfStep = rating.average > 0 ? Math.round(rating.average * 2) / 2 : 0;
+  const avgFull = Math.floor(avgHalfStep);
+  const avgHasHalf = avgHalfStep % 1 >= 0.5;
+
+  // Input stars reflect the visitor's hover/selection.
+  const inputDisplay = hover ?? score;
+  const inputFull = Math.floor(inputDisplay);
+  const inputHasHalf = inputDisplay % 1 >= 0.5;
+
   const maxDist = Math.max(1, ...rating.distribution);
   const verdict =
     rating.count === 0
@@ -94,39 +100,30 @@ export function StarRating({
 
   return (
     <div className="rating-widget" aria-label={`Rating for ${name}`}>
+      {/* ── Read-only summary ── */}
       <div className="rating-card">
         <div className="rating-headline">
           <span className="rating-big">{rating.count > 0 ? rating.average.toFixed(1) : '—'}</span>
           <span className="rating-outof">out of 5</span>
         </div>
 
-        <div className={`rating-stars${score ? '' : ' rating-stars--twinkle'}`} onMouseLeave={() => setHover(null)}>
-          {[1, 2, 3, 4, 5].map((i) => (
-            <button
-              key={i}
-              type="button"
-              className="rating-star-btn"
-              onMouseEnter={() => setHover(i)}
-              onFocus={() => setHover(i)}
-              onBlur={() => setHover(null)}
-              onClick={() => submit(i)}
-              disabled={saving}
-              aria-label={`Rate ${i} star${i > 1 ? 's' : ''}`}
-            >
-              {half && i === full + 1 ? (
-                <StarHalf className="rating-star half" />
-              ) : (
-                <Star className={`rating-star ${i <= full ? 'filled' : ''}`} />
-              )}
-            </button>
-          ))}
-          {saving && <Loader2 className="h-4 w-4 animate-spin" style={{ marginLeft: 6 }} />}
+        <div
+          className="rating-stars rating-stars--display"
+          role="img"
+          aria-label={`${rating.count > 0 ? rating.average.toFixed(1) : 'No'} out of 5 from ${rating.count} ${rating.count === 1 ? 'review' : 'reviews'}`}
+        >
+          {[1, 2, 3, 4, 5].map((i) =>
+            avgHasHalf && i === avgFull + 1 ? (
+              <StarHalf key={i} className="rating-star half" />
+            ) : (
+              <Star key={i} className={`rating-star ${i <= avgFull ? 'filled' : ''}`} />
+            ),
+          )}
         </div>
 
         <p className="rating-verdict">
           <strong>{verdict}</strong>
           {rating.count > 0 ? ` · ${rating.count} ${rating.count === 1 ? 'review' : 'reviews'}` : ''}
-          {score ? ` · your rating: ${score}★` : ''}
         </p>
 
         {rating.count > 0 && (
@@ -150,10 +147,61 @@ export function StarRating({
         )}
       </div>
 
-      {/* Optional written review */}
+      {/* ── Rate this school (clearly an input) ── */}
       <div className="rating-form">
+        <h3 className="rating-form-title">
+          <Star className="rating-title-star" aria-hidden="true" /> Rate this school
+        </h3>
+        <p className="rating-form-hint">
+          {score
+            ? `Your rating: ${score} out of 5. Tap another star to change it.`
+            : `Tap a star to rate ${name}. It takes a second and helps other parents choose.`}
+        </p>
+
+        <div
+          className={`rating-input-stars rating-stars${score ? '' : ' rating-stars--twinkle'}`}
+          onMouseLeave={() => setHover(null)}
+          role="radiogroup"
+          aria-label={`Rate ${name}`}
+        >
+          {[1, 2, 3, 4, 5].map((i) => (
+            <button
+              key={i}
+              type="button"
+              className={`rating-star-btn${score === i ? ' is-selected' : ''}`}
+              onMouseEnter={() => setHover(i)}
+              onFocus={() => setHover(i)}
+              onBlur={() => setHover(null)}
+              onClick={() => {
+                setScore(i);
+                setMessage(null);
+                setError(null);
+              }}
+              disabled={saving}
+              role="radio"
+              aria-checked={score === i}
+              aria-label={`${i} star${i > 1 ? 's' : ''}`}
+            >
+              {inputHasHalf && i === inputFull + 1 ? (
+                <StarHalf className="rating-star half" />
+              ) : (
+                <Star className={`rating-star ${i <= inputFull ? 'filled' : ''}`} />
+              )}
+            </button>
+          ))}
+          {saving && <Loader2 className="h-4 w-4 animate-spin" style={{ marginLeft: 6 }} />}
+        </div>
+
+        <p className={`rating-pick${score ? ' is-set' : ''}`}>
+          {hover
+            ? `${hover} star${hover > 1 ? 's' : ''}`
+            : score
+              ? `${score} out of 5 selected`
+              : 'Select a star above to start'}
+        </p>
+
         <label htmlFor={`review-${slug}`} className="rating-form-label">
-          Leave a short review (optional)
+          Add a short review (optional)
         </label>
         <textarea
           id={`review-${slug}`}
@@ -165,15 +213,19 @@ export function StarRating({
           className="rating-textarea"
         />
         <div className="rating-form-actions">
-          <button type="button" className="rating-submit" onClick={() => submit(score || 5)} disabled={saving}>
-            {saving ? 'Saving…' : score ? 'Update my rating' : 'Submit rating'}
+          <button
+            type="button"
+            className="rating-submit"
+            onClick={() => score && submit(score)}
+            disabled={!score || saving}
+          >
+            {saving ? 'Saving…' : score ? (message ? 'Update my rating' : 'Submit rating') : 'Pick a star to rate'}
           </button>
           {message && <span className="rating-ok">{message}</span>}
           {error && <span className="rating-err">{error}</span>}
         </div>
       </div>
 
-      {/* Reviews list */}
       {reviews.length > 0 && (
         <ul className="rating-reviews">
           {reviews.map((r, i) => (
