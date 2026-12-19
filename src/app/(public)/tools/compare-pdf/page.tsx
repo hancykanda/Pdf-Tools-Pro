@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import ComparePdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Compare PDF Online Free',
-  description: 'See exactly what changed between two PDFs, side by side. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Compare PDF Files — Free Online Diff Tool',
+  description: 'Compare two PDF files side-by-side to find differences. Free online, no sign-up required.',
   path: '/tools/compare-pdf',
 });
 

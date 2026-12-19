@@ -4,7 +4,7 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import RemovePagesPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Remove Pages',
+  title: 'Remove Pages from PDF — Free Online',
   description: "Delete the pages you don't need and keep the rest of the document.",
   path: '/tools/remove-pages',
 });

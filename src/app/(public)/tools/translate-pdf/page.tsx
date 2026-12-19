@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import TranslatePDFPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Translate PDF Online Free',
-  description: 'Translate PDF content to other languages. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Translate PDF with AI — Free Online',
+  description: 'Translate PDF documents to 100+ languages while preserving layout, formatting, images, and tables. Free online, no sign-up required.',
   path: '/tools/translate-pdf',
 });
 

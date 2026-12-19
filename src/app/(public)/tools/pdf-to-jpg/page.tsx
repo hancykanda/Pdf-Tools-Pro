@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import PdfToJpgPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'PDF to JPG PDF Online Free',
-  description: 'Convert PDF pages to high-quality JPG or PNG images. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'PDF to JPG Converter — Free Online',
+  description: 'Convert PDF pages to high-quality JPG images. Free online, no sign-up required.',
   path: '/tools/pdf-to-jpg',
 });
 

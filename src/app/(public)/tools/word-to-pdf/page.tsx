@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import WordToPdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Word to PDF Online Free',
-  description: 'Convert Word documents to PDF format. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Word to PDF Converter — Free Online',
+  description: 'Convert Word documents (DOC, DOCX) to PDF format. Free online, no sign-up required.',
   path: '/tools/word-to-pdf',
 });
 

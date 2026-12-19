@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import ExcelToPdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Excel to PDF Online Free',
-  description: 'Convert Excel spreadsheets to PDF format. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Excel to PDF Converter — Free Online',
+  description: 'Convert Excel spreadsheets (XLS, XLSX) to PDF. Free online, no sign-up required.',
   path: '/tools/excel-to-pdf',
 });
 

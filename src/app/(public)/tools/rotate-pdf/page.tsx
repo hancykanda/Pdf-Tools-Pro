@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import RotatePdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Rotate PDF Online Free',
-  description: 'Rotate PDF pages to any angle. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Rotate PDF — Rotate PDF Pages Free Online',
+  description: 'Rotate PDF pages by 90°, 180°, or 270°. Free online, no sign-up required.',
   path: '/tools/rotate-pdf',
 });
 

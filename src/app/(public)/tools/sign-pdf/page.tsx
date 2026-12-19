@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import SignPdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Sign PDF Online Free',
-  description: 'Draw, type or upload your signature and drop it exactly where it belongs. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Sign PDF — Add Signature to PDF Free Online',
+  description: 'Add electronic signatures to PDF documents. Free online, no sign-up required.',
   path: '/tools/sign-pdf',
 });
 

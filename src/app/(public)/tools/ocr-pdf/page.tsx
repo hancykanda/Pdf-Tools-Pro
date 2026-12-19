@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import OCRPDFPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'OCR PDF Online Free',
-  description: 'Make scanned PDFs searchable and selectable. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'OCR PDF — Convert Scanned PDF to Text Free',
+  description: 'Add searchable text layer to scanned PDFs using OCR (Optical Character Recognition). Free online, no sign-up required.',
   path: '/tools/ocr-pdf',
 });
 

@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import PDFtoMarkdownPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'PDF to Markdown PDF Online Free',
-  description: 'Convert PDF documents to Markdown format. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'PDF to Markdown Converter — Free Online',
+  description: 'Convert PDF to Markdown format. Free online, no sign-up required.',
   path: '/tools/pdf-to-markdown',
 });
 

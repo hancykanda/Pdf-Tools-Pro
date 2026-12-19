@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import WatermarkPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Watermark PDF Online Free',
-  description: 'Add text or image watermarks to PDFs. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Add Watermark to PDF — Free Online',
+  description: 'Add text or image watermarks to PDF pages. Free online, no sign-up required.',
   path: '/tools/watermark',
 });
 

@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import PdfToExcelPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'PDF to Excel Online Free',
-  description: 'Extract tables from PDF to Excel spreadsheets. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'PDF to Excel Converter — Free Online',
+  description: 'Convert PDF tables to Excel spreadsheets (XLSX). Free online, no sign-up required.',
   path: '/tools/pdf-to-excel',
 });
 

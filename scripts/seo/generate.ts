@@ -30,6 +30,39 @@ const DEEPSEEK_MODEL = process.env.SEO_DEEPSEEK_MODEL ?? process.env.DEEPSEEK_MO
 const DEEPSEEK_BASE = (process.env.SEO_DEEPSEEK_BASE_URL ?? process.env.DEEPSEEK_BASE_URL ?? 'https://tokenharbor.ai/v1').replace(/\/+$/, '');
 
 /** ZevPdf pages the writer is allowed to link to. */
+const TOOL_LINKS: [string, string][] = [
+  ['/tools/pdf-to-word', 'PDF to Word converter'],
+  ['/tools/word-to-pdf', 'Word to PDF converter'],
+  ['/tools/pdf-to-jpg', 'PDF to JPG converter'],
+  ['/tools/jpg-to-pdf', 'JPG to PDF converter'],
+  ['/tools/pdf-to-excel', 'PDF to Excel converter'],
+  ['/tools/excel-to-pdf', 'Excel to PDF converter'],
+  ['/tools/pdf-to-powerpoint', 'PDF to PowerPoint converter'],
+  ['/tools/powerpoint-to-pdf', 'PowerPoint to PDF converter'],
+  ['/tools/merge', 'merge PDF'],
+  ['/tools/split', 'split PDF'],
+  ['/tools/compress', 'compress PDF'],
+  ['/tools/rotate-pdf', 'rotate PDF'],
+  ['/tools/unlock-pdf', 'unlock PDF'],
+  ['/tools/protect-pdf', 'protect PDF'],
+  ['/tools/sign-pdf', 'sign PDF'],
+  ['/tools/ocr-pdf', 'OCR PDF'],
+  ['/tools/scan-to-pdf', 'scan to PDF'],
+  ['/tools/edit-pdf', 'edit PDF'],
+  ['/tools/watermark', 'add watermark to PDF'],
+  ['/tools/remove-watermark', 'remove watermark from PDF'],
+  ['/tools/page-numbers', 'add page numbers to PDF'],
+  ['/tools/crop-pdf', 'crop PDF'],
+  ['/tools/redact-pdf', 'redact PDF'],
+  ['/tools/compare-pdf', 'compare PDF'],
+  ['/tools/repair-pdf', 'repair PDF'],
+  ['/tools/html-to-pdf', 'HTML to PDF'],
+  ['/tools/pdf-to-markdown', 'PDF to Markdown'],
+  ['/tools/pdf-to-pdfa', 'PDF to PDF/A'],
+  ['/tools/summarize-pdf', 'summarize PDF'],
+  ['/tools/translate-pdf', 'translate PDF'],
+];
+
 const INTERNAL_LINKS = [
   ['/past-papers', 'NECTA past papers and answers'],
   ['/notes', 'study notes'],
@@ -40,10 +73,51 @@ const INTERNAL_LINKS = [
   ['/blog', 'education guides'],
   ['/past-papers/form-four', 'Form Four past papers'],
   ['/past-papers/form-six', 'Form Six past papers'],
-  ['/tools/merge', 'merge PDF'],
-  ['/tools/compress', 'compress PDF'],
-  ['/tools/word-to-pdf', 'Word to PDF'],
+  ...TOOL_LINKS,
 ];
+
+/** Map a keyword to the most relevant tool page (so tool guides link to the tool). */
+const TOOL_HINTS: [RegExp, string, string][] = [
+  [/scan to pdf|scan.*pdf/i, '/tools/scan-to-pdf', 'scan to PDF'],
+  [/remove watermark/i, '/tools/remove-watermark', 'remove watermark from PDF'],
+  [/watermark/i, '/tools/watermark', 'add watermark to PDF'],
+  [/pdf to word|pdf to docx|pdf to doc/i, '/tools/pdf-to-word', 'PDF to Word converter'],
+  [/word to pdf|docx? to pdf/i, '/tools/word-to-pdf', 'Word to PDF converter'],
+  [/pdf to jpe?g|pdf to image/i, '/tools/pdf-to-jpg', 'PDF to JPG converter'],
+  [/jpe?g to pdf|png to pdf|image to pdf/i, '/tools/jpg-to-pdf', 'JPG to PDF converter'],
+  [/pdf to excel/i, '/tools/pdf-to-excel', 'PDF to Excel converter'],
+  [/excel to pdf/i, '/tools/excel-to-pdf', 'Excel to PDF converter'],
+  [/pdf to powerpoint|pdf to ppt/i, '/tools/pdf-to-powerpoint', 'PDF to PowerPoint converter'],
+  [/powerpoint to pdf|ppt to pdf/i, '/tools/powerpoint-to-pdf', 'PowerPoint to PDF converter'],
+  [/merge pdf|combine pdf|join pdf/i, '/tools/merge', 'merge PDF'],
+  [/split pdf|extract pages/i, '/tools/split', 'split PDF'],
+  [/compress pdf|reduce pdf|shrink pdf|compress.*100kb/i, '/tools/compress', 'compress PDF'],
+  [/rotate pdf/i, '/tools/rotate-pdf', 'rotate PDF'],
+  [/unlock pdf|remove pdf password/i, '/tools/unlock-pdf', 'unlock PDF'],
+  [/protect pdf|password protect pdf|encrypt pdf/i, '/tools/protect-pdf', 'protect PDF'],
+  [/sign pdf|electronic signature/i, '/tools/sign-pdf', 'sign PDF'],
+  [/ocr pdf|scanned pdf/i, '/tools/ocr-pdf', 'OCR PDF'],
+  [/edit pdf|pdf editor/i, '/tools/edit-pdf', 'edit PDF'],
+  [/page numbers/i, '/tools/page-numbers', 'add page numbers to PDF'],
+  [/crop pdf/i, '/tools/crop-pdf', 'crop PDF'],
+  [/redact/i, '/tools/redact-pdf', 'redact PDF'],
+  [/compare pdf/i, '/tools/compare-pdf', 'compare PDF'],
+  [/repair pdf|corrupt pdf/i, '/tools/repair-pdf', 'repair PDF'],
+  [/html to pdf/i, '/tools/html-to-pdf', 'HTML to PDF'],
+  [/pdf to markdown/i, '/tools/pdf-to-markdown', 'PDF to Markdown'],
+  [/pdfa|pdf\/a/i, '/tools/pdf-to-pdfa', 'PDF to PDF/A'],
+  [/summari[sz]e pdf/i, '/tools/summarize-pdf', 'summarize PDF'],
+  [/translate pdf/i, '/tools/translate-pdf', 'translate PDF'],
+];
+
+function toolHint(keyword: string): string {
+  for (const [re, path, label] of TOOL_HINTS) {
+    if (re.test(keyword)) {
+      return `\nThis query is about a PDF tool. Feature and link the tool page ${path} (${label}) naturally in the intro and in the "Next steps" section. Only describe features ZevPdf actually offers (free online use, works on phone and desktop, daily guest allowance, sign-in raises limit, files not kept). Never claim a specific output format or quality score that is not stated.`;
+    }
+  }
+  return '';
+}
 
 type Draft = {
   title: string;
@@ -83,7 +157,7 @@ function userPrompt(keyword: string, related: string[], facts: Awaited<ReturnTyp
   return `Write one complete, genuinely useful page targeting the search query: "${keyword}".
 Related queries searchers also use: ${related.slice(0, 12).join(' • ') || 'n/a'}.
 
-${factsBlock(facts)}
+${factsBlock(facts)}${toolHint(keyword)}
 
 Return ONLY a JSON object (no markdown fence) with exactly these keys:
 {

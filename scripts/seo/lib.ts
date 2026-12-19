@@ -93,6 +93,25 @@ export const SEED_TOPICS = [
   'scholarships in tanzania',
 ];
 
+
+/** PDF-tool head terms — high commercial intent, each maps to a /tools/<slug> page. */
+export const TOOL_SEEDS = [
+  'pdf to word', 'pdf to word converter', 'word to pdf', 'word to pdf converter',
+  'pdf to jpg', 'jpg to pdf', 'png to pdf', 'pdf to excel', 'excel to pdf',
+  'pdf to powerpoint', 'powerpoint to pdf', 'merge pdf', 'merge pdf files',
+  'split pdf', 'split pdf pages', 'compress pdf', 'compress pdf to 100kb',
+  'rotate pdf', 'unlock pdf', 'protect pdf', 'sign pdf', 'ocr pdf', 'scan to pdf',
+  'edit pdf', 'pdf editor', 'watermark pdf', 'remove watermark from pdf',
+  'add page numbers to pdf', 'crop pdf', 'redact pdf', 'compare pdf', 'repair pdf',
+  'html to pdf', 'pdf to markdown', 'pdf to pdfa', 'summarize pdf', 'translate pdf',
+];
+
+/** Modifiers that make sense for PDF-tool queries (not exam years). */
+export const TOOL_MODIFIERS = [
+  '', ' free', ' online', ' converter', ' free online', ' without email',
+  ' on phone', ' to 100kb', ' without sign up',
+];
+
 /** Query modifiers the bot appends to seeds and to autocomplete tail terms. */
 export const MODIFIERS = [
   '',

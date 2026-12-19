@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import EditPdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Edit PDF Online Free',
-  description: 'Add text, images, and shapes to PDF documents. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Edit PDF — Free Online PDF Editor',
+  description: 'Edit PDF text, images, and annotations directly in the browser. Free online, no sign-up required.',
   path: '/tools/edit-pdf',
 });
 

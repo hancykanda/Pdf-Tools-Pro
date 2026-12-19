@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import PageNumbersPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Add Page Numbers to PDF Online Free',
-  description: 'Add page numbers to your PDF document. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Add Page Numbers to PDF — Free Online',
+  description: 'Add page numbers to PDF documents. Free online, no sign-up required.',
   path: '/tools/page-numbers',
 });
 

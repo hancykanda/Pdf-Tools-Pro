@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import JpgToPdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'JPG to PDF Online Free',
-  description: 'Combine JPG and PNG images into a single PDF. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'JPG to PDF Converter — Free Online',
+  description: 'Convert JPG, PNG, and other images to PDF. Free online, no sign-up required.',
   path: '/tools/jpg-to-pdf',
 });
 

@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import RepairPdfPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Repair PDF Online Free',
-  description: 'Fix corrupted or damaged PDF files. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Repair PDF — Fix Corrupted PDF Free Online',
+  description: 'Fix corrupted or damaged PDF files. Free online, no sign-up required.',
   path: '/tools/repair-pdf',
 });
 

@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import HTMLtoPDFPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'HTML to PDF Online Free',
-  description: 'Convert any web page or HTML file to a pixel-accurate PDF. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'HTML to PDF Converter — Free Online',
+  description: 'Convert HTML files or web pages to PDF. Free online, no sign-up required.',
   path: '/tools/html-to-pdf',
 });
 

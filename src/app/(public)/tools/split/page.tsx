@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import SplitPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Split PDF Online Free',
-  description: 'Extract page ranges or cut a PDF into several documents. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Split PDF — Extract Pages Free Online',
+  description: 'Extract specific pages or split a PDF into multiple documents. Free online, no sign-up required.',
   path: '/tools/split',
 });
 

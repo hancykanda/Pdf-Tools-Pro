@@ -15,7 +15,7 @@ const FITS: { re: RegExp; weight: number; intent: string }[] = [
   { re: /\banswers?\b|marking scheme|solved/, weight: 0.98, intent: 'informational' },
   { re: /note|notes|revision|study guide|syllabus/, weight: 0.95, intent: 'informational' },
   { re: /tie book|textbook|books?|library|uchambuzi|book analysis|literature|riwaya|tamthiliya|hadithi|shairi/, weight: 0.95, intent: 'informational' },
-  { re: /pdf|merge|compress|split|word to pdf|jpg to pdf|convert|ocr|edit pdf|watermark|sign pdf|rotate/, weight: 0.92, intent: 'transactional' },
+  { re: /pdf|merge|compress|split|word to pdf|pdf to word|jpg to pdf|pdf to jpg|png to pdf|excel|powerpoint|convert|converter|ocr|edit pdf|pdf editor|watermark|sign pdf|rotate|unlock|protect|redact|crop|page numbers|remove pages|extract pages|repair|compare pdf|scan to pdf|html to pdf|summarize|translate|markdown|pdfa/, weight: 0.95, intent: 'transactional' },
   { re: /school|schools|shule|secondary school|primary school|boarding|madrasa|nursery/, weight: 0.9, intent: 'navigational' },
   { re: /how to|how do|why |what is|guide|tips|best way|steps/, weight: 0.85, intent: 'informational' },
   { re: /form (one|two|three|four|five|six|1|2|3|4|5|6)|standard (one|two|three|four|five|six|seven|1|2|3|4|5|6|7)/, weight: 0.95, intent: 'informational' },

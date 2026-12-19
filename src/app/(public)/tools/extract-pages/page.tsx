@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import ExtractPagesPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Extract Pages from PDF Online Free',
-  description: 'Pick the pages you want to keep and save them as a new PDF. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Extract Pages from PDF — Free Online',
+  description: 'Extract specific pages from a PDF into a new document. Free online, no sign-up required.',
   path: '/tools/extract-pages',
 });
 

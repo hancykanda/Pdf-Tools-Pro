@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import RemoveWatermarkPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Remove PDF Watermark Online Free',
-  description: 'Strip logos and watermarks from your PDF or image. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Remove Watermark from PDF — Free Online',
+  description: 'Remove watermarks from PDF pages. Free online, no sign-up required.',
   path: '/tools/remove-watermark',
 });
 

@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import AISummarizerPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'AI PDF Summarizer Online Free',
-  description: 'Generate concise summaries of PDF content using AI. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Summarize PDF with AI — Free Online',
+  description: 'Generate AI-powered summaries of PDF documents. Free online, no sign-up required.',
   path: '/tools/summarize-pdf',
 });
 

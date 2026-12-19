@@ -5,7 +5,7 @@
  * a `SeoKeyword`. The number of suggestion lists a term appears in is used as a
  * free "demand breadth" proxy, because we do not pay for a keyword API.
  */
-import { SEED_TOPICS, MODIFIERS, isBlocked, log, prisma } from './lib';
+import { SEED_TOPICS, MODIFIERS, TOOL_SEEDS, TOOL_MODIFIERS, isBlocked, log, prisma } from './lib';
 
 const SUGGEST_URL = 'https://suggestqueries.google.com/complete/search';
 
@@ -46,10 +46,21 @@ async function mapLimit<T, R>(items: T[], limit: number, fn: (item: T, i: number
 
 export async function harvest(): Promise<{ found: number; created: number }> {
   const queries: { q: string; seed: string }[] = [];
+  const seenQ = new Set<string>();
+  const addQ = (q: string, seed: string) => {
+    const key = q.trim().toLowerCase();
+    if (seenQ.has(key)) return;
+    seenQ.add(key);
+    queries.push({ q, seed });
+  };
   for (const seed of SEED_TOPICS) {
-    queries.push({ q: seed, seed });
+    addQ(seed, seed);
     // A subset of modifiers keeps the run fast and polite.
-    for (const m of MODIFIERS.slice(1, 9)) queries.push({ q: `${seed}${m}`, seed });
+    for (const m of MODIFIERS.slice(1, 9)) addQ(`${seed}${m}`, seed);
+  }
+  // PDF-tool queries: high commercial intent, tailored modifiers.
+  for (const seed of TOOL_SEEDS) {
+    for (const m of TOOL_MODIFIERS) addQ(`${seed}${m}`, seed);
   }
 
   log(`harvesting ${queries.length} suggestion lists…`);
@@ -69,7 +80,7 @@ export async function harvest(): Promise<{ found: number; created: number }> {
   });
 
   // Seeds are always tracked, even if autocomplete returned nothing for them.
-  for (const seed of SEED_TOPICS) if (!breadth.has(seed)) breadth.set(seed, 1);
+  for (const seed of [...SEED_TOPICS, ...TOOL_SEEDS]) if (!breadth.has(seed)) breadth.set(seed, 1);
 
   let created = 0;
   const existing = new Set(

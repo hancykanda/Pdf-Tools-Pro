@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import CompressPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Compress PDF Online Free',
-  description: 'Reduce PDF file size while preserving quality. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'Compress PDF — Reduce PDF File Size Free Online',
+  description: 'Reduce PDF file size while maintaining visual quality. Free online, no sign-up required.',
   path: '/tools/compress',
 });
 

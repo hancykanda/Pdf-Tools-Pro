@@ -4,8 +4,8 @@ import { ToolHowTo } from '@/components/seo/ToolHowTo';
 import PdfToPowerpointPage from './ToolClient';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'PDF to PowerPoint Online Free',
-  description: 'Convert PDF to PowerPoint presentations. Process files through ZevPdf with a daily guest download allowance; sign in for a higher limit.',
+  title: 'PDF to PowerPoint Converter — Free Online',
+  description: 'Convert PDF files to editable PowerPoint presentations (PPTX). Free online, no sign-up required.',
   path: '/tools/pdf-to-powerpoint',
 });
 
