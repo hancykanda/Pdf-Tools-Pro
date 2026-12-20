@@ -36,6 +36,26 @@ The script uses `upsert(..., update: {})`, so existing profiles are never
 overwritten — it is safe to re-run. It is polite: max 4 listing fetches and 3
 profile fetches at a time, 120 ms between profile batches, 35 s per request.
 
+## Deep data (same source, added 20 Dec 2026)
+After the basic import, the existing deep importer was extended with `--new`
+(targets only profiles with `facilities: null`) and a polite concurrency option:
+
+```bash
+npx --yes tsx scripts/import-school-deep.ts --new --apply --concurrency=3
+npx --yes tsx scripts/import-necta-results.ts --new --apply
+```
+
+Results on the 121 new profiles:
+- **87** have source gallery photos (hotlinked from school.co.tz — verified 200);
+  all have teacher/student counts where published; **38** have subjects and
+  combinations; facilities flags and fee strings are stored when present.
+- **77** schools received **307 NECTA CSEE/FTNA summary records** (2022–2025)
+  from `onlinesys.necta.go.tz`, using the centre number in their profile ID.
+  Summaries are centre-level only (GPA, division counts, total passed) with the
+  original NECTA URL — no student-level data.
+- The remaining schools had no such data published at the source; nothing was
+  invented for them.
+
 ## Verification
 - New profile pages return HTTP 200 with correct canonical and title:
   `/schools/school/tambaza-high-school`, `/schools/school/al-muntazir-islamic-seminary`,

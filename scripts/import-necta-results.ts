@@ -27,6 +27,9 @@ import { prisma } from '../src/lib/prisma';
 const exec = promisify(execFile);
 const APPLY = process.argv.includes('--apply');
 const LIMIT = Number(process.argv.find((a) => a.startsWith('--limit='))?.split('=')[1] || 0);
+// `--new` limits the run to the 121 profiles added on 20 Dec 2026.
+const NEW_ONLY = process.argv.includes('--new');
+const EXPANSION_AT = new Date('2026-12-20T09:00:00Z');
 const YEARS = [2022, 2023, 2024, 2025, 2026];
 const TYPES = ['csee', 'ftna'] as const;
 
@@ -90,7 +93,11 @@ function centreFromSource(sourceUrl: string): string | null {
 
 async function main() {
   let schools = await prisma.school.findMany({
-    where: { published: true, sourceUrl: { not: null } },
+    where: {
+      published: true,
+      sourceUrl: { not: null },
+      ...(NEW_ONLY ? { createdAt: { gte: EXPANSION_AT }, nectaResults: null } : {}),
+    },
     select: { id: true, name: true, sourceUrl: true },
     orderBy: { name: 'asc' },
   });

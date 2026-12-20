@@ -16,6 +16,10 @@ import { prisma } from '../src/lib/prisma';
 const exec = promisify(execFile);
 const APPLY = process.argv.includes('--apply');
 const LIMIT = Number(process.argv.find((a) => a.startsWith('--limit='))?.split('=')[1] || 0);
+// `--new` targets only the recently added profiles that have no deep data yet
+// (the original importer always writes a `facilities` JSON string).
+const NEW_ONLY = process.argv.includes('--new');
+const CONCURRENCY = Math.max(1, Math.min(4, Number(process.argv.find((a) => a.startsWith('--concurrency='))?.split('=')[1] || 3)));
 const BASE = 'https://www.school.co.tz';
 
 function decode(s: string): string {
@@ -158,23 +162,33 @@ function otherDetailsText(html: string): string {
 
 async function main() {
   let schools = await prisma.school.findMany({
-    where: { published: true, sourceUrl: { not: null } },
+    where: {
+      published: true,
+      sourceUrl: { not: null },
+      ...(NEW_ONLY ? { facilities: null } : {}),
+    },
     select: { id: true, name: true, sourceUrl: true },
     orderBy: { name: 'asc' },
   });
   if (LIMIT) schools = schools.slice(0, LIMIT);
-  console.log(`Deep-import ${schools.length} schools (${APPLY ? 'APPLY' : 'dry run'})`);
+  console.log(`Deep-import ${schools.length} schools (${APPLY ? 'APPLY' : 'dry run'}, concurrency ${CONCURRENCY})`);
 
   let done = 0, failed = 0;
-  for (const s of schools) {
-    const d = await deepOne(s.sourceUrl!);
-    if (!d) { console.log(`  [no id] ${s.name}`); failed++; continue; }
-    const j = (v: string | null) => v ? JSON.parse(v).length : 0;
-    console.log(`  ${s.name} | subjects:${j(d.subjects)} combos:${j(d.combinations)} teachers:${d.teachersCount} students:${d.studentsCount} ratio:${d.studentRatio} gallery:${j(d.gallery)} fees:${d.feePrimary || '-'}/${d.feeNursery || '-'}`);
-    if (APPLY) {
-      await prisma.school.update({ where: { id: s.id }, data: d });
-      done++;
+  for (let i = 0; i < schools.length; i += CONCURRENCY) {
+    const batch = schools.slice(i, i + CONCURRENCY);
+    const results = await Promise.all(batch.map((s) => deepOne(s.sourceUrl!)));
+    for (let j = 0; j < batch.length; j++) {
+      const s = batch[j];
+      const d = results[j];
+      if (!d) { console.log(`  [no id] ${s.name}`); failed++; continue; }
+      const jlen = (v: string | null) => v ? JSON.parse(v).length : 0;
+      console.log(`  ${s.name} | subjects:${jlen(d.subjects)} combos:${jlen(d.combinations)} teachers:${d.teachersCount} students:${d.studentsCount} ratio:${d.studentRatio} gallery:${jlen(d.gallery)} fees:${d.feePrimary || '-'}/${d.feeNursery || '-'}`);
+      if (APPLY) {
+        await prisma.school.update({ where: { id: s.id }, data: d });
+        done++;
+      }
     }
+    await new Promise((r) => setTimeout(r, 150));
   }
   console.log(APPLY ? `Deep-imported ${done}, failed ${failed}` : `Dry run — ${schools.length} ready`);
   await prisma.$disconnect();
