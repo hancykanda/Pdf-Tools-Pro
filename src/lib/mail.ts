@@ -41,17 +41,14 @@ export async function sendMail(to: string, subject: string, html: string): Promi
   }
 }
 
-// A flattened PNG on solid white is used instead of the transparent WebP
-// header logo: Gmail dark-mode made that one look like a black block, and
-// older Outlook does not render WebP at all.
-const LOGO_URL = 'https://zevpdf.com/branding/logo-email.png';
-
+// Pure text wordmark — no remote image, so it renders identically in every
+// mail client (including Gmail dark mode and older Outlook).
 const wrap = (title: string, body: string) =>
   `<div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#2a0a1a;padding:8px 0">` +
-  `<div style="padding:0 0 18px;text-align:center">` +
-  `<img src="${LOGO_URL}" width="156" alt="ZevPdf" style="display:inline-block;width:156px;height:auto;background:#ffffff;border:0;outline:none;text-decoration:none"/>` +
+  `<div style="padding:2px 0 16px;text-align:center">` +
+  `<div style="display:inline-block;color:#5c0632;font-family:Arial,Helvetica,sans-serif;font-size:34px;font-weight:900;letter-spacing:-2px;line-height:1">zevpdf</div>` +
+  `<div style="width:64px;height:3px;background:#c8a45c;margin:8px auto 0;border-radius:2px"></div>` +
   `</div>` +
-  `<div style="border-top:3px solid #c8a45c"></div>` +
   `<h2 style="color:#5c0632;margin:18px 0 10px;font-size:20px">${title}</h2><p style="font-size:14px;line-height:1.6">${body}</p>` +
   `<hr style="border:none;border-top:1px solid #ecd8e1;margin:24px 0"/>` +
   `<p style="font-size:12px;color:#8a6b7b">ZevPdf Schools · info@zevpdf.com</p></div>`;
