@@ -30,8 +30,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   };
   const examShort = short(exam, 40);
   const sizeKb = Math.max(0, Math.round((p.paperSize || 0) / 1024));
-  const title = `${p.subject} ${p.level} ${p.year}${examShort ? ` — ${examShort}` : ' Past Paper'}`;
-  const description = `${p.year} ${p.subject} past paper for ${p.level}${examShort ? ` — ${examShort}` : ''}. Download the PDF${p.markingSchemeUrl ? ' and marking scheme' : ''} free on ZevPdf${sizeKb ? ` · ${sizeKb} KB` : ''}.`;
+  const levelLabel = /^form/i.test(p.level) ? p.level : `Form ${p.level}`;
+  const title = `${p.subject} ${levelLabel} ${p.year} Past Paper${examShort ? ` — ${examShort}` : ''}`;
+  const description = `${p.year} ${p.subject} past paper for ${levelLabel}${examShort ? ` — ${examShort}` : ''}. Download the PDF${p.markingSchemeUrl ? ' and marking scheme' : ''} free on ZevPdf${sizeKb ? ` · ${sizeKb} KB` : ''}.`;
   return pageMetadata({
     title,
     description: description.slice(0, 160),

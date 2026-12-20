@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ type: str
   const path = `/sw/schools/${schoolTypeSlug(type)}/${regionToSlug(canonical)}`;
   const enPath = `/schools/${schoolTypeSlug(type)}/${regionToSlug(canonical)}`;
   return pageMetadata({
-    title: `${schoolTypeSw(type)} ${canonical} — orodha`,
+    title: `Shule za ${schoolTypeSw(type).toLowerCase()} ${canonical} — Orodha Kamili`,
     description: `Vinjari ${schoolTypeSw(type).toLowerCase()} ${summary.total} ${canonical}, Tanzania — wasifu, ada na matokeo ya NECTA yaliyochapishwa.`,
     path,
     locale: 'sw_TZ',

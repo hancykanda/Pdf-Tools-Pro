@@ -47,8 +47,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   }
   const label = examTypeLabel(rawType);
   return pageMetadata({
-    title: `${examForm(rawType)} Results ${year} — ${row.name}`,
-    description: `${row.name} ${label} results for ${year}. Centre GPA, grade and Division I breakdown from the published NECTA centre result.`,
+    title: `${row.name} — ${examForm(rawType)} Results ${year} | ZevPdf`,
+    description: `NECTA ${row.name} ${label} results for ${year}. Centre GPA, grade and Division I breakdown from the published NECTA centre result.`,
     path: `/schools/results/${year}/${rawType}/${school}`,
   });
 }

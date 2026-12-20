@@ -30,9 +30,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   ]);
   const ys = years.map((y) => y.year);
   const yearLabel = ys.length ? (ys.length === 1 ? String(ys[0]) : `${ys[ys.length - 1]}–${ys[0]}`) : '';
+  const mathsAlias = /mathematics/i.test(r.subject) ? ' (Maths)' : '';
   return pageMetadata({
-    title: `${r.subject} ${r.level} Past Papers — Free PDF`,
-    description: `Download ${count} ${r.subject} ${r.level} past papers${yearLabel ? ` (${yearLabel})` : ''} with marking schemes where available. Free PDFs on ZevPdf.`,
+    title: `${r.subject} ${r.level} Exam Papers PDF — Free Download`,
+    description: `Download ${count} ${r.subject}${mathsAlias} ${r.level} exam papers PDF${yearLabel ? ` (${yearLabel})` : ''}. Free to read and download on ZevPdf.`,
     path: `/past-papers/${r.ls}/${r.ss}`,
   });
 }
