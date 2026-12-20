@@ -169,6 +169,15 @@ export default async function SchoolDetailPage({ params, searchParams }: Params)
                 <a className="sc-share-wa is-apply" href={`/schools/school/${slug}?apply=1#school-tabs`}>
                   Apply now
                 </a>
+                {!s.ownerId && (
+                  <Link
+                    href={`/owner/claim?q=${encodeURIComponent(s.name)}`}
+                    className="sc-share-wa"
+                    title="School owners can claim and manage this profile"
+                  >
+                    <BadgeCheck className="h-4 w-4" /> Claim this profile
+                  </Link>
+                )}
               </div>
 
               {/* Features are shown once, inside the Basic Info tab */}

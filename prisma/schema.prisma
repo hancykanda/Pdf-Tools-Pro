@@ -471,6 +471,12 @@ model SchoolClaim {
   note         String?  @db.Text
   evidenceUrl  String?
   method       String?  // domain | manual
+  // Email ownership proof: a signed token emailed to the work address.
+  // Claims stay PENDING until the token is opened, even when the typed
+  // domain matches the school website (prevents self-declared ownership).
+  emailVerified     Boolean   @default(false)
+  verifyToken       String?   @unique
+  verifyTokenExpires DateTime?
   reviewerNote String?
   reviewedAt   DateTime?
   createdAt    DateTime @default(now())

@@ -18,6 +18,8 @@ export function ClaimButton({ slug, name, website }: Props) {
   const [workEmail, setWorkEmail] = useState('');
   const [phone, setPhone] = useState('');
   const [note, setNote] = useState('');
+  const [evidenceUrl, setEvidenceUrl] = useState('');
+  const [warning, setWarning] = useState<string | null>(null);
 
   const domain = website ? website.replace(/^https?:\/\//, '').replace(/^www\./, '').split('/')[0] : null;
 
@@ -29,10 +31,11 @@ export function ClaimButton({ slug, name, website }: Props) {
       const res = await fetch('/api/owner/claim', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ slug, role, workEmail, phone, note }),
+        body: JSON.stringify({ slug, role, workEmail, phone, note, evidenceUrl }),
       });
       const d = await res.json();
       if (!res.ok) throw new Error(d.error || 'Could not submit claim');
+      setWarning(d.warning || null);
       setResult(d.status === 'APPROVED' ? 'APPROVED' : 'PENDING');
       if (d.status === 'APPROVED') {
         router.refresh();
@@ -55,8 +58,9 @@ export function ClaimButton({ slug, name, website }: Props) {
           <p className="flex items-start gap-2 text-sm text-[#5c2a45]">
             <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#c8a45c]" />
             <span>
-              Claim submitted for review. We&apos;ll check your details and email you once “{name}” is verified. You can
-              track the status from your owner console.
+              Claim submitted. We sent a confirmation link to <strong>{workEmail}</strong> — open it to verify the address.
+              After that, matching school domains are approved instantly; others are reviewed by our team.
+              {warning ? ` ${warning}` : ''} You can track the status from your owner console.
             </span>
           </p>
         )}
@@ -81,7 +85,7 @@ export function ClaimButton({ slug, name, website }: Props) {
               <p className="text-sm font-bold text-[#2a0a1a]">Claim “{name}”</p>
               <p className="mt-0.5 text-xs text-[#8a6b7b]">
                 {domain
-                  ? `Use an email on @${domain} for instant verification. Other emails are reviewed by our team.`
+                  ? `Use an email on @${domain} for instant approval after confirming the link. Other emails are reviewed by our team.`
                   : 'We verify every claim manually. Use your official school email if you have one.'}
               </p>
             </div>
@@ -128,6 +132,16 @@ export function ClaimButton({ slug, name, website }: Props) {
                 value={note}
                 onChange={(e) => setNote(e.target.value)}
                 placeholder="e.g. school phone or registration number"
+                className="mt-1 w-full rounded-lg border border-[#dcc3cf] bg-white px-3 py-2 text-sm font-normal text-[#2a0a1a] focus:border-[#5c0632] focus:outline-none focus:ring-2 focus:ring-[#5c0632]/15"
+              />
+            </label>
+            <label className="block text-xs font-semibold text-[#5c2a45] sm:col-span-2">
+              Proof link (optional)
+              <input
+                type="url"
+                value={evidenceUrl}
+                onChange={(e) => setEvidenceUrl(e.target.value)}
+                placeholder="https://… (school letter, registration or staff page)"
                 className="mt-1 w-full rounded-lg border border-[#dcc3cf] bg-white px-3 py-2 text-sm font-normal text-[#2a0a1a] focus:border-[#5c0632] focus:outline-none focus:ring-2 focus:ring-[#5c0632]/15"
               />
             </label>

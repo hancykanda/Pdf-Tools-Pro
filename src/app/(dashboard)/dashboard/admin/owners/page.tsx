@@ -28,7 +28,8 @@ export default async function AdminOwnersPage() {
       where: { status: 'PENDING' },
       orderBy: { createdAt: 'asc' },
       select: {
-        id: true, role: true, workEmail: true, phone: true, note: true, createdAt: true,
+        id: true, role: true, workEmail: true, phone: true, note: true, evidenceUrl: true,
+        emailVerified: true, createdAt: true,
         school: { select: { name: true, slug: true, region: true, website: true, ownerId: true } },
         user: { select: { name: true, email: true } },
       },
@@ -88,6 +89,16 @@ export default async function AdminOwnersPage() {
                       <dt className="text-muted-foreground">Phone:</dt>
                       <dd className="font-medium">{c.phone || '—'}</dd>
                     </div>
+                    <div className="flex gap-1.5 sm:col-span-2">
+                      <dt className="text-muted-foreground">Email proof:</dt>
+                      <dd className="font-medium">{c.emailVerified ? 'Verified ✅' : 'Not verified'}</dd>
+                    </div>
+                    {c.evidenceUrl && (
+                      <div className="flex gap-1.5 sm:col-span-2">
+                        <dt className="text-muted-foreground">Evidence:</dt>
+                        <dd><a className="text-primary underline" href={c.evidenceUrl} target="_blank" rel="noopener noreferrer">Open proof link</a></dd>
+                      </div>
+                    )}
                     {c.note && (
                       <div className="flex gap-1.5 sm:col-span-2">
                         <dt className="text-muted-foreground">Note:</dt>

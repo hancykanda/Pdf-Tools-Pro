@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 import { getCurrentUser } from '@/lib/auth';
+import { claimStatusEmail, sendMail } from '@/lib/mail';
 
 export const dynamic = 'force-dynamic';
 
@@ -25,7 +26,11 @@ export async function POST(req: NextRequest) {
 
   const claim = await prisma.schoolClaim.findUnique({
     where: { id: claimId },
-    select: { id: true, schoolId: true, userId: true, status: true, school: { select: { ownerId: true, name: true } } },
+    select: {
+      id: true, schoolId: true, userId: true, status: true,
+      school: { select: { ownerId: true, name: true } },
+      user: { select: { email: true, name: true, role: true } },
+    },
   });
   if (!claim) return NextResponse.json({ error: 'Claim not found' }, { status: 404 });
   if (claim.status !== 'PENDING') return NextResponse.json({ error: 'This claim has already been reviewed' }, { status: 409 });
@@ -35,11 +40,20 @@ export async function POST(req: NextRequest) {
       where: { id: claim.id },
       data: { status: 'REJECTED', reviewedAt: new Date(), reviewerNote: note || null },
     });
+    const msg = claimStatusEmail(claim.school.name, 'REJECTED', note);
+    await sendMail(claim.user.email, msg.subject, msg.html);
     return NextResponse.json({ ok: true, status: 'REJECTED' });
   }
 
   if (claim.school.ownerId && claim.school.ownerId !== claim.userId) {
     return NextResponse.json({ error: 'This school is already owned by another account' }, { status: 409 });
+  }
+  const ownsAnother = await prisma.school.findFirst({
+    where: { ownerId: claim.userId, NOT: { id: claim.schoolId } },
+    select: { name: true },
+  });
+  if (ownsAnother) {
+    return NextResponse.json({ error: `This applicant already manages “${ownsAnother.name}”.` }, { status: 409 });
   }
 
   await prisma.$transaction([
@@ -51,6 +65,11 @@ export async function POST(req: NextRequest) {
       where: { id: claim.id },
       data: { status: 'APPROVED', reviewedAt: new Date(), reviewerNote: note || null },
     }),
+    // An approved teacher/student account becomes a school-owner account so
+    // the owner console is reachable (ADMIN keeps its role).
+    ...(claim.user.role === 'ADMIN'
+      ? []
+      : [prisma.user.update({ where: { id: claim.userId }, data: { role: 'SCHOOL_OWNER' } })]),
     // Any other pending claims for the same school are now moot.
     prisma.schoolClaim.updateMany({
       where: { schoolId: claim.schoolId, status: 'PENDING', NOT: { id: claim.id } },
@@ -58,5 +77,7 @@ export async function POST(req: NextRequest) {
     }),
   ]);
 
+  const msg = claimStatusEmail(claim.school.name, 'APPROVED', note);
+  await sendMail(claim.user.email, msg.subject, msg.html);
   return NextResponse.json({ ok: true, status: 'APPROVED' });
 }

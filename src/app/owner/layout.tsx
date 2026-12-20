@@ -14,7 +14,8 @@ export const metadata: Metadata = {
 export default async function OwnerLayout({ children }: { children: React.ReactNode }) {
   const user = await getCurrentUser();
   if (!user) redirect('/sign-in');
-  if (user.role !== 'SCHOOL_OWNER' && user.role !== 'ADMIN') redirect('/dashboard');
+  // Any signed-in user may reach the claim form; the individual owner pages
+  // below already check that the user actually owns a school.
 
   return (
     <div className="min-h-screen bg-[#fdf9fb] text-[#2a0a1a]">

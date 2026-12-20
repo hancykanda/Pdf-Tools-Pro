@@ -10,12 +10,12 @@ export const dynamic = 'force-dynamic';
 export default async function OwnerClaimPage({
   searchParams,
 }: {
-  searchParams: Promise<{ q?: string }>;
+  searchParams: Promise<{ q?: string; verify_error?: string; email_verified?: string }>;
 }) {
   const user = await getCurrentUser();
   if (!user) redirect('/sign-in');
 
-  const { q } = await searchParams;
+  const { q, verify_error, email_verified } = await searchParams;
   const query = (q || '').trim();
 
   const [schools, pendingClaims, owned] = await Promise.all([
@@ -38,7 +38,7 @@ export default async function OwnerClaimPage({
       where: { userId: user.id },
       orderBy: { createdAt: 'desc' },
       take: 5,
-      select: { id: true, status: true, createdAt: true, school: { select: { name: true, slug: true } } },
+      select: { id: true, status: true, createdAt: true, reviewerNote: true, emailVerified: true, school: { select: { name: true, slug: true } } },
     }),
     prisma.school.findFirst({ where: { ownerId: user.id }, select: { name: true, slug: true } }),
   ]);
@@ -52,6 +52,17 @@ export default async function OwnerClaimPage({
       </Link>
       <h1 className="font-display text-2xl font-bold text-[#2a0a1a]">Claim your school</h1>
       <p className="mt-1 text-[#5c2a45]">Search the directory by name, region or district, then request ownership of your listing.</p>
+
+      {email_verified && (
+        <p className="mt-4 rounded-xl border border-[#c8a45c]/40 bg-[#fdf6e7] p-3 text-sm text-[#6b4a1f]">
+          Email confirmed. A matching school domain is approved immediately; other claims go to our review queue.
+        </p>
+      )}
+      {verify_error && (
+        <p className="mt-4 rounded-xl border border-[#e3b7c4] bg-[#fdf1f4] p-3 text-sm text-[#9b1c45]">
+          That verification link could not be used ({verify_error}). Request a fresh claim below.
+        </p>
+      )}
 
       {owned && (
         <div className="mt-4 flex items-start gap-2 rounded-xl border border-[#c8a45c]/40 bg-[#fdf6e7] p-4 text-sm text-[#6b4a1f]">
@@ -89,18 +100,26 @@ export default async function OwnerClaimPage({
           <p className="text-xs font-bold uppercase tracking-wide text-[#8a6b7b]">Your claims</p>
           <div className="mt-2 space-y-2">
             {pendingClaims.map((c) => (
-              <div key={c.id} className="flex items-center justify-between gap-3 rounded-xl border border-[#ecd8e1] bg-white px-4 py-2.5 text-sm">
-                <span className="truncate font-semibold text-[#2a0a1a]">{c.school.name}</span>
-                {c.status === 'APPROVED' ? (
-                  <span className="inline-flex items-center gap-1 rounded-full bg-[#eaf6ee] px-2.5 py-1 text-xs font-semibold text-[#1f7a4d]">
-                    <BadgeCheck className="h-3.5 w-3.5" /> Approved
+              <div key={c.id} className="rounded-xl border border-[#ecd8e1] bg-white px-4 py-2.5 text-sm">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="truncate font-semibold text-[#2a0a1a]">{c.school.name}</span>
+                  <span className="flex shrink-0 items-center gap-2 text-xs">
+                    {c.emailVerified && <span className="text-[#1f7a4d]">Email verified</span>}
+                    {c.status === 'APPROVED' ? (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-[#eaf6ee] px-2.5 py-1 text-xs font-semibold text-[#1f7a4d]">
+                        <BadgeCheck className="h-3.5 w-3.5" /> Approved
+                      </span>
+                    ) : c.status === 'REJECTED' ? (
+                      <span className="rounded-full bg-[#fdecef] px-2.5 py-1 text-xs font-semibold text-[#b0243f]">Not approved</span>
+                    ) : (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-[#fdf6e7] px-2.5 py-1 text-xs font-semibold text-[#8a6a25]">
+                        <Clock className="h-3.5 w-3.5" /> Under review
+                      </span>
+                    )}
                   </span>
-                ) : c.status === 'REJECTED' ? (
-                  <span className="rounded-full bg-[#fdecef] px-2.5 py-1 text-xs font-semibold text-[#b0243f]">Not approved</span>
-                ) : (
-                  <span className="inline-flex items-center gap-1 rounded-full bg-[#fdf6e7] px-2.5 py-1 text-xs font-semibold text-[#8a6a25]">
-                    <Clock className="h-3.5 w-3.5" /> Under review
-                  </span>
+                </div>
+                {c.reviewerNote && (
+                  <p className="mt-1.5 text-xs text-[#8a6b7b]">Reviewer: {c.reviewerNote}</p>
                 )}
               </div>
             ))}
