@@ -10,6 +10,8 @@ import { useBranding } from '@/components/layout/Branding';
 import { Logo } from '@/components/layout/Logo';
 import logoHeader from '@/branding/logo-header.webp';
 import { AccountMenu } from "@/components/layout/AccountMenu";
+import { LanguageSwitcher, useLang } from "@/components/layout/LanguageSwitcher";
+
 import { Button } from '@/components/ui/button';
 import {
   DropdownMenu,
@@ -19,17 +21,17 @@ import {
 } from '@/components/ui/dropdown-menu';
 
 const navBefore = [
-  { name: 'PDF Tools', href: '/tools' },
-  { name: 'Past Papers', href: '/past-papers' },
-  { name: 'Notes', href: '/notes' },
+  { name: 'PDF Tools', key: 'nav.tools', href: '/tools' },
+  { name: 'Past Papers', key: 'nav.papers', href: '/past-papers' },
+  { name: 'Notes', key: 'nav.notes', href: '/notes' },
 ];
 const booksMenu = [
-  { name: 'Books', href: '/books' },
-  { name: 'Books Analysis', href: '/books-analysis' },
+  { name: 'Books', key: 'nav.books', href: '/books' },
+  { name: 'Books Analysis', key: 'nav.analysis', href: '/books-analysis' },
 ];
 const navAfter = [
-  { name: 'Schools', href: '/schools' },
-  { name: 'Contact', href: '/contact' },
+  { name: 'Schools', key: 'nav.schools', href: '/schools' },
+  { name: 'Contact', key: 'nav.contact', href: '/contact' },
 ];
 const allMobileLinks = [...navBefore, ...booksMenu, ...navAfter];
 
@@ -37,6 +39,7 @@ const navBtn = 'px-3 text-sm font-semibold text-[#3a2030] hover:text-[#5c0632] h
 
 export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { t } = useLang();
 
   const brand = useBranding();
   const logoSrc = brand.siteLogoLightUrl || brand.siteLogoUrl;
@@ -61,14 +64,14 @@ export default function SiteHeader() {
           <nav className="hidden items-center gap-0.5 lg:flex">
             {navBefore.map((link) => (
               <Button key={link.name} asChild variant="ghost" className={navBtn}>
-                <Link href={link.href}>{link.name}</Link>
+                <Link href={link.href}>{t(link.key ?? '')}</Link>
               </Button>
             ))}
 
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <Button variant="ghost" className={`${navBtn} gap-1`}>
-                  Books <ChevronDown className="h-3.5 w-3.5" />
+                  {t('nav.books')} <ChevronDown className="h-3.5 w-3.5" />
                 </Button>
               </DropdownMenuTrigger>
               <DropdownMenuContent align="start" className="min-w-[190px] border-[#ecd8e1]">
@@ -84,7 +87,7 @@ export default function SiteHeader() {
 
             {navAfter.map((link) => (
               <Button key={link.name} asChild variant="ghost" className={navBtn}>
-                <Link href={link.href}>{link.name}</Link>
+                <Link href={link.href}>{t(link.key ?? '')}</Link>
               </Button>
             ))}
           </nav>
@@ -94,20 +97,23 @@ export default function SiteHeader() {
             <Button asChild variant="ghost" size="icon" aria-label="Search" className="text-[#5c2a45] hover:bg-[#fbf2f5] hover:text-[#5c0632]">
               <Link href="/search"><Search className="h-5 w-5" /></Link>
             </Button>
+            <LanguageSwitcher compact />
+            <Button asChild variant="ghost" size="icon" aria-label="Search" className="hidden">
+            </Button>
             {isSignedIn ? (
               <div className="flex items-center gap-2.5">
                 <Button asChild className="bg-[#5c0632] font-bold hover:bg-[#450425]">
-                  <Link href="/dashboard"><LayoutDashboard className="h-4 w-4" /> Dashboard</Link>
+                  <Link href="/dashboard"><LayoutDashboard className="h-4 w-4" /> {t('auth.dashboard')}</Link>
                 </Button>
                 <AccountMenu />
               </div>
             ) : (
               <>
                 <Button asChild variant="ghost" className="font-semibold text-[#3a2030] hover:bg-[#fbf2f5] hover:text-[#5c0632]">
-                  <Link href="/sign-in">Log in</Link>
+                  <Link href="/sign-in">{t('auth.login')}</Link>
                 </Button>
                 <Button asChild className="bg-[#5c0632] font-bold shadow-sm hover:bg-[#450425]">
-                  <Link href="/sign-up">Sign up free</Link>
+                  <Link href="/sign-up">{t('auth.signup')}</Link>
                 </Button>
               </>
             )}
@@ -154,7 +160,7 @@ export default function SiteHeader() {
               {isSignedIn ? (
                 <div className="space-y-2">
                   <Button asChild className="mt-2 w-full bg-[#5c0632] font-bold hover:bg-[#450425]" onClick={() => setMobileOpen(false)}>
-                    <Link href="/dashboard"><LayoutDashboard className="h-4 w-4" /> Dashboard</Link>
+                    <Link href="/dashboard"><LayoutDashboard className="h-4 w-4" /> {t('auth.dashboard')}</Link>
                   </Button>
                   <div className="flex justify-center"><AccountMenu /></div>
                 </div>
@@ -169,7 +175,7 @@ export default function SiteHeader() {
                     Log in
                   </Link>
                   <Button asChild className="mt-2 w-full bg-[#5c0632] font-bold hover:bg-[#450425]" onClick={() => setMobileOpen(false)}>
-                    <Link href="/sign-up">Sign up free</Link>
+                    <Link href="/sign-up">{t('auth.signup')}</Link>
                   </Button>
                 </>
               )}
