@@ -397,6 +397,7 @@ model School {
   type          String   // Nursery & Primary | Secondary | Vocational | University | International | Boarding | Religious
   country       String   @default("Tanzania") // country of the directory entry
   examBoard     String?  // national exam body, where published by the source
+  examResults   String?  @db.LongText // JSON of centre-level exam summaries from the source
   videos        String?  @db.Text // JSON array of source video URLs (never invented)
   region        String
   district      String?
