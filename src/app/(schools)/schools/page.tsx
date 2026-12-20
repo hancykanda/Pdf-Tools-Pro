@@ -8,11 +8,12 @@ import { SchoolCard } from '@/components/schools/SchoolCard';
 import { RecentSchoolsCarousel } from '@/components/schools/RecentSchoolsCarousel';
 import { cookies } from 'next/headers';
 import { getCurrentShortlist } from '@/lib/shortlist';
+import { prisma } from '@/lib/prisma';
 import { getRecommendations, parseViewed, VIEWED_COOKIE } from '@/lib/personalize';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Find Schools in Tanzania by Level and Region',
-  description: 'Explore nurseries, primary, secondary, vocational schools, colleges and universities across Tanzania — all in one place.',
+  title: 'Find Schools in Tanzania & Across Africa',
+  description: 'Explore nurseries, primary, secondary and vocational schools in Tanzania, Kenya, Nigeria, South Africa, Morocco and more — all in one place.',
   path: '/schools',
   languages: { en: '/schools', sw: '/sw/schools', 'x-default': '/schools' },
 });
@@ -40,7 +41,7 @@ const catIcons: Record<string, React.ReactNode> = {
 export const dynamic = 'force-dynamic';
 
 export default async function SchoolsHomePage() {
-  const [featured, counts, regions, topRated, recent, cookieStore, shortlist] = await Promise.all([
+  const [featured, counts, regions, topRated, recent, cookieStore, shortlist, countryCounts] = await Promise.all([
     getFeaturedSchools(6),
     getCountsByType(),
     getRegions(),
@@ -48,6 +49,7 @@ export default async function SchoolsHomePage() {
     getRecentSchools(8),
     cookies(),
     getCurrentShortlist(),
+    prisma.school.groupBy({ by: ['country'], where: { published: true }, _count: true, orderBy: { _count: { country: 'desc' } } }).catch(() => []),
   ]);
   const viewed = parseViewed(cookieStore.get(VIEWED_COOKIE)?.value);
   const recommended = await getRecommendations({
@@ -140,6 +142,31 @@ export default async function SchoolsHomePage() {
           </div>
         </div>
       </section>
+
+      {countryCounts.length > 0 && (
+        <section className="sc-section sc-section-light">
+          <div className="sc-inner">
+            <div className="sc-section-header">
+              <p className="sc-label">Beyond Tanzania</p>
+              <h2 className="sc-title">Browse by Country</h2>
+              <p className="sc-sub">School directories we have verified from public sources.</p>
+            </div>
+            <div className="sc-cat-grid">
+              {countryCounts.slice(0, 12).map((c) => (
+                <Link key={c.country} href={`/schools/country/${schoolTypeSlug(c.country)}`} className="sc-cat-card">
+                  <div className="sc-cat-icon">🌍</div>
+                  <div className="sc-cat-body">
+                    <p className="sc-cat-name">{c.country}</p>
+                    <p className="sc-cat-count">{c._count.toLocaleString()} schools</p>
+                  </div>
+                  <ArrowRight className="sc-cat-arrow h-5 w-5" />
+                </Link>
+              ))}
+            </div>
+            <p style={{ marginTop: 16 }}><Link href="/schools/country" className="sc-auth-link">See all countries →</Link></p>
+          </div>
+        </section>
+      )}
 
       <div className="sc-inner">
         <Link href="/schools/verified" className="sc-verified-band">
