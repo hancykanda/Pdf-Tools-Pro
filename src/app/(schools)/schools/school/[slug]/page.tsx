@@ -156,7 +156,7 @@ export default async function SchoolDetailPage({ params, searchParams }: Params)
                     {s.verified && <span className="school-badge verified"><BadgeCheck className="h-3.5 w-3.5" /> Verified</span>}
                     {s.sponsoredUntil && s.sponsoredUntil > new Date() && <span className="school-badge sponsored">Sponsored</span>}
                   </h1>
-                  <p className="school-profile-loc"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}</p>
+                  <p className="school-profile-loc"><MapPin className="h-4 w-4" /> {s.region}{s.district ? `, ${s.district}` : ''}{s.country !== 'Tanzania' ? `, ${s.country}` : ''}</p>
                 </div>
               </div>
 
@@ -177,6 +177,11 @@ export default async function SchoolDetailPage({ params, searchParams }: Params)
                   >
                     <BadgeCheck className="h-4 w-4" /> Claim this profile
                   </Link>
+                )}
+                {s.sourceUrl && (
+                  <a className="sc-share-wa" href={s.sourceUrl} target="_blank" rel="noopener noreferrer" title="Public source of this listing">
+                    Source ↗
+                  </a>
                 )}
               </div>
 

@@ -18,7 +18,8 @@
     "seo:gsc": "npx --yes tsx scripts/seo/gsc.ts",
     "seo:score": "npx --yes tsx scripts/seo/score.ts",
     "seo:generate": "npx --yes tsx scripts/seo/generate.ts",
-    "seo:daily": "npx --yes tsx scripts/seo/daily.ts"
+    "seo:daily": "npx --yes tsx scripts/seo/daily.ts",
+    "jobs:ingest": "npx --yes tsx scripts/jobs/ingest.ts"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1184.0",

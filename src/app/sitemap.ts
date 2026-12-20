@@ -30,11 +30,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages = [
     '/schools/match', '/schools/rankings', '/schools/results', '/schools/verified', '/schools/badge', '/schools/compare', '/', '/past-papers', '/notes', '/books', '/books-analysis', '/tools',
     '/pricing', '/about', '/contact', '/faq', '/privacy', '/terms',
-    '/cookies', '/disclaimer', '/blog', '/schools', '/learn',
+    '/cookies', '/disclaimer', '/blog', '/schools', '/learn', '/jobs',
   ];
-
   // Real lastmod dates from the database — no `new Date()` fabricated freshness.
-  const [latestPaper, latestResource, papers, resources, schools, resultSchools, articles] = await Promise.all([
+  const [latestPaper, latestResource, papers, resources, schools, resultSchools, articles, countryRows] = await Promise.all([
     prisma.pastPaper.aggregate({ _max: { updatedAt: true } }).catch(() => ({ _max: { updatedAt: null } })),
     prisma.resource.aggregate({ _max: { updatedAt: true } }).catch(() => ({ _max: { updatedAt: null } })),
     prisma.pastPaper.findMany({
@@ -66,10 +65,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       orderBy: { updatedAt: 'desc' },
       take: 5000,
     }).catch(() => []),
+    prisma.school.groupBy({ by: ['country'], where: { published: true }, _max: { updatedAt: true } }).catch(() => []),
   ]);
 
   const paperLastmod = latestPaper._max.updatedAt ?? STATIC_LASTMOD;
   const resourceLastmod = latestResource._max.updatedAt ?? STATIC_LASTMOD;
+
+  const jobs = await prisma.job.findMany({
+    where: { postedAt: { gte: new Date(Date.now() - 30 * 864e5) } },
+    select: { slug: true, postedAt: true },
+    orderBy: { postedAt: 'desc' },
+    take: 500,
+  }).catch(() => []);
 
   const [locationPaths, resultYears] = await Promise.all([
     getLocationPaths().catch(() => []),
@@ -132,6 +139,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry('/sw/schools/region', STATIC_LASTMOD, 'weekly', 0.6),
     ...swPaths,
     entry('/schools/for-schools', STATIC_LASTMOD, 'monthly', 0.5),
+    entry('/schools/country', STATIC_LASTMOD, 'weekly', 0.6),
+    ...countryRows.map((r) => entry(`/schools/country/${slugify(r.country)}`, r._max.updatedAt ?? STATIC_LASTMOD, 'weekly', 0.65)),
     ...schools.map((s) => entry(`/schools/school/${s.slug}`, s.updatedAt, 'monthly', 0.6)),
     ...locationPaths.map((p) => entry(p.path, p.lastModified, 'weekly', 0.65)),
     ...perSchoolResultPages,
@@ -142,5 +151,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (y.acsee > 0) rows.push(entry(`/schools/results/${y.year}/acsee`, STATIC_LASTMOD, 'daily', 0.75));
       return rows;
     }),
+    ...jobs.map((j) => entry(`/jobs/${j.slug}`, j.postedAt, 'monthly', 0.5)),
   ];
 }

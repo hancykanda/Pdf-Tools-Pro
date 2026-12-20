@@ -18,6 +18,7 @@ const primary = [
 const resources = [
   { href: '/schools/results', label: 'NECTA Results', note: 'Results by year, exam and school' },
   { href: '/schools/rankings', label: 'School Rankings', note: 'Compare real NECTA performance' },
+  { href: '/schools/country', label: 'Countries', note: 'Schools across Africa' },
   { href: '/schools/shortlist', label: 'Saved Shortlist', note: 'Schools you saved, ready to apply' },
   { href: 'https://zevpdf.com/past-papers', label: 'Past Papers & Answers', note: 'NECTA papers for every class' },
   { href: 'https://zevpdf.com/notes', label: 'Notes & Books', note: 'Study notes and TIE books' },

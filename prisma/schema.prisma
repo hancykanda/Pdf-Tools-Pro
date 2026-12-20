@@ -395,6 +395,9 @@ model School {
   slug          String   @unique
   name          String
   type          String   // Nursery & Primary | Secondary | Vocational | University | International | Boarding | Religious
+  country       String   @default("Tanzania") // country of the directory entry
+  examBoard     String?  // national exam body, where published by the source
+  videos        String?  @db.Text // JSON array of source video URLs (never invented)
   region        String
   district      String?
   address       String?
@@ -453,8 +456,32 @@ model School {
 
   @@index([published, type])
   @@index([published, region])
+  @@index([published, country])
+  @@index([country, type])
   @@index([featured, published])
   @@index([ownerId])
+}
+
+model Job {
+  id            String   @id @default(cuid())
+  slug          String   @unique
+  sourceKey     String   @unique // source:externalId — prevents duplicates on re-run
+  title         String
+  company       String
+  location      String
+  country       String   @default("Worldwide")
+  category      String?
+  employmentType String?
+  salary        String?
+  description   String   @db.Text
+  applyUrl      String
+  sourceUrl     String
+  source        String   // Remotive | Remote OK
+  postedAt      DateTime
+  createdAt     DateTime @default(now())
+
+  @@index([postedAt])
+  @@index([country, postedAt])
 }
 
 /// A request from a school owner to manage a school profile.
