@@ -118,32 +118,42 @@ async function main() {
   }
   writeFileSync(MAP_FILE, JSON.stringify(map, null, 1));
 
-  // Relink every school field using the completed map.
+  // Relink every school field using the completed map. Mutate ONE parsed copy
+  // per field — rebuilding from the original snapshot per ref used to drop
+  // earlier replacements in the same gallery/facilities array.
   let updated = 0;
   for (const s of schools) {
     const data: Record<string, string | null> = {};
+    const gallery = JSON.parse(s.gallery || '[]') as string[];
+    const facilities = JSON.parse(s.facilities || '{}') as Record<string, string[]>;
+    let galleryChanged = false;
+    let facilitiesChanged = false;
     for (const ref of imageUrls(s)) {
       const next = map[ref.url];
-      if (!next) continue;
+      if (!next || next === ref.url) continue;
       if (ref.field === 'logoUrl') data.logoUrl = next;
       if (ref.field === 'coverUrl') data.coverUrl = next;
-      if (ref.field === 'gallery') {
-        const g = JSON.parse(s.gallery || '[]') as string[];
-        if (g[ref.index!] === ref.url) g[ref.index!] = next;
-        data.gallery = JSON.stringify(g);
+      if (ref.field === 'gallery' && gallery[ref.index!] === ref.url) {
+        gallery[ref.index!] = next;
+        galleryChanged = true;
       }
-      if (ref.field === 'facilities') {
-        const f = JSON.parse(s.facilities || '{}') as Record<string, string[]>;
-        if (f[ref.group!]?.[ref.index!] === ref.url) f[ref.group!][ref.index!] = next;
-        data.facilities = JSON.stringify(f);
+      if (ref.field === 'facilities' && facilities[ref.group!]?.[ref.index!] === ref.url) {
+        facilities[ref.group!][ref.index!] = next;
+        facilitiesChanged = true;
       }
     }
+    if (galleryChanged) data.gallery = JSON.stringify(gallery);
+    if (facilitiesChanged) data.facilities = JSON.stringify(facilities);
     if (Object.keys(data).length) {
       await prisma.school.update({ where: { id: s.id }, data });
       updated++;
     }
   }
-  const remaining = schools.flatMap(imageUrls).filter((r) => !map[r.url] && !/r2\.dev|zevpdf\.com/i.test(r.url)).length;
+  const fresh = await prisma.school.findMany({
+    where: { published: true },
+    select: { id: true, slug: true, logoUrl: true, coverUrl: true, gallery: true, facilities: true, description: true },
+  });
+  const remaining = fresh.flatMap(imageUrls).filter((r) => !/r2\.dev|zevpdf\.com/i.test(r.url)).length;
   console.log(`[images] migrated ${Object.keys(map).length} URLs | relinked ${updated} schools | remaining external refs ${remaining}`);
   await prisma.$disconnect();
 }
