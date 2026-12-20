@@ -8,4 +8,4 @@ Disallow: /sign-in
 Disallow: /sign-up
 Disallow: /schools/search
 
-Sitemap: https://zevpdf.com/sitemap.xml
+Sitemap: https://zevpdf.com/sitemap-index.xml
