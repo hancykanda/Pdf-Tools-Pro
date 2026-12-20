@@ -41,15 +41,15 @@ export async function sendMail(to: string, subject: string, html: string): Promi
   }
 }
 
-// Email clients do not load site CSS/favicons: the logo must be an <img> with
-// an absolute HTTPS URL and explicit width/alt (works in Gmail, Outlook, Apple
-// Mail). The public asset is immutable-cached and already live.
-const LOGO_URL = 'https://zevpdf.com/branding/logo-header.webp';
+// A flattened PNG on solid white is used instead of the transparent WebP
+// header logo: Gmail dark-mode made that one look like a black block, and
+// older Outlook does not render WebP at all.
+const LOGO_URL = 'https://zevpdf.com/branding/logo-email.png';
 
 const wrap = (title: string, body: string) =>
   `<div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#2a0a1a;padding:8px 0">` +
   `<div style="padding:0 0 18px;text-align:center">` +
-  `<img src="${LOGO_URL}" width="140" alt="ZevPdf" style="display:inline-block;width:140px;height:auto;border:0;outline:none;text-decoration:none"/>` +
+  `<img src="${LOGO_URL}" width="156" alt="ZevPdf" style="display:inline-block;width:156px;height:auto;background:#ffffff;border:0;outline:none;text-decoration:none"/>` +
   `</div>` +
   `<div style="border-top:3px solid #c8a45c"></div>` +
   `<h2 style="color:#5c0632;margin:18px 0 10px;font-size:20px">${title}</h2><p style="font-size:14px;line-height:1.6">${body}</p>` +
