@@ -29,8 +29,9 @@ export function isPhoneish(value: string): boolean {
 /** Stable, non-reversible client identifier for abuse control (no raw IPs stored). */
 export async function clientHash(): Promise<string> {
   const h = await headers();
-  const forwarded = h.get('x-forwarded-for') ?? '';
-  const ip = forwarded.split(',')[0]?.trim() || h.get('x-real-ip') || 'unknown';
+  // `x-real-ip` is overwritten by our nginx proxy (`$remote_addr`), so it is
+  // trustworthy; XFF's first entry is client-controlled and spoofable.
+  const ip = h.get('x-real-ip')?.trim() || h.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown';
   const ua = h.get('user-agent') ?? '';
   return createHash('sha256').update(`${ip}|${ua}|${process.env.BETTER_AUTH_SECRET ?? ''}`).digest('hex').slice(0, 24);
 }

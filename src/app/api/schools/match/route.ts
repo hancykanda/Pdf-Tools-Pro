@@ -14,13 +14,15 @@ const RL_MAX = 20;
 const buckets = new Map<string, { count: number; reset: number }>();
 
 function clientIp(req: NextRequest): string {
+  // `x-real-ip` is set by our nginx proxy to `$remote_addr` (overwritten on
+  // every hop) so it cannot be spoofed; XFF's first entry is client-controlled.
+  const real = req.headers.get('x-real-ip');
+  if (real && real.trim()) return real.trim().replace(/:\d+$/, '');
   const xff = req.headers.get('x-forwarded-for');
   if (xff) {
-    const first = xff.split(',')[0]?.trim();
-    if (first) return first.replace(/:\d+$/, '');
+    const last = xff.split(',').pop()?.trim();
+    if (last) return last.replace(/:\d+$/, '');
   }
-  const real = req.headers.get('x-real-ip');
-  if (real) return real.trim().replace(/:\d+$/, '');
   return 'anon';
 }
 

@@ -3,6 +3,7 @@ import { cookies } from 'next/headers';
 import { randomUUID } from 'crypto';
 import { prisma } from '@/lib/prisma';
 import { auth } from '@/lib/auth';
+import { clientIp, rateLimitN } from '@/lib/ratelimit';
 
 export const dynamic = 'force-dynamic';
 
@@ -62,6 +63,12 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ slu
   const score = Number(body.score);
   if (!Number.isInteger(score) || score < 1 || score > 5) {
     return NextResponse.json({ error: 'score must be an integer 1–5' }, { status: 400 });
+  }
+  // Per-real-IP cap (10 submissions / 10 min): stops cookie-clearing vote
+  // stuffing and comment spam without hurting genuine users. Fail-open on
+  // Redis errors so a Redis blip can't break rating entirely.
+  if (!(await rateLimitN(`rating:${clientIp(req)}`, 10, 10 * 60 * 1000))) {
+    return NextResponse.json({ error: 'Too many ratings from this connection. Please try again later.' }, { status: 429 });
   }
   const comment =
     typeof body.comment === 'string' && body.comment.trim()

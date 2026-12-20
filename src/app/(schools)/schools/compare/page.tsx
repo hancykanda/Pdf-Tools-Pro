@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     description: 'Compare fees, ratings, NECTA results, boarding, transport and contact details for up to four Tanzanian schools.',
     path: '/schools/compare',
   }),
-  robots: { index: false, follow: false },
 };
 
 function arr(raw: string | null): string[] {

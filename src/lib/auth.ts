@@ -41,6 +41,15 @@ function isBcryptHash(hash: string): boolean {
 
 export const auth = betterAuth({
   database: prismaAdapter(prisma, { provider: "mysql" }),
+  advanced: {
+    // nginx overwrites `x-real-ip` with the connecting client's address on
+    // every hop, so it is trustworthy for per-IP rate limiting. Default
+    // (`x-forwarded-for`) is client-spoofable here and left the rate limiter
+    // on a single shared per-path bucket (see pm2 warning).
+    ipAddress: {
+      ipAddressHeaders: ["x-real-ip"],
+    },
+  },
   secret:
     process.env.BETTER_AUTH_SECRET ??
     (process.env.NODE_ENV === "production" ? undefined : "dev-only-insecure-secret-change-me"),

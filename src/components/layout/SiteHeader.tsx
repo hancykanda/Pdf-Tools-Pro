@@ -9,7 +9,7 @@ import { authClient } from "@/lib/auth-client";
 import { useBranding } from '@/components/layout/Branding';
 import { Logo } from '@/components/layout/Logo';
 import logoHeader from '@/branding/logo-header.webp';
-import { UserButton } from "@daveyplate/better-auth-ui";
+import { AccountMenu } from "@/components/layout/AccountMenu";
 import { Button } from '@/components/ui/button';
 import {
   DropdownMenu,
@@ -99,7 +99,7 @@ export default function SiteHeader() {
                 <Button asChild className="bg-[#5c0632] font-bold hover:bg-[#450425]">
                   <Link href="/dashboard"><LayoutDashboard className="h-4 w-4" /> Dashboard</Link>
                 </Button>
-                <UserButton />
+                <AccountMenu />
               </div>
             ) : (
               <>
@@ -156,7 +156,7 @@ export default function SiteHeader() {
                   <Button asChild className="mt-2 w-full bg-[#5c0632] font-bold hover:bg-[#450425]" onClick={() => setMobileOpen(false)}>
                     <Link href="/dashboard"><LayoutDashboard className="h-4 w-4" /> Dashboard</Link>
                   </Button>
-                  <div className="flex justify-center"><UserButton /></div>
+                  <div className="flex justify-center"><AccountMenu /></div>
                 </div>
               ) : (
                 <>

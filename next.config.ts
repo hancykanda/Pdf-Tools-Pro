@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Don't advertise the framework in response headers (audit: low-severity
+  // fingerprinting; nginx' Permissions-Policy/HSTS already cover the rest).
+  poweredByHeader: false,
   // Emit `.next/standalone` so the Dockerfile runner stage can copy a
   // self-contained server bundle (`COPY --from=builder /app/.next/standalone ./`).
   output: "standalone",

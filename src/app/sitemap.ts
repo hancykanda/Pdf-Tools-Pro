@@ -28,7 +28,7 @@ function entry(path: string, lastModified: Date, changeFrequency: MetadataRoute.
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages = [
-    '/schools/match', '/schools/rankings', '/schools/results', '/schools/verified', '/schools/badge', '/', '/past-papers', '/notes', '/books', '/books-analysis', '/tools',
+    '/schools/match', '/schools/rankings', '/schools/results', '/schools/verified', '/schools/badge', '/schools/compare', '/', '/past-papers', '/notes', '/books', '/books-analysis', '/tools',
     '/pricing', '/about', '/contact', '/faq', '/privacy', '/terms',
     '/cookies', '/disclaimer', '/blog', '/schools', '/learn',
   ];

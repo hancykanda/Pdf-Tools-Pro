@@ -1,9 +1,10 @@
 /**
  * Exam header OCR + safe-zone detection.
  *
- * - `ocrHeaderText` crops the detected header band with sharp and runs
- *   `node-tesseract-ocr` (the project's chosen OCR lib) on that crop only — this
- *   is more reliable than node-tesseract-ocr's own (broken) `rectangle` option.
+ * - `ocrHeaderText` crops the detected header band with sharp and runs the
+ *   `tesseract` CLI directly (spawned with an argv array + stdin, never a
+ *   shell string) on that crop only. This replaces `node-tesseract-ocr`,
+ *   which had an unsanitised-parameter command-injection advisory (no fix).
  * - `detectSafeZone` runs tesseract in TSV mode (same engine) and reads
  *   line-level bounding boxes so we can locate the header/body boundary by the
  *   first large horizontal whitespace gap / rule line (no pixel decoding needed).
@@ -11,7 +12,7 @@
  * Both operate on the rasterized page-1 PNG produced by `pdfToImages`.
  */
 import sharp from 'sharp';
-import { recognize } from 'node-tesseract-ocr';
+import { runCommand } from '@/lib/cli';
 
 export interface LineBox {
   left: number;
@@ -52,8 +53,15 @@ export async function ocrHeaderText(
       .png()
       .toBuffer();
 
-    const text = await recognize(cropped, { lang: 'eng', oem: 1, psm: 6 });
-    return text.replace(/\s+/g, ' ').trim();
+    // Direct CLI: argv array + stdin buffer means no shell interpolation.
+    // `lang` is a fixed constant; user data never reaches the command line.
+    const res = await runCommand(
+      'tesseract',
+      ['stdin', 'stdout', '-l', 'eng', '--oem', '1', '--psm', '6'],
+      { inputBuffer: cropped, timeoutMs: 60_000 },
+    );
+    if (res.code !== 0) throw new Error(res.stderr.trim() || `tesseract exited ${res.code}`);
+    return res.stdout.replace(/\s+/g, ' ').trim();
   } catch (err) {
     console.error('[exam-editor] OCR failed:', err);
     return '';

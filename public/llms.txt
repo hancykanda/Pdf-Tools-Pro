@@ -1,0 +1,19 @@
+# zevpdf.com — for AI crawlers and assistants
+
+ZevPdf is a free education and PDF-tools website for Tanzanian students and teachers.
+
+## Main sections
+- NECTA past papers (Form 1–6, PSLE, CSEE, ACSEE): /past-papers
+- Study notes and TIE book analyses: /notes, /books, /books-analysis
+- Free online PDF tools (merge, split, compress, convert, OCR, sign): /tools
+- SEO study guides: /learn
+- Tanzania schools directory (profiles, regions, districts, NECTA results): /schools
+- Kiswahili interface: /sw/schools
+
+## Facts and sources
+- School facts come from school.co.tz and published NECTA results; pages state their methodology.
+- We do not invent statistics or ratings. Unrated schools are marked "Not rated yet".
+- Machine-readable index: /sitemap.xml
+- Crawl policy: /robots.txt
+
+Contact: info@zevpdf.com

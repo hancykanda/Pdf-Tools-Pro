@@ -1,4 +1,5 @@
 import { RoleSignIn } from '@/components/auth/RoleSignIn';
+import { AuthUIProviderClient } from '@/components/auth/AuthUIProviderClient';
 
 export const metadata = {
   title: 'Sign in — ZevPdf',
@@ -6,5 +7,5 @@ export const metadata = {
 };
 
 export default function SignInPage() {
-  return <RoleSignIn />;
+  return <AuthUIProviderClient><RoleSignIn /></AuthUIProviderClient>;
 }
