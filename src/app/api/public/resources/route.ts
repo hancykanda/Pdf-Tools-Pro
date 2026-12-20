@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { SITE_URL } from '@/lib/seo';
 import { prisma } from '@/lib/prisma';
 
 export const dynamic = 'force-dynamic';
@@ -65,7 +66,7 @@ export async function GET(request: NextRequest) {
     res.headers.set('X-Total-Pages', String(totalPages));
     res.headers.set('X-Page', String(body.page));
     res.headers.set('X-Per-Page', String(PAGE_SIZE));
-    const baseUrl = new URL(request.url).origin + '/resources';
+    const baseUrl = SITE_URL + '/resources';
     const linkParts: string[] = [];
     if (body.page > 1) {
       const prevParams = new URLSearchParams();

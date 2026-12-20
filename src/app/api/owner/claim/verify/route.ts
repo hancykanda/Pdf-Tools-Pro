@@ -4,6 +4,11 @@ import { claimStatusEmail, sendMail } from '@/lib/mail';
 
 export const dynamic = 'force-dynamic';
 
+// Behind the nginx proxy `req.url` can be the internal localhost:3001 URL;
+// always redirect visitors to the public canonical domain.
+const SITE = 'https://zevpdf.com';
+const toSite = (path: string) => NextResponse.redirect(new URL(path, SITE));
+
 /**
  * Email proof for a school ownership claim. The token is emailed to the
  * applicant's work address; opening this link is what actually grants trust.
@@ -12,7 +17,7 @@ export const dynamic = 'force-dynamic';
 export async function GET(req: NextRequest) {
   const token = req.nextUrl.searchParams.get('token')?.trim() || '';
   const fail = (reason: string) =>
-    NextResponse.redirect(new URL(`/owner/claim?verify_error=${encodeURIComponent(reason)}`, req.url));
+    toSite(`/owner/claim?verify_error=${encodeURIComponent(reason)}`);
 
   if (!token || !/^[a-f0-9]{48}$/.test(token)) return fail('invalid-link');
 
@@ -29,7 +34,7 @@ export async function GET(req: NextRequest) {
 
   // Idempotent: re-opening an already verified link is harmless.
   if (claim.emailVerified) {
-    return NextResponse.redirect(new URL('/owner?verified=1', req.url));
+    return toSite('/owner?verified=1');
   }
   if (claim.verifyTokenExpires && claim.verifyTokenExpires < new Date()) return fail('expired');
   if (claim.status !== 'PENDING') return fail('already-reviewed');
@@ -66,5 +71,5 @@ export async function GET(req: NextRequest) {
     await sendMail(claim.user.email || claim.workEmail, msg.subject, msg.html);
   }
 
-  return NextResponse.redirect(new URL(shouldApprove ? '/owner?verified=1' : '/owner/claim?email_verified=1', req.url));
+  return toSite(shouldApprove ? '/owner?verified=1' : '/owner/claim?email_verified=1');
 }
