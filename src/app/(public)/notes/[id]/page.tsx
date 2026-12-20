@@ -16,11 +16,12 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const r = await prisma.resource.findUnique({ where: { id }, select: { title: true, subject: true, level: true } }).catch(() => null);
   if (!r) return pageMetadata({ title: 'Resource not found', description: 'This study resource could not be found on ZevPdf.', path: '/notes' });
-  const levelLabel = r.level.replace(/-/g, ' ');
+  const level = (r.level || '').replace(/-/g, ' ').trim();
+  const levelLabel = level && level !== 'unknown' ? ` for ${level}` : '';
   const subject = r.subject?.trim();
   return pageMetadata({
     title: subject ? `${r.title} — ${subject} Notes` : `${r.title} — Study Notes`,
-    description: `Free ${subject ? `${subject} ` : ''}study notes${levelLabel ? ` for ${levelLabel}` : ''}: ${r.title}. Read online or download the PDF on ZevPdf.`,
+    description: `Free ${subject ? `${subject} ` : ''}study notes${levelLabel}: ${r.title}. Read online or download the PDF on ZevPdf.`,
     path: `/notes/${id}`,
   });
 }
