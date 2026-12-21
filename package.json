@@ -20,7 +20,8 @@
     "seo:generate": "npx --yes tsx scripts/seo/generate.ts",
     "seo:daily": "npx --yes tsx scripts/seo/daily.ts",
     "seo:semrush": "npx --yes tsx scripts/seo/semrush-style.ts",
-    "jobs:ingest": "npx --yes tsx scripts/jobs/ingest.ts"
+    "jobs:ingest": "npx --yes tsx scripts/jobs/ingest.ts",
+    "jobs:ajira": "npx --yes tsx scripts/jobs/ingest-ajira.ts"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1184.0",
