@@ -11,7 +11,9 @@ import { slugify } from '../../src/lib/slug';
 
 const prisma = new PrismaClient();
 
-const strip = (html: string) => html
+const decodeMojibake = (s: string) => /[ÂÃâ]/.test(s) ? (Buffer.from(s, 'latin1').toString('utf8').includes('\uFFFD') ? s : Buffer.from(s, 'latin1').toString('utf8')) : s;
+
+const strip = (html: string) => decodeMojibake(html)
   .replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')
   .replace(/<[^>]+>/g, ' ')
   .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&#039;/g, "'")
