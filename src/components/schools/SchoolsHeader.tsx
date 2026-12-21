@@ -24,6 +24,7 @@ const resources = [
   { href: 'https://zevpdf.com/notes', label: 'Notes & Books', note: 'Study notes and TIE books' },
   { href: 'https://zevpdf.com/books-analysis', label: 'Book Analyses', note: 'Plays, novels and poetry' },
   { href: 'https://zevpdf.com/tools', label: 'Free PDF Tools', note: 'Merge, split, convert PDFs' },
+  { href: 'https://zevpdf.com/jobs', label: 'Jobs', note: 'Daily jobs in Tanzania' },
 ];
 
 const trailing = [{ href: '/schools/shortlist', label: 'Shortlist' }, { href: '/schools/for-schools', label: 'For Schools' }];
@@ -36,6 +37,7 @@ const swResources: Record<string, { label: string; note: string }> = {
   'https://zevpdf.com/notes': { label: 'Notisi na Vitabu', note: 'Notisi za masomo na vitabu vya TIE' },
   'https://zevpdf.com/books-analysis': { label: 'Uchambuzi wa Vitabu', note: 'Tamthiliya, riwaya na mashairi' },
   'https://zevpdf.com/tools': { label: 'Zana za PDF', note: 'Unganisha, gawanya, badilisha PDF' },
+  'https://zevpdf.com/jobs': { label: 'Kazi', note: 'Kazi za kila siku Tanzania' },
 };
 
 export function SchoolsHeader() {

@@ -32,6 +32,7 @@ const booksMenu = [
 const navAfter = [
   { name: 'Schools', key: 'nav.schools', href: '/schools' },
   { name: 'Contact', key: 'nav.contact', href: '/contact' },
+  { name: 'Jobs', key: 'nav.jobs', href: '/jobs' },
 ];
 const allMobileLinks = [...navBefore, ...booksMenu, ...navAfter];
 

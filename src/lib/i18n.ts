@@ -14,6 +14,7 @@ const DICT: Record<string, Record<Lang, string>> = {
   'nav.schools': { en: 'Schools', sw: 'Shule', fr: 'Écoles', ar: 'مدارس', pt: 'Escolas', ha: 'Makarantu' },
   'nav.contact': { en: 'Contact', sw: 'Mawasiliano', fr: 'Contact', ar: 'اتصل بنا', pt: 'Contato', ha: 'Tuntuɓi' },
   'nav.search': { en: 'Search', sw: 'Tafuta', fr: 'Rechercher', ar: 'بحث', pt: 'Pesquisar', ha: 'Nema' },
+  'nav.jobs': { en: 'Jobs', sw: 'Kazi', fr: 'Emplois', ar: 'وظائف', pt: 'Vagas', ha: 'Ayyuka' },
   'auth.login': { en: 'Log in', sw: 'Ingia', fr: 'Connexion', ar: 'تسجيل الدخول', pt: 'Entrar', ha: 'Shiga' },
   'auth.signup': { en: 'Sign up free', sw: 'Jisajili bure', fr: 'Inscription gratuite', ar: 'إنشاء حساب', pt: 'Cadastre-se', ha: 'Yi rajista kyauta' },
   'auth.dashboard': { en: 'Dashboard', sw: 'Dashibodi', fr: 'Tableau de bord', ar: 'لوحة التحكم', pt: 'Painel', ha: 'Allon' },
