@@ -98,7 +98,7 @@ export default function SiteHeader() {
             <Button asChild variant="ghost" size="icon" aria-label="Search" className="text-[#5c2a45] hover:bg-[#fbf2f5] hover:text-[#5c0632]">
               <Link href="/search"><Search className="h-5 w-5" /></Link>
             </Button>
-            <LanguageSwitcher compact />
+            <LanguageSwitcher />
             <Button asChild variant="ghost" size="icon" aria-label="Search" className="hidden">
             </Button>
             {isSignedIn ? (

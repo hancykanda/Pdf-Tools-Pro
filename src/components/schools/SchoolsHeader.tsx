@@ -145,7 +145,7 @@ export function SchoolsHeader() {
           <Link href="/schools/search" className="sc-icon-btn" aria-label="Search schools">
             <Search className="h-[18px] w-[18px]" />
           </Link>
-          <LanguageSwitcher compact />
+          <LanguageSwitcher />
           {user ? (
             <Link href={dashboardHref} className="sc-auth-link">
               {user.role === 'SCHOOL_OWNER' ? 'Owner console' : 'Dashboard'}

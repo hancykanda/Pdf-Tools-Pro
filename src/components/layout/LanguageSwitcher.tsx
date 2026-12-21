@@ -14,10 +14,10 @@ export function useLang() {
   return { lang, t: (key: string) => tr(lang, key) };
 }
 
-/** Visible selector — sets the cookie and refreshes server components. */
-export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
+/** Visible selector: label + full language names (not cryptic codes). */
+export function LanguageSwitcher() {
   const router = useRouter();
-  const { lang } = useLang();
+  const { lang, t } = useLang();
 
   function change(next: string) {
     document.cookie = `zv_lang=${next}; path=/; max-age=31536000; SameSite=Lax`;
@@ -25,14 +25,14 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
   }
 
   return (
-    <label className="flex items-center gap-1 text-xs text-[#6b5663]" aria-label="Choose language">
-      <span className="sr-only">Language</span>
+    <label className="flex items-center gap-1.5 text-xs text-[#6b5663]" aria-label={t('ui.language')}>
+      <span className="font-semibold">{t('ui.language')}:</span>
       <select
         value={lang}
         onChange={(e) => change(e.target.value)}
         className="rounded-md border border-[#dcc3cf] bg-white px-2 py-1 text-xs font-semibold"
       >
-        {LANGS.map((l) => <option key={l} value={l}>{compact ? l.toUpperCase() : LANG_LABELS[l]}</option>)}
+        {LANGS.map((l) => <option key={l} value={l}>{LANG_LABELS[l]}</option>)}
       </select>
     </label>
   );
