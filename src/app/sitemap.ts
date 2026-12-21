@@ -139,8 +139,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry('/sw/schools/region', STATIC_LASTMOD, 'weekly', 0.6),
     ...swPaths,
     entry('/schools/for-schools', STATIC_LASTMOD, 'monthly', 0.5),
-    entry('/schools/country', STATIC_LASTMOD, 'weekly', 0.6),
-    ...countryRows.map((r) => entry(`/schools/country/${slugify(r.country)}`, r._max.updatedAt ?? STATIC_LASTMOD, 'weekly', 0.65)),
     // Sitemap index carries the full school set in chunks. Keep this legacy
     // file small so a single response never renders 100k+ URLs.
     ...schools.slice(0, 10000).map((s) => entry(`/schools/school/${s.slug}`, s.updatedAt, 'monthly', 0.6)),

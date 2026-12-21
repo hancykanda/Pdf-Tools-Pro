@@ -16,12 +16,15 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { country: raw } = await params;
   const rows = await prisma.school.findMany({ where: { published: true }, select: { country: true }, distinct: ['country'] }).catch(() => []);
   const country = rows.find((r) => slugify(r.country) === raw)?.country;
-  if (!country) return pageMetadata({ title: 'Country not found', description: 'This country is not in the ZevPdf schools directory.', path: '/schools/country' });
-  return pageMetadata({
-    title: `Schools in ${country}`,
-    description: `Browse ${country} school profiles on ZevPdf — locations, published exam results and photos where the source provides them.`,
-    path: `/schools/country/${raw}`,
-  });
+  if (!country) return { ...pageMetadata({ title: 'Country not found', description: 'This country is not in the ZevPdf schools directory.', path: '/schools/country' }), robots: { index: false, follow: false } };
+  return {
+    ...pageMetadata({
+      title: `Schools in ${country}`,
+      description: `Browse ${country} school profiles on ZevPdf — locations, published exam results and photos where the source provides them.`,
+      path: `/schools/country/${raw}`,
+    }),
+    robots: { index: false, follow: false },
+  };
 }
 
 export default async function CountryPage({ params, searchParams }: Params) {

@@ -42,7 +42,13 @@ centre-level exam results — so no such data was invented.
 | Côte d'Ivoire | 3,002 | 6 duplicates |
 | **Total international** | **115,967** | |
 | Tanzania (pre-existing) | 492 | |
-| **Grand total** | **116,459** | |
+| **Grand total (at import time)** | **116,459** |
+
+> 21 Dec 2026 update: the 115,967 international profiles were thin (no
+> descriptions, contacts, media or exam results and zero engagement), so they
+> were unpublished from the website. Only the 492 detailed Tanzania profiles
+> remain published; the rows are retained in DB (reversible) but excluded from
+> sitemap and navigation. |
 
 All international rows: `published=true`, `verified=false`, NULL
 phone/email/logo/gallery/facilities/exam/media fields.

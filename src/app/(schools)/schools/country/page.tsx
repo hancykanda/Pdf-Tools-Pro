@@ -8,11 +8,14 @@ import '../../schools.css';
 
 export const dynamic = 'force-dynamic';
 
-export const metadata: Metadata = pageMetadata({
+export const metadata: Metadata = {
+  ...pageMetadata({
   title: 'Schools by Country in Africa',
   description: 'Browse school directories by country across Africa — profiles, locations, published results and photos where the source provides them.',
-  path: '/schools/country',
-});
+    path: '/schools/country',
+  }),
+  robots: { index: false, follow: false },
+};
 
 export default async function CountriesPage() {
   const rows = await prisma.school.groupBy({ by: ['country'], where: { published: true }, _count: true, orderBy: { country: 'asc' } });
