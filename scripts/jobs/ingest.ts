@@ -11,7 +11,12 @@ import { slugify } from '../../src/lib/slug';
 
 const prisma = new PrismaClient();
 
-const decodeMojibake = (s: string) => /[ÂÃâ]/.test(s) ? (Buffer.from(s, 'latin1').toString('utf8').includes('\uFFFD') ? s : Buffer.from(s, 'latin1').toString('utf8')) : s;
+const MOJIBAKE: [RegExp, string][] = [
+  [/â€“/g, '–'], [/â€”/g, '—'], [/â€™/g, '’'], [/â€œ/g, '“'], [/â€/g, '”'],
+  [/Â\u00a0/g, ' '], [/Â /g, ' '], [/Â£/g, '£'],
+  [/Ã©/g, 'é'], [/Ã¨/g, 'è'], [/Ã¡/g, 'á'], [/Ã¼/g, 'ü'], [/Ã¶/g, 'ö'], [/Ã‘/g, 'Ñ'],
+];
+const decodeMojibake = (s: string) => MOJIBAKE.reduce((v, [re, to]) => v.replace(re, to), s);
 
 const strip = (html: string) => decodeMojibake(html)
   .replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')
