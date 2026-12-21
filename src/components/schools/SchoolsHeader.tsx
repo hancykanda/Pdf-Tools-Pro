@@ -7,6 +7,7 @@ import { ChevronDown, Menu, Search, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { authClient } from '@/lib/auth-client';
 import logoSchools from '@/branding/logo-footer.webp';
+import { LanguageSwitcher, useLang } from '@/components/layout/LanguageSwitcher';
 
 const primary = [
   { href: '/schools', label: 'Home' },
@@ -42,7 +43,17 @@ export function SchoolsHeader() {
   const [open, setOpen] = useState(false);
   const [resOpen, setResOpen] = useState(false);
   const pathname = usePathname();
+  const { t } = useLang();
   const isSw = pathname?.startsWith('/sw') ?? false;
+  const KEY: Record<string, string> = {
+    '/schools': 'schools.home', '/schools/search': 'schools.find', '/schools/match': 'schools.match',
+    '/schools#categories': 'schools.browse', '/schools/results': 'schools.results',
+    '/schools/rankings': 'schools.rankings', '/schools/country': 'schools.countries',
+    '/schools/shortlist': 'schools.shortlist', '/schools/for-schools': 'schools.forSchools',
+    'https://zevpdf.com/past-papers': 'schools.papers', 'https://zevpdf.com/notes': 'schools.notes',
+    'https://zevpdf.com/books-analysis': 'schools.analysis', 'https://zevpdf.com/tools': 'schools.tools',
+  };
+  const label = (item: { href: string; label: string }) => isSw ? item.label : t(KEY[item.href] || item.label);
   const primaryNav = isSw
     ? [
         { href: '/sw/schools', label: 'Mwanzo' },
@@ -50,15 +61,15 @@ export function SchoolsHeader() {
         { href: '/schools/match', label: 'Nilinganishe' },
         { href: '/sw/schools/region', label: 'Vinjari' },
       ]
-    : primary;
+    : primary.map((x) => ({ ...x, label: label(x) }));
   const resourcesNav = isSw
     ? resources.map((r) => ({ ...r, ...(swResources[r.href] ?? {}) }))
-    : resources;
+    : resources.map((r) => ({ ...r, label: label(r) }));
   const trailingNav = isSw
     ? [{ href: '/schools/shortlist', label: 'Orodha' }, { href: '/schools/for-schools', label: 'Kwa Shule' }]
-    : trailing;
-  const resourcesLabel = isSw ? 'Rasilimali' : 'Resources';
-  const listLabel = isSw ? 'Sajili shule yako' : 'List your school';
+    : trailing.map((x) => ({ ...x, label: label(x) }));
+  const resourcesLabel = isSw ? 'Rasilimali' : t('schools.resources');
+  const listLabel = isSw ? 'Sajili shule yako' : t('schools.list');
   const { data: session } = authClient.useSession();
   const user = session?.user as { role?: string; name?: string | null } | undefined;
   const dashboardHref = user?.role === 'SCHOOL_OWNER' ? '/owner' : '/dashboard';
@@ -133,6 +144,7 @@ export function SchoolsHeader() {
           <Link href="/schools/search" className="sc-icon-btn" aria-label="Search schools">
             <Search className="h-[18px] w-[18px]" />
           </Link>
+          <LanguageSwitcher compact />
           {user ? (
             <Link href={dashboardHref} className="sc-auth-link">
               {user.role === 'SCHOOL_OWNER' ? 'Owner console' : 'Dashboard'}

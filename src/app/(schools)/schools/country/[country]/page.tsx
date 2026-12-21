@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
+import { serverTr } from '@/lib/i18n-server';
 import { slugify } from '@/lib/slug';
 import { SchoolCard } from '@/components/schools/SchoolCard';
 import '../../location-pages.css';
@@ -50,7 +51,7 @@ export default async function CountryPage({ params, searchParams }: Params) {
   return (
     <div className="sc-section">
       <div className="sc-inner">
-        <Link href="/schools/country" style={{ color: '#5c0632', fontWeight: 600 }}>← All countries</Link>
+        <Link href="/schools/country" style={{ color: '#5c0632', fontWeight: 600 }}>← {await serverTr('schools.countries')}</Link>
         <h1>Schools in {country}</h1>
         <p style={{ color: '#6b5663', margin: '8px 0 20px' }}>{total.toLocaleString()} profile{total === 1 ? '' : 's'} · page {page} of {pages}. Every profile links to its public source.</p>
         <div className="school-similar-grid">

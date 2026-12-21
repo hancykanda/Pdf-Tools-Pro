@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
+import { serverTr } from '@/lib/i18n-server';
 
 export const dynamic = 'force-dynamic';
 
@@ -38,9 +39,9 @@ export default async function JobDetail({ params }: Params) {
           <p className="whitespace-pre-wrap text-sm">{job.description}</p>
         </article>
         <div className="mt-6 flex flex-wrap items-center gap-3">
-          <a href={job.applyUrl} className="rounded-lg bg-[#5c0632] px-5 py-3 font-semibold text-white" rel="noopener">Apply on original posting →</a>
+          <a href={job.applyUrl} className="rounded-lg bg-[#5c0632] px-5 py-3 font-semibold text-white" rel="noopener">{await serverTr('jobs.apply')}</a>
           {/* Remote OK terms require linking back with attribution (no nofollow). */}
-          <a href={job.sourceUrl} className="text-sm font-semibold text-[#5c0632] underline">Source: {job.source}</a>
+          <a href={job.sourceUrl} className="text-sm font-semibold text-[#5c0632] underline">{await serverTr('jobs.source')}: {job.source}</a>
         </div>
         <p className="mt-6 text-xs text-[#8a6b7b]">Posted {job.postedAt.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}. ZevPdf does not store CVs or applicant data — apply through the source.</p>
       </div>

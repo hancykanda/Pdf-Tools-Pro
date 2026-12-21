@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
+import { serverTr } from '@/lib/i18n-server';
 
 export const dynamic = 'force-dynamic';
 
@@ -27,15 +28,15 @@ export default async function JobsPage({ searchParams }: { searchParams: Promise
   return (
     <main className="min-h-screen bg-[#F8F9FA] text-[#2a0a1a]">
       <div className="mx-auto max-w-6xl px-4 py-12">
-        <h1 className="font-display text-3xl font-extrabold text-[#5c0632]">Daily jobs</h1>
-        <p className="mt-2 text-sm text-[#6b5663]">Fresh listings from public job APIs. Always apply on the original source page.</p>
+        <h1 className="font-display text-3xl font-extrabold text-[#5c0632]">{await serverTr('jobs.title')}</h1>
+        <p className="mt-2 text-sm text-[#6b5663]">{await serverTr('jobs.sub')}</p>
         <form className="mt-6 flex flex-wrap gap-2" action="/jobs">
-          <input name="q" defaultValue={q} placeholder="Job title or company" className="rounded-lg border border-[#dcc3cf] px-3 py-2 text-sm" />
+          <input name="q" defaultValue={q} placeholder={await serverTr('jobs.search')} className="rounded-lg border border-[#dcc3cf] px-3 py-2 text-sm" />
           <select name="country" defaultValue={country || ''} className="rounded-lg border border-[#dcc3cf] px-3 py-2 text-sm">
-            <option value="">All countries</option>
+            <option value="">{await serverTr('jobs.country')}</option>
             {countries.map((c) => <option key={c.country} value={c.country}>{c.country} ({c._count})</option>)}
           </select>
-          <button className="rounded-lg bg-[#5c0632] px-4 py-2 text-sm font-semibold text-white">Search</button>
+          <button className="rounded-lg bg-[#5c0632] px-4 py-2 text-sm font-semibold text-white">{await serverTr('nav.search')}</button>
         </form>
         <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {jobs.map((j) => (
