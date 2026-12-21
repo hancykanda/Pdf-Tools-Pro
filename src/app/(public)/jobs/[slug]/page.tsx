@@ -44,11 +44,16 @@ export default async function JobDetail({ params }: Params) {
   return (
     <main className="min-h-screen bg-[#F8F9FA] text-[#2a0a1a]">
       <div className="mx-auto max-w-3xl px-4 py-12">
-        <JsonLd data={[jobPosting, breadcrumbJsonLd([
-          { name: 'Home', path: '/' },
-          { name: 'Jobs', path: '/jobs' },
-          { name: job.title, path: `/jobs/${slug}` },
-        ])} />}
+        <JsonLd
+          data={[
+            jobPosting,
+            breadcrumbJsonLd([
+              { name: 'Home', path: '/' },
+              { name: 'Jobs', path: '/jobs' },
+              { name: job.title, path: `/jobs/${slug}` },
+            ]),
+          ]}
+        />
         <Link href="/jobs" className="text-sm font-semibold text-[#5c0632]">← All jobs</Link>
         <h1 className="mt-5 font-display text-3xl font-extrabold text-[#5c0632]">{job.title}</h1>
         <p className="mt-2 text-[#6b5663]">{job.company} · {job.location} · {job.country}</p>
