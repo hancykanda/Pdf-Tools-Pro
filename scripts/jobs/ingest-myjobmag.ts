@@ -37,6 +37,7 @@ async function feed(url: string): Promise<Item[]> {
 }
 
 const MOJIBAKE: [RegExp, string][] = [
+  [/\u00c3\u00a2\u00c2\u20ac\u00c2\u201c/g, '–'], [/\u00c3\u00a2\u00c2\u20ac\u00c2\u2019/g, '’'],
   [/\u00c3\u00a2\u00c2\u0080\u00c2\u0093/g, '–'], [/\u00c3\u00a2\u00c2\u0080\u00c2\u0094/g, '—'],
   [/\u00c3\u00a2\u00c2\u0080\u00c2\u0099/g, '’'], [/\u00c3\u00a2\u00c2\u0080\u00c2\u009c/g, '“'],
   [/\u00e2\u0080\u0093/g, '–'], [/\u00e2\u0080\u0094/g, '—'], [/\u00e2\u0080\u0099/g, '’'],
