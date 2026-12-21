@@ -7,7 +7,7 @@
 - Regions covered: 27.
 
 ## Source and method
-- Source: **https://www.school.co.tz** — the same public directory used for the
+- Source: **[the former public school directory]** — the same public directory used for the
   original 371 profiles. `robots.txt` allows crawling (`Disallow:` empty).
 - Discovery: the source sitemap's listing/category pages (232 page URLs) were
   crawled and parsed with the same `search_output` listing structure used by
@@ -46,7 +46,7 @@ npx --yes tsx scripts/import-necta-results.ts --new --apply
 ```
 
 Results on the 121 new profiles:
-- **87** have source gallery photos (hotlinked from school.co.tz — verified 200);
+- **87** have source gallery photos (hotlinked from [the former public school directory] — verified 200);
   all have teacher/student counts where published; **38** have subjects and
   combinations; facilities flags and fee strings are stored when present.
 - **77** schools received **307 NECTA CSEE/FTNA summary records** (2022–2025)

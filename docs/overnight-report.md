@@ -48,7 +48,7 @@ All international rows: `published=true`, `verified=false`, NULL
 phone/email/logo/gallery/facilities/exam/media fields.
 
 ## 4. Images moved to our R2
-User priority override: no more hotlinking from school.co.tz.
+User priority override: no more hotlinking from [the former public school directory].
 - `scripts/migrate-school-images.ts` inventoried **6,357** refs (**5,422**
   unique external URLs), downloaded → WebP → R2 (`papers/school-images/...`)
   and relinked DB fields with a resume map.

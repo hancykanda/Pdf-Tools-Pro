@@ -11,7 +11,7 @@ ZevPdf is a free education and PDF-tools website for Tanzanian students and teac
 - Kiswahili interface: /sw/schools
 
 ## Facts and sources
-- School facts come from school.co.tz and published NECTA results; pages state their methodology.
+- School facts come from [the former public school directory] and published NECTA results; pages state their methodology.
 - We do not invent statistics or ratings. Unrated schools are marked "Not rated yet".
 - Machine-readable index: /sitemap.xml
 - Crawl policy: /robots.txt

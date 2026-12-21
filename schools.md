@@ -20,15 +20,15 @@ The directory does **not** reuse `SiteHeader`/`SiteFooter` from the main ZevPdf 
 
 ## 2. Data source
 
-Real listings are imported from **https://www.school.co.tz/** (Tanzania school directory). Nothing is invented: no fake schools, ratings, reviews, fees or statistics. Empty states are shown when data is missing.
+Real listings are imported from **[the former public school directory]/** (Tanzania school directory). Nothing is invented: no fake schools, ratings, reviews, fees or statistics. Empty states are shown when data is missing.
 
 ### Regions (31, taken from the real source site)
 Arusha, Dar es Salaam, Dodoma, Geita, Iringa, Kagera, Katavi, Kigoma, Kilimanjaro, Lindi, Manyara, Mara, Mbeya, Morogoro, Mtwara, Mwanza, Njombe, Pemba Kaskazini, Pemba Kusini, Pwani, Rukwa, Ruvuma, Shinyanga, Simiyu, Singida, Songwe, Tabora, Tanga, Unguja Kaskazini, Unguja Kusini, Unguja Mjini Magharibi.
 
-Source listing URLs: `https://www.school.co.tz/schools-in-{Region}` with `?page=N` pagination (8 pages max per region in the importer).
+Source listing URLs: `[the former public school directory]/schools-in-{Region}` with `?page=N` pagination (8 pages max per region in the importer).
 
 ### Profile tabs inspected with a real browser (Playwright, `chromium`)
-`src/scripts/inspect-school-profile.mjs s4964` (run: `node scripts/inspect-school-profile.mjs s4964`) opens every tab of `https://www.school.co.tz/s4964/school-profile`:
+`src/scripts/inspect-school-profile.mjs s4964` (run: `node scripts/inspect-school-profile.mjs s4964`) opens every tab of `[the former public school directory]/s4964/school-profile`:
 
 | Tab | URL pattern | Real data available |
 |---|---|---|
@@ -84,7 +84,7 @@ model School {
   foundedYear   Int?
   featured      Boolean  @default(false)
   published     Boolean  @default(true)
-  sourceUrl     String?   // original school.co.tz profile URL
+  sourceUrl     String?   // original [the former public school directory] profile URL
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
   @@index([published, type])
@@ -133,7 +133,7 @@ All scripts need env loaded: `set -a; source .env; set +a`
 5. **`scripts/seed-schools.ts`** — deliberately empty template for manual verified entries.
 
 ### Current DB state (as of 13 Dec 2026 — COMPLETE)
-- **371 schools** imported from all regions found on school.co.tz.
+- **371 schools** imported from all regions found on [the former public school directory].
 - **371** enriched: phones (280 have phone2), address + P.O. Box, website (59 real links), Facebook/Twitter, email, description, tagline, features, logo.
 - **371** deep-imported: subjects, combinations, teacher/student counts, ratio, facilities, fees, gallery.
 - **282** schools have real gallery images; **174** have facility images (classroom/dormitory/sports). They were first missed because source stores them at `/gallery/images/<id>/…`, not `/uploads/` — import now handles both.

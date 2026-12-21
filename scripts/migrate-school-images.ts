@@ -1,5 +1,5 @@
 /**
- * Migrate all school images from external hotlinks (school.co.tz) to our R2.
+ * Migrate all school images from external hotlinks ([the former public school directory]) to our R2.
  *
  * Sources: School.logoUrl, coverUrl, gallery[], facilities.classrooms/
  * dormitories/sports[], and any image URLs inside description.

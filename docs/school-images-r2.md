@@ -2,7 +2,7 @@
 
 ## Problem
 All school logos, gallery photos and facilities photos were hotlinked from
-`www.school.co.tz`: **6,357 image references across 492 schools**, 5,422 unique
+`[the former public school directory]`: **6,357 image references across 492 schools**, 5,422 unique
 external URLs. This made the site dependent on another company's server, could
 break without notice, and gave us no control over caching/optimisation.
 

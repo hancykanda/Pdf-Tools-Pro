@@ -178,11 +178,6 @@ export default async function SchoolDetailPage({ params, searchParams }: Params)
                     <BadgeCheck className="h-4 w-4" /> Claim this profile
                   </Link>
                 )}
-                {s.sourceUrl && (
-                  <a className="sc-share-wa" href={s.sourceUrl} target="_blank" rel="noopener noreferrer" title="Public source of this listing">
-                    Source ↗
-                  </a>
-                )}
               </div>
 
               {/* Features are shown once, inside the Basic Info tab */}

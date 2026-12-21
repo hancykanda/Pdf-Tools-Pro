@@ -13,7 +13,7 @@ measurement. No invented traffic numbers — everything below is observable.
 | **desa.co.tz** | 25,936 URLs | Programmatic `/schools/in/{region}/{district}` pages, ownership/type filters, compare. Organization schema. | Mostly regional (Dodoma roots), school pages hard to read, no applications/leads, little content depth. |
 | **shuledirectory.com** | `sitemap.xml` → 404 | "Tanzania schools & universities", results and performance rankings. | No sitemap, no schema: weak indexing. |
 | **shulewiki.com** | no sitemap | Positioning: "Know how a school really did before you choose it" — results comparison. | No sitemap, narrow scope (results only), no fees/apply/leads. |
-| **school.co.tz** | ~500 URLs | Source directory + **online application** + accounts. | Thin SEO surface; more of a data supplier / admissions tool than a discovery site. |
+| **[the former public school directory]** | ~500 URLs | Source directory + **online application** + accounts. | Thin SEO surface; more of a data supplier / admissions tool than a discovery site. |
 | **schoolmykids.com** | global | "Top 15 best schools in Tanzania" ranking pages, reviews, fees, ItemList + LocalBusiness schema. | Generic global content, not Tanzania-operational: no NECTA centre data, no applications. |
 
 Secondary players: shuledirectory variants (shulezetu, shuleyetu, shule.matokeo), tanzapages,
