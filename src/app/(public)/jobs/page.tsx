@@ -19,8 +19,11 @@ export default async function JobsPage({ searchParams }: { searchParams: Promise
   const { country, q } = await searchParams;
   // IPinfo Lite: only the country code is used; no IP is stored.
   const detected = await visitorCountry(await headers());
-  const selected = country || detected?.code || 'Worldwide';
-  const shownName = selected === 'Worldwide' ? 'Worldwide' : countryName(selected);
+  // IPinfo returns ISO codes (TZ) while stored job countries are names
+  // (Tanzania) — normalise before querying.
+  const requested = country || detected?.code || 'Worldwide';
+  const selected = /^[A-Za-z]{2}$/.test(requested) ? countryName(requested.toUpperCase()) : requested;
+  const shownName = selected === 'Worldwide' ? 'Worldwide' : selected;
 
   const clauses: Prisma.JobWhereInput[] = [];
   if (q) clauses.push({ OR: [{ title: { contains: q } }, { company: { contains: q } }] });
