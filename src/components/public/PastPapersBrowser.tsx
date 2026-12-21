@@ -49,7 +49,8 @@ export function PastPapersBrowser({ initialData }: { initialData?: PastPapersIni
   const [totalPages, setTotalPages] = useState<number>(initialData?.totalPages ?? 1);
   const [total, setTotal] = useState<number>(initialData?.total ?? 0);
   const [ready, setReady] = useState<boolean>(initialData?.ready ?? false);
-  const [loading, setLoading] = useState<boolean>(Boolean(initialData?.items?.length));
+  // Server-provided items are already ready — don't start in a loading state.
+  const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState('');
   const [downloading, setDownloading] = useState<string | null>(null);
 
