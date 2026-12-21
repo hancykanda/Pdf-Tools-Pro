@@ -48,7 +48,10 @@ export function ResourcesBrowser({ defaultCategory = '', title = 'Resources', an
   const [page, setPage] = useState<number>(initialData?.page ?? 1);
   const [totalPages, setTotalPages] = useState<number>(initialData?.totalPages ?? 1);
   const [total, setTotal] = useState<number>(initialData?.total ?? 0);
-  const [loading, setLoading] = useState<boolean>(Boolean(initialData?.items?.length));
+  // initialData is already resolved on the server — show it immediately.
+  // Starting in a loading state here used to leave "Loading resources…"
+  // forever until the visitor changed a filter.
+  const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState('');
 
   const load = useCallback(async (next: { category: string; level: string; subject: string; medium: string; page: number }) => {
