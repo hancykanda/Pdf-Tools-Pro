@@ -12,9 +12,11 @@ import { slugify } from '../../src/lib/slug';
 const prisma = new PrismaClient();
 
 const MOJIBAKE: [RegExp, string][] = [
-  [/â€“/g, '–'], [/â€”/g, '—'], [/â€™/g, '’'], [/â€œ/g, '“'], [/â€/g, '”'],
-  [/Â\u00a0/g, ' '], [/Â /g, ' '], [/Â£/g, '£'],
-  [/Ã©/g, 'é'], [/Ã¨/g, 'è'], [/Ã¡/g, 'á'], [/Ã¼/g, 'ü'], [/Ã¶/g, 'ö'], [/Ã‘/g, 'Ñ'],
+  [/\u00e2\u0080\u0093/g, '–'], [/\u00e2\u0080\u0094/g, '—'],
+  [/\u00e2\u0080\u0099/g, '’'], [/\u00e2\u0080\u009c/g, '“'], [/\u00e2\u0080\u009d/g, '”'],
+  [/\u00c2\u00a0/g, ' '], [/\u00c2 /g, ' '], [/\u00c2\u00a3/g, '£'],
+  [/\u00c3\u00a9/g, 'é'], [/\u00c3\u00a8/g, 'è'], [/\u00c3\u00a1/g, 'á'],
+  [/\u00c3\u00bc/g, 'ü'], [/\u00c3\u00b6/g, 'ö'], [/\u00c3\u0091/g, 'Ñ'],
 ];
 const decodeMojibake = (s: string) => MOJIBAKE.reduce((v, [re, to]) => v.replace(re, to), s);
 
