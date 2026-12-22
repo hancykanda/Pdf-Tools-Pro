@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
-import { SchoolsHeader } from '@/components/schools/SchoolsHeader';
-import { SchoolsFooter } from '@/components/schools/SchoolsFooter';
+import SiteHeader from '@/components/layout/SiteHeader';
+import { SiteFooter } from '@/components/layout/SiteFooter';
+import { BrandingProvider } from '@/components/layout/Branding';
+import { getSiteBranding } from '@/lib/settings';
 import { pageMetadata } from '@/lib/seo';
 import './schools.css';
 
-// Distinct visual section: its own header/footer, sharing the ZevPdf account.
 export const metadata: Metadata = {
   ...pageMetadata({
     title: 'Find Schools in Tanzania',
@@ -13,12 +14,15 @@ export const metadata: Metadata = {
   }),
 };
 
-export default function SchoolsLayout({ children }: { children: React.ReactNode }) {
+export default async function SchoolsLayout({ children }: { children: React.ReactNode }) {
+  const branding = await getSiteBranding();
   return (
-    <div className="sc-root min-h-screen flex flex-col bg-white">
-      <SchoolsHeader />
-      <main className="flex-grow">{children}</main>
-      <SchoolsFooter />
-    </div>
+    <BrandingProvider initial={branding}>
+      <div className="sc-root min-h-screen flex flex-col bg-white">
+        <SiteHeader />
+        <main className="flex-grow">{children}</main>
+        <SiteFooter />
+      </div>
+    </BrandingProvider>
   );
 }
