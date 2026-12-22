@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Allow an isolated production distDir when another session is running a
+  // dev/preview build in `.next` on the same source tree.
+  distDir: process.env.NEXT_DIST_DIR || '.next',
   // Don't advertise the framework in response headers (audit: low-severity
   // fingerprinting; nginx' Permissions-Policy/HSTS already cover the rest).
   poweredByHeader: false,

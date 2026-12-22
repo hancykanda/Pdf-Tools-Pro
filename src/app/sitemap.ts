@@ -191,13 +191,55 @@ async function buildCvSitemapEntries(): Promise<MetadataRoute.Sitemap> {
     ]);
     for (const r of stdRegions) entries.push(cvEntry(`/results/standard-4/${r.regionCode.toLowerCase()}`, 'hourly', 0.8));
     for (const d of stdDistricts) entries.push(cvEntry(`/results/standard-4/${d.regionCode.toLowerCase()}/${d.districtCode.toLowerCase()}`, 'hourly', 0.7));
-    for (const s of stdSchools) entries.push(cvEntry(`/results/standard-4/${s.regionCode.toLowerCase()}/${s.districtCode.toLowerCase()}/${s.schoolCode.toLowerCase()}`, 'hourly', 0.6));
+    for (const s of stdSchools.slice(0, 500)) entries.push(cvEntry(`/results/standard-4/${s.regionCode.toLowerCase()}/${s.districtCode.toLowerCase()}/${s.schoolCode.toLowerCase()}`, 'hourly', 0.6));
     for (const r of f2Regions) entries.push(cvEntry(`/results/form-2/${r.regionCode.toLowerCase()}`, 'hourly', 0.8));
     for (const d of f2Districts) entries.push(cvEntry(`/results/form-2/${d.regionCode.toLowerCase()}/${d.districtCode.toLowerCase()}`, 'hourly', 0.7));
-    for (const s of f2Schools) entries.push(cvEntry(`/results/form-2/${s.regionCode.toLowerCase()}/${s.districtCode.toLowerCase()}/${s.schoolCode.toLowerCase()}`, 'hourly', 0.6));
+    for (const s of f2Schools.slice(0, 500)) entries.push(cvEntry(`/results/form-2/${s.regionCode.toLowerCase()}/${s.districtCode.toLowerCase()}/${s.schoolCode.toLowerCase()}`, 'hourly', 0.6));
   } catch {
     // DB unavailable during sitemap generation — keep base results entries.
   }
+
+  // ── CV Phase 2 modules (indexable routes with real localized content only) ──
+  const cvJson = async (rel: string): Promise<{ localized?: Record<string, Record<string, unknown>> } | null> => {
+    try { return JSON.parse(await fs.readFile(path.join(CV_CONTENT_ROOT, rel), 'utf8')); } catch { return null; }
+  };
+  const cvLangsFor = (locales: Record<string, unknown>, basePath: string, localePrefix = false) => {
+    const langs: Record<string, string> = {};
+    for (const loc of Object.keys(locales)) {
+      if (!CV_LOCALES.includes(loc as CvLocale)) continue;
+      langs[loc] = localePrefix ? `/cv/${basePath}?lang=${loc}` : `/cv/${basePath}`;
+    }
+    langs['x-default'] = localePrefix ? `/cv/${basePath}?lang=en` : `/cv/${basePath}`;
+    return langs;
+  };
+  const phase2: [string, string, string, boolean][] = [
+    ['formal-letters', 'letters', 'monthly', true],
+    ['application-emails', 'application-emails', 'monthly', true],
+    ['portal-checklists', 'checklists', 'weekly', true],
+  ];
+  for (const [dir, route, freq, localePrefix] of phase2) {
+    for (const file of await readDirNames(path.join(CV_CONTENT_ROOT, dir))) {
+      if (!file.endsWith('.json') || file.startsWith('_')) continue;
+      const slug = file.replace(/\.json$/i, '');
+      const data = await cvJson(`${dir}/${file}`);
+      if (!data?.localized) continue;
+      for (const [country, byLocale] of Object.entries(data.localized)) {
+        if (!isCvCountry(country) || !byLocale || !Object.keys(byLocale).length) continue;
+        const base = `${country}/${route}/${slug}`;
+        entries.push(cvEntry(`/cv/${base}`, freq as MetadataRoute.Sitemap[number]['changeFrequency'], 0.65, cvLangsFor(byLocale, base, localePrefix)));
+      }
+    }
+  }
+  // Checklist index pages (country-level) — only when the country has checklist content.
+  const checklistIndex = await cvJson('portal-checklists/_index.json');
+  if (checklistIndex?.localized) {
+    for (const [country, byLocale] of Object.entries(checklistIndex.localized)) {
+      if (!isCvCountry(country) || !byLocale || !Object.keys(byLocale).length) continue;
+      const base = `${country}/checklists`;
+      entries.push(cvEntry(`/cv/${base}`, 'weekly', 0.7, cvLangsFor(byLocale, base, true)));
+    }
+  }
+  // Ajira guides stay DRAFT (notFound until screenshots exist) — never in sitemap.
 
   return entries;
 }

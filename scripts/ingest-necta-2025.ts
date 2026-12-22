@@ -154,8 +154,8 @@ async function run() {
         const s = batch[j], doc = docs[j];
         if (!doc) continue;
         const cs = cells(doc);
-        const title = cs.find((c) => / - PS\d{7}$/i.test(c)) || '';
-        const schoolName = title.replace(/\s*-\s*PS\d{7}$/i, '').trim();
+        const bodyText = clean(doc.replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<script[\s\S]*?<\/script>/gi, ' '));
+        const schoolName = bodyText.match(/([A-Z][A-Z0-9 &'./-]{2,100}?)\s*-\s*PS\d{7}\b/i)?.[1]?.trim() || '';
         const schoolGrade = doc.match(/DARAJA\s*([A-F])\b/i)?.[1] || null;
         for (let k = 0; k < cs.length; k++) {
           if (!/^PS\d{7}-\d+$/.test(cs[k])) continue;
@@ -199,9 +199,9 @@ async function run() {
         if (!doc) continue;
         const url = `${BASE}/ftna/results/${batch[j]}`;
         const cs = cells(doc);
-        const title = cs.find((c) => /^P\d{4}\s*-\s*.+/i.test(c)) || '';
-        const schoolCode = title.match(/^(P\d{4})/i)?.[1] || batch[j].replace(/\.htm$/i, '');
-        const schoolName = title.replace(/^P\d{4}\s*-\s*/i, '').replace(/\s*CENTRE\s*$/i, '').trim() || schoolCode;
+        const bodyText = clean(doc.replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<script[\s\S]*?<\/script>/gi, ' '));
+        const schoolCode = batch[j].replace(/\.htm$/i, '').toUpperCase();
+        const schoolName = bodyText.match(/P\d{4}\s*-\s*([A-Z][A-Z0-9 &'./-]{2,100}?)\s*CENTRE\b/i)?.[1]?.trim() || schoolCode;
         const match = lookup.map.get(lookup.norm(schoolName.replace(/\b(secondary school|high school|centre)\b/gi, '')));
         const regionName = match?.regionName || 'OTHER CENTRES';
         const districtName = match?.districtName || 'NOT CLASSIFIED';

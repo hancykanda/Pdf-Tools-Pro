@@ -55,7 +55,10 @@ export default async function SchoolPage({ params, searchParams }: Props) {
   });
 
   const avgPoints = agg._avg.points ? Math.round(agg._avg.points) : '—';
-  const passCount = students.filter((s) => ['I', 'II', 'III', 'IV'].includes(s.division ?? '')).length;
+  const hasDivisions = students.some((s) => s.division);
+  const passCount = hasDivisions
+    ? students.filter((s) => ['I', 'II', 'III', 'IV'].includes(s.division ?? '')).length
+    : students.filter((s) => ['A', 'B', 'C', 'D'].includes(s.grade ?? '')).length;
   const passRate = total ? Math.round((passCount / total) * 100) : 0;
   const topStudent = students[0];
   const divCounts = students.reduce((acc, s) => { const k = s.division || s.grade || '—'; acc[k] = (acc[k] || 0) + 1; return acc; }, {} as Record<string, number>);
@@ -80,7 +83,7 @@ export default async function SchoolPage({ params, searchParams }: Props) {
         ]}
       />
       <div>
-        <h1 className="text-3xl font-bold text-brand-dark">{school.schoolName}</h1>
+        <h1 className="text-3xl font-bold text-brand-dark">{school.schoolName || school.schoolCode}</h1>
         <p className="mt-1 text-gray-600">{school.districtName} District, {school.regionName} Region</p>
       </div>
 
@@ -92,12 +95,12 @@ export default async function SchoolPage({ params, searchParams }: Props) {
       </div>
 
       <div>
-        <h2 className="text-xl font-semibold mb-3">Division Summary</h2>
+        <h2 className="text-xl font-semibold mb-3">Grade / Division Summary</h2>
         <div className="grid gap-2 grid-cols-2 sm:grid-cols-4 lg:grid-cols-5">
           {['I', 'II', 'III', 'IV', '0'].map((d) => (
             <div key={d} className="Card p-3 text-center">
               <p className="text-2xl font-bold">{divCounts[d] || 0}</p>
-              <p className="text-xs text-gray-500">Division {d === '0' ? 'Fail' : d}</p>
+              <p className="text-xs text-gray-500">{d === '0' ? 'Division 0 (Fail)' : d}</p>
             </div>
           ))}
         </div>
