@@ -735,3 +735,48 @@ model SchoolSponsorship {
   @@index([schoolId, status])
   @@index([status, createdAt])
 }
+
+model NectaResultStandard4 {
+  id              String   @id @default(cuid())
+  examYear        Int
+  regionCode      String
+  regionName      String
+  districtCode    String
+  districtName    String
+  schoolCode      String
+  schoolName      String
+  candidateNumber String
+  studentName     String
+  gender          String
+  division        String
+  points          Int
+  subjects        Json
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@unique([examYear, regionCode, districtCode, schoolCode, candidateNumber])
+  @@index([examYear, regionCode, districtCode, schoolCode])
+  @@index([examYear, regionCode])
+}
+
+model NectaResultForm2 {
+  id              String   @id @default(cuid())
+  examYear        Int
+  regionCode      String
+  regionName      String
+  districtCode    String
+  districtName    String
+  schoolCode      String
+  schoolName      String
+  candidateNumber String
+  studentName     String
+  gender          String
+  division        String
+  points          Int
+  subjects        Json
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@unique([examYear, regionCode, districtCode, schoolCode, candidateNumber])
+  @@index([examYear, regionCode, districtCode])
+}

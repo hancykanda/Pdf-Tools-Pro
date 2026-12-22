@@ -81,3 +81,60 @@ files into `content/cv/locales/` plus country configs — no component changes.
 - Never publish a `(country, language)` URL without real localized content in JSON.
 - No machine-duplicated pages: a page is only generated if its content file exists and passes a minimum word-count check.
 - Ads (`AdSlot`) only on hub, template, guide and interview pages — never in editors or tool screens.
+
+---
+
+# Phase 2 — Four additional modules (needs assessment)
+
+Research date: 2026-12-22. Search API credits unavailable; Bing HTML results plus
+direct inspection of official domains (`ajira.go.tz`, `psckjobs.go.ke`,
+`publicservice.go.ug`, `mifotra.gov.rw`).
+
+## Module 1 — Formal Letter Templates (`/cv/[country]/letters/[type]`)
+- **Target searches:** `barua ya kujiuzulu` (resignation), `barua ya ombi la likizo` /
+  `barua ya likizo kwa mwalimu`, `barua ya utambulisho`, `barua ya malalamiko`,
+  `barua ya msamaha`, `barua ya kuhamia shule`, `barua ya kuongeza muda wa kulipa ada`,
+  `resignation letter sample Kenya`, `leave request letter to headmaster Tanzania`.
+- **Competitor gaps:** generic Western samples, no Swahili school/employer conventions,
+  no `YAH:` addressing, no PDF/DOCX, ad-heavy pages, no country-specific tips.
+- **Types (10):** resignation, leave-request, introduction, complaint, reference,
+  apology, school-leave, school-transfer, fee-extension, travel-permission.
+- **Launch:** Swahili + English for TZ/KE/UG/RW (plus English for NG/ZA/intl, French for RW/intl).
+- **Priority:** P1 — very high local search demand.
+
+## Module 2 — Job Application Email Templates (`/cv/[country]/application-emails/[job]`)
+- **Target searches:** `barua pepe ya maombi ya kazi`, `application email for teacher Kenya`,
+  `email format for job application Tanzania`, `internship application email`.
+- **Competitor gaps:** almost no East African localized email templates with subject lines,
+  attachment lists and follow-up guidance; global advice ignores portal file limits.
+- **Jobs (7):** teacher, government, bank, ngo, driver, graduate-trainee, internship.
+- **Launch:** Swahili + English for TZ/KE/UG/RW; English for NG/ZA; French for RW/intl.
+- **Priority:** P1 — quick wins, strong internal links to letters & organizer.
+
+## Module 3 — Document Checklists per Portal (`/cv/[country]/checklists/[portal]`)
+- **Target searches:** `Ajira Portal required documents`, `Ajira Portal CV file size`,
+  `TSC Tanzania application documents`, `PSCKjobs requirements`,
+  `nyaraka za kujiunga na Ajira`.
+- **Official sources verified reachable:** `https://www.ajira.go.tz/` (Nuxt SPA —
+  requirements live behind JS/auth), `https://www.psckjobs.go.ke/`,
+  `https://www.publicservice.go.ug/`, `https://www.mifotra.gov.rw/`.
+- **Strict policy:** store a source URL + `lastVerified` date on every item. If a
+  requirement, file size or format cannot be read from an official page or official
+  advert, omit it or mark "check the official advert" — never guess. Therefore this
+  module ships with a verified national-portal entry plus explicit "check official
+  advert" placeholders for unverified limits.
+- **Portals:** `ajira` (TZ), `tsc` (TZ), `psckjobs` (KE), `uganda-psc` (UG),
+  `mifotra` (RW). Only publish portals with real localized content.
+- **Priority:** P2 — high utility, accuracy-critical.
+
+## Module 4 — Ajira Portal How-To Guides (`/cv/tanzania/guides/[slug]`)
+- **Target searches:** `jinsi ya kujiandikisha Ajira Portal`, `Ajira Portal account creation`,
+  `how to upload certificates on Ajira`, `Ajira Portal reset password`.
+- **Competitor gaps:** screenshot blogs copied from unverifiable sources, outdated UI,
+  no Swahili step-by-step, no privacy guidance on blurring ID numbers.
+- **Guides (6):** `create-account`, `upload-qualifications`, `apply-vacancy`,
+  `track-application`, `reset-password`, `common-errors`.
+- **Rules:** original Swahili + English content, image slots per step, `status: "draft"`
+  until ALL screenshots exist in `/public/cv/guides/[slug]/`. Never publish with
+  missing images. Owner will supply screenshots (personal data blurred).
+- **Priority:** P2 — template + content now, publish after screenshots arrive.

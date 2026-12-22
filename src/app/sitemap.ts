@@ -176,6 +176,29 @@ async function buildCvSitemapEntries(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
+  // NECTA results pages (Standard 4 & Form 2, 2025): region -> district -> school.
+  entries.push(cvEntry('/results', 'hourly', 0.9));
+  entries.push(cvEntry('/results/standard-4', 'hourly', 0.9));
+  entries.push(cvEntry('/results/form-2', 'hourly', 0.9));
+  try {
+    const [stdRegions, stdDistricts, stdSchools, f2Regions, f2Districts, f2Schools] = await Promise.all([
+      prisma.nectaResultStandard4.groupBy({ by: ['regionCode'], where: { examYear: 2025 } }),
+      prisma.nectaResultStandard4.groupBy({ by: ['regionCode', 'districtCode'], where: { examYear: 2025 } }),
+      prisma.nectaResultStandard4.groupBy({ by: ['regionCode', 'districtCode', 'schoolCode'], where: { examYear: 2025 } }),
+      prisma.nectaResultForm2.groupBy({ by: ['regionCode'], where: { examYear: 2025 } }),
+      prisma.nectaResultForm2.groupBy({ by: ['regionCode', 'districtCode'], where: { examYear: 2025 } }),
+      prisma.nectaResultForm2.groupBy({ by: ['regionCode', 'districtCode', 'schoolCode'], where: { examYear: 2025 } }),
+    ]);
+    for (const r of stdRegions) entries.push(cvEntry(`/results/standard-4/${r.regionCode.toLowerCase()}`, 'hourly', 0.8));
+    for (const d of stdDistricts) entries.push(cvEntry(`/results/standard-4/${d.regionCode.toLowerCase()}/${d.districtCode.toLowerCase()}`, 'hourly', 0.7));
+    for (const s of stdSchools) entries.push(cvEntry(`/results/standard-4/${s.regionCode.toLowerCase()}/${s.districtCode.toLowerCase()}/${s.schoolCode.toLowerCase()}`, 'hourly', 0.6));
+    for (const r of f2Regions) entries.push(cvEntry(`/results/form-2/${r.regionCode.toLowerCase()}`, 'hourly', 0.8));
+    for (const d of f2Districts) entries.push(cvEntry(`/results/form-2/${d.regionCode.toLowerCase()}/${d.districtCode.toLowerCase()}`, 'hourly', 0.7));
+    for (const s of f2Schools) entries.push(cvEntry(`/results/form-2/${s.regionCode.toLowerCase()}/${s.districtCode.toLowerCase()}/${s.schoolCode.toLowerCase()}`, 'hourly', 0.6));
+  } catch {
+    // DB unavailable during sitemap generation — keep base results entries.
+  }
+
   return entries;
 }
 
