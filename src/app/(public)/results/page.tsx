@@ -47,6 +47,7 @@ export default async function ResultsPage() {
           <a href="#sfna" className="rounded-full border border-[#ecd8e1] bg-white px-3 py-1.5 text-[#5c0632] hover:border-[#c8a45c]">SFNA · Standard 4</a>
           <a href="#ftna" className="rounded-full border border-[#ecd8e1] bg-white px-3 py-1.5 text-[#5c0632] hover:border-[#c8a45c]">FTNA · Form 2</a>
           <a href="/schools/results" className="rounded-full border border-[#ecd8e1] bg-white px-3 py-1.5 text-[#5c0632] hover:border-[#c8a45c]">CSEE / ACSEE (school summaries)</a>
+          <a href="#heslb" className="rounded-full border border-[#ecd8e1] bg-white px-3 py-1.5 text-[#5c0632] hover:border-[#c8a45c]">HESLB Loans</a>
           <a href="https://onlinesys.necta.go.tz/" target="_blank" rel="noopener noreferrer" className="rounded-full border border-[#ecd8e1] bg-white px-3 py-1.5 text-[#5c0632] hover:border-[#c8a45c]">NECTA Portal ↗</a>
         </nav>
       </header>
@@ -81,6 +82,15 @@ export default async function ResultsPage() {
           </p>
         </section>
       ))}
+
+      <section id="heslb" aria-labelledby="heslb-heading" className="scroll-mt-24 rounded-2xl border border-[#ecd8e1] bg-white p-6">
+        <h2 id="heslb-heading" className="text-xl font-bold text-brand-dark">HESLB Loan Results &amp; Application Status</h2>
+        <p className="mt-2 text-sm text-gray-600">
+          HESLB (Higher Education Students’ Loans Board) huchapisha taarifa za maombi na hali ya mkopo kwenye portal yake rasmi,
+          si kwenye NECTA. Kwa matokeo ya sasa na mwongozo wa maombi, tembelea{' '}
+          <a href="https://www.heslb.go.tz/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#5c0632] underline">HESLB Official Portal ↗</a>.
+        </p>
+      </section>
 
       <section className="rounded-2xl border border-[#ecd8e1] bg-white p-6">
         <h2 className="text-xl font-bold text-brand-dark">Other NECTA examinations</h2>
