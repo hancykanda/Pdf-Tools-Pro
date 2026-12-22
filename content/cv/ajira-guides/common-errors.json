@@ -1,0 +1,114 @@
+{
+  "slug": "common-errors",
+  "status": "draft",
+  "steps": [
+    {
+      "title": "Hitilafu ya kuingia: nenosiri halitambuli",
+      "text": "Ukipata ujumbe wa kosa la kuingia, kwanza hakikisha hakuna herufi kubwa isiyokusudiwa na hakuna nafasi mwishoni. Jaribu nenosiri lako la kawaida mara moja, kisha tumia Forgot password kupata jipya. Kama unajua nenosiri lako ni sahihi bado, angalia kuwa haukuingia kwenye akaunti nyingine na uhakiki jina la mtumiaji si barua pepe yako. Kuzidi kujaribu mara nyingi mfululizo kunaweza kuzuiya kuingia kwa muda.",
+      "image": "/cv/guides/common-errors/01-login-failed.png"
+    },
+    {
+      "title": "Akaunti bado haijathibitishwa",
+      "text": "Kama ujumbe unasema akaunti haijathibitishwa, angalia barua pepe na SMS zako kwa msimbo wa uthibitisho na ulifunge mara moja. Hakikisha umetumia namba na barua pepe zile ulizosajiliwa. Kama uthibitisho umekwisha, omba msimbo mpya kutoka kwenye ukurasa wa kuingia badala ya kutumia ule wa zamali ulioisha muda. Akaunti isiyothibitishwa haitakuruhusu kupakia nyaraka wala kutuma maombi.",
+      "image": "/cv/guides/common-errors/02-account-not-verified.png"
+    },
+    {
+      "title": "Faili kubwa mno au fomati isiyo sahihi",
+      "text": "Ukipata ujumbe wa faili kubwa mno, punguza ubora wa picha au upya upya kwenye resolusheni ya chini hadi faili lingepokelewa. Kama hitilafu inasema fomati, badilisha faili kuwa PDF; PNG au picha za kamera zinaweza kataliwa na hakuna programu nyingi zinazohitajika — chombo cha kubadilisha picha kuwa PDF kwenye kifaa chako kinatosha. Hakikisha faili halijaharibika kwa kulifungua kabla ya kupakia tena.",
+      "image": "/cv/guides/common-errors/03-file-too-large.png"
+    },
+    {
+      "title": "Kipengele cha kupakia hakionekani",
+      "text": "Kama sehemu ya kupakia haionekani, huenda umepoteza muunganisho au umekaa kwenye ukurasa kwa muda mrefu sana. Ingia tokea na uingie tena, kisha rudi kwenye sehemu ya nyaraka. Angalia pia kama fomu inahitaji kwanza kuchagua kundi la nyaraka kabla ya kitufe cha Browse kuonekana. Kwenye simu, jaribu kivinjari kingine kwa sababu vingine vingine huja na kizuizi cha kupakia faili.",
+      "image": "/cv/guides/common-errors/04-upload-button-missing.png"
+    },
+    {
+      "title": "Kikao kimeisha ghafla wakati wa kujaza",
+      "text": "Kama ukurasa unarudi kwenye kuingia wakati wa kujaza fomu, kikao chako kimeisha kwa sababu umekaa muda mrefu bila kutumia. Ingia tena na anza kutoka hatua ulipoishia; hifadhi rudufu ya taarifa zako nje ya portal kwa kila hatua, ili usianze upya kila mara. Epuka kufunga ukurasa au kufanya kazi kwa muda mrefu bila kubonyeza Save, kwa sababu taarifa zisizohifadhiwa hupotea.",
+      "image": "/cv/guides/common-errors/05-session-timed-out.png"
+    },
+    {
+      "title": "Ombi halionekani kama limetumwa",
+      "text": "Hatua ya mwisho ndiyo muhimu zaidi: kama hakuna uthibitisho wa kupokelewa, ombi lako halijatumwa. Rudi kwenye maombi yako, angalia kama linaonyesha hali ya Submitted na uhakiki kuwa nyaraka zote zimeambatishwa. Kama muda wa mwisho umepita, andika upya na tuma mapema zaidi mara inayofuata. Kumbuka: kuona fomu imajazwa si sawa na kuwa imetumwa; muda wa kupokelewa hupimwa kwenye mfumo.",
+      "image": "/cv/guides/common-errors/06-application-not-submitted.png"
+    }
+  ],
+  "localized": {
+    "sw": {
+      "title": "Makosa ya kawaida ya Ajira Portal na jinsi ya kuyatatua",
+      "description": "Hitilafu zinazotokea mara kwa mara kwenye Ajira Portal — kuingia, uthibitisho, kupakia faili, kikao na kutuma maombi — na hatua za kuzirekebisha.",
+      "intro": "Sehemu hii inakusanya makosa yanayotokea mara kwa mara kwa waombaji wa Tanzania na jinsi ya kuyatatua bila kupoteza muda. Kila hatua inaonyesha hitilafu, sababu inayowezekana na hatua ya kurekebisha. Kama hitilafu yako haipo kwenye orodha hii, anza kwa kusoma ujumbe wa portal kwa makini — ujumbe mwingi unaonyesha sababu yenyewe — kisha fuata hatua zilizo karibu zaidi.",
+      "tips": [
+        "Soma ujumbe wa hitilafu kwa usahihi; neno moja linaweza kubadilisha hatua unayopaswa kuchukua.",
+        "Fanya nakala ya taarifa zako nje ya portal kabla ya kila hatua, ili usirudie kila kitu.",
+        "Andika hitilafu uliyokutana na wakati wake kwa ajili ya kumbukumbu, na uihifadhi ikiwa itarudiwa.",
+        "Kama hitilafu inaendelea baada ya hatua zote, wasiliana na mamlaka kupitia mawasiliano rasmi kwa ujumbe mfupi unaonyesha jina la nafasi, namba ya kumbukumbu na picha ya hitilafu."
+      ],
+      "faqs": [
+        {
+          "q": "Nimejaribu kuingia mara nyingi na akaunti imefungwa. Nifanye nini?",
+          "a": "Usijaribu tena mfululizo. Subiri muda unaonyeshwa kisha anza upya kwa nenosiri sahihi, au tumia Forgot password kupata nenosiri jipya. Kama kizuizi kiendelea, wasiliana na mamlaka kupitia mawasiliano rasmi."
+        },
+        {
+          "q": "Nimepaki nyaraka, lakini zinaonekana kama zimekataliwa. Nifanye nini?",
+          "a": "Angalia ujumbe wa hitilafu, uhakiki kundi lililochaguliwa na uhakiki pia kuwa faili lina jina lako na linasomeka. Pakia faili jipya la PDF badala ya kulirudia lenyewe ikiwa limeshakataliwa."
+        },
+        {
+          "q": "Nimegusia fomu na nikapata hitilafu ya server. Maombi yangu yamepotea?",
+          "a": "Angalia sehemu ya maombi yako kwanza. Kama halionekani kama limetumwa, tena tena kutoka kwenye hatua ya mwisho. Usitume ombi jipya bila kuangalia, kwa sababu mfumo unaweza kuhifadhi nakala ya lile lililotumwa tayari."
+        }
+      ]
+    },
+    "en": {
+      "title": "Common Ajira Portal errors and how to fix them",
+      "description": "Frequent Ajira Portal problems — sign-in, verification, file uploads, session timeouts and submission — with the fix for each one.",
+      "intro": "This section collects the problems applicants in Tanzania hit most often and how to fix them without wasting time. Each step names the error, its likely cause and the correction. If your error is not listed, start by reading the portal message carefully — most messages state the cause themselves — then follow the closest step below.",
+      "steps": [
+        {
+          "title": "Sign-in error: password not recognised",
+          "text": "If you get an invalid credentials message, first check there is no unintended capital letter and no trailing space. Try your usual password once, then use Forgot password to get a new one. If you are sure the password is still right, check that you are not signing in to another account and that the username is not your email address. Too many repeated attempts can temporarily block sign-in."
+        },
+        {
+          "title": "Account not verified yet",
+          "text": "If the message says the account is unverified, look in your email and SMS for the verification code and open it at once. Confirm you are using the same phone number and email you registered with. If the code has expired, request a new one from the sign-in page instead of reusing the old one. An unverified account cannot upload documents or submit applications."
+        },
+        {
+          "title": "File too large or wrong format",
+          "text": "If you get a file-too-large message, reduce the photo quality or re-scan at a lower resolution until the file fits the limit shown. If the error mentions the format, convert the file to PDF; camera images and PNGs are often refused, and any simple image-to-PDF tool on your device is enough. Confirm the file is not damaged by opening it before uploading again."
+        },
+        {
+          "title": "The upload button is missing",
+          "text": "If the upload area does not appear, you may have lost connection or the page has been open too long. Sign out and sign back in, then return to the documents section. Also check whether the form expects you to select a document category before the Browse button appears. On a phone, try a different browser, because some mobile browsers block file uploads."
+        },
+        {
+          "title": "The session expired while you were filling the form",
+          "text": "If the page returns you to the sign-in screen mid-form, your session ended because you stayed too long without acting. Sign in again and resume where you left off; keep an external copy of your details for each step so you never start over. Avoid leaving the page idle or working for a long time without pressing Save, because unsaved fields are lost."
+        },
+        {
+          "title": "The application does not look submitted",
+          "text": "This is the most important step: without a receipt confirmation, your application was not sent. Return to your applications, check that it shows a Submitted status and confirm every document is attached. If the deadline has passed, rewrite it and send earlier next time. Remember: a filled form is not a sent application — the system records the moment it is received."
+        }
+      ],
+      "tips": [
+        "Read the error text exactly; a single word can change the fix you need.",
+        "Keep a copy of your details outside the portal before every step, so you never retype everything.",
+        "Note each error and the time it happened for your own records, in case it repeats.",
+        "If the error continues after all steps, contact the authority through its official channels with a short message naming the post, the reference number and a screenshot of the error."
+      ],
+      "faqs": [
+        {
+          "q": "I tried to sign in many times and the account is locked. What now?",
+          "a": "Do not keep retrying in a row. Wait for the period shown and start again with the correct password, or use Forgot password to get a new one. If the lockout continues, contact the authority through its official contacts."
+        },
+        {
+          "q": "I uploaded documents but they look rejected. What should I do?",
+          "a": "Read the error message, confirm the category you selected and check that the file carries your name and is readable. Upload a fresh PDF instead of repeating the same file if it was already rejected."
+        },
+        {
+          "q": "I got a server error while filling the form. Is my application lost?",
+          "a": "Check your applications section first. If it is not listed as submitted, start again from the final step. Do not send a new application without checking, because the system may already hold a copy of the one you sent."
+        }
+      ]
+    }
+  }
+}

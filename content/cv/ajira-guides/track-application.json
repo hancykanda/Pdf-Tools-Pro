@@ -1,0 +1,114 @@
+{
+  "slug": "track-application",
+  "status": "draft",
+  "steps": [
+    {
+      "title": "Ingia kwenye akaunti yako",
+      "text": "Fungua tovuti rasmi ya Ajira Portal na ingia kwa jina la mtumiaji na nenosiri lako. Kama umesahau nenosiri, tumia kiungo cha Forgot password kabla ya kuendelea. Tumia kifaa kile kile ulichotumia kufungua akaunti ili upate ujumbe wa usalama unaofahamu. Baada ya kuingia, usifunge ukurasa — hatua zinazofuata zote ziko ndani ya akaunti yako.",
+      "image": "/cv/guides/track-application/01-login-dashboard.png"
+    },
+    {
+      "title": "Nenda kwenye sehemu ya maombi yako",
+      "text": "Tafuta kipengele kinachoitwa My Applications, Applications au Maombi yangu kwenye menyu ya akaunti. Kwenye ukurasa huo utaona orodha ya maombi yote uliyotuma, kila moja likiwa na jina la nafasi, nambari ya kumbukumbu, tarehe ya kutuma na hali ya sasa. Kama orodha ni tupu, thibitisha kuwa umetumia akaunti sahihi na kuwa ombi lako limeshakamilika kusubmit.",
+      "image": "/cv/guides/track-application/02-open-my-applications.png"
+    },
+    {
+      "title": "Soma alama ya hali ya maombi",
+      "text": "Kila ombi linaonyesha hali kama Submitted, Under Review, Shortlisted, Not Shortlisted au Closed. Submitted ina maana ombi lako limewasili na linasubiri kuchunguzwa. Under Review linamaanisha mamlaka inapitia nyaraka zako. Shortlisted linamaanisha umechaguliwa kwa hatua inayofuata, kama mahojiano. Usipate wasiwasi kwa jina la hali peke yake — piga picha au andika jina la hali husika kwa ajili ya kumbukumbu.",
+      "image": "/cv/guides/track-application/03-read-status.png"
+    },
+    {
+      "title": "Fungua maelezo ya ombi",
+      "text": "Bonyeza ombi husika ili kuona maelezo: mamlaka, mkoa, mahitaji ya nyaraka na ujumbe wowote kutoka kwa msimamizi. Kama sehemu ya maelezo inaonyesha nyaraka zinazokosekana, anza kuzipata mara moja badala ya kusubiri. Hapa pia unaweza kuona kama ombi lako limehamishwa kwenye hatua nyingine au kama limewekwa kwenye kumbukumbu kwa nafasi zijazo.",
+      "image": "/cv/guides/track-application/04-application-details.png"
+    },
+    {
+      "title": "Angalia barua pepe na SMS zako",
+      "text": "Ujumbe wa mahojiano na maombi mafanikio hutumwa kwenye barua pepe na namba ya simu uliyosajiliwa. Angalia folda ya Spam kila siku wakati wa mzunguko wa maombi na uhakika kuwa simu yako inapokea SMS. Kama namba imebadilika, sasisha mawasiliano yako kwenye wasifu mara moja. Kuachana na namba ya simu iliyopita ni njia rahisi ya kukosa mahojiano uliyoomba.",
+      "image": "/cv/guides/track-application/05-check-email-sms.png"
+    },
+    {
+      "title": "Chukua hatua kulingana na hali",
+      "text": "Kama umechaguliwa, tayari na kitambulisho, vyeti asilia na barua ya maombi kwa mahojiano. Kama ombi limefungwa bila matokeo, rekebisha CV na barua yako kwa mahitaji ya nafasi nyingine na uendelee kuomba. Kama hali imebaki kama ilivyo baada ya muda mrefu zaidi ya kile kilichotajwa kwenye tangazo, wasiliana na mamlaka kupitia mawasiliano rasmi yaliyo kwenye ukurasa wa tangazo, si kwa njia za mitandao ya kijamii.",
+      "image": "/cv/guides/track-application/06-next-steps.png"
+    }
+  ],
+  "localized": {
+    "sw": {
+      "title": "Jinsi ya kufuatilia maombi yako kwenye Ajira Portal",
+      "description": "Hatua kwa hatua za Kiswahili za kuona hali ya maombi yako kwenye Ajira Portal, kusoma alama za mfumo na kuchukua hatua sahihi.",
+      "intro": "Baada ya kutuma ombi, unahitaji kujua wapi lipo na linachoendelea. Mwongozo huu unaonyesha jinsi ya kuingia, kupata orodha ya maombi yako, kusoma alama za hali na kuchukua hatua inayofuata. Fuatilia mara moja kwa wiki, si kila siku — mamlaka huchukua muda kuchunguza nyaraka na kutuma majibu rasmi.",
+      "tips": [
+        "Andika tarehe ya kutuma kwa kila ombi; mamlaka hupima muda kulingana na hiyo.",
+        "Hifadhi namba ya kumbukumbu ya nafasi kila unapoweka ombi, kwa sababu ndiyo utakayotumia kumuuliza msimamizi.",
+        "Wasiliana na mamlaka kupitia mawasiliano rasmi yaliyo kwenye ukurasa wa tangazo tu.",
+        "Kama umepokea ujumbe wa mahojiano, hifadhi nakala yako na uhakiki tarehe, saa na mahali kabla ya siku husika."
+      ],
+      "faqs": [
+        {
+          "q": "Nini maana ya hali 'Under Review'?",
+          "a": "Ina maana mamlaka inapitia nyaraka zako na sifa zako bado haijapimwa. Inachukua muda, kwa hivyo subiri kwa muda unaotajwa kwenye tangazo kabla ya kuomba maelezo zaidi."
+        },
+        {
+          "q": "Nimepata 'Not Shortlisted', naweza kuomba tena?",
+          "a": "Ndiyo. Hali hiyo inahusu ombi hilo tu. Soma mahitaji ya nafasi, rekebisha CV na barua yako kulingana na hayo, kisha uendelee kuomba nafasi zinazofunguka."
+        },
+        {
+          "q": "Maombi yangu yanaonekana kwenye akaunti, lakini sijapokea ujumbe. Nifanye nini?",
+          "a": "Angalia folda ya Spam, uhakiki namba ya simu na barua pepe kwenye wasifu, na uhakiki kuwa ombi lako linaonyesha hali ya Submitted. Kama bado hakuna ujumbe baada ya muda uliotajwa, wasiliana na mamlaka kupitia mawasiliano rasmi."
+        }
+      ]
+    },
+    "en": {
+      "title": "How to track your applications on Ajira Portal",
+      "description": "Step-by-step English guide to checking your application status on Ajira Portal, reading system labels and taking the right next step.",
+      "intro": "After you submit, you need to know where your application stands. This guide shows you how to sign in, open your application list, read the status labels and take the next step. Check once a week rather than every day — authorities take time to screen documents and send official replies.",
+      "steps": [
+        {
+          "title": "Sign in to your account",
+          "text": "Open the official Ajira Portal site and sign in with your username and password. If you have forgotten it, use the Forgot password link before continuing. Use the same device you registered with so the security message makes sense to you. Once signed in, keep the page open — everything below happens inside your account."
+        },
+        {
+          "title": "Open your applications section",
+          "text": "Find the item named My Applications, Applications or Maombi yangu in the account menu. On that page you will see every application you sent, each with the post title, reference number, submission date and current status. If the list is empty, confirm you are in the right account and that your application was actually submitted."
+        },
+        {
+          "title": "Read the status label",
+          "text": "Each application shows a status such as Submitted, Under Review, Shortlisted, Not Shortlisted or Closed. Submitted means your application arrived and is waiting to be screened. Under Review means the authority is studying your documents. Shortlisted means you progressed to the next stage, such as an interview. Do not panic over the wording alone — record the exact label for your notes."
+        },
+        {
+          "title": "Open the application details",
+          "text": "Click the application to see the details: the authority, region, required documents and any message from the officer. If the details section lists missing documents, start obtaining them immediately instead of waiting. You can also see whether the application moved to another stage or was kept on file for future vacancies."
+        },
+        {
+          "title": "Check your email and SMS",
+          "text": "Interview and success messages are sent to the email address and phone number you registered. Check your Spam folder daily during the application season and make sure your phone still receives SMS. If your number changed, update your contact details in the profile at once. Sticking with an old number is the easiest way to miss an interview you qualified for."
+        },
+        {
+          "title": "Act according to the status",
+          "text": "If you were shortlisted, prepare your ID, original certificates and application letter for the interview. If the application closed without a result, improve your CV and letter for other posts and keep applying. If the status has not changed long past the period stated in the advert, contact the authority through the official contacts on the advert page, not through social media."
+        }
+      ],
+      "tips": [
+        "Write down the submission date for every application; authorities work from that date.",
+        "Keep each post's reference number when you apply — it is what you quote when asking an officer.",
+        "Contact authorities only through the official contacts published on the advert page.",
+        "Do not change your password constantly without reason; frequent changes only create security confusion."
+      ],
+      "faqs": [
+        {
+          "q": "What does 'Under Review' mean?",
+          "a": "It means the authority is studying your documents and a decision has not been made yet. It takes time, so wait for the period stated in the advert before asking for more information."
+        },
+        {
+          "q": "I got 'Not Shortlisted' — can I apply again?",
+          "a": "Yes. That status applies to that application only. Read the post's requirements, adjust your CV and letter to match them, then keep applying to vacancies that are open."
+        },
+        {
+          "q": "My application shows in the account but I received no message. What now?",
+          "a": "Check your Spam folder, confirm the phone number and email in your profile, and verify the status reads Submitted. If nothing arrives after the stated period, contact the authority through its official channels."
+        }
+      ]
+    }
+  }
+}

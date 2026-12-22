@@ -1,0 +1,224 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua Pepe ya Maombi ya Internship / Attachment — Tanzania",
+        "description": [
+          "Maombi ya internship au attachment nchini Tanzania hutumwa kwa barua pepe kwa taasisi husika, mara nyingi pamoja na barua ya chuo inayothibitisha kuwa wewe ni mwanafunzi na kipindi cha kujifunza unachotaka. Barua pepe yako inapaswa kutaja wazi idara unayotaka, muda wa kujifunza na malengo yako ya kujifunza.",
+          "Mwongozo huu unakupa vichwa vya mada, mwili wa barua pepe, orodha ya nyaraka za kuambatisha na barua ya kufuatilia kwa nafasi za internship na attachment. Jaza sehemu hapa chini, nakili matokeo na tuma pamoja na CV yako na barua ya chuo. Kikomo cha faili na muundo hutolewa kwenye tangazo, hivyo angalia kabla ya kupakia."
+        ],
+        "metaTitle": "Barua Pepe ya Maombi ya Internship — Mwongozo wa Tanzania",
+        "metaDescription": "Violezo vya barua pepe za maombi ya internship na attachment Tanzania: vichwa vya mada, mwili wa barua, orodha ya nyaraka na miongozo ya kufuatilia kwa wanafunzi.",
+        "subjectLines": [
+          "OMBI LA KUJIUNGA NA ATTACHMENT: {position} — {company}",
+          "YAH: OMBI LA INTERNSHIP — {position} — {refNumber}",
+          "Maombi ya internship: {position} ({company})",
+          "Barua pepe ya maombi ya internship — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nNaomba kujiunga na programu ya {{position}} katika {{company}} kwa kipindi cha {{experience}}, kama kilivyotangazwa kwenye {{source}} (kumbukumbu {{refNumber}}). Nina {{qualification}} na nahitaji mafunzo haya kama sehemu ya mahitaji ya chuo changu.\n\nNimepanga kujifunza {{achievement}} na kushirikiana na wafanyakazi katika kazi za kila siku. Ninaelewa kuwa internship inahitaji kufika kwa wakati, kuhifadhi taarifa za taasisi kwa usiri na kutoa ripoti ya kile nilichojifunza mwishoni mwa kipindi.\n\nNimeambatisha CV, matokeo ya chuo, barua ya chuo inayothibitisha uwanafunzi wangu na nyaraka nyingine zinazoombwa, kila faili likiwa na jina wazi. Kikomo cha ukubwa na muundo vinatolewa kwenye tangazo au maelekezo ya taasisi.\n\n{{closing}}\n\nWako mtiifu,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Barua ya chuo inayothibitisha attachment",
+            "note": "Chuo hutoa barua yenye muda wa kujifunza na idara inayohusika. Angalia kikomo cha ukubwa kwenye tangazo kabla ya kupakia."
+          },
+          {
+            "file": "CV iliyosasishwa, kama PDF",
+            "note": "Taja kozi lako, idara unayotaka na muda unapatikana kwa ufupi."
+          },
+          {
+            "file": "Nakala ya matokeo ya chuo (transcript)",
+            "note": "Nakala moja inayosomeka yenye matokeo yako ya hivi karibuni."
+          },
+          {
+            "file": "Nakala ya kitambulisho cha mwanafunzi na kitambulisho cha taifa",
+            "note": "Tumia nakala wazi; jifunike namba zisizohitajika kwa mujibu wa maelekezo ya taasisi."
+          },
+          {
+            "file": "Picha ya pasipoti",
+            "note": "Nyingi za taasisi zinapita katika mazingira rasmi; angalia tangazo kuhusu mahitaji ya picha."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Fuatilia baada ya siku 7 hadi 10 kama taasisi halijataja muda wa majibu.",
+            "Tumia barua pepe moja na ueleze kwa sentensi moja kuwa unaomba kuhakiki upokeaji wa barua yako.",
+            "Kama kipindi cha attachment kimefungwa, omba muda mwingine unaofuata au nafasi ya hatua zaidi."
+          ],
+          "subject": "Kufuatilia ombi la internship — {{position}}",
+          "body": "{{greeting}}\n\nNikufuatilie kuhusu ombi langu la {{position}} lililotumwa kwa {{company}} kupitia {{source}}. Ningeomba kuhakiki kama barua yangu na nyaraka zangu zimepokelewa, na kama kuna hatua inayofuata ninayopaswa kujitayarisha nayo.\n\nAsante kwa muda wako.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Je, lazima niambatisha barua ya chuo?",
+            "a": "Ndiyo katika nyingi za internship. Chuo hutoa barua inayothibitisha uwanafunzi wako, muda wa attachment na idara unayotaka. Kama bado hujapata barua, eleza kwa barua pepe kuwa iko katika mchakato na utuma baadae."
+          },
+          {
+            "q": "Kikomo cha faili kwenye mfumo wa taasisi ni kiasi gani?",
+            "a": "Vikomo hubadilika na hupimwa rasmi kwenye tangazo au maelekezo ya taasisi. Soma kabla ya kupakia na punguza faili ukiwa nje ya kikomo badala ya kukisia."
+          },
+          {
+            "q": "Kipindi cha internship kirefu kiasi gani?",
+            "a": "Tangazo ndilo hutaja muda. Eleza kwa wazi muda unapatikana, kwa mfano miezi michache, ili taasisi iweze kupanga ratiba ya mafunzo."
+          },
+          {
+            "q": "Lini nifuatilie?",
+            "a": "Baada ya siku 7 hadi 10 bila majibu. Tuma barua pepe fupi kwa anwani ile ile na ueleze kuwa unahitaji maelezo kuhusu muda wa kuanza."
+          }
+        ],
+        "tips": [
+          "Taja idara unayotaka na muda unapatikana katika aya ya kwanza; taasisi hupanga mafunzo kwa muda.",
+          "Eleza malengo mawili ya kujifunza, si ahadi za kufanya kazi bure.",
+          "Tumia barua ya chuo kama uthibitisho wa uwanafunzi wako na uambatishe nakala moja inayosomeka.",
+          "Onyesha uelewa wa usiri: taasisi huhifadhi taarifa zake, na wewe huzitunza kwa uangalifu.",
+          "Tuma mapema kabla ya tarehe ya mwisho na uwe na simu inayopatikana kwenye saini."
+        ]
+      },
+      "en": {
+        "title": "Internship & Attachment Application Email — Tanzania",
+        "description": [
+          "Internship and attachment applications in Tanzania go by email to the organisation, usually with a letter from your institution confirming your student status and the period you need. Your email should state the department you want, how long you are available and what you hope to learn.",
+          "This guide gives you subject lines, a body for student applicants, an attachment checklist and a follow-up message. Fill in the fields, copy the result and send it with your CV and institution letter. File size and format limits come from the advert or the organisation's instructions, so check them before uploading."
+        ],
+        "metaTitle": "Internship Application Email Template — Tanzania",
+        "metaDescription": "Internship and attachment application email templates for Tanzania: subject lines, email body, attachment checklist and follow-up guidance for students.",
+        "subjectLines": [
+          "APPLICATION FOR ATTACHMENT: {position} — {company}",
+          "RE: INTERNSHIP APPLICATION — {position} — {refNumber}",
+          "Internship application: {position} ({company})",
+          "Internship application email — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI would like to join your {{position}} programme at {{company}} for {{experience}}, as advertised on {{source}} (reference {{refNumber}}). I hold {{qualification}} and need this training as part of my institution's requirements.\n\nI plan to learn {{achievement}} and to support the team in daily work. I understand an internship means arriving on time, keeping organisational information confidential and submitting a short report on what I learned at the end of the period.\n\nAttached please find my CV, my academic results, a letter from my institution confirming my student status and any other document requested, each named clearly. Size and format limits are published in the advert or the organisation's instructions.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Institution letter confirming your attachment",
+            "note": "Your institution issues the letter stating the period and department. Check the upload limit in the advert before sending."
+          },
+          {
+            "file": "Updated CV saved as PDF",
+            "note": "State your course, the department you want and your available period, briefly."
+          },
+          {
+            "file": "Academic transcript",
+            "note": "One readable copy with your recent results."
+          },
+          {
+            "file": "Student ID and national ID copies",
+            "note": "Use clear copies and hide any number the organisation does not ask for."
+          },
+          {
+            "file": "Passport-size photo",
+            "note": "Formal institutions in Tanzania often keep a photo on file; follow the advert for background and size."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up 7 to 10 days after applying if no reply deadline was given.",
+            "Send one email and confirm receipt in a single sentence.",
+            "If the period you wanted is full, ask about the next available intake."
+          ],
+          "subject": "Follow-up: internship application — {{position}}",
+          "body": "{{greeting}}\n\nI am following up on my internship application sent to {{company}} via {{source}}. I would like to confirm that my letter and documents were received and whether there is a next step, such as a short interview.\n\nThank you for your time.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Do I have to attach the institution letter?",
+            "a": "Yes for most attachment placements. Your institution issues it confirming your student status, the period and the department. If it is still being processed, say so in the email and send it when ready."
+          },
+          {
+            "q": "What is the upload limit for the organisation?",
+            "a": "Limits change and are set by the organisation or the portal. Read the instructions before uploading and compress anything over the limit instead of guessing a figure."
+          },
+          {
+            "q": "How long should my internship be?",
+            "a": "The advert or your institution sets the period. State clearly how long you are available so the organisation can plan your supervision."
+          },
+          {
+            "q": "When should I follow up?",
+            "a": "After 7 to 10 days with no reply. One short email to the same address is enough to confirm receipt."
+          }
+        ],
+        "tips": [
+          "State the department you want and your available period in the first paragraph.",
+          "Give two learning goals rather than promising free labour.",
+          "Attach your institution letter as proof of student status, in one readable file.",
+          "Show that you understand confidentiality: organisations protect their information and you will too.",
+          "Send before the closing date and keep a reachable phone number in your signature."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Internship & Attachment Application Email — Kenya",
+        "description": [
+          "Industrial attachment and internship applications in Kenya are usually sent by email to the organisation named in the advert, with a letter from your institution confirming your course and the period you need. Kenyan employers expect the period, department and learning objectives to be clear in the first lines.",
+          "Use the fields below to build the email, then follow the attachment checklist and the follow-up guidance. Confirm the documents and any file size limit against the official advert or the organisation's instructions before sending — those limits are theirs and change over time."
+        ],
+        "metaTitle": "Internship Application Email Template — Kenya",
+        "metaDescription": "Internship and attachment application email templates for Kenya with subject lines, body text, attachment checklist and follow-up advice for students.",
+        "subjectLines": [
+          "RE: APPLICATION FOR INDUSTRIAL ATTACHMENT — {position}",
+          "Internship application: {position} — {company} — {refNumber}",
+          "Application for attachment: {position} (Advert {refNumber})",
+          "Internship application — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI wish to apply for the {{position}} at {{company}}, advertised on {{source}} under reference {{refNumber}}. I hold {{qualification}} and I am available for {{experience}} as required by my course.\n\nI would like to learn {{achievement}} while supporting the team in day-to-day work. I understand an attachment means arriving on time, handling company information carefully and submitting a short report at the end of the placement.\n\nAttached please find my CV, academic transcript, the letter from my institution confirming my attachment and any other document the advert lists, each named clearly. I have checked the file requirements against the official advert.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Institution letter confirming your attachment",
+            "note": "Your institution issues it with the course, period and department. Check any upload limit on the advert before sending."
+          },
+          {
+            "file": "CV as a PDF, updated for the placement",
+            "note": "State your course, year, the department you want and your available dates, briefly."
+          },
+          {
+            "file": "Academic transcript",
+            "note": "One readable copy covering your results so far."
+          },
+          {
+            "file": "Student ID and national ID copies (if requested)",
+            "note": "Attach identification only when the advert asks, and share only the numbers required."
+          },
+          {
+            "file": "Passport-size photo (if requested)",
+            "note": "Include a photo only when the advert or form asks for one."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up 7 to 10 days after applying if no reply deadline was given.",
+            "Send one email on the same thread and confirm receipt in a sentence.",
+            "If your preferred period is full, ask when the next intake opens."
+          ],
+          "subject": "Follow-up: attachment application — {{position}}",
+          "body": "{{greeting}}\n\nI am writing to follow up on my attachment application sent to {{company}} via {{source}} under reference {{refNumber}}. I would appreciate confirmation that my institution letter and documents were received and whether a short interview is planned.\n\nThank you for your time.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Is the institution letter compulsory?",
+            "a": "Yes for most attachments in Kenya. It confirms your course, the period you need and the department. If it is still being processed, say so in the email and send it as soon as it is ready."
+          },
+          {
+            "q": "What is the upload limit for the organisation?",
+            "a": "Limits are set by the organisation or portal and change over time. Read the instructions before uploading and compress anything over the limit rather than guessing."
+          },
+          {
+            "q": "How long should my attachment be?",
+            "a": "Your course or the advert sets the period. State your exact available dates in the first paragraph so the organisation can plan supervision."
+          },
+          {
+            "q": "When should I follow up?",
+            "a": "After 7 to 10 days with no reply. One short email on the same thread is enough to confirm your documents arrived."
+          }
+        ],
+        "tips": [
+          "Give your available dates in the first paragraph — placement planning depends on them.",
+          "Name the department you want and one skill you hope to gain.",
+          "Attach the institution letter as proof of attachment, in one readable file.",
+          "Show you will handle company information carefully; employers read that as professionalism.",
+          "Send before the closing date and keep a phone number you answer in the signature."
+        ]
+      }
+    }
+  }
+}

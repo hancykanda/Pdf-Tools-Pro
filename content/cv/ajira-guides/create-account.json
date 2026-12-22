@@ -1,0 +1,114 @@
+{
+  "slug": "create-account",
+  "status": "draft",
+  "steps": [
+    {
+      "title": "Fungua tovuti rasmi ya Ajira Portal",
+      "text": "Fungua kivinjari chako na uandike anwani rasmi ya Ajira Portal kwenye upau wa anwani. Hakikisha unaona alama ya kufunga (padlock) kabla ya kuendelea, na usifungue viungo vya kujisajili vilivyotumwa kwako kwa barua pepe isiyojulikana. Tovuti rasmi ndiyo salama zaidi — unaweza pia kuingia kupitia ukurasa wa mamlaka husika kama wewe ni mtumishi wa umma. Weka upande mmoja kivinjari chako, kwa sababu hatua zote hapa chini zitafanyika ndani ya kivinjari kile.",
+      "image": "/cv/guides/create-account/01-open-portal.png"
+    },
+    {
+      "title": "Bonyeza kitufe cha Register",
+      "text": "Kwenye ukurasa wa mwanzo, tafuta kitufe cha Register au Jisajili kilicho karibu na kitufe cha Login. Bonyeza kitufe hicho ili fomu ya kujisajili ionekane. Kama ukurasa unakupeleka kwenye sehemu ya kuingia badala ya kujisajili, angalia kiungo kilicho chini ya sehemu ya nenosiri kinachosema Forgot password? au Create account. Usijaza chochote bila kwanza kuhakikisha kuwa wewe uko kwenye fomu sahihi.",
+      "image": "/cv/guides/create-account/02-click-register.png"
+    },
+    {
+      "title": "Jaza taarifa zako binafsi",
+      "text": "Andika jina lako kamili kama kinavyoonekana kwenye kitambulisho chako, namba ya simu inayotumika sasa na barua pepe halali. Namba ya simu na barua pepe ndizo zitakazotumiwa ujumbe wa kuthibitisha, kwa hivyo zitumie zile unazosoma mara kwa mara. Angalia mara mbili tarakimu za namba ya simu kabla ya kuendelea na epuka kuweka nafasi au alama isiyo ya lazima kwenye jina, kwa sababu fomu nyingi za portal hukagua herufi kwa herufi.",
+      "image": "/cv/guides/create-account/03-personal-details.png"
+    },
+    {
+      "title": "Weka namba ya taarifa zako (NIDA)",
+      "text": "Ikiwa fomu inaomba namba yako ya NIDA, weka tarakimu zote bila nafasi wala alama. Kama huna NIDA na unatumia pasipoti au kitambulisho kingine, fuata kile fomu inachoruhusu katika hatua hiyo. Hii ni taarifa nyeti, kwa hivyo hakikisha umeweka namba sahihi kabla ya kusubmit — makosa hapa yanaweza kuzuia akaunti yako kupokea ujumbe wa kuthibitisha. Usiweke namba hii kwenye picha au kwenye ujumbe kwa mtu mwingine.",
+      "image": "/cv/guides/create-account/04-id-number.png"
+    },
+    {
+      "title": "Thibitisha mawasiliano yako",
+      "text": "Baada ya kutuma fomu, angalia ujumbe wa kuthibitisha kwenye barua pepe au SMS. Fungua kiungo kilichotumwa, au weka msimbo wa uthibitisho kwenye fomu inayoonyeshwa. Kama hupokei ujumbe ndani ya dakika chache, angalia folda ya Spam, uhakiki tena namba ulizoandika, na jaribu kuomba msimbo mpya. Uthibitisho huu unalinda akaunti yako dhidi ya mtu anayetumia jina lako kuomba nafasi kwa niaba yako.",
+      "image": "/cv/guides/create-account/05-verify-account.png"
+    },
+    {
+      "title": "Ingia mara ya kwanza na uweke nenosiri imara",
+      "text": "Baada ya uthibitisho, ingia kwa jina la mtumiaji na nenosiri uliloweka. Tumia nenosiri ambalo halijatumika kwenye akaunti nyingine: herufi kubwa na ndogo, tarakimu na alama. Hifadhi nenosiri mahali salama na usilipe kwa mtu yeyote — afisa wa Ajira hatakuomba nenosiri lako kwa simu wala kwa barua pepe. Kisha angalia taarifa zako za wasiliani na ongeza picha yako ya pasipoti kama unataka maombi yawe kamili.",
+      "image": "/cv/guides/create-account/06-first-login.png"
+    }
+  ],
+  "localized": {
+    "sw": {
+      "title": "Jinsi ya kuunda akaunti ya Ajira Portal",
+      "description": "Hatua kwa hatua za Kiswahili za kufungua akaunti mpya ya Ajira Portal kwa maombi ya kazi za umma Tanzania, pamoja na vidokezo vya usalama wa nenosiri.",
+      "intro": "Ajira Portal ndipo maombi ya kazi za umma Tanzania yanapotumwa. Kabla ya kuomba nafasi yoyote lazima uwe na akaunti yako mwenyewe. Mwongozo huu unaonyesha hatua za kufungua akaunti, kuthibitisha mawasiliano yako na kuingia mara ya kwanza. Kusajili ni bure kwa mwombaji. Jilinde taarifa zako: namba ya simu, barua pepe na nenosiri lazima zisitumike na mtu mwingine yeyote.",
+      "tips": [
+        "Kusanya taarifa zako zote kabla ya kuanza: kitambulisho, namba ya simu na barua pepe — hivyo usisimame katikati ya fomu.",
+        "Tumia namba ya simu na barua pepe unazosoma mara kwa mara; kuzisahau kunaweza kuchelewesha uthibitisho wa akaunti.",
+        "Usiweke nenosiri lako kwenye picha, chati au barua pepe yoyote. Afisa wa Ajira hatakuomba nenosiri lako kamwe.",
+        "Fomu za portal hubadilika. Ikiwa sehemu inaonekana tofauti na mwongozo huu, fuata maonyo ya ukurasa rasmi badala ya kufuata picha."
+      ],
+      "faqs": [
+        {
+          "q": "Je, kujisajili kwenye Ajira Portal ni bure?",
+          "a": "Ndiyo, kufungua akaunti ya Ajira Portal ni bure kwa mwombaji. Mamlaka hayatoi ada kwa kusajili akaunti; kama kutakuwa na gharama yoyote itaombwa rasmi kwenye portal wakati wa maombi na utaonyeshwa kabla ya kulipa."
+        },
+        {
+          "q": "Nimepata makosa ya nenosiri, nifanye nini?",
+          "a": "Kwenye ukurasa wa kuingia bonyeza Forgot password na weka barua pepe au namba ya simu uliyosajiliwa. Utapokea kiungo au msimbo wa kuweka nenosiri jipya. Onyesha kiungo hicho kwa mtu yeyote, na badilisha nenosiri lako mara moja ukishalipata."
+        },
+        {
+          "q": "Naweza kufungua akaunti kwa simu ya mkononi pekee?",
+          "a": "Ndiyo, hatua zote zinaweza kufanyika kwenye kivinjari cha simu. Hata hivyo, tayari na kitambulisho na barua pepe kwa sababu fomu nyingi zinahitaji taarifa hizo pamoja na uthibitisho."
+        }
+      ]
+    },
+    "en": {
+      "title": "How to create an Ajira Portal account",
+      "description": "Step-by-step English guide to opening a new Ajira Portal account for public service jobs in Tanzania, with account safety tips.",
+      "intro": "Ajira Portal is where public service job applications in Tanzania are submitted. You need your own account before you can apply for any post. This guide walks you through opening the account, verifying your contact details and signing in for the first time. Registration is free for applicants. Guard your details: your phone number, email address and password must never be shared with anyone else.",
+      "steps": [
+        {
+          "title": "Open the official Ajira Portal website",
+          "text": "Open your browser and type the official Ajira Portal address into the address bar. Check for the padlock before you continue, and never use a sign-up link forwarded to you by an unfamiliar email. The official site is the safe one — you can also reach it from the hiring authority's page if you are a public servant. Keep your browser open, because every step below happens inside it."
+        },
+        {
+          "title": "Click the Register button",
+          "text": "On the home page, find the Register or Jisajili button next to Login and click it to reveal the sign-up form. If the page sends you to the sign-in form instead, look below the password field for a Forgot password? or Create account link. Do not type anything until you are sure you are on the right form."
+        },
+        {
+          "title": "Fill in your personal details",
+          "text": "Enter your full name exactly as it appears on your ID, a phone number you are using now, and a valid email address. The phone number and email are where the verification message will be sent, so use ones you actually read. Double-check the digits of your phone number and avoid unnecessary spaces or punctuation in your name, because many portal forms validate character by character."
+        },
+        {
+          "title": "Enter your national ID number (NIDA)",
+          "text": "If the form asks for your NIDA number, type every digit with no spaces or symbols. If you do not have a NIDA number and are using a passport or another ID, follow whatever the form allows at that step. This is sensitive data, so confirm the number is correct before submitting — a mistake here can stop your account from receiving the verification message. Never share this number in a photo or message to another person."
+        },
+        {
+          "title": "Verify your contact details",
+          "text": "After submitting the form, look for a verification message in your email or SMS. Open the link that was sent, or type the verification code into the form shown. If nothing arrives within a few minutes, check your Spam folder, re-confirm the number you entered and request a new code. This verification protects your account from someone applying on your behalf using your name."
+        },
+        {
+          "title": "Sign in for the first time and set a strong password",
+          "text": "Once verified, sign in with your username and the password you chose. Use a password you have not used on any other account: upper and lower case letters, digits and symbols. Store it somewhere safe and never give it out — an Ajira officer will never ask for your password by phone or email. Then review your contact details and add your passport photo if you want your profile complete."
+        }
+      ],
+      "tips": [
+        "Gather all your details before you start: ID, phone number and email, so you never stall halfway through the form.",
+        "Use a phone number and email you check often; forgetting them can delay account verification.",
+        "Never put your password in a screenshot, a chat or an email. No Ajira officer will ever ask for it.",
+        "Portal forms change. If a field looks different from this guide, follow the official page's instructions instead of the picture."
+      ],
+      "faqs": [
+        {
+          "q": "Is registering on Ajira Portal free?",
+          "a": "Yes, opening an Ajira Portal account is free for applicants. Authorities do not charge for registration; if any fee ever applies it is requested inside the portal during an application and shown to you before you pay."
+        },
+        {
+          "q": "I got a password error — what do I do?",
+          "a": "On the sign-in page click Forgot password and enter the email or phone number you registered. You will receive a link or code to set a new password. Share that link with nobody, and change your password again if you think someone else has seen it."
+        },
+        {
+          "q": "Can I register using only a mobile phone?",
+          "a": "Yes, every step can be done in a mobile browser. Still, keep your ID and email ready, because most forms ask for those details alongside the verification."
+        }
+      ]
+    }
+  }
+}

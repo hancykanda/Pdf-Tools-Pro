@@ -1,0 +1,238 @@
+{
+  "portal": "tsc",
+  "country": "tz",
+  "name": "Teachers Service Commission (TSC)",
+  "authority": "Teachers Service Commission (Tume ya Utumishi wa Walimu)",
+  "officialUrl": "https://www.tsc.go.tz/",
+  "lastVerified": "2026-12-22",
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Nyaraka za maombi ya ualimu TSC Tanzania: orodha ya kagua",
+        "seoDescription": "Orodha iliyothibitishwa ya nyaraka za maombi ya ualimu kwa Tume ya Utumishi wa Walimu:omba kupitia Ajira Portal, soma tangazo rasmi, kanuni za usajili, mikataba na namba ya usajili TSC. Vyanzo vya tsc.go.tz.",
+        "intro": "Orodha hii ya kagua inakusaidia kuandaa maombi ya nafasi za ualimu nchini Tanzania kupitia Tume ya Utumishi wa Walimu (TSC). TSC inaelekeza wazi kwamba baada ya Serikali kutangaza ajira, mwombaji hupitia Ajira Portal ili kutuma maombi, na kwamba utaratibu wa ajira na usajili umeainishwa kwenye Kanuni Na. 3(a) hadi (d) ya Kanuni za Tume ya Utumishi wa Walimu za Mwaka 2016. Kila kipengele hapa kina kiungo cha chanzo kilichoko kwenye tsc.go.tz au ajira.tamisemi.go.tz na tarehe ya mwisho ya kuthibitishwa, ambayo ni tarehe 22 Desemba 2026. Hatujaweka vikomo vya ukubwa wa faili wala orodha mahususi ya nyaraka kwa sababu haya yameandikwa kwenye tangazo la kila nafasi na si kwenye ukurasa wa umma wa TSC; mahitaji kama hayo yamewekwa kama “angalia tangazo rasmi”. Tumia orodha hii pamoja na kikagua CV, mpangaji wa nyaraka za maombi na barua ya maombi ili kuwasilisha maombi kamili na sahihi kwa wakati.",
+        "accuracyNote": "Kila kipengele kina chanzo rasmi kilichothibitishwa tarehe 22 Desemba 2026. Nyaraka maalum na vikomo vya faili havijawekwa hapa kwa sababu hayakuweza kuthibitishwa kwenye ukurasa wa umma; soma tangazo rasmi.",
+        "checklistHeading": "Kagua kabla ya kuomba",
+        "progressLabel": "{done} kati ya {total} zimekaguliwa",
+        "resetLabel": "Ondoa alama zote",
+        "allDoneLabel": "Umekagua kila kitu — endelea na hatua inayofuata kulingana na tangazo.",
+        "requiredLabel": "Lazima",
+        "recommendedLabel": "Inapendekezwa",
+        "sourceLabel": "Chanzo",
+        "verifiedLabel": "Kimehakikiwa {date}",
+        "openPortalLabel": "Fungua tovuti rasmi",
+        "howToHeading": "Jinsi ya kutumia kikaguzi hiki",
+        "faqHeading": "Maswali kuhusu maombi ya ualimu",
+        "relatedHeading": "Zana zinazohusiana",
+        "sections": [
+          { "id": "prepare", "heading": "1. Kujiandaa" },
+          { "id": "process", "heading": "2. Utaratibu wa ajira na usajili" },
+          { "id": "verify", "heading": "3. Kuhakiki na kuwasilisha" }
+        ],
+        "howToSteps": [
+          "Soma tangazo la nafasi kwenye ukurasa wa matangazo wa TSC au kwenye Ajira Portal.",
+          "Hakiki sifa na nyaraka zinazoombwa kwa nafasi husika kabla ya kuanza.",
+          "Tuma maombi yako kupitia Ajira Portal ndani ya muda ulioainishwa kwenye tangazo.",
+          "Weka namba yako ya usajili wa TSC (TSC Na.) tayari iwapo tayari umesajiliwa.",
+          "Baada ya kuajiriwa, kamilisha mikataba ya ajira na viambatisho vyake kwa mujibu wa kanuni."
+        ],
+        "faqs": [
+          {
+            "q": "Maombi ya ualimu hufanywa wapi?",
+            "a": "TSC inaelekeza: baada ya Serikali kutangaza ajira, unaweza kuomba kwa kubonyeza kiungo cha Ajira Portal kilichopo kwenye ukurasa rasmi wa TSC. Matangazo ya nafasi huchapishwa na TSC.",
+            "sourceUrl": "https://www.tsc.go.tz/howdois/apply-for-teaching-post"
+          },
+          {
+            "q": "Namba ya usajili wa TSC hupatikana lini?",
+            "a": "Utaratibu unaanza tangu mwalimu apangiwe kituo cha kazi hadi apate usajili. Baada ya mwalimu kujaza mikataba ya ajira na TSC kuhakiki viambatisho muhimu, anapewa namba ya usajili (TSC Na.) kwenye ofisi ya Tume ngazi ya wilaya.",
+            "sourceUrl": "https://www.tsc.go.tz/pages/appointment-and-registration"
+          },
+          {
+            "q": "Kanuni gani zinaongoza ajira na usajili?",
+            "a": "TSC inaeleza kuwa utaratibu umeainishwa kwenye Kanuni Na. 3(a) hadi (d) ya Kanuni za Tume ya Utumishi wa Walimu za Mwaka 2016, na unahusisha mwalimu, mamlaka za serikali za mitaa na Tume hiyo.",
+            "sourceUrl": "https://www.tsc.go.tz/pages/appointment-and-registration"
+          },
+          {
+            "q": "Nina swali ambalo halijaorodheshwa hapa?",
+            "a": "TSC huchapisha Maswali na Majibu (FAQ) kwenye tovuti yake rasmi. Kagua ukurasa huo kabla ya kuuliza, na kwa maombi husika soma tangazo rasmi la nafasi.",
+            "sourceUrl": "https://www.tsc.go.tz/faqs"
+          }
+        ]
+      },
+      "en": {
+        "title": "TSC Tanzania teaching application documents: checklist",
+        "seoDescription": "Verified checklist for Teachers Service Commission Tanzania applications: apply through the Ajira Portal, read the official advert, understand registration rules, contracts and the TSC number. Sources on tsc.go.tz.",
+        "intro": "This checklist prepares you for a teaching job application in Tanzania through the Teachers Service Commission (TSC). The commission states plainly that once the Government announces vacancies you apply through the Ajira Portal, and that the appointment and registration procedure is set out in Regulation No. 3(a) to (d) of the Teachers Service Commission Regulations, 2016. Every item below carries a source link on an official tsc.go.tz or ajira.tamisemi.go.tz domain together with the date it was last checked, which is 22 December 2026. We have not invented a list of attachments or upload limits, because those are written in the advert for each post rather than on the public TSC pages; items that depend on them say so and point you to the official advert instead. Use this list together with the CV checker, the application document organizer and the application letter generator, so that what you send is complete, consistent and on time.",
+        "accuracyNote": "Every item links to an official source verified on 22 December 2026. Specific attachment lists and file limits are not quoted here because they could not be verified on a public official page; read the official advert.",
+        "checklistHeading": "Check before you apply",
+        "progressLabel": "{done} of {total} checked",
+        "resetLabel": "Clear all ticks",
+        "allDoneLabel": "Everything is checked — continue with the steps the advert asks for.",
+        "requiredLabel": "Required",
+        "recommendedLabel": "Recommended",
+        "sourceLabel": "Source",
+        "verifiedLabel": "Verified {date}",
+        "openPortalLabel": "Open the official page",
+        "howToHeading": "How to use this checklist",
+        "faqHeading": "Teaching application questions",
+        "relatedHeading": "Related tools",
+        "sections": [
+          { "id": "prepare", "heading": "1. Before you apply" },
+          { "id": "process", "heading": "2. Appointment and registration" },
+          { "id": "verify", "heading": "3. Checking and submitting" }
+        ],
+        "howToSteps": [
+          "Read the vacancy announcement on the TSC website or on the Ajira Portal.",
+          "Check the qualifications and the documents requested for that post before you start.",
+          "Submit your application through the Ajira Portal within the period stated in the advert.",
+          "Have your TSC registration number (TSC Na.) ready if you are already registered.",
+          "After appointment, complete your employment contracts and their attachments as the regulations require."
+        ],
+        "faqs": [
+          {
+            "q": "Where do I apply for a teaching post?",
+            "a": "TSC directs applicants as follows: after the Government announces vacancies you apply by clicking the Ajira Portal link published on the official TSC page. Vacancy announcements are published by the commission.",
+            "sourceUrl": "https://www.tsc.go.tz/howdois/apply-for-teaching-post"
+          },
+          {
+            "q": "When do I get a TSC registration number?",
+            "a": "The procedure starts when a teacher is employed and posted to a station. Once the teacher completes the employment contracts and TSC verifies them and their important attachments, the teacher is registered and issued a registration number (TSC Na.) at the commission's district office.",
+            "sourceUrl": "https://www.tsc.go.tz/pages/appointment-and-registration"
+          },
+          {
+            "q": "Which regulations govern appointment and registration?",
+            "a": "TSC states that the procedure is set out in Regulation No. 3(a) to (d) of the Teachers Service Commission Regulations, 2016, and involves the teacher, local government authorities and the commission itself.",
+            "sourceUrl": "https://www.tsc.go.tz/pages/appointment-and-registration"
+          },
+          {
+            "q": "What if my question is not listed here?",
+            "a": "TSC publishes frequently asked questions (Maswali na Majibu) on its official site. Check that page first, and for a specific vacancy always read the official advert.",
+            "sourceUrl": "https://www.tsc.go.tz/faqs"
+          }
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "apply-via-ajira",
+      "section": "prepare",
+      "required": true,
+      "sourceUrl": "https://www.tsc.go.tz/howdois/apply-for-teaching-post",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Tuma maombi kupitia Ajira Portal",
+        "en": "Apply through the Ajira Portal"
+      },
+      "help": {
+        "sw": "TSC inaelekeza wazi: baada ya Serikali kutangaza ajira, unaweza kuomba kwa kubonyeza kiungo cha Ajira Portal (ajira.tamisemi.go.tz) kilichopo kwenye ukurasa rasmi wa TSC.",
+        "en": "TSC states clearly that after the Government announces vacancies you apply by clicking the Ajira Portal link (ajira.tamisemi.go.tz) on the official TSC page."
+      }
+    },
+    {
+      "id": "read-advert",
+      "section": "prepare",
+      "required": true,
+      "sourceUrl": "https://www.tsc.go.tz/announcements",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Soma tangazo la nafasi lililochapishwa na TSC",
+        "en": "Read the vacancy announcement published by TSC"
+      },
+      "help": {
+        "sw": "TSC inachapisha matangazo ya nafasi za ajira kwenye ukurasa wake wa matangazo. Tangazo ndilo linalotoa vichwa vya nafasi, sifa na nyaraka zinazotakiwa kwa kila kada.",
+        "en": "TSC publishes vacancy announcements on its announcements page. The announcement is what gives the post titles, the qualifications and the documents required for each cadre."
+      }
+    },
+    {
+      "id": "advert-limits",
+      "section": "prepare",
+      "required": true,
+      "sourceUrl": "https://ajira.tamisemi.go.tz/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Angalia tangazo rasmi kwa aina na ukubwa wa faili",
+        "en": "Check the official advert for file types and size limits"
+      },
+      "help": {
+        "sw": "Tovuti ya TSC haionyeshi kikomo cha ukubwa wa faili au aina zinazotakiwa tunazoweza kukithibitisha, kwa hilo hatutoi namba hapa. Fuata tangazo na fomu ya maombi ya Ajira Portal.",
+        "en": "The TSC website does not display an upload size or accepted file type that we could verify, so we do not state one here. Follow the advert and the Ajira application form."
+      }
+    },
+    {
+      "id": "tsc-number",
+      "section": "prepare",
+      "required": false,
+      "sourceUrl": "https://www.tsc.go.tz/pages/appointment-and-registration",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Weka namba yako ya usajili wa TSC (TSC Na.)",
+        "en": "Keep your TSC registration number (TSC Na.) ready"
+      },
+      "help": {
+        "sw": "TSC huwasajili walimu na kuwapa namba ya usajili baada ya mikataba yao kuhakikiwa. Iwapo tayari umesajiliwa, weka namba hiyo pamoja na nyaraka zako.",
+        "en": "TSC registers teachers and issues a registration number once their contracts have been verified. If you are already registered, keep that number with your documents."
+      }
+    },
+    {
+      "id": "regulations",
+      "section": "process",
+      "required": false,
+      "sourceUrl": "https://www.tsc.go.tz/pages/appointment-and-registration",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Fahamu kanuni zinazoongoza ajira na usajili",
+        "en": "Know the rules that govern appointment and registration"
+      },
+      "help": {
+        "sw": "TSC inaeleza kuwa utaratibu umeainishwa kwenye Kanuni Na. 3(a) hadi (d) ya Kanuni za Tume ya Utumishi wa Walimu za Mwaka 2016, na unahusisha mwalimu, mamlaka za serikali za mitaa na Tume.",
+        "en": "TSC explains that the procedure is set out in Regulation No. 3(a) to (d) of the TSC Regulations, 2016, and involves the teacher, local government authorities and the commission."
+      }
+    },
+    {
+      "id": "contract-attachments",
+      "section": "process",
+      "required": false,
+      "sourceUrl": "https://www.tsc.go.tz/pages/appointment-and-registration",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Baada ya kuajiriwa, kamilisha mikataba na viambatisho",
+        "en": "After appointment, complete your contracts and attachments"
+      },
+      "help": {
+        "sw": "Mwalimu aliyepangiwa na kuripoti kituoni hujaza mikataba ya ajira kwa masharti ya kudumu, na TSC huhakiki mikataba hiyo kwa kuhakikisha ina viambatisho muhimu vilivyoainishwa.",
+        "en": "A teacher who has been posted and reports to station fills in the employment contracts with the employer, and TSC verifies those contracts to confirm they carry the required important attachments."
+      }
+    },
+    {
+      "id": "faqs",
+      "section": "verify",
+      "required": false,
+      "sourceUrl": "https://www.tsc.go.tz/faqs",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Kagua Maswali na Majibu ya TSC",
+        "en": "Check the TSC frequently asked questions"
+      },
+      "help": {
+        "sw": "TSC inapublish ukurasa wa Maswali na Majibu kwenye tovuti yake rasmi. Kagua huko kabla ya kuuliza na tumia maelekezo ya tangazo kwa maombi maalum.",
+        "en": "TSC publishes a frequently asked questions page on its official site. Check it before asking, and rely on the advert for anything specific to one vacancy."
+      }
+    },
+    {
+      "id": "verify-documents",
+      "section": "verify",
+      "required": true,
+      "sourceUrl": "https://www.tsc.go.tz/pages/appointment-and-registration",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Hakiki nyaraka zako kabla ya kuwasilisha",
+        "en": "Check your documents before you submit"
+      },
+      "help": {
+        "sw": "TSC huhakiki mikataba na viambatisho muhimu vilivyoainishwa. Hakiki kwamba kila kitu ulichoomba kwenye fomu kiko sawa na nyaraka halisi zilizothibitishwa.",
+        "en": "TSC verifies the contracts and the important attachments listed for it. Make sure everything you enter in the form matches your real, verified documents."
+      }
+    }
+  ]
+}

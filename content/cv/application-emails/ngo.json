@@ -1,0 +1,224 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua Pepe ya Maombi ya Kazi NGO — Tanzania",
+        "description": [
+          "Nafasi za kazi katika NGO nchini Tanzania hutangazwa kwa barua pepe kwa rasilimali watu au kwenye tovuti za taasisi, na mazingira ya kazi mara nyingi ni kijamii, kifedha au utafiti. Barua pepe yako inapaswa kuonyesha uelewa wa uwajibikaji, usalama wa walengwa na uwezo wa kurejea ripoti kwa wakati.",
+          "Mwongozo huu unakupa vichwa vya mada, mwili wa barua pepe, orodha ya nyaraka za kuambatisha na barua ya kufuatilia kwa nafasi za NGO. Jaza sehemu hapa chini, nakili matokeo na tuma pamoja na CV yako. Kikomo cha faili na muundo hutolewa kwenye tangazo, hivyo angalia kabla ya kupakia."
+        ],
+        "metaTitle": "Barua Pepe ya Maombi ya Kazi NGO — Mwongozo wa Tanzania",
+        "metaDescription": "Violezo vya barua pepe za maombi ya kazi NGO Tanzania: vichwa vya mada, mwili wa barua, orodha ya nyaraka na miongozo ya kufuatilia kwa nafasi za maendeleo na miradi ya jamii.",
+        "subjectLines": [
+          "OMBI LA KAZI: {position} — {company}",
+          "YAH: OMBI LA KAZI — {position} — {refNumber}",
+          "Maombi ya nafasi ya {position} (Tangazo {refNumber})",
+          "Barua pepe ya maombi — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nNaomba kuombwa nafasi ya {{position}} katika {{company}}, kama iliyotangazwa kwenye {{source}} (kumbukumbu {{refNumber}}). Nina {{qualification}} na uzoefu wa {{experience}} katika miradi ya jamii, kupanga kazi na kuandaa ripoti.\n\nMafanikio yangu muhimu ni {{achievement}}, ambalo linaonyesha uwezo wa kufanya kazi na jamii, kuhifadhi taarifa kwa usiri na kufuata miongozo ya ulinzi wa walengwa. Ninaelewa kuwa kazi ya NGO inahitaji uwajibikaji, usahihi wa bajeti na mawasiliano wazi na wenzako.\n\nNimeambatisha CV, nakala za vyeti, orodha ya waelekezaji na taarifa zingine zinazoombwa kwenye tangazo, kila faili likiwa na jina wazi. Vikomo vya ukubwa na muundo vinatolewa kwenye tangazo au tovuti ya taasisi.\n\n{{closing}}\n\nWako mtiifu,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "CV iliyosasishwa, kama PDF",
+            "note": "Eleza kwa ufupi kazi ulizofanya na matokeo yako. Angalia kikomo cha ukubwa kwenye tangazo kabla ya kupakia."
+          },
+          {
+            "file": "Nakala za vyeti vya taaluma na mafunzo",
+            "note": "Jumuisha cheti chochote cha mafunzo kama kilivyoombwa, kwa mfano usalama wa kazi au ulinzi wa watoto."
+          },
+          {
+            "file": "Orodha ya waelekezaji wawili",
+            "note": "Taja majina, nafasi, simu na barua pepe; hakikisha waelekezaji wako wamekubali kuwahusika kabla ya kutuma."
+          },
+          {
+            "file": "Nakala ya kitambulisho na picha ya pasipoti",
+            "note": "Nafasi nyingi za NGO Tanzania zinapita katika mazingira ya jamii; picha hutumika kwenye faili la kazi, si kwenye barua pepe."
+          },
+          {
+            "file": "Ripoti au kazi ulizofanya (kama zinazoombwa)",
+            "note": "Ambatisha kifupi kisicho na taarifa za siri za wafadhili; hifadhi nakala kwenye faili moja inayosomeka."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Fuatilia baada ya siku 7 hadi 10 kama tangazo halijataja muda wa majibu.",
+            "Tumia barua pepe moja na ueleze kwa sentensi moja kuwa unaomba kuhakiki upokeaji.",
+            "Kama nafasi imefungwa, omba kuwepo kwenye kumbukumbu kwa nafasi zinazokuja."
+          ],
+          "subject": "Kufuatilia ombi la {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nNikufuatilie kuhusu ombi langu la {{position}} lililotumwa kwa {{company}} kupitia {{source}}. Ningeomba kuhakiki kama taarifa zangu zimepokelewa na kama kuna nyaraka nyingine ninayopaswa kuongeza.\n\nAsante kwa muda wako na kwa kazi nzuri mnayoifanya kwa jamii.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Je, lazima nieleze uzoefu wa kufanya kazi kwenye jamii?",
+            "a": "Ndiyo, kwa kuwa nafasi za NGO mara nyingi ni kijamii. Eleza kwa mfano mmoja: kijiji kilichohudumiwa, idadi ya walengwa au mradi uliokamilika. Epuka kusema tu “nina uzoefu” bila kutoa muktadha."
+          },
+          {
+            "q": "Niwambieje kuhusu usiri wa taarifa za wafadhili?",
+            "a": "Kwenye barua pepe eleza kuwa unaheshimu usiri wa taarifa na miongozo ya ulinzi wa walengwa. Usitume ripoti zenye sifa za wafadhili au taarifa binafsi za watu kwenye maombi yako."
+          },
+          {
+            "q": "Kikomo cha faili kwenye tovuti ya taasisi ni kiasi gani?",
+            "a": "Vikomo hubadilika na hupimwa rasmi kwenye tovuti au tangazo. Soma maelekezo kabla ya kupakia na punguza faili ukiwa nje ya kikomo badala ya kukisia namba."
+          },
+          {
+            "q": "Lini nifuatilie?",
+            "a": "Baada ya siku 7 hadi 10 bila majibu. Tuma barua pepe fupi kwa anwani ile ile na uwe na namba ya tangazo kwenye kichwa cha mada."
+          }
+        ],
+        "tips": [
+          "Onyesha uelewa wa ulinzi wa walengwa na usiri wa taarifa; hayo ndiyo maeneo NGO inayazingatia zaidi.",
+          "Taja mafanikio mmoja wenye namba, kwa mfano idadi ya watu waliofaidi au mradi uliokamilika kwa wakati.",
+          "Eleza uwezo wa kuandaa ripoti na kufuata bajeti kwa usahihi, kwa sababu nyingi za kazi zinahitaji kurejea taarifa kwa wafadhili.",
+          "Hakikisha waelekezaji wako wamekubali kuwahusika kabla ya kutuma majina yao.",
+          "Linganisha maneno ya tangazo na uzoefu wako katika aya ya pili ili mtangazaji aone uendano haraka."
+        ]
+      },
+      "en": {
+        "title": "NGO Job Application Email — Tanzania",
+        "description": [
+          "NGO vacancies in Tanzania are usually announced by email to the human resources address in the advert or on the organisation's website, and the work is often community, grants or research based. Your email should show that you understand accountability, safeguarding of beneficiaries and reporting deadlines.",
+          "This guide gives you subject lines, a body that fits local conventions, an attachment checklist and a follow-up message for development and community roles. Fill in the fields, copy the result and send it with your CV. File size and format limits come from the advert or the organisation's site, so check them before uploading."
+        ],
+        "metaTitle": "NGO Job Application Email Template — Tanzania",
+        "metaDescription": "NGO job application email templates for Tanzania: subject lines, email body, attachment checklist and follow-up guidance for development and community roles.",
+        "subjectLines": [
+          "APPLICATION: {position} at {company}",
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "NGO application: {position} (Advert {refNumber})",
+          "Job application email — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI am writing to apply for the {{position}} at {{company}}, as advertised on {{source}} (reference {{refNumber}}). I hold {{qualification}} and have {{experience}} in community programmes, planning work and preparing reports.\n\nMy key achievement is {{achievement}}, which shows the ability to work with communities, keep information confidential and follow safeguarding guidance. I understand that NGO work demands accountability, accurate budgets and clear communication with colleagues.\n\nAttached please find my CV, certificate copies, referee details and any other document the advert lists, each file named clearly. Size and format limits are published in the advert or on the organisation's website.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Updated CV saved as PDF",
+            "note": "Describe what you did and the result you achieved. Check the size limit in the advert before uploading."
+          },
+          {
+            "file": "Professional and training certificate copies",
+            "note": "Include any certificate the advert asks for, such as first aid or safeguarding training."
+          },
+          {
+            "file": "Two referees with contact details",
+            "note": "Give name, role, phone and email, and confirm the referees agree to be contacted before you send."
+          },
+          {
+            "file": "ID copy and passport-size photo",
+            "note": "Community-based roles in Tanzania often use a photo on the staff file, not in the email body."
+          },
+          {
+            "file": "Work samples or short reports (if requested)",
+            "note": "Attach one readable file with any donor names or personal data removed before you send it."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up 7 to 10 days after applying if the advert gave no response deadline.",
+            "Send one email and state in a single sentence that you are confirming receipt.",
+            "If the post has closed, ask to remain on file for future vacancies."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am following up on my application for the {{position}} with {{company}}, sent via {{source}}. I would like to confirm that my details were received and whether any further documents are required.\n\nThank you for your time and for the work you do in the community.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Should I describe community work experience in the email?",
+            "a": "Yes, because NGO roles are community-facing. Give one concrete example: the village or group you worked with, how many people benefited or a project you completed. Avoid saying only that you have experience."
+          },
+          {
+            "q": "How do I show that I respect confidentiality?",
+            "a": "State in one line that you follow information-privacy and beneficiary-safeguarding guidance. Never attach donor reports with sensitive details or personal data of beneficiaries to an application."
+          },
+          {
+            "q": "What is the upload limit on the organisation's website?",
+            "a": "Limits change and are set by the site or the advert. Read the instructions before uploading and compress anything over the limit instead of assuming a figure."
+          },
+          {
+            "q": "When should I follow up?",
+            "a": "After 7 to 10 days with no reply. Send one short email to the same address, keeping the advert reference in the subject line."
+          }
+        ],
+        "tips": [
+          "Show that you understand safeguarding and confidentiality — these are what NGOs weigh most heavily.",
+          "Include one measurable achievement, such as people reached or a project delivered on time.",
+          "Mention reporting and budget discipline, since many roles require reporting back to funders.",
+          "Check that your referees agree to be contacted before you list them.",
+          "Match the advert's wording to your own experience in the second paragraph so the fit is obvious."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "NGO Job Application Email — Kenya",
+        "description": [
+          "NGO and development vacancies in Kenya are advertised on the organisation's site, by email or through job boards, and shortlisting is competitive. Your email needs to show three things quickly: that you meet the stated requirements, that you understand accountability to communities and funders, and that you have attached exactly what was requested.",
+          "Use the fields below to build the email, then review the attachment checklist and the follow-up guidance. Every requirement — including file size and format — should be confirmed against the official advert before you send; those limits are set by the organisation and change over time."
+        ],
+        "metaTitle": "NGO Job Application Email Template — Kenya",
+        "metaDescription": "NGO job application email templates for Kenya with subject lines, body text, attachment checklist and follow-up advice for development and community roles.",
+        "subjectLines": [
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "Application for {position} — {company} — Ref {refNumber}",
+          "NGO application: {position} (Advert {refNumber})",
+          "Application: {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI wish to apply for the {{position}} at {{company}}, advertised on {{source}} under reference {{refNumber}}. I hold {{qualification}} and have {{experience}} in programme delivery, community engagement and reporting.\n\nOne result I am proud of is {{achievement}}, which demonstrates accountability, respect for beneficiary information and the ability to meet reporting deadlines. I am comfortable working to donor requirements while keeping communities at the centre of the work.\n\nAttached please find my CV, certificate copies, two referees and any other document the advert lists, each named clearly. I have checked the file requirements against the official advert.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "CV as a PDF, tailored to the programme",
+            "note": "Mirror the advert's wording for the competencies it asks for. Confirm the upload limit before sending."
+          },
+          {
+            "file": "Degree and training certificates",
+            "note": "Attach the qualifications the advert names, combined into one ordered PDF where the system allows."
+          },
+          {
+            "file": "Two referees with contact details",
+            "note": "List name, role, phone and email, and get their agreement before you send your application."
+          },
+          {
+            "file": "National ID copy (if requested)",
+            "note": "Attach identification only when the advert asks for it, and share only the numbers it requires."
+          },
+          {
+            "file": "Work sample or certificate of good conduct (if requested)",
+            "note": "Remove donor names and personal data from any sample before attaching it."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up a week after the closing date if no reply window was promised.",
+            "Use the same thread and keep the reference in the subject line.",
+            "If the role has been filled, ask to be considered for the next vacancy in your area."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am writing to follow up on my application for the {{position}} at {{company}}, submitted under reference {{refNumber}} via {{source}}. I would be grateful for confirmation that my documents were received and whether anything further is needed.\n\nThank you for your consideration.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "How much should I say about community work in the email?",
+            "a": "Give one specific example with a number: the community or group, how many people were reached, or a deliverable you completed. One strong example is more convincing than a list of duties."
+          },
+          {
+            "q": "How do I handle confidential information in an application?",
+            "a": "Never attach donor reports, beneficiary records or personal data. Refer to the work in general terms and state that you follow safeguarding and data-protection guidance."
+          },
+          {
+            "q": "What if the advert does not state a file size limit?",
+            "a": "Do not guess. Keep the CV and certificates as reasonably small PDFs, read the instructions on the application page, and ask the contact on the advert if nothing is stated."
+          },
+          {
+            "q": "When should I follow up?",
+            "a": "About a week after the closing date, on the same thread, with the reference in the subject. One short email is enough."
+          }
+        ],
+        "tips": [
+          "Lead with the requirement you meet most strongly — programme, grants or field experience — in the first paragraph.",
+          "Show accountability: reporting deadlines, budgets and beneficiary safeguarding are what NGOs assess.",
+          "Quantify one achievement so the recruiter can picture your contribution.",
+          "Attach only what the advert lists, and confirm your referees agree before you name them.",
+          "Follow up once after the closing date, in an appreciative tone, rather than during the application window."
+        ]
+      }
+    }
+  }
+}

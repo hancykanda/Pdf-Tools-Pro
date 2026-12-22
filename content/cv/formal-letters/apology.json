@@ -1,0 +1,363 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua ya Msamaha Tanzania: Jinsi ya Kuandika kwa Uadilifu na Kutatua Shida",
+        "description": "Barua ya msamaha hutolewa na taasisi au mtu binafsi kutambua hitilafu, kueleza jinsi ilivyotokea na kutoa hatua ya kurekebisha. Tanzania, barua yenye uzito hukubali hitilafu bila kujitetea kupindukisi, inataja tarehe halisi ya tukio na inatoa muda wa kurekebisha. Hapa chini unapata mpangilio kamili, mfano wa Kiswahili na vidokezo vya kujenga tena imani.",
+        "metaTitle": "Barua ya Msamaha Tanzania – Mfano na Vidokezo",
+        "metaDescription": "Andika barua ya msamaha Tanzania kwa Kiswahili: kutambua hitilafu, kueleza tukio, kutoa suluhisho na kudumisha imani. Mfano kamili, pakua PDF bure.",
+        "body": [
+          "Barua ya msamaha inafanya kazi pale inapotambua hitilafu moja kwa moja, bila kujitetea kwa nusu. Sentensi ya kwanza lazima itambue kile kilichotokea na tarehe yake, kwa mfano kuchelewa kwa bidhaa tarehe fulani au hitilafu ya kumbukumbu. Ukweli huu wa mapema unaonyesha kwamba umepokea taarifa na kwamba umeko tayari kuchukua hatua, badala ya kusubiri upande mwingine ulize.",
+          "Eleza chanzo kwa ufupi na bila kulalamika. Kwa Kiswahili, tumia mstari wa YAH: unaoelekeza kwa mpokeaji, tarehe ya leo kwa muundo wa DD/MM/YYYY na kichwa kifupi kama MAOMBI YA MSAMAHAN. Maelezo ya chanzo — kuchelewa kwa usambazaji, hitilafu ya mfumo au maoni yaliyopuuzwa — yanapaswa kuelezwa kwa sentensi chache, si kwa ukurasa mzima wa kujitetea.",
+          "Toa hatua ya kurekebisha na muda wake. Barua ya msamaha bila suluhisho hufanana na maneno tupu; andika nini kitafanyika, lini na nani atakayefuatilia. Kwa mfano, kufidia kiasi kilichokoseka, kurekebisha kumbukumbu ndani ya siku, kubadilishwa kwa bidhaa au kurejelea malipo. Muda ulioainishwa huruhusu mpokeaji kufuatilia kwa sababu, si kwa hisia.",
+          "Kwa shule na taasisi za umma, barua ya msamaha inahitaji taarifa mahususi: jina la mwanafunzi, darasa, kipindi cha muhula na namba ya huduma kama zipo. Hii inaruhusu ofisi kufikia kumbukumbu bila kuuliza maswali mengi, na inaonyesha kuwa unajua suala lako kwa undani. Epika kuahidi jambo ambalo huwezi kufanya, kwa mfano marejesho ya fedha bila idhini ya ofisi.",
+          "Linganisha na ahadi zako zilizotangulia. Kama tayari umetoa ahadi katika mazungumzo, barua inapaswa kuiridhia na kuitaja, badala ya kuanza upya kama kama hakuna kilichotokea. Kumbukumbu nzuri hujengwa kwa kusahihisha makosa kwa wakati na kwa kutoa taarifa za ziada wakati wa kurekebisha, si kwa kuomba msamaha mara kwa mara bila mabadiliko.",
+          "Epika kuweka masharti yasiyo na maana kama tusilipe tena kwa sababu hii au kuandika maneno yanayolenga kushawishi kisheria pekee. Barua ya msamaha ni hatua ya kujenga tena ushirikiano, na inafanya kazi zaidi ikiwa ina kweli, suluhisho na uthibitisho. Hifadhi nakala ya barua, jibu lake na uthibitisho wa kufanyika kwa hatua ya kurekebisha."
+        ],
+        "faq": [
+          {
+            "q": "Barua ya msamaha inaandikwa na nani?",
+            "a": "Huandikwa na mhusika mkuu wa taasisi — meneja, mwalimu mkuu au afisa wa huduma — na saini yake inaonyesha jukumu la taasisi. Mtu binafsi anaweza kuandika kwa niaba yake mwenyewe pale tukio linapomuhusu moja kwa moja."
+          },
+          {
+            "q": "Je, lazima nitambue hatia yangu waziwazi?",
+            "a": "Ndiyo, kwa kiasi cha kweli. Kutambua hitilafu bila kujitetea kwa nusu hujenga imani zaidi kuliko kuelezea sababu zote za nje. Taja kilichotokea, matokeo yake na hatua ya kurekebisha."
+          },
+          {
+            "q": "Je, barua inapaswa kuwa na muda wa kurekebisha?",
+            "a": "Ndiyo. Muda ulioainishwa — kwa mfano ndani ya siku kumi — huruhusu mpokeaji kufuatilia kwa sababu. Kama muda hauwezi kuhakikishwa, eleza hatua ya kwanza na tarehe ya kupata taarifa ya ziada."
+          },
+          {
+            "q": "Nini kama mpokeaji hakutakiwi kulipa au kupata marejesho?",
+            "a": "Eleza wazi kile ambacho unaweza kufanya, kwa mfano kurekebisha kumbukumbu au kutoa huduma ya ziada, na usiwe na ahadi za fedha usizoweza kutekeleza. Kama kuna mchakato wa maombi ya marejesho, eleza jinsi ya kuanza."
+          }
+        ],
+        "howTo": {
+          "name": "Jinsi ya kuandika barua ya msamaha kwa hatua",
+          "description": "Hatua tano za barua inayojenga tena ushirikiano badala ya kongamano la maneno.",
+          "steps": [
+            {
+              "name": "Tambua hitilafu mara moja",
+              "text": "Andika kwa sentensi ya kwanza nini kilitokea na lini. Hitilafu inayotambuliwa mapema hupunguza hasira na kuruhusu mpokeaji asikilize hatua unaazoendelea kuchukua."
+            },
+            {
+              "name": "Eleza chanzo kwa ufupi",
+              "text": "Toa sababu fupi ya kweli bila kulalamika kwa watu au taasisi nyingine. Uelezeaji huu unaonyesha umeelewa suala na una uwezo wa kulirekebisha."
+            },
+            {
+              "name": "Toa suluhisho na muda",
+              "text": "Eleza hasa nini kitakachofanyika, lini na nani atakayefuatilia. Suluhisho bila muda huruhusu suala kubaki wazi bila kufuatiliwa."
+            },
+            {
+              "name": "Hakikisha taarifa za kumbukumbu",
+              "text": "Taja jina, namba ya huduma, tarehe au darasa ili ofisi ipate kumbukumbu haraka. Hii inapunguza maswali na kasi ya kurekebisha hitilafu."
+            },
+            {
+              "name": "Saini, toa nakala na fuatilia",
+              "text": "Saini barua, peana nakala kwa mpokeaji na hifadhi jibu lake. Fuatilia hatua ya kurekebisha kwa taarifa ya ziada badala ya kuomba msamaha mara nyingine bila mabadiliko."
+            }
+          ]
+        },
+        "sampleLetter": "MAOMBI YA MSAMAHAN – {{organization}}\n\n{{greeting}}\n\nTunapenda kuomba radhi kwa hitilafu iliyotokea kuhusu {{incident}}, tarehe {{incidentDate}}. Tunatambua kuwa tukio hili limesababisha usumbufu na hatujaribu kulifumba kwa sababu za nje.\n\nTumechukua hatua zifuatazo: {{remedy}}. Ofisi yetu itafuatilia utekelezaji wa hatua hizi na kutoa taarifa ya maendeleo wakati unaofaa.\n\nTunashukuru kwa kuvumilia na tunafanya kazi ili kuhakikisha tukio kama hili halijirudii. Tumesahihisha pia mwenendo wa kazi yetu ili hitilafu iweze kugunduliwa mapema badala ya kusubiri malalamiko, na taarifa ya utekelezaji itatumwa mara tu hatua zilizoainishwa zikikamilika. Kwa maswali, tafadhali wasiliana na afisa anayesimamia suala hili kwa simu ya ofisi iliyotajwa.\n\nKwa heshima,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Tambua hitilafu kwa sentensi ya kwanza na ueleze tukio na tarehe yake bila kujitetea kwa nusu.",
+          "Toa sababu fupi ya kweli, kisha eleza hatua ya kurekebisha na muda wake kwa uwazi.",
+          "Taja taarifa za kumbukumbu kama namba ya huduma, jina la mwanafunzi au tarehe ili ofisi ipate rekodi haraka.",
+          "Epika ahadi za fedha au huduma ambazo hauwezi kutekeleza bila idhini ya ofisi husika.",
+          "Saini barua kwa mhusika mkuu na toa nakala kwa mpokeaji, kisha fuatilia hatua ya kurekebisha.",
+          "Epika kurudia kuomba msamaha bila mabadiliko; barua moja yenye suluhisho inatosheleza."
+        ]
+      },
+      "en": {
+        "title": "Apology Letter Tanzania: Sample for Services and Schools",
+        "description": "An apology letter in Tanzania acknowledges a specific failure, states when it happened, explains the cause briefly and commits to a remedy with a date. Written without excuses, it rebuilds trust faster than a phone call and creates a record both sides can follow up. This guide covers the structure, the language to use and a full sample.",
+        "metaTitle": "Apology Letter Tanzania – Format and Sample",
+        "metaDescription": "Write an apology letter in Tanzania: acknowledge the failure, explain briefly, promise a remedy with a date and keep the record. Full sample, free PDF download.",
+        "body": [
+          "An apology letter works when it does three things quickly: names the failure, accepts responsibility and gives a remedy with a date. The opening sentence should identify what went wrong and when, without warming up with thanks or background. Readers judge an apology by whether the first paragraph contains the admission they were waiting for.",
+          "Explain the cause in one or two sentences and stop. A brief, truthful explanation shows that you understand the problem; a long list of external factors reads as deflection. Tanzanian correspondence addresses the recipient with the YAH: line before a respectful greeting, and a subject such as APOLOGY FOR [service] keeps the letter easy to file alongside the original complaint or order.",
+          "Then commit to the remedy. Say what will be corrected, by whom and by when — a refund processed, a delivery replaced, records corrected, a meeting held — and name the person or office responsible for following up. Where money or a decision lies outside your authority, describe the step you will take to obtain it rather than promising an outcome you cannot deliver.",
+          "Include the reference that ties the apology to the record: order number, receipt, case reference, pupil's name and class. Institutions and customers both struggle when an apology cannot be matched to a transaction, and a reference allows the correction to be checked afterwards. Attach copies of supporting documents where they exist, and keep the letter short enough to be read in one sitting.",
+          "For schools and public services, add the practical detail the reader needs: the term, the office involved and how the affected party will be contacted. If a pupil's record or fee account was wrong, ask the reader to confirm the corrected entry in writing. If service was interrupted, state when normal service resumed and what monitoring has been added to prevent a repeat.",
+          "Close by thanking the reader for their patience and offering a direct contact for questions. Avoid promising perfection, avoid blaming an individual employee by name, and avoid asking the reader to withdraw a complaint as a condition of the apology. Send the letter through the same channel as the original issue, keep proof of delivery, and follow up when the promised remedy has been completed."
+        ],
+        "faq": [
+          {
+            "q": "Who signs an apology letter in Tanzania?",
+            "a": "The officer responsible for the service — a manager, headteacher or department head — so the reader knows the institution stands behind the apology. Sign on letterhead with an office telephone number for questions."
+          },
+          {
+            "q": "How long should the letter be?",
+            "a": "Half a page to one page is enough: the admission, a brief cause, the remedy with a date, and contacts. Short apologies that carry a commitment are read carefully; long ones often are not."
+          },
+          {
+            "q": "Should I offer compensation?",
+            "a": "Offer only what your institution can deliver, and state it plainly — a replacement, a corrected statement, a service visit. Where a refund requires approval, say that you are processing it and give the date by which the reader will hear back."
+          },
+          {
+            "q": "Do I need to wait for a complaint before apologising?",
+            "a": "No. A proactive apology sent as soon as the failure is known usually closes the matter sooner. Send it with the same reference as the original transaction so the reader can match it immediately."
+          },
+          {
+            "q": "What should happen after the letter?",
+            "a": "Complete the promised remedy by the stated date and confirm completion in writing. If something changes, send an update before the deadline rather than after it, so the reader is not left chasing you."
+          }
+        ],
+        "howTo": {
+          "name": "How to write an apology letter step by step",
+          "description": "Five steps for an apology that closes the issue instead of reopening it.",
+          "steps": [
+            {
+              "name": "Name the failure in the first sentence",
+              "text": "State what went wrong and the date, with the order, receipt or case reference nearby. The reader should find the admission immediately without reading background paragraphs first."
+            },
+            {
+              "name": "Explain briefly and accept responsibility",
+              "text": "Give the cause in one or two truthful sentences and avoid blaming individuals or external factors at length. A short explanation shows understanding; a long one reads as an excuse."
+            },
+            {
+              "name": "Commit to a remedy with a date",
+              "text": "Say what will be corrected, by whom and by when, including who will follow up. Where approval is needed, describe the step you will take and when the reader will hear again."
+            },
+            {
+              "name": "Tie the letter to the record",
+              "text": "Include the order, receipt or case reference, plus the pupil's name and class or account details where relevant, so the correction can be matched and verified later."
+            },
+            {
+              "name": "Thank the reader and confirm completion",
+              "text": "Thank them for their patience, give a direct contact, then confirm in writing once the remedy is done. If the position changes, update them before the promised date."
+            }
+          ]
+        },
+        "sampleLetter": "APOLOGY FOR SERVICE – {{organization}}\n\n{{greeting}}\n\nWe sincerely apologise for {{incident}} that occurred on {{incidentDate}}. We accept responsibility for this failure and understand the inconvenience it caused to you.\n\nTo put matters right we will carry out the following: {{remedy}}. The officer responsible will follow up personally and confirm completion in writing once the action is finished.\n\nThank you for your patience while we correct this. We have also reviewed how this task is handled so that the same failure is identified earlier next time, rather than waiting for a complaint, and written confirmation will be sent as soon as the action above is complete. Should you have any questions, please contact our office directly using the number above.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Put the admission in the first sentence, with the date and reference, before any background.",
+          "Explain the cause in one or two sentences and accept responsibility instead of listing excuses.",
+          "Promise a specific remedy with a date and name the office that will follow up.",
+          "Include the order, receipt or case reference so the reader can match the apology to the record.",
+          "Thank the reader briefly, give a direct contact, and confirm in writing once the remedy is complete.",
+          "Do not ask the reader to drop a complaint as a condition, and never promise what you cannot deliver."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Apology Letter Kenya: Sample for Customers, Schools and Employers",
+        "description": "An apology letter in Kenya acknowledges a failure in service or delivery, explains it briefly and sets out the remedy with a date. It is signed by the responsible officer, carries the relevant reference number and avoids excuses. Use this guide for the structure, the wording and a complete sample you can edit and download.",
+        "metaTitle": "Apology Letter Kenya – Sample and Format",
+        "metaDescription": "Write an apology letter in Kenya: admit the failure, explain briefly, commit to a remedy with a date and keep the record. Full sample letter, free PDF.",
+        "body": [
+          "A useful apology letter opens with the admission. Name the failure and its date in the first sentence, then move quickly to responsibility, cause and remedy. Kenyan customers, schools and employers are accustomed to long explanations; a short letter that clearly accepts fault and states what happens next is usually the one that ends the matter.",
+          "Keep the explanation to one or two sentences. Say what went wrong — a delayed delivery, an incorrect statement, a missed appointment, an unreturned call — and avoid attributing the failure to an individual employee by name. Use a clear subject line such as APOLOGY: [service or account], the date in DD/MM/YYYY and any reference number so the letter is filed with the original transaction.",
+          "The remedy paragraph is the heart of the letter. State the action, the owner and the date: refund processed to the account, item replaced, statement corrected, meeting rescheduled, visit completed. Where approval is required before money can move, explain that you are seeking it and give the date by which the recipient will receive an update, rather than promising an outcome you cannot guarantee.",
+          "Attach the details that make the apology matchable: account or invoice number, order reference, admission number and term for a school matter. Both sides benefit when an apology can be traced to a record, because completion can be verified later without re-explaining the problem. If documents exist, list them as attachments at the end of the letter.",
+          "Schools should add the practical context: pupil's name, class, the office involved and the correct entry or action that will follow. Employers apologising to staff or clients should state how communication will be improved, such as a named contact and a response window, so the same failure is less likely to repeat. Public-facing services should confirm when normal service resumed and what monitoring was added.",
+          "Close with a short thank-you for patience and a direct contact for questions. Avoid conditional apologies, avoid asking the sender's complaint to be withdrawn and avoid vague commitments such as we will do better. Send the letter through the same channel as the original issue, keep proof of sending, and confirm in writing once the promised remedy has been completed."
+        ],
+        "faq": [
+          {
+            "q": "Who should sign an apology letter?",
+            "a": "The officer accountable for the service — branch manager, headteacher or department head — on letterhead, with an office telephone number. A signature from the responsible role tells the reader the institution stands behind the remedy."
+          },
+          {
+            "q": "How detailed should the explanation be?",
+            "a": "One or two sentences that state the cause truthfully. More detail usually reads as an excuse, while too little looks evasive; the reader mainly needs to know that you understand what happened and what you will do."
+          },
+          {
+            "q": "Should I offer compensation?",
+            "a": "Offer only what you are authorised to give, such as a replacement, corrected statement or scheduled visit. If a refund needs approval, say you are processing it and give the date for the next update instead of promising the payment immediately."
+          },
+          {
+            "q": "When should the letter be sent?",
+            "a": "As soon as the failure is known, before the customer or parent has to chase you. Early apologies reduce escalation, and sending with the original reference lets the reader match it to their record at once."
+          },
+          {
+            "q": "What follows the apology?",
+            "a": "Complete the remedy by the stated date and confirm completion in writing. If there is a delay, send an update before the deadline; silence after an apology undoes most of the goodwill it created."
+          }
+        ],
+        "howTo": {
+          "name": "How to write an apology letter",
+          "description": "Five steps to an apology that resolves the issue.",
+          "steps": [
+            {
+              "name": "Admit the failure immediately",
+              "text": "Open by naming what went wrong and when, with the account, invoice or admission reference close by. The reader should see the admission without searching through background paragraphs."
+            },
+            {
+              "name": "Explain briefly without blame",
+              "text": "Give the cause in one or two truthful sentences and avoid naming individual staff or listing external factors. A concise explanation shows control; a long one reads as defensiveness."
+            },
+            {
+              "name": "Set the remedy, owner and date",
+              "text": "State the action to be taken, who is responsible and when it will be done. Where approval is pending, give the date of the next update rather than a promise you cannot guarantee."
+            },
+            {
+              "name": "Reference the original record",
+              "text": "Include the account, invoice, order or admission number and term so the apology matches the file and completion can be verified later without re-explaining the issue."
+            },
+            {
+              "name": "Thank, provide contact, confirm",
+              "text": "Thank the reader briefly, give a direct contact, and confirm in writing once the remedy is complete. Send an update before the deadline if anything slips."
+            }
+          ]
+        },
+        "sampleLetter": "APOLOGY: SERVICE PROVIDED – {{organization}}\n\n{{greeting}}\n\nPlease accept our sincere apology for {{incident}} on {{incidentDate}}. We take responsibility for this failure and understand the inconvenience it caused.\n\nTo resolve the matter we will take the following action: {{remedy}}. The officer in charge will follow up personally and confirm in writing once the action has been completed.\n\nThank you for your patience. A copy of this letter has been placed on the account record, and we have reviewed our handling of this task so that the same failure is detected earlier in future. If you have any questions, please contact our office directly and we will respond promptly.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Open with the admission, the date and the reference so the reader finds it immediately.",
+          "Explain the cause in one or two sentences, accept responsibility and avoid blaming individual staff.",
+          "Give a specific remedy with an owner and a date, or the date of the next update if approval is pending.",
+          "Include the account, invoice or admission reference so the letter matches the record and can be verified.",
+          "Thank the reader briefly and provide a direct contact for follow-up questions.",
+          "Confirm completion in writing and update before the deadline if anything changes; never ask for the complaint to be dropped."
+        ]
+      }
+    },
+    "ug": {
+      "en": {
+        "title": "Apology Letter Uganda: Sample for Services, Schools and Employers",
+        "description": "An apology letter in Uganda acknowledges a specific failure, states when it happened, explains the cause briefly and commits to a remedy with a date. Signed by the responsible officer and carrying the relevant reference, it closes issues faster than a phone call. This guide covers structure, wording and a full sample.",
+        "metaTitle": "Apology Letter Uganda – Format and Sample",
+        "metaDescription": "Write an apology letter in Uganda: admit the failure, explain briefly, promise a dated remedy and keep the record. Full sample letter, free PDF download.",
+        "body": [
+          "A useful apology opens with the admission. Name the failure and its date in the first sentence, then move to responsibility, cause and remedy. Readers judge an apology by whether the paragraph they read first contains the acknowledgement they were waiting for, so do not spend the opening on thanks or background.",
+          "Explain the cause in one or two truthful sentences and stop. A brief explanation shows control; a long list of external factors reads as deflection. Use a clear subject such as APOLOGY: [service], today's date in DD/MM/YYYY and the reference of the original order or complaint so the letter is filed alongside it.",
+          "Commit to the remedy with an owner and a date — refund processed, item replaced, statement corrected, visit rescheduled — and say who will follow up. Where approval is required before money moves, explain that you are seeking it and give the date for the next update rather than promising an outcome you cannot guarantee.",
+          "Attach the details that make the apology matchable: account, invoice, order or admission number, plus the pupil's name and term for school matters. Both parties benefit when an apology traces to a record, because completion can be verified later without re-explaining the problem. List attachments at the end of the letter so the reader can check the bundle.",
+          "Schools and public services should add the practical context: the office involved, the correct entry or action that follows, and when normal service resumed. Employers writing to clients or staff should state how communication will improve — a named contact and a response window — so the same failure is less likely to recur.",
+          "Close with a short thank-you for patience and a direct contact. Avoid conditional apologies, avoid asking for a complaint to be withdrawn and avoid vague promises to do better. Send the letter through the same channel as the original issue, keep proof of sending, and confirm in writing once the promised remedy is complete."
+        ],
+        "faq": [
+          {
+            "q": "Who signs an apology letter in Uganda?",
+            "a": "The officer accountable for the service — manager, headteacher or department head — on letterhead with an office telephone. The signature tells the reader the institution stands behind the promised remedy."
+          },
+          {
+            "q": "How detailed should the explanation be?",
+            "a": "One or two sentences stating the cause truthfully. More reads as an excuse, too little looks evasive; the reader mainly needs assurance that you understand what happened and what you will do."
+          },
+          {
+            "q": "Should I offer compensation?",
+            "a": "Only what you are authorised to give — a replacement, corrected statement or scheduled visit. If a refund needs approval, say you are processing it and give the date for the next update instead."
+          },
+          {
+            "q": "When should the letter be sent?",
+            "a": "As soon as your team becomes aware of the problem, and certainly before the customer or parent has to follow up. Early apologies keep small issues from escalating, and quoting the original reference lets the reader find their file at once."
+          },
+          {
+            "q": "What follows the apology?",
+            "a": "Carry out the promised action by the date you gave and write to confirm it has been done. Where the date slips, send word before the deadline rather than after — silence after an apology cancels most of its value."
+          }
+        ],
+        "howTo": {
+          "name": "How to write an apology letter",
+          "description": "Five steps for an apology that resolves rather than reopens.",
+          "steps": [
+            {
+              "name": "Admit the failure immediately",
+              "text": "Open by naming what went wrong and when, with the account or order reference close by, so the reader sees the admission without searching."
+            },
+            {
+              "name": "Explain briefly without blame",
+              "text": "Give the cause in one or two truthful sentences and avoid naming individual staff or listing external factors at length."
+            },
+            {
+              "name": "Set remedy, owner and date",
+              "text": "State the action, who is responsible and when it will happen, or the date of the next update if approval is pending."
+            },
+            {
+              "name": "Reference the original record",
+              "text": "Include the account, invoice, order or admission number and term so the apology matches the file and completion can be verified later."
+            },
+            {
+              "name": "Thank, give contact, confirm",
+              "text": "Thank the reader briefly, provide a direct contact, and confirm in writing once the remedy is complete; update before the deadline if anything slips."
+            }
+          ]
+        },
+        "sampleLetter": "APOLOGY: SERVICE RENDERED – {{organization}}\n\n{{greeting}}\n\nPlease accept our sincere apology for {{incident}} on {{incidentDate}}. We take responsibility for the failure and understand the inconvenience it caused to you.\n\nTo resolve the matter we will carry out the following: {{remedy}}. The officer in charge will follow up personally and confirm in writing once the action has been completed.\n\nThank you for your patience while we put this right. If you have any questions, please contact our office directly, and written confirmation will be sent as soon as the action is finished.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Put the admission, the date and the reference in the first paragraph.",
+          "Explain the cause in one or two sentences and accept responsibility without blaming individuals.",
+          "Name the remedy, the responsible officer and the date, or the date of the next update.",
+          "Include the account or order reference so the reader can match the apology to their record.",
+          "Thank the reader briefly, give a direct contact and confirm completion in writing.",
+          "Never make the apology conditional on the complaint being dropped, and never promise what you cannot deliver."
+        ]
+      }
+    },
+    "rw": {
+      "fr": {
+        "title": "Lettre d'excuse au Rwanda : modèle pour services et écoles",
+        "description": "Une lettre d'excuse au Rwanda reconnaît une défaillance précise, en indique la date, explique brièvement la cause et s'engage sur une correction avec une date. Signée par le responsable et assortie de la référence, elle clôt les litiges plus vite qu'un appel. Ce guide présente la structure et un modèle complet.",
+        "metaTitle": "Lettre d'excuse Rwanda – modèle et conseils",
+        "metaDescription": "Rédiger une lettre d'excuse au Rwanda : reconnaître la faute, expliquer brièvement, proposer une correction datée et conserver la trace. Modèle complet, PDF gratuit.",
+        "body": [
+          "Une lettre d'excuse utile commence par la reconnaissance. Nommez la faute et sa date dès la première phrase, puis enchaînez sur la responsabilité, la cause et la correction. Le lecteur juge l'excuse à l'aune du paragraphe qu'il lit en premier : n'y faites pas figurer les remerciements ni le contexte.",
+          "Expliquez la cause en une ou deux phrases exactes et arrêtez-vous là. Une explication brève maîtrise le sujet; une longue liste de facteurs externes ressemble à un déni. Utilisez un objet clair comme EXCUSES : [service], la date du jour au format JJ/MM/AAAA et la référence de la commande ou de la réclamation d'origine.",
+          "Engagez-vous sur une correction avec un responsable et une date — remboursement effectué, article remplacé, relevé corrigé, visite reportée — en précisant qui suivra le dossier. Si une approbation est nécessaire avant tout mouvement de fonds, indiquez que vous la sollicitez et donnez la date de la prochaine mise à jour plutôt qu'une promesse non garantie.",
+          "Joignez les éléments qui rendent l'excuse rattachable : compte, facture, commande ou matricule, ainsi que le nom de l'élève et le trimestre pour les dossiers scolaires. Les deux parties y gagnent quand une excuse se rattache à un dossier, car l'exécution pourra être vérifiée sans réexpliquer le problème. Listez les pièces en fin de courrier.",
+          "Les écoles et services publics ajoutent le contexte utile : l'office concerné, la correction à apporter et le moment où le service normal a repris. Une entreprise qui écrit à ses clients ou à son personnel indique comment la communication s'améliorait — un contact nommé et un délai de réponse — pour éviter la récidive.",
+          "Concluez par un bref remerciement de patience et un contact direct. Évitez les excuses conditionnelles, la demande de retrait de réclamation et les promesses vagues d'amélioration. Envoyez le courrier par le même canal que le problème d'origine, gardez la preuve d'envoi et confirmez par écrit une fois la correction réalisée."
+        ],
+        "faq": [
+          {
+            "q": "Qui signe une lettre d'excuse au Rwanda ?",
+            "a": "Le responsable du service — directeur, chef de service ou responsable d'office — sur papier à en-tête avec un téléphone de bureau. La signature indique que l'institution soutient la correction promise."
+          },
+          {
+            "q": "Combien de détails donner sur la cause ?",
+            "a": "Une ou deux phrases exactes. Trop de détails ressemblent à des excuses, trop peu paraissent évasifs; le lecteur veut surtout savoir que vous avez compris et que vous agissez."
+          },
+          {
+            "q": "Faut-il proposer une compensation ?",
+            "a": "Seulement ce dont vous disposez : remplacement, relevé corrigé ou visite planifiée. Si un remboursement exige une approbation, dites que vous la sollicitez et donnez la date de la prochaine information."
+          },
+          {
+            "q": "Quand envoyer la lettre ?",
+            "a": "Dès que la défaillance est connue, avant que le client ou le parent n'ait à relancer. Les excuses précoces limitent l'escalade, et l'envoi avec la référence d'origine permet le rattachement immédiat."
+          },
+          {
+            "q": "Que se passe-t-il après les excuses ?",
+            "a": "Réalisez la correction à la date annoncée et confirmez par écrit. En cas de retard, informez avant l'échéance : le silence efface le goodwill créé."
+          }
+        ],
+        "howTo": {
+          "name": "Comment rédiger une lettre d'excuse",
+          "description": "Cinq étapes pour des excuses qui règlent le problème.",
+          "steps": [
+            {
+              "name": "Reconnaissez la faute immédiatement",
+              "text": "Commencez par nommer ce qui s'est passé et quand, avec la référence du compte ou de la commande à proximité, pour que le lecteur trouve la reconnaissance sans chercher."
+            },
+            {
+              "name": "Expliquez brièvement sans accuser",
+              "text": "Donnez la cause en une ou deux phrases exactes, sans nommer de collaborateur ni énumérer les facteurs externes."
+            },
+            {
+              "name": "Fixez correction, responsable et date",
+              "text": "Indiquez l'action, son responsable et son échéance, ou la date de la prochaine information si une approbation est en attente."
+            },
+            {
+              "name": "Rattachez au dossier d'origine",
+              "text": "Incluez le compte, la facture, la commande ou le matricule et le trimestre afin que l'excuse se rattache au dossier et que l'exécution soit vérifiable."
+            },
+            {
+              "name": "Remerciez, donnez un contact, confirmez",
+              "text": "Remerciez brièvement, donnez un contact direct et confirmez par écrit une fois la correction faite; informez avant l'échéance en cas de retard."
+            }
+          ]
+        },
+        "sampleLetter": "EXCUSES : SERVICE RENDU – {{organization}}\n\n{{greeting}}\n\nVeuillez agréer nos excuses sincères pour {{incident}} survenu le {{incidentDate}}. Nous prenons la responsabilité de cette défaillance et comprenons la gêne occasionnée.\n\nAfin de régler la situation, nous procéderons à l'action suivante : {{remedy}}. L'agent responsable suivra personnellement le dossier et confirmera par écrit une fois l'action réalisée.\n\nNous vous remercions de votre patience. Pour toute question, veuillez contacter directement notre bureau; une confirmation écrite vous sera adressée dès que l'action sera terminée.\n\nVeuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Placez la reconnaissance, la date et la référence dans le premier paragraphe.",
+          "Expliquez la cause en une ou deux phrases et assumez, sans accuser de collaborateur.",
+          "Nommez la correction, son responsable et sa date, ou la date de la prochaine information.",
+          "Incluez le compte ou la commande pour rattacher l'excuse au dossier existant.",
+          "Remerciez brièvement, donnez un contact direct et confirmez la réalisation par écrit.",
+          "Ne rendez jamais les excuses conditionnelles au retrait d'une réclamation, et ne promettez rien d'inexécutable."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "apply-vacancy",
+  "status": "draft",
+  "steps": [
+    {
+      "title": "Tafuta nafasi inayokufaa",
+      "text": "Ingia kwenye orodha ya nafasi za kazi na chuja kwa mkoa, kitaaluma na tarehe ya mwisho. Soma nafasi mbili au tatu kabla ya kuamua, kwa sababu nafasi zinazolingana na masomo yako na uzoefu wako ndizo zina nafasi kubwa zaidi. Andika chini jina kamili la nafasi, nambari ya kumbukumbu na tarehe ya mwisho ya maombi. Haya ndiyo maelezo utakayohitaji kwenye barua ya maombi na kwenye fomu.",
+      "image": "/cv/guides/apply-vacancy/01-find-vacancy.png"
+    },
+    {
+      "title": "Soma mahitaji yote kabla ya kuomba",
+      "text": "Soma orodha ya sifa, vyeti na uzoefu unaotakiwa kwa kila nafasi. Kama huna sifa mojawapo muhimu, chagua nafasi nyingine badala ya kuandika taarifa si sahihi. Thibitisha pia jina la mamlaka, mkoa na muda wa kazi, pamoja na nyaraka zinazotakiwa kwa ombi hili. Hii ndiyo hatua inayokwepesha maombi yasiyo na maana ambayo yanaonekana vibaya kwa msomaji.",
+      "image": "/cv/guides/apply-vacancy/02-read-requirements.png"
+    },
+    {
+      "title": "Andaa barua ya maombi na CV sahihi",
+      "text": "Tengeneza barua ya maombi inayoonyesha jina kamili la nafasi na nambari ya kumbukumbu, pamoja na CV fupi inayolingana na mahitaji ya nafasi. Jumlaisha vyeti na uzoefu wako kwa mpangilio wa kielelezo: elimu, uzoefu, vyeti, rufaa. Kagua nukta na tahajia kabla ya kuhifadhi kama PDF. Kila sentensi kwenye barua na CV paswa kusaidia hoja moja: una sifa za nafasi hii.",
+      "image": "/cv/guides/apply-vacancy/03-prepare-letter-and-cv.png"
+    },
+    {
+      "title": "Jaza fomu ya maombi",
+      "text": "Fungua fomu ya maombi kwa nafasi husika na jaza kila sehemu kwa taarifa halali: jina, vitambulisho, mawasiliano, elimu, uzoefu na wasifu kwa ufupi. Epuka kuandika 'n/a' popote unapoweza kuacha nafasi tupu iliyoidhinishwa na fomu. Hakikisha namba ya simu na barua pepe zinazotumika sasa, kwa sababu nafasi za ushindi zinatangazwa kupitia hizo. Hifadhi rudufu ya fomu kama fomu inaruhusu.",
+      "image": "/cv/guides/apply-vacancy/04-fill-application-form.png"
+    },
+    {
+      "title": "Ambatisha nyaraka zilizoombwa",
+      "text": "Ambatisha CV, barua ya maombi, vyeti na picha kama nafasi inaomba, kila faili katika kundi lake. Kagua tena ukubwa wa faili na uhakiki kuwa kila faili linafunguka kabla ya submit. Nyaraka zisizo na jina lako au zilizopigwa vibaya zinaweza kuchelewesha uchunguzi. Kama mahitaji yanataja nyaraka maalum, ambatisha nyingi zaidi kwa hiari — usiachwe bila kitu kilichoombwa.",
+      "image": "/cv/guides/apply-vacancy/05-attach-documents.png"
+    },
+    {
+      "title": "Tuma maombi kabla ya tarehe ya mwisho",
+      "text": "Kabla ya kusubmit, angalia mara moja jina la nafasi, nambari ya kumbukumbu na mkuu wa taasisi kwenye fomu. Tuma maombi na usubidi uthibitisho wa kupokelewa kwenye skrini au kwenye barua pepe. Kumbuka muda wa mwisho kwa saa ya Tanzania na tuma mapema — siku ya mwisho portal huwa na msongamano. Andika tarehe ya kutuma kwa ajili ya kumbukumbu yako na usirudie ombi lile lile mara nyingi bila sababu.",
+      "image": "/cv/guides/apply-vacancy/06-submit-before-deadline.png"
+    }
+  ],
+  "localized": {
+    "sw": {
+      "title": "Jinsi ya kuomba nafasi ya kazi kwenye Ajira Portal",
+      "description": "Hatua kwa hatua za Kiswahili za kuomba nafasi ya kazi kwenye Ajira Portal: kutafuta nafasi, kusoma mahitaji, kuandaa barua na CV, kujaza fomu na kutuma.",
+      "intro": "Kuomba nafasi kwa usahihi kunachukua muda mfupi zaidi kuliko kurekebisha maombi yaliyokataliwa. Mwongozo huu unaonyesha jinsi ya kutafuta nafasi inayokufaa, kusoma mahitaji, kuandaa barua ya maombi na CV, kujaza fomu na kutuma kabla ya tarehe ya mwisho. Kabla ya kuanza, hakikisha umeandaa nyaraka zako kwenye PDF na umepakia kwenye akaunti yako.",
+      "tips": [
+        "Omba nafasi chache zenye maana badala ya nyingi zisizokuhusu — maombi mengi yasiyo na sifa hupunguza makini ya msomaji.",
+        "Nakili jina kamili la nafasi na nambari ya kumbukumbu nukta kwa nukta; makosa hapa yanaweza kufuta ombi lako.",
+        "Andika CV kwa mahitaji ya nafasi husika, si kwa CV ya jumla uliyotumia kwenye kampuni nyingine.",
+        "Tuma mapema: portal huwa na kasi polelea siku ya mwisho na kumbukumbu ya muda inahifadhiwa kwenye mfumo."
+      ],
+      "faqs": [
+        {
+          "q": "Naweza kuomba zaidi ya nafasi moja kwa wakati mmoja?",
+          "a": "Ndiyo, unaweza kuomba nafasi zinazofunguka kwa wakati mmoja. Kila ombi linapimwa kivyake, lakini hakikisha kila ombi lina barua na CV zinazolingana na nafasi husika badala ya kupeleka fomu ile ile kila mahali."
+        },
+        {
+          "q": "Nimepata makosa ya kujaza fomu, nawezaje kurekebisha?",
+          "a": "Kama fomu bado haijatumwa, rudi kwenye hatua ya mwisho na kagua kila sehemu. Kama tayari imetumwa na muda bado haujaisha, fuata maelezo ya portal kuhusu kuomba marekebisho; kwa kawaida hutakiwi kutuma ombi jipya bila kumwambia mamlaka husika."
+        },
+        {
+          "q": "Nimepata nafasi kwenye orodha, lakini nimeacha kuona majibu. Nifanye nini?",
+          "a": "Angalia kwenye akaunti yako kwenye sehemu ya maombi yaliyotumwa na uhakiki kuwa ombi lako linaonekana kama limetumwa. Kisha fuata mwongozo wetu wa kufuatilia maombi ili ujue maana ya kila hali inayoonyeshwa kwenye mfumo."
+        }
+      ]
+    },
+    "en": {
+      "title": "How to apply for a vacancy on Ajira Portal",
+      "description": "Step-by-step English guide to applying for a job on Ajira Portal: finding a vacancy, reading requirements, preparing your letter and CV, and submitting.",
+      "intro": "Applying correctly takes less time than fixing a rejected application. This guide shows you how to find a suitable vacancy, read its requirements, prepare your application letter and CV, complete the form and submit before the deadline. Before you start, make sure your documents are saved as PDF and already uploaded to your account.",
+      "steps": [
+        {
+          "title": "Find the vacancy that fits you",
+          "text": "Open the vacancy list and filter by region, profession and closing date. Read two or three posts before deciding, because the ones matching your education and experience have the best chance. Write down the full post title, the reference number and the application deadline. These are the details you will need in your application letter and in the form."
+        },
+        {
+          "title": "Read every requirement before applying",
+          "text": "Read the required qualifications, certificates and experience for the post. If you are missing one core requirement, choose another vacancy instead of writing something untrue. Also confirm the authority name, region and working hours, plus the documents required for this specific application. This is the step that prevents pointless applications that read badly to a reviewer."
+        },
+        {
+          "title": "Prepare the right application letter and CV",
+          "text": "Draft a letter that quotes the exact post title and reference number, plus a short CV aligned with the post's requirements. Summarise your certificates and experience in a clear order: education, experience, certificates, referees. Check spelling and grammar before saving them as PDF. Every sentence in the letter and CV should support one claim: you meet this post's requirements."
+        },
+        {
+          "title": "Complete the application form",
+          "text": "Open the application form for the post and fill every section with truthful data: name, ID details, contacts, education, experience and a short profile. Avoid writing 'n/a' where the form allows an approved empty field. Use your current phone number and email, because interview calls come through those. Save a copy of the form where the portal allows it."
+        },
+        {
+          "title": "Attach the requested documents",
+          "text": "Attach your CV, application letter, certificates and photo where the post asks for them, each file in its own category. Check the file size again and confirm each file opens before submitting. Documents without your name or badly scanned pages can delay screening. If the requirements list specific documents, attach the full set — never leave out anything that was requested."
+        },
+        {
+          "title": "Submit before the deadline",
+          "text": "Before submitting, review the post title, reference number and authority name on the form once more. Submit and wait for the confirmation on screen or in your email. Remember the deadline in Tanzania time and send early — the portal gets slow on the final day and the submission time is recorded. Note the date you applied for your own records and do not repeat the same application without reason."
+        }
+      ],
+      "tips": [
+        "Apply for a few relevant posts rather than many unrelated ones — scattered applications weaken a reviewer's impression.",
+        "Copy the post title and reference number exactly; a mistake here can invalidate the whole application.",
+        "Write your CV for the requirements of that post, not the generic CV you used for other employers.",
+        "Submit early: the portal crawls on the last day and the system stores the exact submission time."
+      ],
+      "faqs": [
+        {
+          "q": "Can I apply for more than one vacancy at a time?",
+          "a": "Yes, you can apply for several open posts at the same time. Each application is assessed on its own, but make sure every one has a letter and CV suited to that post instead of sending the same form everywhere."
+        },
+        {
+          "q": "I made a mistake in the form — how do I fix it?",
+          "a": "If the form has not been submitted, go back to the final step and review every field. If it was already sent and the deadline has not passed, follow the portal's instructions for corrections; usually you should not send a new application without telling the authority."
+        },
+        {
+          "q": "I applied but can no longer see any response. What should I do?",
+          "a": "Check the applications section of your account and confirm your submission is listed as sent. Then follow the steps in our application tracking guide to understand what each status means."
+        }
+      ]
+    }
+  }
+}

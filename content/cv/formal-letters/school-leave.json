@@ -1,0 +1,367 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua ya Likizo kwa Mwalimu Tanzania: Ombi la Mzazi kwa Mwanafunzi",
+        "description": "Barua ya likizo kwa mwalimu huandikwa na mzazi au mlezi kuomba ruhusa ya mwanafunzi kuondoka shuleni kwa siku zilizoainishwa. Tanzania, barua hii hutaja jina la mwanafunzi, darasa, shule, aina ya likizo na sababu kwa ufupi, na huambatanishwa na hati pale inapohitajika. Hapa chini unapata mpangilio, mfano wa Kiswahili na vidokezo vya shule.",
+        "metaTitle": "Barua ya Likizo kwa Mwalimu Tanzania – Mfano",
+        "metaDescription": "Andika barua ya likizo kwa mwalimu Tanzania kwa Kiswahili: jina la mwanafunzi, darasa, tarehe, sababu na hati. Mfano wa ombi la mzazi, pakua PDF bure.",
+        "body": [
+          "Barua ya likizo ya mwanafunzi ni ombi rasmi la mzazi au mlezi kwa mkuu wa shule, si taarifa ya simu. Shule inahitaji barua ili kurekodi kuondoka kwa mwanafunzi, kulinda usalama wake na kujua ni nani aliyemthibitisha kuondoka. Kwa hiyo barua lazima itaje jina kamili la mwanafunzi, darasa, shule na tarehe za kuondoka na kurudi, ili kumbukumbu ziwe sahihi kwenye daftari la shule.",
+          "Andika kwa kutumia karatasi ya mzazi au barua binafsi, weka tarehe ya leo kwa muundo wa DD/MM/YYYY, jina la mwalimu mkuu na shule, kisha kichwa kifupi kama OMBI LA LIKIZO LA MWFANZI. Kwa Kiswahili, mstari wa kuelekeza unatumia mfumo wa YAH: unaomuelekeza kwa mwalimu mkuu, kisha salamu ya heshima kama Mheshimiwa Mwalimu Mkuu.",
+          "Sehemu ya mwombaji inataja jina kamili la mwanafunzi, darasa au kidato na namba ya usajili kama shule inaitumia. Sababu inaelezwa kwa ufupi na ya kweli — safari ya familia, dharura ya kifamilia, afya au shughuli maalum — bila kuingia kwenye maelezo binafsi yanayohitaji faragha. Tarehe za kuanza na kumalizia ziwe wazi, pamoja na jumla ya siku za likizo zinazoombwa.",
+          "Eleza jinsi mwanafunzi atakavyoshughulikiwa anapoondoka: nani atamchukua, nani atampeleka na kurudisha, na kama anarudi shuleni moja kwa moja baada ya tarehe ya mwisho. Kwa likizo ndefu, ambatisha hati inayohusika pale shule inapohitaji, kwa mfano barua ya daktari, na uahidi kuleta nakala ya hati hiyo shuleni siku ya kurudi.",
+          "Epika kuomba likizo kwa sababu za mgogoro wa shule au kumuuliza mwanafunzi kufanya jambo jingine kwa siku hizo. Barua ya likizo inapaswa kubaki ombi la muda tu: nini, lini na nani atamhudumia. Hifadhi nakala ya barua na uhifadhi jibu la mwalimu mkuu, hasa kwa likizo ndefu ambapo ratiba ya masomo inaweza kuathirika.",
+          "Kwa shule za bweni, barua lazima itaje pindi mwanafunzi atakapotoka na atakaporejea, na nani atamkaribisha nyumbani. Kama mwanafunzi anaupasuaji wa kudumu, onyesha namba ya simu ya mzazi au mlezi anayehudhuria na wakati wake. Taarifa hizi hurahisisha shule kufanya maamuzi ya usalama bila kusubiri mazungumzo mengi ya simu."
+        ],
+        "faq": [
+          {
+            "q": "Barua ya likizo inaandikwa kwa nani shuleni?",
+            "a": "Kwa kawaida huandikwa kwa mwalimu mkuu au mwalimu wa darasa, na nakala inaweza kutumwa kwa mwalimu wa mwanafunzi. Fuata ratiba ya shule yako kuhusu nani anapaswa kupokea barua na jinsi nakala inavyohifadhiwa."
+          },
+          {
+            "q": "Nini kama mwanafunzi anaugua ghafla usiku?",
+            "a": "Wasiliana na shule kwa simu mara moja, kisha tuma barua asubuhi iliyofuata ikiwa na tarehe na sababu fupi. Nakala ya barua ndiyo hurekodi kuondoka na kurudi, hivyo isipokuwe shuleni mapema."
+          },
+          {
+            "q": "Je, lazima nilete hati ya daktari?",
+            "a": "Kwa shule nyingi, ndiyo kwa likizo ya ugonjwa inayozidi siku chache. Angalia kanuni za shule yako, ambatisha nakala ya hati na uhifadhi yako; barua inapaswa kutaja kuwa hati imeambatanishwa."
+          },
+          {
+            "q": "Je, mwanafunzi anarudi shuleni bila barua ya kurudi?",
+            "a": "Nakala ya barua ya asili na jibu la mwalimu ndiyo huonyesha tarehe ya kurudi. Hifadhi barua yako na kipe mwanafunzi nakala; kumbukumbu hizi hupunguza maswali siku ya kurudi."
+          },
+          {
+            "q": "Je, barua inahitaji saini ya mzazi?",
+            "a": "Ndiyo, barua inapaswa kusainiwa na mzazi au mlezi mwenye mamlaka, na kuweka namba ya simu ya kuaminika. Kama mlezi mwingine anamchukua, taja jina lake na uhusiano wake na mwanafunzi."
+          }
+        ],
+        "howTo": {
+          "name": "Jinsi ya kuandika barua ya likizo ya mwanafunzi kwa hatua",
+          "description": "Hatua tano za ombi ambalo shule hulirekodi na kulisikiliza bila maswali mengi.",
+          "steps": [
+            {
+              "name": "Andika kichwa na maelezo ya shule",
+              "text": "Tumia kichwa kifupi kama OMBI LA LIKIZO LA MWFANZI, tarehe ya leo, jina la mwalimu mkuu na shule, kisha mstari wa YAH: unaomuelekeza kwa mwalimu mkuu."
+            },
+            {
+              "name": "Taja mwanafunzi na darasa",
+              "text": "Andika jina kamili la mwanafunzi, darasa au kidato na namba ya usajili kama ipo. Taarifa hizi ndizo zinazoruhusu ofisi kumpata kwenye daftari la shule haraka."
+            },
+            {
+              "name": "Weka tarehe na aina ya likizo",
+              "text": "Eleza aina ya likizo, siku ya kuanza, siku ya kumalizia na jumla ya siku. Tarehe zisizo wazi hupelekea shule kurekodi vipindi vyote kama mwanafunzi hayupo."
+            },
+            {
+              "name": "Eleza sababu na uhusiano wa kumchukua",
+              "text": "Toa sababu fupi ya kweli na taja nani atamchukua na kumrudisha. Kwa likizo ndefu, ambatisha hati inayohitajika kwa mujibu wa kanuni za shule."
+            },
+            {
+              "name": "Saini, peana nakala na hifadhi jibu",
+              "text": "Saini barua, weka namba ya simu, peana nakala kwa mwanafunzi na hifadhi nakala na jibu la mwalimu mkuu. Hii ndiyo uthibitisho wa tarehe ya kurudi shuleni."
+            }
+          ]
+        },
+        "sampleLetter": "OMBI LA LIKIZO LA MWFANZI – {{schoolName}}\n\n{{greeting}}\n\nNaomba ruhusa ya {{leaveType}} kwa mwanafunzi wangu {{studentName}}, wa darasa la {{className}}, kuanzia tarehe {{startDate}} hadi tarehe {{endDate}}. Sababu ya ombi hili ni {{reason}}, na mwanafunzi atarejea shuleni siku inayofuata baada ya tarehe ya mwisho.\n\nNimekamilisha kazi za nyumbani zilizopangwa kwa siku hizo na nitahakikisha mwanafunzi anarejea shuleni kwa wakati. Nakala ya barua hii itawasilishwa shuleni, na nitambua hati yoyote inayohitajika kwa mujibu wa kanuni za shule.\n\nAsante kwa kuzingatia ombi hili. Kwa maswali, tafadhali wasiliana nami kwa namba ya simu iliyotajwa hapo chini.\n\nKwa heshima,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Andika barua kwa mwalimu mkuu na taja jina kamili la mwanafunzi, darasa na namba ya usajili.",
+          "Weka tarehe za kuanza na kumalizia pamoja na jumla ya siku; shule huhesabu vipindi kulingana na tarehe hizi.",
+          "Toa sababu fupi ya kweli bila maelezo binafsi yanayohitaji faragha ya mwanafunzi au familia.",
+          "Taja nani atamchukua na kumrudisha mwanafunzi, hasa kwa shule za bweni au likizo ndefu.",
+          "Ambatisha hati inayohitajika kwa mujibu wa kanuni za shule na uhifadhi nakala ya barua na jibu.",
+          "Kwa dharura, piga simu shuleni kwanza na tuma barua asubuhi iliyofuata ili kumbukumbu ziwe sahihi."
+        ]
+      },
+      "en": {
+        "title": "Student Leave Letter Tanzania: Sample for Parents and Guardians",
+        "description": "A student leave letter in Tanzania is written by a parent or guardian to request permission for a pupil to be away from school for stated dates. It names the pupil, class, school, type of leave and reason, and attaches any evidence the school requires. This guide covers the structure, a complete sample and the details schools check first.",
+        "metaTitle": "Student Leave Letter Tanzania – Sample",
+        "metaDescription": "Write a student leave letter in Tanzania: pupil's name, class, dates, reason and supporting documents, with a full sample for parents and guardians.",
+        "body": [
+          "Schools ask for a written leave letter because it creates a record of who authorised a pupil's absence and on what dates. A phone call is easily missed and impossible to file, while a signed letter allows the office to update the register, inform the class teacher and answer questions if the pupil is questioned later. Write the letter before the absence begins whenever the situation allows.",
+          "Open with a short subject such as LEAVE REQUEST FOR PUPIL, today's date in DD/MM/YYYY, the headteacher's name and the school's address. Tanzanian correspondence uses the YAH: line to address the headteacher before a respectful greeting such as Dear Headteacher. If you know the pupil's admission number, include it in the first paragraph so the office can locate the file immediately.",
+          "State the pupil's full name, class or form and the exact dates of the leave, with the total number of days. Give the reason briefly and truthfully — family travel, a bereavement, health or a specific event — without adding personal detail that the school does not need. Where a supporting document is required by school policy, say that it is attached rather than describing private circumstances at length.",
+          "Explain how the pupil will travel and who will collect or accompany them. Schools are responsible for pupils in their care, so the name and telephone number of the adult taking the child, and the arrangement for returning, are often the details that decide whether the request is approved quickly. For boarding schools, state the date and time of leaving and who will receive the pupil at the gate.",
+          "Confirm that schoolwork will be covered: homework collected, assignments explained and a plan to catch up on return. Teachers are more willing to approve leave when they can see the pupil will not fall behind by a wide margin. Offer to collect work in advance where policy allows, and state the date the pupil will resume classes.",
+          "Sign as the parent or legal guardian, give a reliable telephone number, and keep a copy with any reply from the school. If circumstances change and the leave is cancelled, send a short note so the register is not left showing an unexplained absence. Never backdate a leave letter; write the actual dates, even if the absence has already started, and explain the delay briefly."
+        ],
+        "faq": [
+          {
+            "q": "Who should receive a student leave letter?",
+            "a": "The headteacher or the class teacher, according to your school's procedure, with any copy the office requires. Check the school's rules on how leave applications are submitted, since some schools want them through the class teacher first."
+          },
+          {
+            "q": "How much notice should I give?",
+            "a": "As much as possible for planned leave, so teachers can plan work and the register can be updated. For emergencies, telephone the school immediately and send the written letter the next morning with the correct dates."
+          },
+          {
+            "q": "What supporting documents are needed?",
+            "a": "School policy decides this — a medical note for illness, a travel confirmation or a notice for a bereavement. Say in the letter that the document is attached, keep the original, and confirm with the office if you are unsure."
+          },
+          {
+            "q": "Who may collect the pupil?",
+            "a": "Name an adult the school knows where possible, give their relationship to the pupil and a working telephone number. If a different person will collect the child, provide identification as the school requests so security checks are smooth."
+          },
+          {
+            "q": "What happens to missed class work?",
+            "a": "Ask for work to be collected in advance where policy allows, agree a plan for assignments on return, and confirm the resume date in the letter. A clear catch-up plan is usually the fastest route to approval."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a student leave letter",
+          "description": "Five steps for a letter a school can record and approve quickly.",
+          "steps": [
+            {
+              "name": "Address the headteacher correctly",
+              "text": "Use a clear subject such as LEAVE REQUEST FOR PUPIL, today's date in DD/MM/YYYY, the headteacher's name and the school address, with the YAH: line where local practice expects it."
+            },
+            {
+              "name": "Identify the pupil precisely",
+              "text": "Give the full name, class or form and admission number if used. Matching the school register prevents the letter being held while staff search for the right pupil."
+            },
+            {
+              "name": "State dates and total days",
+              "text": "Write the first day, the last day and how many days are requested. Clear dates let the office update the attendance record and tell teachers exactly which lessons are affected."
+            },
+            {
+              "name": "Give the reason and the collection arrangement",
+              "text": "Explain the reason briefly, name the adult who will collect or accompany the pupil, and provide a working telephone number. Attach any document the school policy requires."
+            },
+            {
+              "name": "Confirm schoolwork and resume date",
+              "text": "Say how assignments will be handled and confirm the date classes resume. Sign as the parent or guardian, keep a copy, and send a cancellation note if plans change."
+            }
+          ]
+        },
+        "sampleLetter": "LEAVE REQUEST FOR PUPIL – {{schoolName}}\n\n{{greeting}}\n\nI am writing to request {{leaveType}} for my child {{studentName}}, in class {{className}}, from {{startDate}} to {{endDate}}. The reason for the request is {{reason}}, and the pupil will return to school the day after the last date shown.\n\nI will ensure all assignments due in this period are completed on return, and I can collect any work in advance if the school permits. I have attached the document required by the school's policy for this type of leave.\n\nPlease confirm the approval in writing so that the class teacher and the attendance register are updated. I am reachable on the telephone number below for any clarification.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Address the letter to the headteacher and include the pupil's full name, class and admission number.",
+          "Give the first day, the last day and the total number of days so the attendance record stays accurate.",
+          "State the reason briefly and attach the document the school policy requires instead of writing personal detail.",
+          "Name the adult who will collect the pupil, their relationship and a telephone number that will be answered.",
+          "Explain how assignments will be completed and confirm the date classes resume.",
+          "Sign as the parent or guardian, keep a copy with the school's reply, and send a note if the leave is cancelled."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Student Leave Letter Kenya: Sample for Parents and Guardians",
+        "description": "A student leave letter in Kenya asks the headteacher for permission for a pupil to miss school on stated dates. It records the pupil's name, class, admission number, reason and the adult who will collect or accompany them, and attaches documents where school policy requires. This guide covers structure, notice periods and a full sample.",
+        "metaTitle": "Student Leave Letter Kenya – Sample and Format",
+        "metaDescription": "Write a student leave letter in Kenya: pupil's name, class, admission number, dates, reason and who collects the child, with a complete sample for parents.",
+        "body": [
+          "Kenyan schools keep written leave applications because they explain an absence in the attendance register and protect both the pupil and the institution. A letter shows who authorised the absence, on which dates and for what reason, and it gives the class teacher a record when work is missed. Submit it to the headteacher or deputy, following the route your school sets out in its rules.",
+          "Begin with a subject such as APPLICATION FOR LEAVE, today's date in DD/MM/YYYY and the school's address, then identify the pupil fully: name, class or form, and admission number where the school uses one. Kenyan correspondence commonly uses RE: for the subject line. Complete identification prevents the letter from being held while staff search for the correct file.",
+          "Give the dates precisely — first day, last day and total days — and state the type of leave using the categories your school recognises: medical, bereavement, family matter or school activity. Explain the reason in a sentence or two without unnecessary private detail, and attach any evidence the policy requires, noting the attachment in the letter so the office can check the file quickly.",
+          "Name the adult who will collect or accompany the pupil, their relationship to the child and a telephone number that will be answered. Schools must be satisfied about safeguarding before a pupil leaves the premises, so identification may be requested at the gate. For a boarding pupil, give the date and time of leaving and who will receive them at the destination.",
+          "Address the schoolwork. Ask for work to be collected in advance where the policy allows, confirm that assignments due during the absence will be completed on return, and state the date the pupil resumes classes. Teachers who can see a realistic catch-up plan usually respond faster, particularly when the leave crosses assessment weeks.",
+          "Sign as the parent or legal guardian, keep a copy with any written approval, and notify the school if the plan changes. Do not backdate the letter; if the absence has already begun, write the true dates and explain the delay briefly. Consistent, honest records matter because attendance data is reported and checked during the term."
+        ],
+        "faq": [
+          {
+            "q": "Who approves a student leave application in Kenya?",
+            "a": "The headteacher or deputy headteacher normally approves, after the class teacher is informed. Follow your school's stated procedure for submitting letters so the application reaches the right office without delay."
+          },
+          {
+            "q": "How much notice should I give the school?",
+            "a": "Give as much notice as possible for planned leave so teachers can prepare work and the register can be updated. For emergencies, call the school first and send the letter the next morning with accurate dates."
+          },
+          {
+            "q": "Which documents should be attached?",
+            "a": "School policy decides — a medical report for illness, a notice for a bereavement or a confirmation for a scheduled event. Mention the attachment in the letter, keep the original, and check with the office if unsure."
+          },
+          {
+            "q": "Can someone else collect my child?",
+            "a": "Yes, if the school is informed in advance. Give the person's full name, relationship to the pupil and telephone number, and provide identification as the school requests so the collection is smooth and secure."
+          },
+          {
+            "q": "What if the leave crosses an assessment?",
+            "a": "Say so in the letter, ask for the assessment arrangements in writing, and offer a plan for catching up. Schools handle this differently, so agreement in writing prevents disputes later about marks or ranks."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a leave letter for a student",
+          "description": "Five steps for an application a school can process and approve.",
+          "steps": [
+            {
+              "name": "Write to the headteacher",
+              "text": "Use a subject such as APPLICATION FOR LEAVE, today's date in DD/MM/YYYY, the school's name and address, and route the letter through the class teacher if your school requires it."
+            },
+            {
+              "name": "Identify the pupil fully",
+              "text": "Give the pupil's full name, class or form and admission number. Complete identification lets the office find the file immediately instead of holding the letter for queries."
+            },
+            {
+              "name": "Specify dates and leave category",
+              "text": "State the first day, last day and total days, and use the leave categories your school recognises so the absence is recorded against the correct type."
+            },
+            {
+              "name": "Name the accompanying adult",
+              "text": "Give the full name, relationship and telephone number of the person collecting the pupil, and mention identification if the school requires it at the gate."
+            },
+            {
+              "name": "Cover the schoolwork and confirm",
+              "text": "Ask for work in advance where allowed, commit to completing assignments on return and confirm the resume date. Sign as the guardian, keep a copy, and notify the school of any change."
+            }
+          ]
+        },
+        "sampleLetter": "APPLICATION FOR LEAVE – {{schoolName}}\n\n{{greeting}}\n\nI wish to apply for {{leaveType}} for my child {{studentName}}, in class {{className}}, from {{startDate}} to {{endDate}}. The reason is {{reason}}, and the pupil will resume classes the day after the final date.\n\nI will ensure all work due in this period is completed on return, and I can collect assignments in advance if the school allows it. The document required by the school's policy is attached for your record.\n\nPlease confirm the approval in writing so that the class teacher and the attendance register can be updated. I am available on the telephone number below should you need further information.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Write to the headteacher, follow the school's routing, and include the admission number with the pupil's name.",
+          "Give first day, last day and total days, and use the leave categories your school recognises.",
+          "Keep the reason brief, attach the required document and mention the attachment in the letter.",
+          "Name the adult collecting the pupil, their relationship and a reachable telephone number.",
+          "Offer a catch-up plan for missed work and confirm the date classes resume.",
+          "Sign as the guardian, keep the written approval, and inform the school if the leave is cancelled or shortened."
+        ]
+      }
+    },
+    "ug": {
+      "en": {
+        "title": "Leave Letter for a Pupil Uganda: Parent Sample and School Rules",
+        "description": "Parents in Uganda write a leave letter when a pupil must miss classes for illness, family events or travel. The letter goes to the headmaster with the pupil's name, class, dates and the adult responsible for collection, and it is filed with the attendance record. This guide explains what Ugandan schools look for, plus a sample you can adapt.",
+        "metaTitle": "Leave Letter for a Pupil Uganda – Sample",
+        "metaDescription": "Draft a leave letter for a pupil in Uganda: class, dates, reason, the adult collecting the child and the evidence schools request. Sample letter for parents.",
+        "body": [
+          "Written leave requests keep the school's attendance register accurate, and that register is the record the institution relies on when reporting on a pupil. A letter tells the headmaster who authorised the absence, which days were missed and when the child is expected back. Where a pupil is in boarding, the same letter also releases the housemaster from responsibility for the pupil's location during those days.",
+          "Begin with the school's name and address, today's date in DD/MM/YYYY, a subject line reading APPLICATION FOR LEAVE OF ABSENCE, and the name of the headmaster or deputy you are writing to. Ugandan school correspondence is addressed formally, so use the full title rather than a casual greeting, and place the pupil's admission number beside the name in the opening paragraph.",
+          "Cover the calendar precisely. List the morning the pupil will leave, the day of return and the number of school days involved. If the absence spans a weekend, say so, because the office counts instructional days differently from calendar days. Naming the days shows the school that you have thought about the lessons being missed rather than only about your own plans.",
+          "The reason should be honest and short. Illness, a funeral in the family, a medical appointment or necessary family travel are all understood; a long narrative about private circumstances is not required and rarely helps. If the school asks for evidence — a clinic slip, an appointment card, a letter from an employer — attach it and refer to it in one sentence of the letter.",
+          "Identify the collecting adult in full: name, relationship to the pupil and a telephone number that will be answered, plus identification you will present at the gate where the school requires it. For a pupil returning to boarding, state who delivers them back to the dormitory and at what time. Schools hold these details for security, and an incomplete letter usually means a phone call back before approval.",
+          "Finish with the academic plan: work to be collected beforehand, assignments completed on return and a date for reporting back to the class teacher. Sign as the parent or guardian, keep a copy with the headmaster's response, and send a fresh letter if the dates move. Never rewrite a letter after the fact to show different dates; corrections should be a new, dated submission."
+        ],
+        "faq": [
+          {
+            "q": "Where should I submit a leave letter in a Ugandan school?",
+            "a": "To the headmaster or deputy through the class teacher, following whatever route the school publishes in its rules. Ask the class teacher first if you are unsure, because some schools insist on the class teacher as the entry point."
+          },
+          {
+            "q": "How many days' notice is reasonable?",
+            "a": "Give notice early enough for the class teacher to prepare the work the pupil will miss. Planned leave submitted several days ahead is normally processed without question; urgent leave is accepted with a call followed by the letter."
+          },
+          {
+            "q": "Is a clinic slip always required?",
+            "a": "Only when the school's rules call for evidence of illness. Check the policy, attach what is asked for and mention the attachment in the letter, keeping your own copy of any original document."
+          },
+          {
+            "q": "What details must the collecting adult provide?",
+            "a": "Full name, relationship to the pupil and a working telephone number, with identification ready at the gate if the school asks for it. The school will not release a pupil to an adult it cannot contact or verify."
+          },
+          {
+            "q": "How does an absence affect marks and attendance?",
+            "a": "That depends on the school's own assessment and attendance rules, so ask in writing what is expected on return — assignments, a test date or a catch-up session — and record the agreed arrangement with your copy of the letter."
+          }
+        ],
+        "howTo": {
+          "name": "How to draft a pupil leave letter",
+          "description": "Five steps to a letter the school can file and approve quickly.",
+          "steps": [
+            {
+              "name": "Use the school's formal address block",
+              "text": "Write the school's name, today's date in DD/MM/YYYY, a subject line reading APPLICATION FOR LEAVE OF ABSENCE, and the full name and title of the headmaster or deputy you are addressing."
+            },
+            {
+              "name": "Open with pupil identity",
+              "text": "Give the pupil's full name, class and admission number in the first paragraph so the office can pull the attendance record without asking you for the details again."
+            },
+            {
+              "name": "Count the school days",
+              "text": "State the departure morning, the return day and the number of school days involved, noting where a weekend falls, since the office counts instructional days rather than calendar days."
+            },
+            {
+              "name": "Give a brief reason and the evidence",
+              "text": "Write an honest one or two sentence reason and attach whatever proof the school's rules require, referring to the attachment once rather than describing private circumstances."
+            },
+            {
+              "name": "Name the collector and the catch-up plan",
+              "text": "Provide the collecting adult's name, relationship and telephone number, then set out work to collect beforehand, assignments for return and the date of reporting back to the class teacher."
+            }
+          ]
+        },
+        "sampleLetter": "APPLICATION FOR LEAVE OF ABSENCE – {{schoolName}}\n\n{{greeting}}\n\nI request permission for my child {{studentName}}, in class {{className}}, to be absent from school from {{startDate}} to {{endDate}} for {{leaveType}}. The reason, {{reason}}, is explained briefly, and any evidence required by the school's rules is attached.\n\nI will ensure the pupil returns on the stated date and completes all work missed during the absence. I can collect assignments in advance if the class teacher allows it, and I will report back on arrival to confirm attendance.\n\nThe adult collecting my child is named above with a reachable telephone number. Kindly confirm the approval in writing so the attendance record can be updated accordingly.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Route the letter through the class teacher and address the headmaster by full title.",
+          "Put the admission number next to the pupil's name so the attendance record is found at once.",
+          "Count school days rather than calendar days and note where a weekend falls in the absence.",
+          "Attach the evidence the school's rules require and refer to it in a single sentence.",
+          "Give the collecting adult's full name, relationship and a telephone number that will be answered.",
+          "Agree the catch-up work and reporting date in writing, and submit a fresh letter if dates move."
+        ]
+      }
+    },
+    "rw": {
+      "fr": {
+        "title": "Lettre d'absence d'élève au Rwanda : modèle pour les parents",
+        "description": "Au Rwanda, les parents rédigent une lettre d'absence quand un élève doit manquer des cours pour maladie, événement familial ou déplacement. La lettre s'adresse au directeur et indique nom, classe, dates et l'adulte qui récupère l'enfant. Ce guide détaille les informations attendues par les écoles et propose un modèle.",
+        "metaTitle": "Lettre d'absence d'élève Rwanda – modèle",
+        "metaDescription": "Rédiger une lettre d'absence d'élève au Rwanda : classe, dates, motif, adulte accompagnateur et pièces demandées par l'école. Modèle pour parents.",
+        "body": [
+          "Une demande d'absence écrite tient le registre de présence exact, et c'est ce registre que l'établissement utilise pour rendre compte. La lettre indique au directeur qui a autorisé l'absence, quels jours sont concernés et quand l'élève doit revenir. Pour un élève en pension, elle libère également le responsable du foyer de sa surveillance pendant ces jours.",
+          "Commencez par le nom et l'adresse de l'école, la date du jour au format JJ/MM/AAAA, un objet comme DEMANDE D'ABSENCE SCOLAIRE et le nom du directeur ou du directeur adjoint. La correspondance scolaire au Rwanda se formule avec courtoisie : utilisez le titre complet plutôt qu'une formule familière, et placez le matricule à côté du nom dès le premier paragraphe.",
+          "Couvrez le calendrier avec précision : le matin du départ, le jour du retour et le nombre de jours scolaires concernés. Si l'absence englobe un week-end, précisez-le, car le secrétariat compte les jours d'enseignement et non les jours calendaires. Nommer les jours montre que les cours manqués ont été anticipés, pas seulement votre propre programme.",
+          "Le motif doit être honnête et bref. Maladie, décès dans la famille, rendez-vous médical ou déplacement familial nécessaire sont compris ; un récit détaillé de circonstances privées n'est ni demandé ni utile. Si l'école exige une preuve — certificat de consultation, convocation, courrier d'employeur — joignez-la et mentionnez-la en une phrase.",
+          "Identifiez pleinement l'adulte qui récupère l'élève : nom, lien de parenté et téléphone joignable, avec la pièce d'identité prévue à la porte si l'école l'exige. Pour un élève qui rejoint le pensionnat, indiquez qui le ramène au foyer et à quelle heure. L'école conserve ces informations pour la sécurité ; une lettre incomplète entraîne toujours un rappel téléphonique avant accord.",
+          "Terminez par le plan scolaire : travail à retirer à l'avance, devoirs à faire au retour et date de pointage auprès du professeur de classe. Signez en tant que parent ou tuteur, gardez une copie avec la réponse du directeur et soumettez une nouvelle lettre si les dates changent. Ne modifiez jamais un courrier après coup pour afficher d'autres dates : la correction est un envoi daté nouveau."
+        ],
+        "faq": [
+          {
+            "q": "Où déposer une lettre d'absence au Rwanda ?",
+            "a": "Chez le directeur ou le directeur adjoint, par l'intermédiaire du professeur de classe, en suivant le circuit annoncé par l'école. En cas de doute, demandez d'abord au professeur de classe, point d'entrée habituel."
+          },
+          {
+            "q": "Quel délai d'anticipation est raisonnable ?",
+            "a": "Prévenez assez tôt pour que l'enseignant prépare le travail manqué. Une demande déposée plusieurs jours à l'avance est traitée sans discussion; l'urgence s'accompagne d'un appel puis du courrier."
+          },
+          {
+            "q": "Un certificat médical est-il toujours exigé ?",
+            "a": "Seulement si le règlement de l'école le demande. Vérifiez la règle, joignez la pièce prévue et mentionnez-la dans la lettre en gardant l'original."
+          },
+          {
+            "q": "Quelles informations doit donner l'accompagnateur ?",
+            "a": "Nom complet, lien de parenté et téléphone joignable, avec une pièce d'identité prête à la porte si l'école l'exige. L'école ne remet pas un élève à un adulte qu'elle ne peut ni joindre ni vérifier."
+          },
+          {
+            "q": "Comment l'absence affecte-t-elle les notes ?",
+            "a": "Cela dépend du règlement d'évaluation de l'école : demandez par écrit ce qui est attendu au retour — devoirs, date de contrôle ou séance de rattrapage — et conservez l'accord avec votre copie."
+          }
+        ],
+        "howTo": {
+          "name": "Comment rédiger une lettre d'absence d'élève",
+          "description": "Cinq étapes pour un courrier classé et approuvé sans délai.",
+          "steps": [
+            {
+              "name": "Respectez le bloc d'en-tête scolaire",
+              "text": "Indiquez le nom de l'école, la date du jour au format JJ/MM/AAAA, un objet comme DEMANDE D'ABSENCE SCOLAIRE et le titre complet du directeur ou du directeur adjoint."
+            },
+            {
+              "name": "Ouvrez sur l'identité de l'élève",
+              "text": "Donnez nom complet, classe et matricule dès le premier paragraphe pour que le secrétariat ouvre le registre sans vous relancer."
+            },
+            {
+              "name": "Comptez les jours scolaires",
+              "text": "Précisez le matin du départ, le jour du retour et le nombre de jours scolaires, en signalant le week-end concerné, car ce sont les jours d'enseignement qui comptent."
+            },
+            {
+              "name": "Donnez un motif bref et la preuve",
+              "text": "Écrivez un motif honnête d'une ou deux phrases et joignez la pièce exigée par le règlement, en la mentionnant une seule fois."
+            },
+            {
+              "name": "Nommez l'accompagnateur et le rattrapage",
+              "text": "Fournissez nom, lien de parenté et téléphone de la personne qui récupère l'élève, puis le travail à retirer, les devoirs du retour et la date de pointage."
+            }
+          ]
+        },
+        "sampleLetter": "DEMANDE D'ABSENCE SCOLAIRE – {{schoolName}}\n\n{{greeting}}\n\nJe demande l'autorisation pour mon enfant {{studentName}}, en classe {{className}}, de s'absenter du {{startDate}} au {{endDate}} pour {{leaveType}}. Le motif, {{reason}}, est expliqué brièvement et toute pièce exigée par le règlement de l'école est jointe.\n\nJe veillerai au retour de l'élève à la date indiquée et à la réalisation de tous les travaux manqués. Je peux retirer les exercices à l'avance si le professeur de classe l'autorise, et je me présenterai à l'arrivée pour confirmer la reprise.\n\nL'adulte qui récupère mon enfant est désigné ci-dessus avec un numéro de téléphone joignable. Merci de confirmer l'autorisation par écrit afin que le registre de présence soit mis à jour.\n\nVeuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Faites passer le courrier par le professeur de classe et adressez-vous au directeur avec son titre complet.",
+          "Placez le matricule à côté du nom de l'élève pour ouvrir le registre immédiatement.",
+          "Comptez les jours scolaires et non les jours calendaires en signalant le week-end concerné.",
+          "Joignez la pièce exigée par le règlement et mentionnez-la en une seule phrase.",
+          "Donnez nom complet, lien de parenté et téléphone joignable de l'accompagnateur.",
+          "Convenez du rattrapage et de la date de pointage par écrit, et soumettez une nouvelle lettre en cas de changement."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua ya Malalamiko Tanzania: Jinsi ya Kuandika kwa Uadilifu na Kupata Jibu",
+        "description": "Barua ya malalamiko ni hati ya kielelezo inayorekodi shida mahususi, tarehe na uthibitisho wake, na kuomba hatua maalum kutoka kwa taasisi husika. Tanzania, barua hii hufanya kazi vizuri zaidi ikiwa inatumwa kwa utulivu, ina namba ya kumbukumbu ya risiti au ankara, na inaeleza hasa unachotaka. Hapa chini unapata mpangilio, mfano na vidokezo vya kupata majibu.",
+        "metaTitle": "Barua ya Malalamiko Tanzania – Mfano na Vidokezo",
+        "metaDescription": "Andika barua ya malalamiko Tanzania kwa Kiswahili: kueleza shida kwa utulivu, kuambatisha uthibitisho na kuomba hatua mahususi. Mfano kamili, pakua PDF bure.",
+        "body": [
+          "Barua ya malalamiko inafanikiwa kwa sababu moja: inaeleza ukweli kwa mpangilio unaoweza kuthibitishwa. Anza kwa kutaja nini kilitokea, lini, wapi na kwa nani uliyehudhuria, kisha ambatisha nakala za risiti, ankara, picha au mazungumzo yaliorekodiwa. Taarifa zisizothibitishwa hupoteza uzito, huku ukweli ulio na tarehe na namba ukipata nafasi ya kusikilizwa haraka.",
+          "Elekeza barua kwa ofisi sahihi na uweke kichwa kifupi kama MALALAMIKO KUHUSU ... pamoja na tarehe ya leo kwa muundo wa DD/MM/YYYY. Kwa Kiswahili, mstari wa kuelekeza unatumia mfumo wa YAH: kwa mkuu wa kitengo, na kisha salamu ya heshima. Kama unajua namba ya kumbukumbu ya kesi, hudumu au ankara, taja mara moja ili barua ifungwe kwenye kesi hiyo badala ya kufunguliwa upya.",
+          "Sehemu ya kazi inataja shida kwa sentensi chache zenye tarehe: kwa mfano, bidhaa haikufika kwa muda uliokubaliwa, ankara ina kiasi kilichokoseka, maji yamekatika kwa siku nyingi au mwanafunzi hakupata matokeo. Epika kelele, matusi na kumtuhumu mtu binafsi; andika matukio na matokeo yake, kwa mfano gharama ya ziada au hasara uliyopata, ili taasisi ipate sababu ya kuchukua hatua.",
+          "Eleza hasa unachotaka: marejesho ya fedha, kubadilishwa kwa bidhaa, ukarabati, taarifa sahihi au msamaha rasmi. Ombi lolote pamoja na muda unaofaa — kwa mfano ndani ya siku kumi — hurahisisha jibu, lakini kuweka muda mrefu sana hupunguza msukumo. Kama hakuna jibu ndani ya muda wako, andika kuwa utaelekeza suala kwa chombo kinachosimamia sekta hiyo, bila kutishia kwa maneno makali.",
+          "Barua za malalamiko kwa shule na taasisi za umma zinafuata kanuni zilezile: kumbukumbu, tarehe, uthibitisho na ombi mahususi. Kwa shule, taja jina la mwanafunzi, darasa na kipindi cha muhula ili taasisi ipate taarifa; kwa huduma za umma, namba ya huduma na tarehe ya maombi. Hifadhi nakala ya barua na risiti ya kupokelewa kwa kila hatua ya mawasiliano.",
+          "Epika kuandika barua nyingi kwa masaa machache au kutumia lugha ya vitisho. Malalamiko yaliyoandikwa mara moja, kwa utulivu na yenye uthibitisho hupata majibu zaidi kuliko yale yanayoandikwa kwa hasira. Kama jibu linakuja na suluhisho ambalo halilipishi, andika barua fupi ya kufuatilia ikirejea namba ya kumbukumbu ya barua yako ya kwanza, tarehe ya jibu na kile kilichokoseka."
+        ],
+        "faq": [
+          {
+            "q": "Barua ya malalamiko inaandikwa kwa nani?",
+            "a": "Kwa kawaida huandikwa kwa mkuu wa huduma au ofisi inayohusika na nakala hutumwa kwa mkuu wa jumla au chombo kinachosimamia sekta hiyo. Kama unajua jina la afisa anayehudhuria, tumia jina hilo ili barua isipotee kwenye sanduku la jumla."
+          },
+          {
+            "q": "Nini kama sina namba ya kumbukumbu?",
+            "a": "Taja taarifa zilizopo: tarehe ya ununuzi, jina la huduma, anwani na jina la afisa uliyehudhuria. Namba ya kumbukumbu inasaidia lakini si sharti; ukweli wenye tarehe na uthibitisho unatosheleza kufungua suala."
+          },
+          {
+            "q": "Je, lazima nilete upande wa pili kwenye barua?",
+            "a": "Hapana. Andika ukweli wako na uthibitisho wako pekee. Kutoa nafasi ya kujieleza kwa upande mwingine ni jukumu la taasisi; barua yako inapaswa kueleza kilichotokea na cha kufanya."
+          },
+          {
+            "q": "Nini kama hakuna jibu ndani ya muda?",
+            "a": "Andika barua fupi ya kufuatilia ikirejea tarehe ya barua ya kwanza na namba ya kumbukumbu, kisha elekeza suala kwa chombo kinachosimamia sekta hiyo pamoja na nakala za barua zote. Hifadhi kila barua na risiti ya kupokelewa."
+          }
+        ],
+        "howTo": {
+          "name": "Jinsi ya kuandika barua ya malalamiko kwa hatua",
+          "description": "Hatua tano za barua inayopata majibu badala ya kupotea kwenye ofisi.",
+          "steps": [
+            {
+              "name": "Kusanya uthibitisho kabla ya kuandika",
+              "text": "Kusanya risiti, ankara, picha, mazungumzo yaliorekodiwa na tarehe za matukio. Barua bila uthibitisho hujenga tu hisia, huku barua yenye nyaraka hujenga kesi inayoweza kusikilizwa."
+            },
+            {
+              "name": "Andika kichwa na maelezo sahihi",
+              "text": "Tumia kichwa kifupi kinachoeleza shida, tarehe ya leo, namba ya kumbukumbu kama ipo, na mstari wa YAH: unaoelekeza kwa mkuu wa huduma au ofisi husika."
+            },
+            {
+              "name": "Eleza matukio kwa mpangilio",
+              "text": "Andika nini kilitokea, lini, wapi na nani aliyehudhuria, kisha matokeo yake kwa fedha au muda. Epika matusi na kumtuhumu mtu binafsi; taja matukio yanayothibitishwa tu."
+            },
+            {
+              "name": "Omba hatua mahususi na muda",
+              "text": "Eleza hasa unachotaka: marejesho, ukarabati, taarifa sahihi au msamaha, na uweke muda unaofaa wa kujibu. Ombi lolote bila hatua linarahisisha taasisi kugundua umakini wako."
+            },
+            {
+              "name": "Wasilisha na hifadhi nakala",
+              "text": "Wasilisha barua kwa mkono au barua pepe sahihi, uhifadhi nakala na risiti ya kupokelewa, kisha fuate kwa barua fupi ikiwa hakuna jibu ndani ya muda ulioweka."
+            }
+          ]
+        },
+        "sampleLetter": "MALALAMIKO KUHUSU HUDUMA – {{organization}}\n\n{{greeting}}\n\nNaandika kueleza shida iliyotokea kuhusu {{issue}}. Tukio hilo lilitokea kwa mara ya kwanza na tarehe zinazoonekana kwenye nakala za nyuma, na namba ya kumbukumbu ni {{referenceNo}}. Nakala za risiti na uthibitisho zinaambatanishwa na barua hii.\n\nShida hii imeletea gharama na usumbufu ambao sio rahisi kupuuza, na naamini ofisi yako inaweza kurekebisha hali bila kufika mahakamani. Ninaomba mtambulishe hatua mnazochukua na wakati unaofaa wa kufanya hivyo.\n\nKwa hiyo, naomba {{desiredAction}} ndani ya muda unaokubalika ofisi yako. Kama barua hii haitajibiwa ndani ya muda huo, nitalazimika kuipeleka suala hili kwa chombo kinachosimamia sekta hii pamoja na nakala za barua zote.\n\nKwa heshima,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Kusanya risiti, ankara na picha kabla ya kuandika; barua yenye uthibitisho hupata jibu zaidi kuliko ya hisia.",
+          "Taja namba ya kumbukumbu, tarehe na jina la afisa anayehudhuria mara moja ili barua ifungwe kwenye kesi hiyo.",
+          "Eleza matukio kwa utulivu na matokeo yake kwa fedha au muda; epika matusi na kumtuhumu mtu binafsi.",
+          "Omba hatua mahususi kwa muda ulioainishwa, kwa mfano marejesho au ukarabati ndani ya siku kumi.",
+          "Hifadhi nakala ya barua na risiti ya kupokelewa kwa kila hatua ya mawasiliano na majibu yote.",
+          "Fuatilia kwa barua fupi ikirejea namba ya kumbukumbu na tarehe ya barua ya kwanza badala ya kuandika barua mpya kila siku."
+        ]
+      },
+      "en": {
+        "title": "Complaint Letter Tanzania: Format, Sample and Follow-up",
+        "description": "A complaint letter in Tanzania records a specific problem, the dates it occurred and the proof you hold, then asks for a particular remedy from the institution concerned. Written calmly, with a receipt or invoice reference and a clear deadline for reply, it is far more effective than an angry phone call. This guide covers the structure, a full sample and how to follow up.",
+        "metaTitle": "Complaint Letter Tanzania – Format and Sample",
+        "metaDescription": "Write a complaint letter in Tanzania: facts, evidence, reference numbers, the remedy you want and a polite deadline. Full sample letter, free PDF download.",
+        "body": [
+          "A complaint letter works when it reads like a file, not like a mood. Begin with what happened, when and where, then attach the receipts, invoices, photographs or screenshots that prove it. Dates, amounts and reference numbers give the reader something to check; assertions without them force the institution to start from nothing, which usually means a slow reply or none at all.",
+          "Address the letter to the officer responsible for the service and give it a short subject such as COMPLAINT CONCERNING [service], today's date in DD/MM/YYYY and your own contact details. Tanzanian letters use the YAH: line to direct correspondence to the responsible office before the respectful greeting. If you already have a case, ticket or invoice number, put it in the subject line so the letter is filed against the existing record instead of opened as a new matter.",
+          "The middle of the letter states the problem in plain sentences: what you bought or requested, what was promised, what actually happened and what it cost you in money or time. Keep to events you can evidence and avoid accusing individual staff by name; describe conduct and outcomes instead. Where a service failed repeatedly, list the dates in one line each — a short, dated list is more persuasive than a paragraph of complaint.",
+          "Then ask for a specific remedy and a realistic deadline: a refund, a replacement, a repair, corrected documents or a written apology. Vague requests such as look into this produce vague replies, so name the outcome you will accept. If a sector regulator or local authority oversees the provider, say politely that you will refer the matter there if no response arrives by your deadline — a statement of next steps, not a threat.",
+          "Send the letter the way the institution accepts complaints — by hand with an acknowledgement, or by email to the official address with attachments — and keep proof of sending. For schools, include the pupil's name, class and term so the office can locate the record quickly. For utilities and public services, keep the account or service number visible at the top of the page.",
+          "Follow up rather than repeat. If the deadline passes, write a short second letter that quotes the date and reference of the first, summarises the unanswered point and repeats the remedy sought. Escalate only after that, attaching both letters and all evidence. Never fabricate facts or exaggerate amounts; a single inaccuracy gives the institution a reason to dismiss the whole complaint."
+        ],
+        "faq": [
+          {
+            "q": "Who should receive a complaint letter in Tanzania?",
+            "a": "Send it to the manager or officer responsible for the service, with a copy to the head office or the body that oversees the sector where appropriate. Naming the responsible officer reduces the chance that the letter sits unanswered in a general inbox."
+          },
+          {
+            "q": "What evidence should I attach?",
+            "a": "Receipts, invoices, contracts, order confirmations, photographs and screenshots of messages are all useful. Attach copies rather than originals, list them at the end of the letter, and keep everything with your own file of correspondence."
+          },
+          {
+            "q": "How long should I give for a reply?",
+            "a": "Choose a deadline that matches the service — a week for a routine correction, longer where an investigation is genuinely needed. State the date rather than a vague period, and make it reasonable so your request cannot be dismissed as unreasonable."
+          },
+          {
+            "q": "What if the complaint is about a school fee or a pupil's record?",
+            "a": "Include the pupil's full name, class, admission number and term, quote the statement or receipt in dispute, and send the letter to the headteacher with a copy to the bursar or registrar. Ask for a corrected statement in writing rather than a verbal assurance."
+          },
+          {
+            "q": "Can I complain more than once?",
+            "a": "Yes, but by follow-up rather than by repetition. Quote the date and reference of your first letter, restate the unanswered point and the remedy you want, and attach earlier letters when you escalate to a higher office or a regulator."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a complaint letter step by step",
+          "description": "Five steps for a complaint that is filed, answered and resolved.",
+          "steps": [
+            {
+              "name": "Gather your evidence first",
+              "text": "Collect receipts, invoices, contracts, photographs and message records, and note the exact dates. Letters backed by documents reach a decision-maker faster than letters that only describe a feeling."
+            },
+            {
+              "name": "Write a filing-ready heading",
+              "text": "Use a short subject line with the service concerned, today's date in DD/MM/YYYY, your contact details and any case or invoice number, followed by the YAH: line directing the letter to the responsible office."
+            },
+            {
+              "name": "State the facts in order",
+              "text": "Describe what was requested, what was promised and what happened, with dates and amounts. Keep calm language, avoid naming individuals with blame, and list repeated failures as dated one-line entries."
+            },
+            {
+              "name": "Ask for a named remedy and a date",
+              "text": "Request the specific outcome you will accept — refund, replacement, repair, corrected document — and give a reasonable deadline for a response, mentioning the next step if nothing arrives."
+            },
+            {
+              "name": "Send with proof and follow up",
+              "text": "Submit the letter through the channel the institution accepts, keep evidence of sending, and write a short follow-up quoting the first letter's date and reference if the deadline passes."
+            }
+          ]
+        },
+        "sampleLetter": "COMPLAINT CONCERNING SERVICES – {{organization}}\n\n{{greeting}}\n\nI am writing to report {{issue}}. The matter is recorded under reference {{referenceNo}}, and copies of the receipt, invoice and related correspondence are attached to this letter for your verification.\n\nThe problem has caused avoidable cost and inconvenience, and I believe your office can put it right without further delay. I would appreciate confirmation of the steps you intend to take and the time you need to complete them.\n\nAccordingly, I request {{desiredAction}} within a reasonable period. If I do not receive a response by then, I will be obliged to refer this matter to the body overseeing this sector together with copies of all correspondence.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Attach copies of receipts, invoices and photographs, and list them at the end of the letter.",
+          "Put any case, ticket or invoice number in the subject line so the letter is filed against the existing record.",
+          "Write in calm, factual sentences with dates and amounts; avoid blame, insults and threats of legal action.",
+          "Ask for a specific remedy — refund, repair, replacement or corrected document — with a reasonable deadline.",
+          "Keep a copy of every letter, the attachments and proof of sending, including any acknowledgement received.",
+          "Follow up by quoting the first letter's date and reference instead of sending a new complaint each week."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Complaint Letter Kenya: Sample for Services, Schools and Suppliers",
+        "description": "A complaint letter in Kenya puts the facts of a service failure on record: what happened, when, what it cost and what remedy you want. It is addressed to the responsible officer, supported by receipts or statements, and given a reasonable deadline for reply. This guide covers structure, evidence, escalation and a full sample you can edit and download.",
+        "metaTitle": "Complaint Letter Kenya – Sample and Format",
+        "metaDescription": "Write a complaint letter in Kenya: facts, evidence, reference numbers, the remedy you want and a polite deadline for reply. Complete sample, free PDF.",
+        "body": [
+          "A complaint letter in Kenya is most effective when it is specific, evidenced and calm. State the service or transaction, the date, the people involved and the loss or inconvenience caused, then attach copies of receipts, statements or correspondence. Institutions respond to documented facts; a letter that contains dates, references and figures can be routed to the right desk on the first pass.",
+          "Address the letter to the responsible officer — the branch manager, customer service lead, headteacher or procurement contact — and copy in the head office where the branch cannot resolve it. Use a subject line such as COMPLAINT: [service or account], the date in DD/MM/YYYY and your account, invoice or admission number. Kenyan correspondence commonly uses RE: for the subject and keeps contact details at the top of the first page.",
+          "The body should read as a short timeline. Give the date you contacted the institution, what you were told, what happened next and where the promise was broken. Where a failure repeated, list each occurrence on its own line with its date; a compact list is easier for a manager to act on than a long narrative paragraph, and it makes the pattern impossible to overlook.",
+          "Specify the remedy and the deadline. Ask for the exact outcome you will accept — a refund to the account, a replacement item, a repair visit, a corrected statement or a written apology — and state the date by which you expect a response. If the matter falls within a regulator's remit, say politely that you will refer the file there if nothing is received by that date; describe your next step rather than issuing ultimatums.",
+          "Schools need a little extra detail in complaints about fees or records: the pupil's full name, class, admission number and term, plus the statement line in dispute. Send the letter to the headteacher and copy the bursar or registrar, and request a corrected statement in writing. Where money has already been paid, quote the receipt number so the payment can be matched before anyone asks you to prove it again.",
+          "Follow up rather than flood the office. If the deadline passes, send one short letter quoting the date and reference of your first complaint, restating the unanswered point and the remedy sought, with earlier letters attached. Escalate afterwards to the head office or the relevant regulator with the full bundle. Stay factual throughout: one exaggeration is enough for a complaint to be set aside."
+        ],
+        "faq": [
+          {
+            "q": "Who should receive my complaint letter?",
+            "a": "The officer responsible for the service — branch manager, customer service lead, headteacher or procurement contact — with a copy to head office where the branch cannot resolve it. Naming the responsible role keeps the letter out of a general inbox."
+          },
+          {
+            "q": "What proof should I attach?",
+            "a": "Receipts, statements, contracts, order confirmations, photographs and screenshots of messages. Send copies and keep the originals, and list every attachment at the end of the letter so the reader can check the bundle quickly."
+          },
+          {
+            "q": "How much time should I give for a response?",
+            "a": "Give a reasonable, dated deadline suited to the issue — around a week for a routine correction, longer where an investigation is genuinely required. An unreasonable deadline makes it easy for the institution to dismiss your request."
+          },
+          {
+            "q": "How do I complain about school charges?",
+            "a": "Quote the pupil's name, class, admission number and term, identify the exact line on the statement you dispute, attach the receipt, and write to the headteacher copying the bursar. Ask for a corrected statement rather than a verbal explanation."
+          },
+          {
+            "q": "What if nobody answers my first letter?",
+            "a": "Send one follow-up quoting the date and reference of the original, restate the unanswered point and the remedy you want, and attach the earlier letters. Then escalate to head office or the relevant regulator with the complete file."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a complaint letter",
+          "description": "Five steps to a complaint that reaches a decision-maker.",
+          "steps": [
+            {
+              "name": "Collect the evidence and dates",
+              "text": "Gather receipts, statements, contracts and message records, and write down the dates of each contact. A complaint supported by documents can be assigned and answered without further questions."
+            },
+            {
+              "name": "Address it to the responsible officer",
+              "text": "Write to the branch manager, customer service lead or headteacher who can decide, copy head office where needed, and use a clear subject line with your account or invoice number and today's date."
+            },
+            {
+              "name": "Present the facts as a timeline",
+              "text": "Explain what was requested, what was promised and what happened, with dates and amounts. List repeated failures as separate dated lines and keep the tone factual rather than personal."
+            },
+            {
+              "name": "Name the remedy and the deadline",
+              "text": "State the exact outcome you will accept and the date you expect a reply, and mention the next step, such as referral to the relevant regulator, if nothing arrives by then."
+            },
+            {
+              "name": "Send, keep proof and follow up",
+              "text": "Submit through the institution's complaint channel, keep evidence of delivery, and follow up once with a short letter quoting the original date and reference before escalating."
+            }
+          ]
+        },
+        "sampleLetter": "COMPLAINT: SERVICE PROVIDED – {{organization}}\n\n{{greeting}}\n\nI wish to raise a complaint regarding {{issue}}. The matter carries reference {{referenceNo}}, and copies of the receipt, statement and related correspondence are attached for your verification.\n\nThe issue has resulted in avoidable cost and inconvenience, and I would appreciate confirmation of the corrective steps your office intends to take and the time required.\n\nI therefore request {{desiredAction}} by a reasonable date. Should I not receive a response by then, I will refer this matter to the relevant oversight body with copies of all correspondence attached.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Keep receipts, statements and messages together and attach copies; list every attachment at the end of the letter.",
+          "Put your account, invoice or admission number in the subject line so the letter is filed correctly on arrival.",
+          "Write a short dated timeline of events and avoid naming individuals with blame or using emotional language.",
+          "Ask for one specific remedy with a stated deadline instead of a general request to investigate.",
+          "Send through the official complaint channel, keep proof of delivery, and copy head office where the branch cannot decide.",
+          "Follow up once with a quoted reference before escalating, and never exaggerate figures or dates."
+        ]
+      }
+    },
+    "ug": {
+      "en": {
+        "title": "Complaint Letter Uganda: Sample for Services, Schools and Suppliers",
+        "description": "A complaint letter in Uganda puts a service failure on record: what happened, when, what it cost and the remedy you want. Addressed to the responsible officer, supported by receipts and given a dated deadline, it receives better responses than repeated phone calls. This guide covers structure, evidence, escalation and a full sample.",
+        "metaTitle": "Complaint Letter Uganda – Sample and Format",
+        "metaDescription": "Write a complaint letter in Uganda: facts, evidence, reference numbers, the remedy you want and a deadline for reply. Complete sample letter, free PDF.",
+        "body": [
+          "A complaint letter succeeds when it can be assigned to someone with authority to fix the problem. Open with the service, the date, what was promised and what happened, then attach copies of receipts, statements or correspondence. Facts with dates and references can be routed on the first pass; assertions of unfairness without documents usually travel in circles.",
+          "Address the letter to the responsible officer — branch manager, customer service lead, headteacher or procurement contact — and copy the head office where the local office cannot decide. Use a subject such as COMPLAINT: [service], today's date in DD/MM/YYYY and your account or invoice number. Ugandan correspondence commonly uses RE: for the subject line.",
+          "Present the events as a short timeline. Give the date you first raised the issue, what you were told, what was promised and where the promise broke. Where the failure repeated, list each occurrence on its own line with its date; a compact list is easier for a manager to act on than a long narrative and makes the pattern visible.",
+          "Specify the remedy and a dated deadline. Ask for the exact outcome — a refund, replacement, repair, corrected statement or written apology — and state the date by which you expect a reply. Where a regulator or local authority oversees the provider, say politely that you will refer the file there if nothing arrives by that date; describe your next step rather than issuing threats.",
+          "For schools, add the pupil's name, class, admission number and term, quote the line of the fee statement in dispute, and write to the headteacher copying the bursar. For utilities and public services, keep the account or service number visible at the top. Both settings move faster when the complaint can be matched to a record without a follow-up question.",
+          "Follow up rather than repeat. If the deadline passes, send one short letter quoting the date and reference of the first, restating the unanswered point and the remedy sought, with earlier letters attached. Escalate afterwards with the full bundle. Stay factual throughout; one exaggeration gives the institution a reason to set the whole complaint aside."
+        ],
+        "faq": [
+          {
+            "q": "Who should receive my complaint letter?",
+            "a": "The officer responsible for the service — branch manager, headteacher or customer service lead — with a copy to head office where the branch cannot decide. Naming the responsible role keeps it out of a general inbox."
+          },
+          {
+            "q": "What evidence should I attach?",
+            "a": "Receipts, statements, contracts, order confirmations, photographs and message records. Send copies, keep the originals, and list every attachment at the end of the letter so the bundle can be checked quickly."
+          },
+          {
+            "q": "How long should I give for a reply?",
+            "a": "A reasonable dated deadline suited to the issue — around a week for a routine correction, longer where an investigation is needed. An unreasonable deadline makes dismissal easier."
+          },
+          {
+            "q": "How do I complain about school charges?",
+            "a": "Quote the pupil's name, class, admission number and term, identify the exact line disputed, attach the receipt and write to the headteacher copying the bursar. Ask for a corrected statement in writing."
+          },
+          {
+            "q": "What if nobody answers?",
+            "a": "Send one follow-up quoting the original date and reference, restating the unanswered point and attaching earlier letters, then escalate to head office or the relevant authority with the complete file."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a complaint letter",
+          "description": "Five steps for a complaint that reaches a decision-maker.",
+          "steps": [
+            {
+              "name": "Collect evidence and dates",
+              "text": "Gather receipts, statements, contracts and message records with exact dates, so the complaint can be assigned and answered without further questions."
+            },
+            {
+              "name": "Address the responsible officer",
+              "text": "Write to the officer who can decide, copy head office where needed, and use a clear subject with your account or invoice number and today's date in DD/MM/YYYY."
+            },
+            {
+              "name": "Set out a timeline",
+              "text": "Explain what was requested, promised and delivered, with dates and amounts, listing repeated failures as separate dated lines in a calm, factual tone."
+            },
+            {
+              "name": "Name the remedy and deadline",
+              "text": "State the exact outcome you will accept and the date you expect a reply, mentioning the next step, such as referral to the relevant authority, if nothing arrives."
+            },
+            {
+              "name": "Send, keep proof and follow up",
+              "text": "Use the institution's complaint channel, keep evidence of delivery, and follow up once with a short letter quoting the original date and reference before escalating."
+            }
+          ]
+        },
+        "sampleLetter": "COMPLAINT: SERVICE RENDERED – {{organization}}\n\n{{greeting}}\n\nI wish to raise a complaint regarding {{issue}}, recorded under reference {{referenceNo}}. Copies of the receipt, statement and related correspondence are attached for your verification.\n\nThe matter has caused avoidable cost and inconvenience, and I would appreciate confirmation of the corrective steps your office intends to take and the time required to complete them.\n\nI therefore request {{desiredAction}} by a reasonable date. If no response is received by then, I will refer this matter to the relevant oversight body with copies of all correspondence attached.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Attach copies of receipts, statements and messages, and list every attachment at the end.",
+          "Put your account, invoice or case number in the subject line so the letter is filed correctly.",
+          "Write a dated timeline and avoid emotional language or blaming individual staff.",
+          "Request a single defined outcome with a deadline, rather than asking the office simply to look into the matter.",
+          "Send through the office's complaint channel, keep proof of delivery and copy head office where the local office cannot decide.",
+          "Write one follow-up quoting your original reference before escalating, and keep every figure and date exactly as your documents record them."
+        ]
+      }
+    },
+    "rw": {
+      "fr": {
+        "title": "Lettre de réclamation au Rwanda : modèle et conseils",
+        "description": "Une lettre de réclamation au Rwanda consigne par écrit une défaillance de service : ce qui s'est passé, quand, ce que cela a coûté et la solution demandée. Adressée au responsable, accompagnée de pièces et assortie d'un délai daté, elle obtient de meilleures réponses que des appels répétés. Ce guide présente la structure, les preuves et un modèle complet.",
+        "metaTitle": "Lettre de réclamation Rwanda – modèle",
+        "metaDescription": "Rédiger une lettre de réclamation au Rwanda : faits, pièces, référence, solution demandée et délai de réponse. Modèle complet, PDF gratuit.",
+        "body": [
+          "Une lettre de réclamation fonctionne lorsqu'elle peut être attribuée à une personne ayant le pouvoir de corriger le problème. Commencez par le service, la date, ce qui a été promis et ce qui s'est réellement passé, puis joignez des copies de reçus, relevés ou échanges. Les faits datés et référencés sont traités au premier passage; les affirmations sans pièces tournent en rond.",
+          "Adressez la lettre au responsable concerné — chef d'agence, responsable du service client, directeur d'école ou agent des achats — en copiant le siège si l'office local ne peut décider. Utilisez un objet comme RÉCLAMATION : [service], la date du jour au format JJ/MM/AAAA et votre numéro de compte ou de facture. Au Rwanda, l'objet est couramment introduit par Réf. ou Objet.",
+          "Présentez les faits sous forme de chronologie courte. Donnez la date de votre premier signalement, ce qui vous a été dit, ce qui a été promis et à quel moment la promesse a été rompue. Si l'erreur s'est répétée, listez chaque occurrence sur une ligne avec sa date : une liste compacte est plus facile à traiter qu'un long récit et rend le problème visible.",
+          "Précisez la solution demandée et un délai daté. Demandez le résultat exact attendu — remboursement, remplacement, réparation, relevé corrigé ou excuse écrite — et la date à laquelle vous attendez une réponse. Si un régulateur ou une autorité locale encadre le prestataire, indiquez poliment que vous y référencerez le dossier en l'absence de réponse : décrivez votre prochaine étape plutôt que de menacer.",
+          "Pour une école, ajoutez le nom de l'élève, la classe, le matricule et le trimestre, citez la ligne du relevé contesté et écrivez au directeur en copiant le comptable. Pour les services publics, gardez le numéro de compte ou de service en évidence. Dans les deux cas, la réclamation est traitée plus vite lorsqu'elle se rattache à un dossier existant.",
+          "Relancez plutôt que répéter. Si le délai passe, envoyez un courrier court citant la date et la référence du premier, en rappelant le point sans réponse et la solution demandée, avec les précédents joints. Escaladez ensuite avec l'ensemble du dossier. Restez factuel : une seule exagération suffit à faire écarter la réclamation."
+        ],
+        "faq": [
+          {
+            "q": "À qui adresser une lettre de réclamation ?",
+            "a": "Au responsable du service — chef d'agence, directeur d'école ou responsable du service client — en copiant le siège si l'office local ne peut trancher. Le nommer en rôle précis évite la boîte commune."
+          },
+          {
+            "q": "Quelles pièces joindre ?",
+            "a": "Reçus, relevés, contrats, confirmations de commande, photos et captures de messages. Envoyez des copies, gardez les originaux et listez chaque pièce à la fin du courrier."
+          },
+          {
+            "q": "Quel délai accorder pour la réponse ?",
+            "a": "Un délai daté raisonnable selon la demande — environ une semaine pour une correction courante, davantage si une enquête est nécessaire. Un délai irréaliste facilite le rejet."
+          },
+          {
+            "q": "Comment contester des frais scolaires ?",
+            "a": "Citez le nom de l'élève, la classe, le matricule et le trimestre, identifiez la ligne contestée, joignez le reçu et écrivez au directeur en copiant le comptable. Demandez un relevé corrigé écrit."
+          },
+          {
+            "q": "Et si personne ne répond ?",
+            "a": "Envoyez une seule relance citant la date et la référence du courrier initial, en rappelant le point en suspens et en joignant les précédents, puis escalez avec le dossier complet."
+          }
+        ],
+        "howTo": {
+          "name": "Comment rédiger une lettre de réclamation",
+          "description": "Cinq étapes pour une réclamation qui atteint un décideur.",
+          "steps": [
+            {
+              "name": "Rassemblez les preuves et les dates",
+              "text": "Réunissez reçus, relevés, contrats et messages avec les dates exactes, afin que la réclamation soit affectée et traitée sans questions supplémentaires."
+            },
+            {
+              "name": "Adressez-la au responsable",
+              "text": "Écrivez à la personne qui peut décider, copiez le siège si nécessaire, avec un objet clair, votre numéro de compte ou de facture et la date du jour."
+            },
+            {
+              "name": "Présentez une chronologie",
+              "text": "Expliquez ce qui a été demandé, promis et livré, avec dates et montants, en listant les récidives sur des lignes datées séparées, sur un ton calme et factuel."
+            },
+            {
+              "name": "Nommez la solution et le délai",
+              "text": "Indiquez le résultat exact attendu et la date de réponse espérée, en mentionnant la prochaine étape, comme le recours à l'autorité compétente."
+            },
+            {
+              "name": "Envoyez, gardez la preuve et relancez",
+              "text": "Utilisez le canal officiel de réclamation, gardez la preuve d'envoi et relancez une seule fois avec un courrier citant la date et la référence initiales avant l'escalade."
+            }
+          ]
+        },
+        "sampleLetter": "RÉCLAMATION : SERVICE RENDU – {{organization}}\n\n{{greeting}}\n\nJe souhaite porter une réclamation concernant {{issue}}, enregistrée sous la référence {{referenceNo}}. Les copies du reçu, du relevé et des échanges associés sont jointes pour votre vérification.\n\nCette situation a entraîné un coût et une gêne évitables, et je vous saurais gré de bien vouloir me confirmer les mesures correctives que votre bureau entend prendre ainsi que le délai nécessaire.\n\nJe demande donc {{desiredAction}} à une date raisonnable. À défaut de réponse à cette date, je me verrai contraint de transmettre ce dossier à l'organisme de contrôle compétent, accompagné de l'ensemble des échanges.\n\nVeuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Joignez des copies de reçus, relevés et messages, et listez chaque pièce à la fin du courrier.",
+          "Placez votre numéro de compte, de facture ou de dossier dans l'objet pour un classement immédiat.",
+          "Rédigez une chronologie datée, sans langage émotionnel ni accusation de personnes.",
+          "Demandez une solution précise avec un délai plutôt qu'une simple enquête à mener.",
+          "Passez par le canal officiel, gardez la preuve d'envoi et copiez le siège si nécessaire.",
+          "Relancez une seule fois en citant la référence avant l'escalade, sans jamais exagérer chiffres ou dates."
+        ]
+      }
+    }
+  }
+}

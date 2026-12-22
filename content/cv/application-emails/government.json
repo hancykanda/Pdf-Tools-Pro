@@ -1,0 +1,224 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua Pepe ya Maombi ya Kazi Serikalini — Tanzania",
+        "description": [
+          "Maombi ya nafasi za umma nchini Tanzania hupitia njia rasmi: nyingi hutangazwa kupitia Ajira Portal na Sekretarieti ya Utumishi wa Umma, huku maelekezo yakitolewa kwenye tangazo lenyewe. Barua pepe yako inapaswa kuwa fupi na rasmi, itaje kichwa cha nafasi hasa kama kilivyotangazwa, namba ya kumbukumbu na jina lako, ili mtangazaji apate kufungua faili lako bila kutafuta.",
+          "Mwongozo huu unakupa vichwa vya mada vinavyotumika kwa maombi ya serikali, mwili wa barua pepe, orodha ya nyaraka za kuambatisha na jinsi ya kufuatilia bila kusumbua. Jaza sehemu hapa chini na nakili matokeo. Vikomo vya faili na muundo vinatolewa rasmi kwenye jukwaa au tangazo, hivyo angalia kabla ya kupakia badala ya kudhani."
+        ],
+        "metaTitle": "Barua Pepe ya Maombi ya Kazi Serikalini — Mwongozo wa Tanzania",
+        "metaDescription": "Violezo vya barua pepe za maombi ya kazi serikalini Tanzania: vichwa vya mada, mwili wa barua, orodha ya nyaraka na miongozo ya kufuatilia kwa Ajira Portal na nafasi za umma.",
+        "subjectLines": [
+          "YAH: OMBI LA KAZI — {position} — {refNumber}",
+          "OMBI LA KAZI LA {position} — Kumbukumbu {refNumber}",
+          "Maombi ya nafasi ya {position} — {company}",
+          "Barua pepe ya maombi — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nNaomba kuombwa nafasi ya {{position}} katika {{company}}, kama iliyotangazwa kwenye {{source}} kwa kumbukumbu {{refNumber}}. Nina {{qualification}} na namba yangu ya usajili ni {{registration}}.\n\nKatika kipindi cha {{experience}} nimefanya kazi kwenye huduma kwa wananchi, kushughulikia kumbukumbu na kufuata taratibu za taasisi. Mafanikio yangu muhimu ni {{achievement}}, ambayo yanaonyesha uadilifu, uaminifu wa kazi na uwezo wa kufanya kazi chini ya maelekezo.\n\nNimeambatisha nyaraka zinazoombwa kwenye tangazo: CV, nakala za vyeti, kitambulisho na picha ya pasipoti. Kila faili lina jina wazi na nimezingatia maelekezo ya jukwaa kuhusu muundo, idadi na ukubwa wa faili.\n\n{{closing}}\n\nWako mtiifu,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "CV iliyosasishwa, kama PDF",
+            "note": "Taja nafasi na namba ya kumbukumbu kwenye CV pia. Angalia kikomo cha ukubwa kwenye maelekezo ya jukwaa kabla ya kupakia."
+          },
+          {
+            "file": "Nakala za vyeti vya taaluma na elimu",
+            "note": "Panga vyeti kwa mpangilio wa miaka, kila cheti kwenye ukurasa mmoja unaosomeka."
+          },
+          {
+            "file": "Nakala ya kitambulisho cha taifa",
+            "note": "Tumia nakala wazi na kamili; jifunike namba zisizohitajika kama tangazo halitaki."
+          },
+          {
+            "file": "Picha ya pasipoti",
+            "note": "Maombi ya sekta ya umma ya Tanzania hushauri picha ya pasipoti. Angalia tangazo kuhusu mahitaji ya background na ukubwa."
+          },
+          {
+            "file": "Fomu ya maombi au uthibitisho uliotolewa na jukwaa",
+            "note": "Kama jukwaa linatolea fomu maalum, jaza na saini kabla ya kupakia; usibadilishe muundo wa fomu."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Fuatilia siku 10 baada ya mwisho wa kuchukua maombi kama tangazo halijataja muda wa majibu.",
+            "Tumia namba ile ile ya kumbukumbu kwenye kichwa cha mada ili kufuatiliwa kuonekana kama barua ya awali.",
+            "Kama nafasi imefungwa, omba taarifa kuwa maombi yako yamehifadhiwa kwa nafasi zinazokuja."
+          ],
+          "subject": "Kufuatilia ombi la {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nNimeandika kuifuatilia ombi langu la {{position}} lililotumwa kwa {{company}} kupitia {{source}} kwa kumbukumbu {{refNumber}}. Ningeomba kuhakiki kama taarifa zangu zimepokelewa na kama kuna nyaraka nyingine ninayopaswa kuongeza.\n\nAsante kwa muda wako.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Namba ya kumbukumbu ya tangazo ni muhimu kiasi gani?",
+            "a": "Ni muhimu sana katika maombi ya serikali. Nafasi nyingi zina namba maalum, na mtangazaji anatumia hiyo kupanga maombi. Weka namba hiyo kwenye kichwa cha mada na kwenye kifungu cha kwanza cha barua pepe."
+          },
+          {
+            "q": "Kikomo cha faili kwenye jukwaa la maombi ni kiasi gani?",
+            "a": "Vikomo hubadilika na hupimwa rasmi kwenye jukwaa au kwenye tangazo. Soma maelekezo ya jukwaa na tangazo rasmi, na punguza faili ukiwa nje ya kikomo badala ya kukisia namba."
+          },
+          {
+            "q": "Ni nyaraka zipi haziwezi kukosekana?",
+            "a": "Tangazo ndilo huorodhesha. Kwa kawaida CV, nakala za vyeti, kitambulisho na picha ya pasipoti hujumuishwa; kila unachoambatisha kiwe na jina wazi na kulingane na orodha ya tangazo."
+          },
+          {
+            "q": "Nifuatilie lini baada ya kutuma maombi?",
+            "a": "Baada ya siku 10 bila majibu, tuma barua pepe fupi ya kufuatilia yenye namba ya kumbukumbu ya awali. Eleza kuwa unaomba kuhakiki upokeaji wa taarifa zako, kisha asante kwa muda wao."
+          }
+        ],
+        "tips": [
+          "Taja kichwa cha nafasi hasa kama kilivyotangazwa, pamoja na namba ya kumbukumbu; mabadiliko madogo hutatengeneza kumbukumbu ya maombi yako.",
+          "Andika kwa lugha rasmi na fupi: aya mbili za mwili na sentensi moja ya kufunga. Epuka msemo wa kihisia na ahadi zisizothibitishwa.",
+          "Onyesha uzoefu wa huduma kwa wananchi, kushughulikia kumbukumbu na kufuata taratibu — ndiyo maeneo yanayopimwa zaidi kwenye nafasi za umma.",
+          "Panga nyaraka zako kwa mpangilio wa orodha ya tangazo ili mtangazaji aweze kuzilinganisha haraka.",
+          "Tuma kutoka kwa anwani rasmi na weka simu yenye namba inayofahamika kwenye saini."
+        ]
+      },
+      "en": {
+        "title": "Government Job Application Email — Tanzania",
+        "description": [
+          "Public-service applications in Tanzania follow an official route: most posts are advertised through the Ajira Portal by the Public Service Recruitment Secretariat, and the advert itself carries the instructions. Your email should be short and formal, quoting the exact job title, the advert reference and your name so the recruiter can open your file without searching.",
+          "This guide gives you subject lines used for public posts, a body that fits Tanzanian conventions, an attachment checklist and a follow-up message. Fill in the fields, copy the result and send it with your documents. File size and format limits are published by the portal or the advert, so check them before uploading instead of assuming."
+        ],
+        "metaTitle": "Government Application Email Template — Tanzania",
+        "metaDescription": "Government job application email templates for Tanzania: subject lines, body text, attachment checklist and follow-up guidance for Ajira Portal and public-service posts.",
+        "subjectLines": [
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "APPLICATION: {position} — Advert {refNumber}",
+          "Application for public-service post: {position} — {company}",
+          "Job application email — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI wish to apply for the {{position}} at {{company}}, as advertised on {{source}} under reference {{refNumber}}. I hold {{qualification}} and my registration number is {{registration}}.\n\nFor {{experience}} I have worked in public-facing service, kept accurate records and followed institutional procedures. My key achievement is {{achievement}}, which demonstrates integrity, reliability and the ability to work under instruction.\n\nAttached are the documents the advert asks for: my CV, certificate copies, identification and passport-size photo. Each file has a clear name, and I have followed the portal guidance on format, file count and size.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Updated CV saved as PDF",
+            "note": "Quote the post title and reference in your CV as well. Check the upload limit in the portal instructions or the official advert first."
+          },
+          {
+            "file": "Academic and professional certificate copies",
+            "note": "Arrange certificates in year order, one readable page each, combined into one PDF where the portal allows it."
+          },
+          {
+            "file": "National ID copy",
+            "note": "Use a clear, complete copy and hide any number the advert does not ask for."
+          },
+          {
+            "file": "Passport-size photo",
+            "note": "Tanzanian public-sector applications often request a passport photo. Follow the advert for background and size, and name the file clearly."
+          },
+          {
+            "file": "Application form or platform-issued confirmation",
+            "note": "If the portal issues its own form, complete and sign it before uploading, and do not alter its layout."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up 10 days after the closing date if the advert gave no response deadline.",
+            "Reuse the advert reference in the subject line so your follow-up sits next to the original application.",
+            "If the post has closed, ask that your application be kept on file for future vacancies."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am following up on my application for the {{position}} with {{company}}, submitted via {{source}} under reference {{refNumber}}. I would appreciate confirmation that my details were received and whether any further documents are required.\n\nThank you for your time.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "How important is the advert reference number?",
+            "a": "It is essential for public-service posts. Most vacancies carry a specific reference, and recruiters use it to sort applications. Put the reference in the subject line and repeat it in the first sentence of the email."
+          },
+          {
+            "q": "What is the file size limit on the application portal?",
+            "a": "Limits change and are set by the platform or the advert. Read the portal instructions and the official advert before uploading, and compress a file that exceeds the limit rather than guessing a number."
+          },
+          {
+            "q": "Which documents are always required?",
+            "a": "The advert decides. Applications commonly include a CV, certificate copies, identification and a passport photo; everything you attach should match the advert list and carry a clear file name."
+          },
+          {
+            "q": "When should I follow up?",
+            "a": "About 10 days after the closing date if no deadline for replies was given. Send one short email with the original reference, confirm receipt politely and keep it under five lines."
+          }
+        ],
+        "tips": [
+          "Copy the exact post title and the advert reference into the subject line; small differences break the recruiter's search.",
+          "Keep the language official and short: two body paragraphs and one closing line. Avoid emotional phrasing and unverified promises.",
+          "Show service experience, record keeping and procedural discipline — the competencies public-service panels look for.",
+          "Order your attachments exactly like the advert list so the recruiter can tick them off quickly.",
+          "Send from a professional address and keep a reachable phone number in the signature."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Government Job Application Email — Kenya",
+        "description": [
+          "Kenyan public-service vacancies are advertised by the Public Service Commission and related bodies, and applications are submitted through their portals or the address given in the advert. Your email must quote the exact post title and reference number, because that is how officers match an email to a record in the system.",
+          "Below is a body that fits Kenyan public-service conventions, an attachment checklist covering what adverts usually ask for, and a follow-up message you can send if the closing date passes without a reply. Confirm every file requirement against the official advert or portal before uploading; limits are set there and change from time to time."
+        ],
+        "metaTitle": "Government Application Email Template — Kenya",
+        "metaDescription": "Government job application email templates for Kenya: subject lines, email body, attachment checklist and follow-up advice for Public Service Commission posts.",
+        "subjectLines": [
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "Application for {position} — {company} — Ref {refNumber}",
+          "Public Service application: {position} (Advert {refNumber})",
+          "Application: {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI wish to apply for the {{position}} at {{company}}, advertised on {{source}} under reference {{refNumber}}. I hold {{qualification}} and my registration number is {{registration}}.\n\nOver {{experience}} I have delivered public-facing services, maintained accurate records and worked within established procedures. A result I am proud of is {{achievement}}, which reflects integrity, reliability and the ability to follow instruction under pressure.\n\nAttached please find my CV, academic and professional certificates, national ID copy and any other document listed in the advert, each named clearly. I have checked the format and size requirements against the official advert and the portal instructions.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "CV as a PDF, updated for this post",
+            "note": "Include the reference number in the CV header as well. Confirm the upload limit on the official advert or portal before sending."
+          },
+          {
+            "file": "Academic and professional certificates",
+            "note": "Attach the qualifications named in the advert, in year order and combined into one readable PDF where the portal allows."
+          },
+          {
+            "file": "National ID copy",
+            "note": "Provide a clear copy; include other statutory numbers only when the advert asks for them."
+          },
+          {
+            "file": "KRA PIN or statutory registration (if requested)",
+            "note": "Many public-service adverts list a KRA PIN or professional registration. Attach it only when it appears on the advert."
+          },
+          {
+            "file": "Passport-size photo (if requested)",
+            "note": "Photos are optional on most Kenyan applications. Include one only when the advert or form asks for it."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up a week after the closing date if the advert did not promise a reply within a stated period.",
+            "Keep the reference number in the subject line so your follow-up is filed with the original application.",
+            "If the recruitment has moved on, ask politely to be considered for the next vacancy."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am writing to follow up on my application for the {{position}} at {{company}}, submitted under reference {{refNumber}} via {{source}}. I would be grateful for confirmation that my documents were received and whether anything further is required.\n\nThank you for your consideration.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Where do I get the reference number for a Kenyan public-service post?",
+            "a": "It is printed on the advert, usually next to the post title, and repeated on the application portal. Copy it exactly, including any slashes or prefixes, into the subject line of your email."
+          },
+          {
+            "q": "Which attachments do PSC adverts normally require?",
+            "a": "The advert is the authority. Applications usually include a CV, academic and professional certificates, a national ID copy and any statutory number listed, with a photo only when requested. Check the portal for size and format rules."
+          },
+          {
+            "q": "How long should I wait before following up?",
+            "a": "About a week after the closing date if no reply period was stated. One short email on the same thread, quoting the reference, is enough."
+          },
+          {
+            "q": "Should I send the email to a personal address or through the portal?",
+            "a": "Use exactly the channel the advert names. If it says apply through the portal, submit there and use email only for the contact details the form provides; if it names an email address, send your documents as instructed."
+          }
+        ],
+        "tips": [
+          "Quote the post title and reference exactly as advertised — they are how officers locate your record.",
+          "Keep the body to two short paragraphs and let the certificates carry the detail.",
+          "Only attach documents listed on the advert; extra files slow screening and can expose numbers you did not mean to share.",
+          "Combine certificates into one ordered PDF when the portal allows it.",
+          "Follow up once, on the same thread, after the closing date rather than repeatedly during the application window."
+        ]
+      }
+    }
+  }
+}

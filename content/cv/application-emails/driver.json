@@ -1,0 +1,224 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua Pepe ya Maombi ya Kazi ya Dereva — Tanzania",
+        "description": [
+          "Maombi ya kazi ya udereva nchini Tanzania huingizwa kwa barua pepe kwa rasilimali watu au kwenye jukwaa la maombi linalotajwa kwenye tangazo. Nafasi hizi hupimwa kwa leseni sahihi, rekodi safi ya barabarani, uelewa wa usalama na uwezo wa kufanya kazi kwa ratiba, ikiwa ni pamoja na usiku na likizo.",
+          "Mwongozo huu unakupa vichwa vya mada, mwili wa barua pepe unaotoa leseni na uzoefu kwanza, orodha ya nyaraka za kuambatisha na barua ya kufuatilia. Jaza sehemu hapa chini, nakili matokeo na tuma pamoja na CV yako. Kikomo cha ukubwa na muundo wa faili hutolewa kwenye tangazo, hivyo angalia kabla ya kupakia."
+        ],
+        "metaTitle": "Barua Pepe ya Maombi ya Kazi ya Dereva — Mwongozo wa Tanzania",
+        "metaDescription": "Violezo vya barua pepe za maombi ya udereva Tanzania: vichwa vya mada, mwili wa barua unaotoa leseni, orodha ya nyaraka na miongozo ya kufuatilia kwa nafasi za udereva.",
+        "subjectLines": [
+          "OMBI LA KAZI: Dereva — {position} — {refNumber}",
+          "YAH: OMBI LA KAZI — {position} — {refNumber}",
+          "Maombi ya kazi ya udereva — {company}",
+          "Barua pepe ya maombi — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nNaomba kuombwa nafasi ya {{position}} katika {{company}}, kama iliyotangazwa kwenye {{source}} (kumbukumbu {{refNumber}}). Nina {{qualification}}, leseni inayohitajika kwenye tangazo na uzoefu wa {{experience}} wa kuendesha kwa ratiba salama.\n\nMafanikio yangu muhimu ni {{achievement}}, ambalo linaonyesha umakini, nidhamu ya usalama barabarani na uwezo wa kufika kwa wakati. Ninaelewa kuwa kazi ya udereva inahitaji ukaguzi wa gari kabla ya safari, kumbukumbu safi za safari na kuzingatia sheria za barabarani.\n\nNimeambatisha CV, nakala ya leseni, kitambulisho na vyeti vingine vya usalama vinavyoombwa, kila faili likiwa na jina wazi. Kikomo cha ukubwa na muundo vinatolewa kwenye tangazo au maelekezo ya mfumo.\n\n{{closing}}\n\nWako mtiifu,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Nakala ya leseni sahihi kwa aina ya gari",
+            "note": "Onyesha aina ya leseni inayoombwa kwenye tangazo. Angalia kikomo cha ukubwa kwenye maelekezo kabla ya kupakia."
+          },
+          {
+            "file": "CV iliyosasishwa, kama PDF",
+            "note": "Taja miaka ya uzoefu, aina za magari uliyoendesha na nafasi ya tangazo kwa ufupi."
+          },
+          {
+            "file": "Nakala ya kitambulisho cha taifa",
+            "note": "Tumia nakala wazi na kamili; jifunike namba zisizohitajika."
+          },
+          {
+            "file": "Vyeti vya usalama vinavyoombwa",
+            "note": "Kama tangazo linaomba cheti cha usalama barabarani au mafunzo maalum, ambatisha kama lavyoomba."
+          },
+          {
+            "file": "Picha ya pasipoti",
+            "note": "Nafasi nyingi za udereva Tanzania zinapita katika mazingira rasmi; angalia tangazo kuhusu picha."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Fuatilia baada ya siku 7 hadi 10 kama tangazo halijataja muda wa majibu.",
+            "Tumia barua pepe moja na ueleze kwa sentensi moja kuwa unaomba kuhakiki upokeaji.",
+            "Kama ulitengewa usaili, thibitisha tarehe na mahali kwa barua pepe fupi na upe namba ya tangazo."
+          ],
+          "subject": "Kufuatilia ombi la {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nNikufuatilie kuhusu ombi langu la dereva lililotumwa kwa {{company}} kupitia {{source}} kwa kumbukumbu {{refNumber}}. Ningeomba kuhakiki kama taarifa zangu zimepokelewa na kama kuna hatua inayofuata ninayopaswa kujitayarisha nayo.\n\nAsante kwa muda wako.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Ni aina gani ya leseni ni lazima niambatishe?",
+            "a": "Ambatisha leseni inayoombwa kwenye tangazo. Kama tangazo halitaji aina maalum, eleza aina ulizonazo kwenye CV na ambatisha nakala zote zinazohusika kwa faili moja inayosomeka."
+          },
+          {
+            "q": "Kikomo cha faili kwenye mfumo wa maombi ni kiasi gani?",
+            "a": "Vikomo hubadilika na hupimwa rasmi kwenye mfumo au tangazo. Soma maelekezo kabla ya kupakia na punguza faili ukiwa nje ya kikomo badala ya kukisia."
+          },
+          {
+            "q": "Je, rekodi yangu ya barabarani lazima ionyeshwe?",
+            "a": "Toa taarifa kwa uwazi kwenye CV kuhusu miaka ya uzoefu na aina za magari. Kama tangazo linaomba cheti cha tabia nzuri au rekodi maalum, ambatisha kama lavyoomba."
+          },
+          {
+            "q": "Lini nifuatilie na nini kufanya nikitengewa usaili?",
+            "a": "Fuatilia baada ya siku 7 hadi 10. Kama utaitwa usaili, thibitisha tarehe na mahali kwa barua pepe fupi, fika mapema na upe namba ya tangazo pamoja na leseni yako."
+          }
+        ],
+        "tips": [
+          "Anza barua pepe yako kwa leseni na miaka ya uzoefu; hayo ndiyo mtangazaji anayoyatafuta kwanza.",
+          "Taja aina za magari uliyoendesha na kama ulifanya safari ndefu, usiku au kwa ratiba maalum.",
+          "Onyesha nidhamu ya usalama: ukaguzi wa gari, kufuata sheria na kuepuka makosa yanayozuia safari.",
+          "Ambatisha nakala moja inayosomeka kwa kila cheti kinachoomba, na kuwa na jina wazi kwa kila faili.",
+          "Tuma barua pepe kwenye kipindi cha kazi na weka simu inayopatikana kila wakati kwenye saini."
+        ]
+      },
+      "en": {
+        "title": "Driver Job Application Email — Tanzania",
+        "description": [
+          "Driver applications in Tanzania go by email to the human resources address in the advert or through the application system it names. These roles are judged on the right licence class, a clean road record, safety awareness and the ability to work the roster, including nights and weekends.",
+          "This guide gives you subject lines, a body that leads with your licence and experience, an attachment checklist and a follow-up message. Fill in the fields, copy the result and send it with your documents. File size and format limits come from the advert or the application system, so check them before uploading."
+        ],
+        "metaTitle": "Driver Job Application Email Template — Tanzania",
+        "metaDescription": "Driver job application email templates for Tanzania: subject lines, email body leading with licence class and experience, attachment checklist and follow-up guidance.",
+        "subjectLines": [
+          "APPLICATION: {position} — {company}",
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "Driver application: {position} (Advert {refNumber})",
+          "Job application email — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI am writing to apply for the {{position}} at {{company}}, as advertised on {{source}} (reference {{refNumber}}). I hold {{qualification}}, the licence class the advert requires, and have {{experience}} driving safely to a schedule.\n\nMy key achievement is {{achievement}}, which shows attention, road-discipline and the ability to arrive on time. I understand that driving work requires a vehicle check before every trip, tidy trip records and full compliance with road rules.\n\nAttached please find my CV, a copy of my licence, my identification and any safety certificates the advert asks for, each named clearly. Size and format limits are published in the advert or the application system.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Copy of the licence class named in the advert",
+            "note": "Attach the correct class and keep the copy readable. Check the upload limit in the application instructions first."
+          },
+          {
+            "file": "Updated CV saved as PDF",
+            "note": "State years of experience, vehicle types driven and the post applied for, briefly."
+          },
+          {
+            "file": "National ID copy",
+            "note": "Use a clear, complete copy and hide numbers the advert does not ask for."
+          },
+          {
+            "file": "Safety or training certificates (if requested)",
+            "note": "Attach defensive driving or related certificates only when the advert lists them."
+          },
+          {
+            "file": "Passport-size photo",
+            "note": "Formal driving applications in Tanzania often include a photo. Follow the advert for background and size."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up 7 to 10 days after applying if no response deadline was given.",
+            "Send one email and confirm receipt in a single sentence.",
+            "If you are invited for a trial or interview, confirm the date with a short reply and bring your licence."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am following up on my driver application sent to {{company}} via {{source}} under reference {{refNumber}}. I would like to confirm that my documents were received and whether there is a next stage I should prepare for.\n\nThank you for your time.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Which licence should I attach?",
+            "a": "Attach the licence class named in the advert. If the advert does not state one, list the classes you hold in your CV and attach a single readable copy of each relevant licence."
+          },
+          {
+            "q": "What is the file size limit in the application system?",
+            "a": "Limits vary and are set by the system or the advert. Read the instructions before uploading and compress anything over the limit instead of guessing."
+          },
+          {
+            "q": "Do I need to describe my road record?",
+            "a": "State your experience honestly in the CV, including vehicle types and years. If the advert asks for a certificate of good conduct or a driving record, attach exactly that."
+          },
+          {
+            "q": "When should I follow up, and what if I am asked for a road test?",
+            "a": "Follow up after 7 to 10 days. If a road test is arranged, confirm the date and place by short reply, arrive early and carry your licence and the advert reference."
+          }
+        ],
+        "tips": [
+          "Open with your licence class and years of experience — that is the first thing a recruiter checks.",
+          "List the vehicle types you have driven and whether you worked nights, long distances or fixed routes.",
+          "Show safety discipline: pre-trip checks, following road rules and avoiding anything that delays a journey.",
+          "Keep one readable file per certificate requested and give every file a clear name.",
+          "Send during working hours and keep a phone number you answer in the signature."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Driver Job Application Email — Kenya",
+        "description": [
+          "Driver vacancies in Kenya are advertised by companies, schools, organisations and job boards, and shortlisting looks at the licence class first, then record and availability. Your email should put those three facts where they cannot be missed.",
+          "Below is a body that leads with your licence and experience, an attachment checklist reflecting what Kenyan adverts commonly ask for, and a follow-up message. Confirm every document and any upload limit against the official advert before you send; those rules belong to the employer and change over time."
+        ],
+        "metaTitle": "Driver Job Application Email Template — Kenya",
+        "metaDescription": "Driver job application email templates for Kenya with subject lines, body text, attachment checklist and follow-up advice for company and institutional driving posts.",
+        "subjectLines": [
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "Application for {position} — {company} — Ref {refNumber}",
+          "Driver application: {position} (Advert {refNumber})",
+          "Application: {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI wish to apply for the {{position}} at {{company}}, advertised on {{source}} under reference {{refNumber}}. I hold {{qualification}}, the licence class stated in the advert, and have {{experience}} driving to schedule with a clean record.\n\nA result I can point to is {{achievement}}, which reflects reliability, careful vehicle use and respect for road rules. I carry out a vehicle check before every trip, keep trip records up to date and am available for the shifts the role requires.\n\nAttached please find my CV, a copy of my licence, my national ID and any documents the advert lists, each named clearly. I have checked the file requirements against the official advert.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Copy of the licence class named in the advert",
+            "note": "Make sure the copy is current and readable; confirm any upload limit before sending."
+          },
+          {
+            "file": "CV as a PDF, updated for this post",
+            "note": "State years of experience, vehicle types and whether you held PSV or institutional driving roles."
+          },
+          {
+            "file": "National ID copy",
+            "note": "Provide a clear copy; share only the numbers the advert requires."
+          },
+          {
+            "file": "Certificate of good conduct (if requested)",
+            "note": "Many driving adverts ask for it. Attach it only when listed, and make sure it is current."
+          },
+          {
+            "file": "PSV or defensive driving certificate (if requested)",
+            "note": "Attach these only when the advert names them; otherwise mention them in the CV."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up a week after applying if no reply deadline was promised.",
+            "Send one email on the same thread, keeping the reference in the subject.",
+            "If you are invited for a road test, confirm attendance the same day and carry your licence."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am writing to follow up on my application for the {{position}} at {{company}}, submitted under reference {{refNumber}} via {{source}}. I would appreciate confirmation that my documents were received and whether a road test or interview is scheduled.\n\nThank you for your consideration.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Which licence copy should I attach?",
+            "a": "The class named in the advert. If none is stated, list every class you hold in the CV and attach one readable copy of the licences relevant to the vehicle."
+          },
+          {
+            "q": "Is a certificate of good conduct required?",
+            "a": "Only when the advert asks for it. Driving roles are often screened for it later in the process, so wait until it is requested rather than sending it unasked."
+          },
+          {
+            "q": "What if the advert does not give a file size limit?",
+            "a": "Do not invent one. Keep the CV and licence copies as small, clear PDFs, follow the instructions on the application page and ask the contact on the advert if nothing is stated."
+          },
+          {
+            "q": "How soon should I follow up?",
+            "a": "About a week after applying. One short email on the same thread, quoting the reference, is enough to confirm your documents arrived."
+          }
+        ],
+        "tips": [
+          "Put the licence class and years of experience in the first two lines of the body.",
+          "State vehicle types, shift availability and whether you can work weekends or nights.",
+          "Mention your safety routine: pre-trip checks, trip logs and following road rules.",
+          "Attach only the documents listed and give every file a name the recruiter can read at a glance.",
+          "Follow up once after a week, and confirm any road test immediately when invited."
+        ]
+      }
+    }
+  }
+}

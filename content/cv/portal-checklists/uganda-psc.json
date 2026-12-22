@@ -1,0 +1,209 @@
+{
+  "portal": "uganda-psc",
+  "country": "ug",
+  "name": "Uganda Public Service Commission (ORAMIS)",
+  "authority": "Public Service Commission of Uganda",
+  "officialUrl": "https://psc.go.ug/",
+  "lastVerified": "2026-12-22",
+  "localized": {
+    "ug": {
+      "en": {
+        "title": "Uganda PSC application documents: ORAMIS checklist",
+        "seoDescription": "Verified checklist for Uganda Public Service Commission applications on ORAMIS: read the advert, register with your NIN, upload clear scans of your National ID and certificates, submit before the deadline and prepare for interview.",
+        "intro": "This checklist follows the official recruitment guidance of the Public Service Commission of Uganda, which states that applications are made online through ORAMIS and that the commission's own website does not accept applications. Everything below was read directly on psc.go.ug, including the recruitment page with its documents-to-prepare list, the frequently asked questions and the job adverts page, and every item was last checked on 22 December 2026. Each item carries a link back to that official domain and its verification date, so you can confirm the wording yourself. The public pages do not publish an upload size or an accepted file format for ORAMIS, so rather than guess we have added an item that tells you to follow the advert and the upload screens for the exact requirement. Work through the list before you open your ORAMIS account, and again before the closing date, because the commission shortlists applicants against the minimum qualifications and experience written in the advert.",
+        "accuracyNote": "Every item links to an official source verified on 22 December 2026. Upload sizes and file formats are not quoted because they are not published on the public pages we could read; follow the advert and the ORAMIS upload screens.",
+        "checklistHeading": "Check before you submit",
+        "progressLabel": "{done} of {total} checked",
+        "resetLabel": "Clear all ticks",
+        "allDoneLabel": "Everything is checked — submit through ORAMIS before the closing date and time.",
+        "requiredLabel": "Required",
+        "recommendedLabel": "Recommended",
+        "sourceLabel": "Source",
+        "verifiedLabel": "Verified {date}",
+        "openPortalLabel": "Open the official page",
+        "howToHeading": "How to use this checklist",
+        "faqHeading": "Uganda PSC questions",
+        "relatedHeading": "Related tools",
+        "sections": [
+          { "id": "advert", "heading": "1. The advert" },
+          { "id": "account", "heading": "2. Account and documents" },
+          { "id": "submit", "heading": "3. Submitting and after" }
+        ],
+        "howToSteps": [
+          "Read the advert under Job adverts and check the minimum qualifications, experience and closing date.",
+          "Create your ORAMIS account with your National Identification Number, an email address and a phone number you use.",
+          "Complete your profile and upload clear scans of your National ID, academic certificates and transcripts, and professional certificates.",
+          "Choose the post and submit before the closing date and time so ORAMIS can confirm your application.",
+          "Watch for your name under Shortlists and results, and prepare the originals named in your invitation."
+        ],
+        "faqs": [
+          {
+            "q": "How do I apply for a public service job in Uganda?",
+            "a": "Apply online through ORAMIS. Create an account, fill in your profile, upload your academic documents and National ID, then choose the post and submit before the deadline. The commission's website does not accept applications.",
+            "sourceUrl": "https://psc.go.ug/faqs"
+          },
+          {
+            "q": "Do I pay anything to apply?",
+            "a": "No. Applying, shortlisting, interviews and appointment are free. Anyone who asks you for money in the name of the commission is a fraudster; report them to the commission, the Inspectorate of Government or the police.",
+            "sourceUrl": "https://psc.go.ug/faqs"
+          },
+          {
+            "q": "Where are jobs advertised?",
+            "a": "On the commission's website under Job adverts, on ORAMIS and in the national newspapers. Jobs in local governments are advertised by the District or City Service Commission of that local government.",
+            "sourceUrl": "https://psc.go.ug/faqs"
+          },
+          {
+            "q": "What do I bring to the interview?",
+            "a": "Your National ID, original academic and professional certificates and transcripts, and any other document named in the invitation.",
+            "sourceUrl": "https://psc.go.ug/faqs"
+          }
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "read-advert",
+      "section": "advert",
+      "required": true,
+      "sourceUrl": "https://psc.go.ug/recruitment",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Read the advert for qualifications, experience and closing date"
+      },
+      "help": {
+        "en": "The commission tells applicants to read the advert under Job adverts, on ORAMIS or in the national newspapers and to check the minimum qualifications, experience and closing date. If you do not meet the minimum requirements you will not be shortlisted."
+      }
+    },
+    {
+      "id": "oramis-account",
+      "section": "account",
+      "required": true,
+      "sourceUrl": "https://psc.go.ug/recruitment",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Create your ORAMIS account"
+      },
+      "help": {
+        "en": "Register with your National Identification Number (NIN), an email address and a phone number you use. The commission notes: one person, one account."
+      }
+    },
+    {
+      "id": "profile-documents",
+      "section": "account",
+      "required": true,
+      "sourceUrl": "https://psc.go.ug/recruitment",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Complete your profile and upload clear scans"
+      },
+      "help": {
+        "en": "Enter your education, work history and referees, then upload clear scans of your National ID, academic certificates and transcripts, and professional certificates. The documents-to-prepare list names National ID (or NIN), certificates and transcripts from O Level upwards, professional registration or practising certificates where the job needs them, and appointment letters or employer references for experience."
+      }
+    },
+    {
+      "id": "foreign-qualifications",
+      "section": "account",
+      "required": false,
+      "sourceUrl": "https://psc.go.ug/recruitment",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Verify foreign qualifications before you apply"
+      },
+      "help": {
+        "en": "Academic qualifications issued by a foreign institution must be verified and equated by the National Council for Higher Education (NCHE) or the Uganda National Examinations Board (UNEB) before you apply."
+      }
+    },
+    {
+      "id": "submit-before-deadline",
+      "section": "submit",
+      "required": true,
+      "sourceUrl": "https://psc.go.ug/recruitment",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Submit through ORAMIS before the closing date and time"
+      },
+      "help": {
+        "en": "Choose the post and submit before the deadline; ORAMIS confirms your application. Applications are made online through ORAMIS and the commission's website does not accept applications."
+      }
+    },
+    {
+      "id": "one-post-per-application",
+      "section": "submit",
+      "required": false,
+      "sourceUrl": "https://psc.go.ug/faqs",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Send a separate application for each post"
+      },
+      "help": {
+        "en": "You may apply for more than one post unless the advert says otherwise, but each post needs its own separate application."
+      }
+    },
+    {
+      "id": "never-pay",
+      "section": "submit",
+      "required": true,
+      "sourceUrl": "https://psc.go.ug/vacancies",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Never pay anyone to apply or get shortlisted"
+      },
+      "help": {
+        "en": "The commission states that it does not charge any fee to apply, to be shortlisted, to be interviewed or to be appointed, and that anyone who asks you for money is a fraudster. Applying is free."
+      }
+    },
+    {
+      "id": "interview-documents",
+      "section": "submit",
+      "required": true,
+      "sourceUrl": "https://psc.go.ug/faqs",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "If shortlisted, bring your National ID and original documents"
+      },
+      "help": {
+        "en": "Shortlists are published under Shortlists and results and shortlisted candidates are notified through ORAMIS. For the interview bring your National ID, original academic and professional certificates and transcripts, and any other document named in the invitation."
+      }
+    },
+    {
+      "id": "advert-limits",
+      "section": "advert",
+      "required": true,
+      "sourceUrl": "https://psc.go.ug/vacancies",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Check the advert for attachments and file limits"
+      },
+      "help": {
+        "en": "The public pages do not publish an upload size or an accepted file format for ORAMIS that we could verify, so no number is quoted here. Follow the advert and the ORAMIS upload screens for the exact requirement."
+      }
+    },
+    {
+      "id": "local-government-jobs",
+      "section": "advert",
+      "required": false,
+      "sourceUrl": "https://psc.go.ug/recruitment",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "District and City jobs go through Service Commissions"
+      },
+      "help": {
+        "en": "Jobs in local governments are advertised and filled by the District or City Service Commission of that local government, and teachers and health workers are recruited by the Education and Health Service Commissions."
+      }
+    },
+    {
+      "id": "official-link",
+      "section": "advert",
+      "required": false,
+      "sourceUrl": "https://www.publicservice.go.ug/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Start from an official government link"
+      },
+      "help": {
+        "en": "The Ministry of Public Service links Apply for jobs to the commission's vacancies portal. If that link does not open, go to vacancies.psc.go.ug directly rather than following a search result."
+      }
+    }
+  ]
+}

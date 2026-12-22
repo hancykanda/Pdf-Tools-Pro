@@ -1,0 +1,54 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Orodha za kagua nyaraka za maombi ya kazi Tanzania",
+        "seoDescription": "Chagua mfumo rasmi wa maombi wa Tanzania — Ajira Portal au TSC — na upate orodha iliyothibitishwa ya nyaraka za kuandaa, kila kipengele kikiwa na chanzo cha tovuti rasmi.",
+        "intro": "Hapa unapata orodha za kagua nyaraka kwa minyo rasmi ya maombi ya kazi ya Tanzania. Kila orodha imetengenezwa kutoka kwenye maeneo rasmi ya serikali pekee, na kila kipengele kina kiungo cha chanzo pamoja na tarehe ya mwisho ya kuthibitishwa, ambayo ni tarehe 22 Desemba 2026. Mahitaji ambayo hayakuweza kuthibitishwa kwenye ukurasa wa umma hayajaorodheshwa; badala yake tumeweka mahitaji ya kusoma tangazo rasmi. Anza na mfumo ambao unatumia, kisha upate pia kikagua CV, mpangaji wa nyaraka za maombi na barua ya maombi ili kuwasilisha maombi kamili kwa wakati.",
+        "portalsHeading": "Chagua mfumo wa maombi",
+        "emptyNote": "Orodha za kagua kwa mfumo huu bado hazijatayarishwa."
+      },
+      "en": {
+        "title": "Tanzania job application document checklists",
+        "seoDescription": "Pick the official Tanzanian application system — Ajira Portal or TSC — and get a verified document checklist whose every item links to an official government source.",
+        "intro": "This page lists the document checklists for Tanzania's official job application systems. Each list is built only from official government pages, and every item carries a source link together with the date it was last verified, 22 December 2026. Requirements that could not be verified on a public page are not listed; those items point you to the official advert instead. Start with the system you are applying through, then use the CV checker, the application document organizer and the application letter generator to send a complete application on time.",
+        "portalsHeading": "Choose an application system",
+        "emptyNote": "The checklist for this system has not been written yet."
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Kenya public service application document checklists",
+        "seoDescription": "Verified document checklist for Public Service Commission of Kenya applications: registration, complete application, advert closing dates and interview preparation, with official sources.",
+        "intro": "This page lists the document checklists for Kenya's official public service application systems. Every checklist is built from pages published on official government domains, and every item shows the source link and the date it was last verified, 22 December 2026. Requirements we could not read on an official page are not listed, and those items instead tell you to open the official advert. Start with the system you are applying through, then use the CV checker, the application document organizer and the application letter generator to send a complete application before the closing date.",
+        "portalsHeading": "Choose an application system",
+        "emptyNote": "The checklist for this system has not been written yet."
+      }
+    },
+    "ug": {
+      "en": {
+        "title": "Uganda public service application document checklists",
+        "seoDescription": "Verified ORAMIS and Public Service Commission of Uganda document checklist: account, National ID and certificate scans, deadline and interview documents, with official sources.",
+        "intro": "This page lists the document checklists for Uganda's official public service application systems. Every checklist is built from pages published on official government domains, and every item shows the source link and the date it was last verified, 22 December 2026. Requirements we could not read on an official page are not listed, and those items instead tell you to open the official advert. Start with the system you are applying through, then use the CV checker, the application document organizer and the application letter generator to send a complete application before the closing date.",
+        "portalsHeading": "Choose an application system",
+        "emptyNote": "The checklist for this system has not been written yet."
+      }
+    },
+    "rw": {
+      "fr": {
+        "title": "Listes de contrôle des documents pour la fonction publique rwandaise",
+        "seoDescription": "Listes de contrôle vérifiées des candidatures MIFOTRA au Rwanda : portail officiel, annonce, pièces à préparer, avec sources officielles et date de vérification.",
+        "intro": "Cette page regroupe les listes de contrôle des documents pour les systèmes officiels de candidature aux emplois publics au Rwanda. Chaque liste est construite uniquement à partir de pages publiées sur des domaines gouvernementaux officiels, et chaque élément affiche le lien de la source ainsi que la date de dernière vérification, le 22 décembre 2026. Les exigences que nous n'avons pas pu lire sur une page officielle ne figuren pas ici : ces éléments vous invitent plutôt à consulter l'annonce officielle. Commencez par le système que vous utilisez, puis utilisez le vérificateur de CV, l'organisateur de documents et le générateur de lettre de candidature pour envoyer un dossier complet avant la date limite.",
+        "portalsHeading": "Choisissez un système de candidature",
+        "emptyNote": "La liste de contrôle de ce système n'a pas encore été rédigée."
+      },
+      "en": {
+        "title": "Rwanda public service application document checklists",
+        "seoDescription": "Verified MIFOTRA document checklists for Rwanda: the official recruitment portal, the advert and the papers to prepare, with official sources and a verification date.",
+        "intro": "This page lists the document checklists for Rwanda's official public service application systems. Every checklist is built only from pages published on official government domains, and every item shows the source link and the date it was last verified, 22 December 2026. Requirements we could not read on an official page are not listed, and those items instead tell you to open the official advert. Start with the system you are applying through, then use the CV checker, the application document organizer and the application letter generator to send a complete application before the closing date.",
+        "portalsHeading": "Choose an application system",
+        "emptyNote": "The checklist for this system has not been written yet."
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "portal": "ajira",
+  "country": "tz",
+  "name": "Ajira Portal",
+  "authority": "Public Service Recruitment Secretariat (PSRS)",
+  "officialUrl": "https://www.ajira.go.tz/",
+  "lastVerified": "2026-12-22",
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Nyaraka za Ajira Portal: orodha ya kagua kabla ya kuomba kazi Tanzania",
+        "seoDescription": "Orodha rasmi ya kagua nyaraka za Ajira Portal (PSRS): pakua tangazo, kagua tarehe ya kufungwa, fungua akaunti, andaa faili na kufuatilia maombi. Kila kipengele kina chanzo cha tovuti rasmi na tarehe ya kuthibitishwa.",
+        "intro": "Hiki ni kikaguzi cha hatua kwa hatua cha maombi ya kazi kupitia Ajira Portal, mfumo wa Sekretarieti ya Ajira katika Utumishi wa Umma (PSRS) unaoendeshwa kwa mujibu wa Kifungu cha 32(1) cha Sheria ya Utumishi wa Umma, Sura ya 298, Rejeo la 2023. Lengo lake ni kukusaidia kujiandaa kabla ya kufungua fomu ya maombi: kupakua na kusoma tangazo rasmi, kujua tarehe ya kufungwa, kufungua akaunti, kuandaa faili zako na kufuatilia maombi baada ya kutuma. Kila kipengele hapa kina kiungo cha chanzo kilichoko kwenye eneo rasmi la *.go.tz pamoja na tarehe ya mwisho ya kuthibitishwa, ambayo ni tarehe 22 Desemba 2026. Haturambishi vikomo vya ukubwa wa faili wala aina zinazotakiwa kwa sababu hakikuweza kuthibitishwa kwenye ukurasa wa umma; badala yake tumeweka mahitaji mahususi ya “angalia tangazo rasmi” ambalo linaonyesha mahali pa kusoma maelekezo halisi. Tumia kikaguzi hiki pamoja na kikagua CV, mpangaji wa nyaraka za maombi na kijenzi cha barua ya maombi ili kuwasilisha maombi kamili kwa wakati.",
+        "accuracyNote": "Kila kipengele kina chanzo cha tovuti rasmi kilichothibitishwa tarehe 22 Desemba 2026. Mahitaji ambayo hayakuweza kuthibitishwa kwenye chanzo rasmi hayajaorodheshwa; tumeweka mahitaji ya kusoma tangazo rasmi badala yake.",
+        "checklistHeading": "Kagua kabla ya kutuma",
+        "progressLabel": "{done} kati ya {total} zimekaguliwa",
+        "resetLabel": "Ondoa alama zote",
+        "allDoneLabel": "Umekagua kila kitu — tuma maombi yako kabla ya tarehe ya kufungwa.",
+        "requiredLabel": "Lazima",
+        "recommendedLabel": "Inapendekezwa",
+        "sourceLabel": "Chanzo",
+        "verifiedLabel": "Kimehakikiwa {date}",
+        "openPortalLabel": "Fungua tovuti rasmi",
+        "howToHeading": "Jinsi ya kutumia kikaguzi hiki",
+        "faqHeading": "Maswali kuhusu Ajira Portal",
+        "relatedHeading": "Zana zinazohusiana",
+        "sections": [
+          { "id": "prepare", "heading": "1. Kujiandaa" },
+          { "id": "apply", "heading": "2. Kutuma maombi" },
+          { "id": "after", "heading": "3. Baada ya kutuma" }
+        ],
+        "howToSteps": [
+          "Fungua ukurasa wa nafasi za kazi wa Ajira Portal pakua tangazo la PDF la nafasi unayoiomba.",
+          "Soma sifa, vyeo, nyaraka zinazotakiwa na tarehe ya kufungwa kabla ya kuanza kujaza fomu.",
+          "Fungua akaunti yauingie kwenye portal ili kuanza maombi.",
+          "Hakiki kwamba faili zako zote ziko tayari, jina safi na zinazojibu kile kinachoombwa kwenye tangazo.",
+          "Tuma maombi kabla ya tarehe ya kufungwa kisha ufuate hali yake kwenye ukurasa wa kufuatilia."
+        ],
+        "faqs": [
+          {
+            "q": "Nani anaendesha Ajira Portal?",
+            "a": "Sekretarieti ya Ajira katika Utumishi wa Umma (PSRS) ni chombo cha Serikali chenye hadhi ya Idara inayojitegemea, kilichoanzishwa na Kifungu cha 32(1) cha Sheria ya Utumishi wa Umma, Sura ya 298, Rejeo la 2023, ili kuwezesha mchakato wa ajira katika Utumishi wa Umma.",
+            "sourceUrl": "https://www.ajira.go.tz/"
+          },
+          {
+            "q": "Napa naionea tarehe ya kufungwa?",
+            "a": "Tangazo la kila nafasi linachapishwa kama faili la PDF kwenye orodha ya nafasi za kazi na lina tarehe ya kuchapishwa na tarehe ya kuisha. Pakua tangazo na usome kabla ya kujaza fomu.",
+            "sourceUrl": "https://www.ajira.go.tz/"
+          },
+          {
+            "q": "Kikomo cha ukubwa wa faili ni kiasi gani?",
+            "a": "Hakuna kikomo kilichoandikwa kwenye ukurasa wa umma wa portal ambacho tunaweza kukithibitisha, kwa hiyo hatukubali kutoa takwimu isiyothibitishwa. Angalia tangazo rasmi na maelekezo ya fomu ya maombi kwa kiwango halisi.",
+            "sourceUrl": "https://www.ajira.go.tz/"
+          },
+          {
+            "q": "Naweza kufuatilia maombi yangu wapi?",
+            "a": "Portal ina ukurasa wa kufuatilia ambapo unaweza kuona hali ya maombi uliyotuma tayari. Weka taarifa za akaunti yako salama ili umweze kuirudia.",
+            "sourceUrl": "https://www.ajira.go.tz/"
+          }
+        ]
+      },
+      "en": {
+        "title": "Ajira Portal documents: checklist before you apply in Tanzania",
+        "seoDescription": "Official Ajira Portal (PSRS) checklist: download the advert, check the closing date, create your account, prepare your files and track your application. Every item links to an official source with a verification date.",
+        "intro": "This is a step-by-step checklist for public-service job applications submitted through the Ajira Portal, the system of the Public Service Recruitment Secretariat (PSRS), an independent government department established by section 32(1) of the Public Service Act, Cap. 298 R.E. 2023. It exists to prepare you before you open the application form: download and read the official advert, note the closing date, create your account, get your files ready and track the application after you submit it. Every item below carries a source link on an official *.go.tz domain together with the date it was last checked, which is 22 December 2026. We have deliberately not listed upload size limits or accepted file formats, because none of them could be read from a public official page; instead each of those items tells you to check the official advert, which is where the real instructions live. Use this checklist together with the CV checker, the application document organizer and the application letter generator so that your application is complete and arrives before the deadline.",
+        "accuracyNote": "Every item links to an official source verified on 22 December 2026. Requirements that could not be verified on an official page are not listed here; we point you to the official advert instead.",
+        "checklistHeading": "Check before you submit",
+        "progressLabel": "{done} of {total} checked",
+        "resetLabel": "Clear all ticks",
+        "allDoneLabel": "Everything is checked — send your application before the closing date.",
+        "requiredLabel": "Required",
+        "recommendedLabel": "Recommended",
+        "sourceLabel": "Source",
+        "verifiedLabel": "Verified {date}",
+        "openPortalLabel": "Open the official portal",
+        "howToHeading": "How to use this checklist",
+        "faqHeading": "Ajira Portal questions",
+        "relatedHeading": "Related tools",
+        "sections": [
+          { "id": "prepare", "heading": "1. Before you apply" },
+          { "id": "apply", "heading": "2. Submitting" },
+          { "id": "after", "heading": "3. After you submit" }
+        ],
+        "howToSteps": [
+          "Open the Ajira Portal vacancies list and download the PDF advert for the post you want.",
+          "Read the qualifications, the post title, the documents requested and the closing date before you start filling the form.",
+          "Create an account or sign in on the portal to begin your application.",
+          "Confirm that your files are ready, clearly named and match what the advert asks for.",
+          "Submit before the closing date, then follow the status of your application on the tracking page."
+        ],
+        "faqs": [
+          {
+            "q": "Who runs the Ajira Portal?",
+            "a": "The Public Service Recruitment Secretariat (PSRS) is a government body with the status of an independent department, established by section 32(1) of the Public Service Act, Cap. 298 R.E. 2023, to facilitate recruitment into the Public Service.",
+            "sourceUrl": "https://www.ajira.go.tz/"
+          },
+          {
+            "q": "Where do I find the closing date?",
+            "a": "Each post is published as a PDF on the portal vacancies list, and the entry carries a publication date and an expiry date. Download the advert and read it before you fill in any form.",
+            "sourceUrl": "https://www.ajira.go.tz/"
+          },
+          {
+            "q": "What upload size or file format is accepted?",
+            "a": "No fixed limit is written on the public pages of the portal that we could verify, so we do not quote a number here. Check the official advert and the application form for the exact requirement.",
+            "sourceUrl": "https://www.ajira.go.tz/"
+          },
+          {
+            "q": "How do I follow up an application I already sent?",
+            "a": "The portal has a tracking page where you can check the status of an application. Keep your account details safe so you can return to it.",
+            "sourceUrl": "https://www.ajira.go.tz/"
+          }
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "read-advert",
+      "section": "prepare",
+      "required": true,
+      "sourceUrl": "https://www.ajira.go.tz/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Pakua na usome tangazo rasmi la nafasi",
+        "en": "Download and read the official advert"
+      },
+      "help": {
+        "sw": "Kila nafasi inachapishwa kama faili la PDF kwenye orodha ya nafasi za kazi ya portal. Tangazo ndilo linalotoa kichwa cha nafasi, sifa, nyaraka zinazotakiwa na tarehe ya kufungwa.",
+        "en": "Every post is published as a PDF on the portal vacancies list. The advert gives the post title, the qualifications, the documents requested and the closing date."
+      }
+    },
+    {
+      "id": "account",
+      "section": "prepare",
+      "required": true,
+      "sourceUrl": "https://www.ajira.go.tz/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Fungua akaunti au ingia kwenye portal",
+        "en": "Create an account or sign in on the portal"
+      },
+      "help": {
+        "sw": "Portal ina kurasa za kujisajili na kuingia. Bila akaunti hauwezi kufungua fomu ya maombi, kwa hilo fanya hatua hii mapema kuliko siku ya mwisho.",
+        "en": "The portal provides registration and login pages. You cannot open the application form without an account, so do this well before the final day."
+      }
+    },
+    {
+      "id": "advert-limits",
+      "section": "prepare",
+      "required": true,
+      "sourceUrl": "https://www.ajira.go.tz/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Angalia tangazo rasmi kwa aina na ukubwa wa faili",
+        "en": "Check the official advert for file types and size limits"
+      },
+      "help": {
+        "sw": "Ukurasa wa umma wa portal haujaonyesha aina za faili au kikomo cha ukubwa tunachoweza kukithibitisha, kwa hilo hatutoi namba hapa. Fuata maelekezo yaliyo kwenye tangazo na fomu ya maombi.",
+        "en": "The public portal pages do not show an accepted file type or size limit that we could verify, so we do not state one here. Follow the instructions printed on the advert and in the application form."
+      }
+    },
+    {
+      "id": "prepare-documents",
+      "section": "prepare",
+      "required": false,
+      "sourceUrl": "https://www.ajira.go.tz/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Weka faili zako tayari kabla ya kuanza",
+        "en": "Get your files ready before you start"
+      },
+      "help": {
+        "sw": "Orodha kamili ya nyaraka hutoka kwenye tangazo la nafasi husika. Weka faili chini ya majina safi na zilizopangwa ili usikimbizwe siku ya mwisho.",
+        "en": "The full document list comes from the advert for that post. Keep your files clearly named and in order so you are not rushed on the final day."
+      }
+    },
+    {
+      "id": "closing-date",
+      "section": "apply",
+      "required": true,
+      "sourceUrl": "https://www.ajira.go.tz/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Tuma maombi kabla ya tarehe ya kufungwa",
+        "en": "Submit before the closing date"
+      },
+      "help": {
+        "sw": "Kila tangazo lina tarehe ya kuisha inayoonyeshwa kwenye orodha ya nafasi. Maombi yaliyotumwa baada ya tarehe hiyo hayakubaliki, kwa hilo tuma mapema.",
+        "en": "Every advert shows an expiry date on the vacancies list. Applications sent after that date are not accepted, so submit early rather than on the last hour."
+      }
+    },
+    {
+      "id": "track",
+      "section": "after",
+      "required": false,
+      "sourceUrl": "https://www.ajira.go.tz/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "sw": "Fuata hali ya maombi yako kwenye portal",
+        "en": "Track your application on the portal"
+      },
+      "help": {
+        "sw": "Portal ina ukurasa wa kufuatilia ambapo unaweza kuona hali ya maombi uliyotuma. Hifadhi taarifa za akaunti yako zipatikane daima.",
+        "en": "The portal has a tracking page where you can see the status of an application you already submitted. Keep your account details available for later checks."
+      }
+    }
+  ]
+}

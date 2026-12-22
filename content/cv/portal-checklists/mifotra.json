@@ -1,0 +1,208 @@
+{
+  "portal": "mifotra",
+  "country": "rw",
+  "name": "MIFOTRA e-recruitment",
+  "authority": "Ministry of Public Service and Labour (MIFOTRA)",
+  "officialUrl": "https://www.mifotra.gov.rw/",
+  "lastVerified": "2026-12-22",
+  "localized": {
+    "rw": {
+      "fr": {
+        "title": "MIFOTRA : liste de contrôle des documents pour candidater au Rwanda",
+        "seoDescription": "Liste de contrôle vérifiée des documents MIFOTRA pour la fonction publique rwandaise : portail officiel de recrutement, section E-RECRUITMENT, annonce à vérifier. Sources mifotra.gov.rw du 22 décembre 2026.",
+        "intro": "Cette liste de contrôle vous prépare à candidater en ligne aux emplois de la fonction publique rwandaise par les canaux officiels du Ministère du Service public et du Travail (MIFOTRA). La page Services du ministère décrit le portail officiel de recrutement de la fonction publique rwandaise : trouvez un emploi qui correspond à vos compétences et à vos qualifications et postulez en ligne, et la navigation du site ouvre une rubrique E-RECRUITMENT qui donne accès au système de recrutement. Chaque élément ci-dessous renvoie à une adresse officielle sur le domaine *.gov.rw avec la date de dernière vérification, le 22 décembre 2026. Les pages publiques que nous avons pu lire ne précisent ni taille de fichier maximale ni formats acceptés : nous n'inventons donc aucun chiffre, et l'élément concerné vous invite à lire l'annonce elle-même, qui fait foi. Utilisez cette liste avec notre vérificateur de CV, l'organisateur de documents de candidature et le générateur de lettre de candidature pour constituer un dossier complet avant la date limite.",
+        "accuracyNote": "Chaque élément renvoie à une source officielle vérifiée le 22 décembre 2026. Les limites de taille de fichier et les formats non publiés sur les pages publiques ne sont pas indiqués ici : consultez l'annonce officielle.",
+        "checklistHeading": "Vérifiez avant d'envoyer",
+        "progressLabel": "{done} sur {total} vérifiés",
+        "resetLabel": "Tout décocher",
+        "allDoneLabel": "Tout est vérifié — envoyez votre candidature avant la date limite.",
+        "requiredLabel": "Obligatoire",
+        "recommendedLabel": "Recommandé",
+        "sourceLabel": "Source",
+        "verifiedLabel": "Vérifié le {date}",
+        "openPortalLabel": "Ouvrir le site officiel",
+        "howToHeading": "Comment utiliser cette liste",
+        "faqHeading": "Questions sur MIFOTRA",
+        "relatedHeading": "Outils associés",
+        "sections": [
+          { "id": "portal", "heading": "1. Le bon portail" },
+          { "id": "advert", "heading": "2. L'annonce" },
+          { "id": "after", "heading": "3. Après l'envoi" }
+        ],
+        "howToSteps": [
+          "Ouvrez la page Services du site MIFOTRA et suivez le lien du portail officiel de recrutement.",
+          "Lisez l'annonce : qualifications, pièces demandées et date limite de candidature.",
+          "Préparez vos documents et vérifiez qu'ils correspondent à ce que l'annonce demande.",
+          "Candidates en ligne par le portail officiel avant la date limite.",
+          "Gardez une copie de votre candidature et suivez les annonces de résultats du ministère."
+        ],
+        "faqs": [
+          {
+            "q": "Où faut-il candidater pour un emploi public au Rwanda ?",
+            "a": "La page Services de MIFOTRA présente le portail officiel de recrutement de la fonction publique rwandaise : trouvez un emploi correspondant à vos compétences et qualifications et postulez en ligne. Le lien du ministère mène au portail recruitment.mifotra.gov.rw.",
+            "sourceUrl": "https://www.mifotra.gov.rw/services"
+          },
+          {
+            "q": "Quelle est la rubrique E-RECRUITMENT ?",
+            "a": "La navigation du site MIFOTRA comporte une entrée E-RECRUITMENT qui ouvre le système de recrutement en ligne du ministère. C'est un point de départ officiel pour connaître les offres en cours.",
+            "sourceUrl": "https://www.mifotra.gov.rw/"
+          },
+          {
+            "q": "Quelle taille de fichier puis-je téléverser ?",
+            "a": "Aucune taille maximale ni liste de formats acceptés n'est publiée sur les pages publiques que nous avons pu lire le 22 décembre 2026. Suivez les indications de l'annonce et du formulaire de candidature.",
+            "sourceUrl": "https://www.mifotra.gov.rw/"
+          },
+          {
+            "q": "Existe-t-il des stages pour les jeunes diplômés ?",
+            "a": "MIFOTRA indique dans ses liens rapides le Rwanda National Internship Programme, réservé aux jeunes professionnels et aux étudiants en fin de parcours.",
+            "sourceUrl": "https://www.mifotra.gov.rw/services"
+          }
+        ]
+      },
+      "en": {
+        "title": "MIFOTRA documents checklist for public service jobs in Rwanda",
+        "seoDescription": "Verified MIFOTRA checklist for Rwanda public service applications: the official recruitment portal, the E-RECRUITMENT section and what to check in the advert. Sources on mifotra.gov.rw, checked 22 December 2026.",
+        "intro": "This checklist prepares you to apply online for Rwandan public service jobs through the official channels of the Ministry of Public Service and Labour (MIFOTRA). The ministry's Services page describes the Rwanda Civil Service Recruitment Portal in its own words: find a job that matches your skills and qualification and apply online, and the site navigation carries an E-RECRUITMENT entry that opens the recruitment system. Every item below links to an official *.gov.rw address and carries the date it was last checked, 22 December 2026. The public pages we were able to read do not publish a maximum file size or a list of accepted formats, so we do not state any figure; the item that would depend on it instead tells you to read the advert itself, which is the authoritative document. Use this list with the CV checker, the application document organizer and the application letter generator so that your file is complete before the closing date.",
+        "accuracyNote": "Every item links to an official source verified on 22 December 2026. File size limits and formats that are not published on the public pages are not stated here; read the official advert.",
+        "checklistHeading": "Check before you submit",
+        "progressLabel": "{done} of {total} checked",
+        "resetLabel": "Clear all ticks",
+        "allDoneLabel": "Everything is checked — submit before the closing date.",
+        "requiredLabel": "Required",
+        "recommendedLabel": "Recommended",
+        "sourceLabel": "Source",
+        "verifiedLabel": "Verified {date}",
+        "openPortalLabel": "Open the official page",
+        "howToHeading": "How to use this checklist",
+        "faqHeading": "MIFOTRA questions",
+        "relatedHeading": "Related tools",
+        "sections": [
+          { "id": "portal", "heading": "1. The right portal" },
+          { "id": "advert", "heading": "2. The advert" },
+          { "id": "after", "heading": "3. After you apply" }
+        ],
+        "howToSteps": [
+          "Open the Services page on the MIFOTRA site and follow the official recruitment portal link.",
+          "Read the advert for the qualifications, the documents requested and the closing date.",
+          "Prepare your documents and check that they match what the advert asks for.",
+          "Apply online through the official portal before the closing date.",
+          "Keep a copy of your application and watch the ministry's updates for results."
+        ],
+        "faqs": [
+          {
+            "q": "Where do I apply for a public service job in Rwanda?",
+            "a": "The MIFOTRA Services page describes the official Rwanda Civil Service Recruitment Portal: find a job that matches your skills and qualification and apply online. The ministry's link leads to recruitment.mifotra.gov.rw.",
+            "sourceUrl": "https://www.mifotra.gov.rw/services"
+          },
+          {
+            "q": "What is the E-RECRUITMENT section?",
+            "a": "The MIFOTRA site navigation has an E-RECRUITMENT entry that opens the ministry's online recruitment system. It is an official starting point for current public service vacancies.",
+            "sourceUrl": "https://www.mifotra.gov.rw/"
+          },
+          {
+            "q": "What file size can I upload?",
+            "a": "No maximum size or accepted format list is published on the public pages we could read on 22 December 2026. Follow the instructions in the advert and on the application form.",
+            "sourceUrl": "https://www.mifotra.gov.rw/"
+          },
+          {
+            "q": "Are there internships for graduates?",
+            "a": "MIFOTRA lists the Rwanda National Internship Programme among its quick links for young professionals and students near the end of their studies.",
+            "sourceUrl": "https://www.mifotra.gov.rw/services"
+          }
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "official-portal",
+      "section": "portal",
+      "required": true,
+      "sourceUrl": "https://www.mifotra.gov.rw/services",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "fr": "Postulez par le portail officiel de recrutement",
+        "en": "Apply through the official recruitment portal"
+      },
+      "help": {
+        "fr": "La page Services de MIFOTRA présente le portail officiel de recrutement de la fonction publique rwandaise : trouvez un emploi qui correspond à vos compétences et qualifications et postulez en ligne. Le lien du ministère mène à recruitment.mifotra.gov.rw.",
+        "en": "The MIFOTRA Services page describes the official Rwanda Civil Service Recruitment Portal: find a job that matches your skills and qualification and apply online. The ministry's link leads to recruitment.mifotra.gov.rw."
+      }
+    },
+    {
+      "id": "e-recruitment",
+      "section": "portal",
+      "required": false,
+      "sourceUrl": "https://e-recruitment.mifotra.gov.rw/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "fr": "Partez de la rubrique E-RECRUITMENT du ministère",
+        "en": "Start from the ministry's E-RECRUITMENT section"
+      },
+      "help": {
+        "fr": "La navigation du site MIFOTRA comporte une entrée E-RECRUITMENT qui ouvre le système de recrutement en ligne. Utilisez-la pour rejoindre les offres publiques en cours plutôt qu'un lien trouvé ailleurs.",
+        "en": "The MIFOTRA site navigation has an E-RECRUITMENT entry that opens the online recruitment system. Use it to reach the current public vacancies instead of following a link found elsewhere."
+      }
+    },
+    {
+      "id": "skills-match",
+      "section": "advert",
+      "required": false,
+      "sourceUrl": "https://www.mifotra.gov.rw/services",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "fr": "Choisissez un poste qui correspond à vos compétences",
+        "en": "Choose a post that matches your skills and qualification"
+      },
+      "help": {
+        "fr": "C'est la formulation même du ministère pour décrire le portail. L'annonce de chaque poste reste le document qui fixe les qualifications exactes et les pièces à fournir.",
+        "en": "That is the ministry's own wording for how the portal works. The advert for each post remains the document that sets the exact qualifications and the papers you must attach."
+      }
+    },
+    {
+      "id": "advert-limits",
+      "section": "advert",
+      "required": true,
+      "sourceUrl": "https://www.mifotra.gov.rw/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "fr": "Vérifiez l'annonce pour les pièces, formats et tailles de fichiers",
+        "en": "Check the advert for documents, formats and file limits"
+      },
+      "help": {
+        "fr": "Les pages publiques que nous avons pu lire ne publient ni liste de formats acceptés ni taille maximale vérifiable, aucun chiffre n'est donc indiqué ici. Suivez les indications imprimées dans l'annonce.",
+        "en": "The public pages we could read publish no accepted format list and no verifiable maximum size, so no figure is quoted here. Follow the instructions printed in the advert."
+      }
+    },
+    {
+      "id": "internship",
+      "section": "after",
+      "required": false,
+      "sourceUrl": "https://www.mifotra.gov.rw/services",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "fr": "Regardez aussi le programme national de stage",
+        "en": "Look at the national internship programme too"
+      },
+      "help": {
+        "fr": "MIFOTRA indique le Rwanda National Internship Programme dans ses liens rapides, pour les jeunes professionnels et les étudiants en fin de parcours.",
+        "en": "MIFOTRA lists the Rwanda National Internship Programme among its quick links, for young professionals and students near the end of their studies."
+      }
+    },
+    {
+      "id": "keep-copy",
+      "section": "after",
+      "required": false,
+      "sourceUrl": "https://www.mifotra.gov.rw/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "fr": "Gardez une copie de votre candidature et suivez les annonces",
+        "en": "Keep a copy of your application and watch the ministry's updates"
+      },
+      "help": {
+        "fr": "Le site du ministère publie ses actualités dans la rubrique Updates. Revenez y vérifier les avis de recrutement et les résultats après l'envoi de votre dossier.",
+        "en": "The ministry site publishes its news under Updates. Return there to check recruitment notices and results after you send your application."
+      }
+    }
+  ]
+}

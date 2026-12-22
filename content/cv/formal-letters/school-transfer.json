@@ -1,0 +1,367 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua ya Kuhamia Shule Tanzania: Ombi la Mzazi la Usajili Mpya",
+        "description": "Barua ya kuhamia shule huandikwa na mzazi au mlezi kuomba mwanafunzi ahamishwe kutoka shule moja kwenda nyingine. Tanzania, barua hii hutaja jina la mwanafunzi, darasa, shule ya sasa na ile anayoenda, pamoja na sababu na tarehe inayotarajiwa. Hapa chini unapata mpangilio, mfano wa Kiswahili na vidokezo vya kuhakikisha usajili unakamilika.",
+        "metaTitle": "Barua ya Kuhamia Shule Tanzania – Mfano",
+        "metaDescription": "Andika barua ya kuhamia shule Tanzania kwa Kiswahili: jina la mwanafunzi, shule ya sasa na lengo, sababu na tarehe. Mfano kamili wa mzazi, pakua PDF bure.",
+        "body": [
+          "Barua ya kuhamia shule ni hatua ya kwanza ya usajili mpya. Shule inayoamua kumpokea mwanafunzi inahitaji uthibitisho wa makosa kutoka shule ya zamani, jina halisi la mwanafunzi, darasa alilopo na sababu ya hamia. Kwa hiyo barua hii lazima iwe sahihi kwa kumbukumbu, isomeke kwa urahisi na iambatane na nyaraka zinazohitajika kwa mujibu wa kanuni za shule.",
+          "Andika kwa kutumia jina lako kamili kama mzazi au mlezi, tarehe ya leo kwa muundo wa DD/MM/YYYY na jina la shule unayoomba usajili. Kwa Kiswahili, mstari wa kuelekeza unatumia mfumo wa YAH: unaomuelekeza kwa mwalimu mkuu, kisha salamu ya heshima. Kichwa kifupi kama OMBI LA USAJILI WA MWFANZI KWENDA SHULE MPYA hufanya barua ifungwe kwenye daftari la mapokezi.",
+          "Sehemu ya mwanafunzi inataja jina kamili, darasa au kidato, namba ya usajili ya shule ya zamani na shule anayotoka. Kisha taja shule anayoenda na darasa analotaka kujiunga nacho. Taarifa hizi ndizo zinazoruhusu shule mbili kulingana na kumbukumbu bila kuchanganya mwanafunzi mwingine mwenye jina kama lao.",
+          "Eleza sababu ya hamia kwa ufupi na ya kweli: kuhama makazi, kuhamia kwa ajili ya kazi ya mzazi, karibu na ndugu au sababu za kitaaluma. Epika kueleza malalamiko kuhusu shule ya zamani kwenye barua hii; barua ya hamia ni ombi la usajili, si barua ya malalamiko. Kama kuna mgogoro unaohitaji kujibiwa, andika barua tofauti kwa mamlaka husika.",
+          "Eleza pindi mwanafunzi atakapoanza, kama kuna hati za nyuma zinazohitajika — vyeti vya mafunzo, nakala za namba ya usajili au ripoti za mwisho — na kuwa tayari kuzileta. Shule nyingi zinahitaji barua ya kuondoka kutoka shule ya zamani kabla ya kumpokea mwanafunzi mpya, kwa hivyo anza mchakato mapema ili usajili usichelewe.",
+          "Hifadhi nakala ya barua na jibu la mwalimu mkuu wa shule mpya. Kama usajili haukamiliki ndani ya muda uliopangwa, fuatilia kwa barua fupi ikirejea tarehe ya ombi lako la kwanza na nyaraka ulizowasilisha. Epika kuandika barua nyingi kwa siku moja; mawasiliano yenye mpangilio hupata majibu zaidi."
+        ],
+        "faq": [
+          {
+            "q": "Barua ya kuhamia shule inaandikwa kwa nani?",
+            "a": "Kwa mwalimu mkuu wa shule unayoomba usajili, na nakala inaweza kutumwa kwa shule ya zamani ikiwa kanuni zinahitaji barua ya kuondoka. Angalia ratiba ya shule hizo kabla ya kuwasilisha ili usajili usikwamie."
+          },
+          {
+            "q": "Nini kama shule ya zamani haijatolea barua ya kuondoka?",
+            "a": "Wasiliana na ofisi ya shule hiyo kwa maandishi na omba barua ya kuondoka na nakala za nyaraka. Kama hakuna jibu, fuatilia kwa barua fupi na ueleze kuwa usajili unangojea barua hiyo tu."
+          },
+          {
+            "q": "Nyaraka gani nahitaji kwa uhamaji?",
+            "a": "Kwa kawaida nakala ya namba ya usajili, vyeti au ripoti ya mwisho na picha kama shule inaiomba. Orodha kamili hutofautiana kati ya shule, kwa hivyo omba orodha rasmi kabla ya kuanza kukusanya."
+          },
+          {
+            "q": "Je, mwanafunzi anapaswa kuondoka kwa muda gani?",
+            "a": "Taja tarehe inayotarajiwa ya kuanza shule mpya na jinsi muda wa taarifa utakavyoongozwa na shule. Usiambiwe mwanafunzi kuondoka kabla ya usajili kumalizika, kwani hali hii inaweza kusababisha mapunguzo ya vipindi."
+          },
+          {
+            "q": "Je, barua inahitaji saini ya mzazi?",
+            "a": "Ndiyo, saini ya mzazi au mlezi mwenye mamlaka na namba ya simu ya kuaminika ni lazima. Kama mlezi mwingine anashughulikia usajili, taja jina lake na uhusiano wake na mwanafunzi."
+          }
+        ],
+        "howTo": {
+          "name": "Jinsi ya kuandika barua ya kuhamia shule kwa hatua",
+          "description": "Hatua tano za ombi la usajili ambalo shule hulipokea bila kurudisha nyuma.",
+          "steps": [
+            {
+              "name": "Andika kwa shule unayoomba",
+              "text": "Tumia kichwa kifupi, tarehe ya leo, jina la mwalimu mkuu na anwani ya shule, kisha mstari wa YAH: unaomuelekeza kwa mwalimu mkuu na salamu ya heshima."
+            },
+            {
+              "name": "Taja mwanafunzi na shule zote mbili",
+              "text": "Andika jina kamili, darasa, namba ya usajili ya shule ya zamani na jina la shule anayoenda. Taarifa hizi ndizo zinazolihalalisha ombi na kuruhusu kulinganisha kumbukumbu."
+            },
+            {
+              "name": "Eleza sababu kwa ufupi",
+              "text": "Toa sababu ya kuhamia kwa sentensi chache za kweli bila kulaumu shule ya zamani. Barua ya hamia ni ombi la usajili, si barua ya malalamiko."
+            },
+            {
+              "name": "Taja tarehe na nyaraka zinazohitajika",
+              "text": "Eleza tarehe inayotarajiwa ya kuanza na nyaraka utakazoleta, kama nakala ya usajili au vyeti. Orodha rasmi hutolewa na shule, kwa hivyo omba kabla ya kukusanya."
+            },
+            {
+              "name": "Saini na fuatilia kwa mpangilio",
+              "text": "Saini barua, weka namba ya simu, peana nakala kwa mwanafunzi na hifadhi jibu la mwalimu mkuu. Fuatilia kwa barua fupi ikirejea tarehe ya ombi lako ikiwa usajili haujakamilika."
+            }
+          ]
+        },
+        "sampleLetter": "OMBI LA USAJILI WA MWFANZI – {{targetSchool}}\n\n{{greeting}}\n\nNaomba mwanafunzi wangu {{studentName}}, wa darasa la {{className}}, apate usajili katika {{targetSchool}} kuanzia tarehe inayotarajiwa. Mwanafunzi anatoka {{currentSchool}} na namba yake ya usajili itambulishwa shuleni mwenu pale itakapohitajika.\n\nSababu ya uhamaji ni {{reason}}. Tayari nikusanya nakala za nyaraka zinazohitajika kwa mujibu wa kanuni zenu, na nitazileta kabla ya tarehe ya kuanza mafunzo.\n\nTafadhali nijulishe ikiwa kuna hati nyingine inayohitajika kabla ya usajili kukamilika, na nitawasilisha nakala za nyaraka zote pamoja na barua hii mapema iwezekanavyo. Nitashukuru sana kwa kuzingatia ombi hili na kunitumia majibu ya maandishi.\n\nKwa heshima,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Andika barua kwa mwalimu mkuu wa shule unayoomba usajili na taja namba ya usajili ya shule ya zamani.",
+          "Taja jina kamili la mwanafunzi, darasa na shule anayotoka ili kumbukumbu zilingane kati ya shule mbili.",
+          "Eleza sababu kwa ufupi na usilaumu shule ya zamani kwenye barua ya hamia.",
+          "Omba orodha rasmi ya nyaraka kutoka shule mpya kabla ya kuanza kukusanya vyeti na nakala.",
+          "Taja tarehe inayotarajiwa ya kuanza na hakikisha barua ya kuondoka kutoka shule ya zamani inatolewa kwa wakati.",
+          "Saini barua, weka simu ya kuaminika na hifadhi jibu la mwalimu mkuu pamoja na nakala yako."
+        ]
+      },
+      "en": {
+        "title": "School Transfer Letter Tanzania: Sample for Parents and Guardians",
+        "description": "A school transfer letter in Tanzania asks a headteacher to register a pupil who is moving from one school to another. It records the pupil's name, class, admission number, both schools, the reason and the expected start date, and lists the documents to be produced. This guide covers the structure, a complete sample and what to arrange before you submit it.",
+        "metaTitle": "School Transfer Letter Tanzania – Sample",
+        "metaDescription": "Write a school transfer letter in Tanzania: pupil details, both schools, reason, start date and required documents, with a full sample for parents and guardians.",
+        "body": [
+          "A transfer letter starts the registration of a pupil at a new school, so its job is to give the receiving office everything it needs in one page. Full name, class, admission number at the current school, the school being left and the school being joined must all agree with the records, because a mismatch delays the file while staff search for the right pupil. Write carefully and check spellings against official documents.",
+          "Address the letter to the headteacher of the school you are applying to, date it in DD/MM/YYYY, and use a clear subject such as APPLICATION FOR PUPIL TRANSFER. Tanzanian letters address the headteacher through the YAH: line before a respectful greeting. Include your relationship to the pupil and a telephone number that will be answered during working hours.",
+          "State where the pupil is coming from and where they are going, including the class being left and the class requested. Give the reason for the transfer briefly and positively — a change of residence, a parent's work transfer, proximity to family or an academic decision — without criticising the previous school. A transfer letter is an application for registration, not a place to settle complaints.",
+          "List the documents you will provide. Schools commonly ask for a leaving or transfer document from the previous school, copies of academic records, the admission number and passport photographs, but the exact list differs, so request the official requirement in writing before collecting anything. Offering the documents in the first letter shows that the process will not stall once the pupil is accepted.",
+          "Confirm the intended start date and how the pupil will travel or be collected during the first weeks. Where the family has already moved, say so plainly; where the move will happen later, give the expected date so the school can plan the intake. If fees or uniform arrangements need discussion, raise them in a separate meeting rather than mixing them with the transfer request.",
+          "Keep a copy of the letter with the reply, and follow up once, politely, if no answer arrives within a reasonable period. Do not enrol the pupil informally before approval; an unregistered child has no protection in the attendance records. If the transfer is cancelled, notify both schools so the records stay accurate for the term."
+        ],
+        "faq": [
+          {
+            "q": "Who receives a school transfer letter?",
+            "a": "The headteacher or admissions office of the school you are applying to, with a copy to the current school where procedure requires it. Ask both offices how they prefer transfer applications to be submitted."
+          },
+          {
+            "q": "Which documents are usually required?",
+            "a": "A leaving or transfer document from the previous school, academic records, the admission number and photographs are common, but lists differ between schools. Request the official requirement in writing before collecting documents."
+          },
+          {
+            "q": "Can a pupil start before the transfer is approved?",
+            "a": "It is safer to wait for written approval. An unregistered pupil does not appear properly in attendance and assessment records, which creates problems later, so confirm approval and the start date first."
+          },
+          {
+            "q": "What if the previous school has not issued a leaving document?",
+            "a": "Write to that school in print requesting the document, copy the new school, and follow up once if there is no reply. Explain the position honestly to the receiving school rather than allowing the delay to be discovered later."
+          },
+          {
+            "q": "Does the transfer affect class placement?",
+            "a": "Placement is decided by the receiving school based on records and any assessment it requires. State the class being left and the class requested, then accept the placement confirmed in writing by the school."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a school transfer letter",
+          "description": "Five steps for a transfer application that registers without delay.",
+          "steps": [
+            {
+              "name": "Write to the receiving headteacher",
+              "text": "Date the letter in DD/MM/YYYY, use a subject such as APPLICATION FOR PUPIL TRANSFER, and address the headteacher of the school you are applying to with your relationship to the pupil stated."
+            },
+            {
+              "name": "Give full pupil and school details",
+              "text": "Include the pupil's full name, class, admission number at the current school, the school being left and the school being joined so every record matches exactly."
+            },
+            {
+              "name": "State the reason and start date briefly",
+              "text": "Explain the reason positively in a sentence or two and give the intended start date. Do not criticise the previous school in a transfer application."
+            },
+            {
+              "name": "List the documents you will provide",
+              "text": "Mention the leaving document, academic records, admission number and photographs you intend to submit, and ask for the school's official list in writing before collecting them."
+            },
+            {
+              "name": "Sign, keep the reply and follow up once",
+              "text": "Sign as the parent or guardian with a working telephone number, keep the written approval, and follow up politely if no decision arrives within a reasonable period."
+            }
+          ]
+        },
+        "sampleLetter": "APPLICATION FOR PUPIL TRANSFER – {{targetSchool}}\n\n{{greeting}}\n\nI wish to apply for the registration of my child {{studentName}}, currently in class {{className}} at {{currentSchool}}, to join {{targetSchool}} at the start of the next available intake.\n\nThe reason for the transfer is {{reason}}. I will provide the leaving document, academic records and the admission number from the current school together with any photographs required by your regulations, and I will submit them before the start date.\n\nPlease confirm the approval, the class placement and the start date in writing, and let me know if any further document is required to complete the registration.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Address the letter to the headteacher of the receiving school and state your relationship to the pupil.",
+          "Match the pupil's name, class and admission number exactly with the previous school's records.",
+          "Give a brief, positive reason and the intended start date without criticising the previous school.",
+          "Ask for the school's official document list in writing before collecting certificates and photographs.",
+          "Wait for written approval before the pupil starts, so attendance and assessment records stay correct.",
+          "Keep the letter, the approval and all receipts together, and follow up once if no decision arrives."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "School Transfer Letter Kenya: Sample for Moving a Pupil",
+        "description": "A school transfer letter in Kenya requests registration of a pupil at a new school and records the details both schools need: name, class, admission number, previous school, reason and intended start date. It is addressed to the headteacher and supported by the leaving document and academic records. This guide covers structure, documents and a full sample.",
+        "metaTitle": "School Transfer Letter Kenya – Sample and Format",
+        "metaDescription": "Write a school transfer letter in Kenya: pupil details, previous school, reason, start date and required documents, with a complete sample for parents and guardians.",
+        "body": [
+          "A transfer letter is the document that links two school records, so accuracy matters more than length. Give the pupil's full name, class, admission number, the school they are leaving and the school they are joining, exactly as the records show them. When the details match, the receiving office can verify the file in minutes instead of holding the application for queries.",
+          "Address the letter to the headteacher or admissions office of the school you are applying to, date it in DD/MM/YYYY and use a subject such as APPLICATION FOR PUPIL TRANSFER. Kenyan letters commonly use RE: for the subject. State your relationship to the pupil, your telephone number and the best time to reach you, so the school can confirm details without repeated attempts.",
+          "Explain the reason for the move briefly and constructively — a change of residence, a parent's transfer, proximity to family or an academic decision. Do not use the transfer letter to complain about the previous school; the receiving headteacher will usually contact that school, and a hostile letter can slow the release of records you need.",
+          "List the documents you will submit. Leaving or transfer documents, recent report cards, the admission number and passport photographs are commonly requested, but requirements differ between schools, so ask for the official list in writing. Offering the complete set before the start date prevents the pupil sitting at home while paperwork is chased during the first week of term.",
+          "State the intended start date and any assessment the new school requires for placement. If the family has already moved, say so; if the move is planned, give the expected date so the school can plan its intake. Where fees, transport or uniform need discussion, request a separate meeting rather than mixing commercial terms with the transfer request.",
+          "Close by asking for written confirmation of approval, class placement and start date, and keep the letter with that reply. Do not allow the pupil to begin informally before registration, because attendance and assessment records depend on the pupil being properly enrolled. If the plan changes, notify both schools promptly so neither record is left inaccurate at the end of the term."
+        ],
+        "faq": [
+          {
+            "q": "Who should receive the transfer letter?",
+            "a": "The headteacher or admissions office of the receiving school, following any route your current school specifies for releasing records. Confirm with both offices how applications and leaving documents should be submitted."
+          },
+          {
+            "q": "What documents are normally required?",
+            "a": "A leaving or transfer document, recent report cards, admission number and passport photographs are common, but each school sets its own list. Ask for the official requirements in writing before collecting anything."
+          },
+          {
+            "q": "Can my child start before approval?",
+            "a": "It is better to wait for written approval. Without registration the pupil is absent from official attendance and assessment records, which creates avoidable problems during reporting."
+          },
+          {
+            "q": "What if the current school delays the leaving document?",
+            "a": "Write to them formally requesting the document, copy the receiving school, and follow up once if nothing is received. Explain the delay honestly to the new school rather than letting it surface later."
+          },
+          {
+            "q": "Will my child keep the same class?",
+            "a": "Placement is decided by the receiving school using its own records and any assessment it requires. State the current class and the class requested, then rely on the placement confirmed to you in writing."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a transfer letter for a school",
+          "description": "Five steps for an application that registers a pupil without delays.",
+          "steps": [
+            {
+              "name": "Address the receiving headteacher",
+              "text": "Date the letter in DD/MM/YYYY, use a clear subject such as APPLICATION FOR PUPIL TRANSFER, and state your relationship to the pupil with a reachable telephone number."
+            },
+            {
+              "name": "Record full pupil and school details",
+              "text": "Give the pupil's full name, class, admission number, the school being left and the school being joined so that records can be verified against both files immediately."
+            },
+            {
+              "name": "State a positive reason and start date",
+              "text": "Explain the reason for the move in one or two constructive sentences and give the intended start date, avoiding criticism of the previous school."
+            },
+            {
+              "name": "List the documents you will submit",
+              "text": "Mention the leaving document, report cards, admission number and photographs, and request the school's official list in writing so nothing is missing when the file is opened."
+            },
+            {
+              "name": "Request written confirmation and keep it",
+              "text": "Ask for approval, class placement and start date in writing, keep the letter with the reply, and notify both schools if the transfer is cancelled or delayed."
+            }
+          ]
+        },
+        "sampleLetter": "APPLICATION FOR PUPIL TRANSFER – {{targetSchool}}\n\n{{greeting}}\n\nI wish to request the admission of my child {{studentName}}, currently in class {{className}} at {{currentSchool}}, to {{targetSchool}} at the beginning of the next intake.\n\nThe reason for the transfer is {{reason}}. I will submit the leaving document, recent report cards, the admission number and any passport photographs required by your regulations before the intended start date.\n\nPlease confirm the approval, the class placement and the start date in writing, and advise if any further document is needed to complete the admission.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Write to the headteacher of the receiving school and state your relationship to the pupil and a reachable phone number.",
+          "Ensure the pupil's name, class and admission number match both schools' records exactly.",
+          "Give a short, constructive reason and the intended start date without criticising the previous school.",
+          "Request the official document list in writing and submit the complete set before the start date.",
+          "Wait for written approval on placement and start date before the pupil begins attending.",
+          "Keep the letter, approval and receipts together, and inform both schools if the transfer changes."
+        ]
+      }
+    },
+    "ug": {
+      "en": {
+        "title": "Letter to Transfer a Pupil to Another School Uganda",
+        "description": "A transfer letter from a Ugandan parent asks a new school to register a child and gives that school everything it needs to match the file: pupil name, class, admission number, the school being left, the reason and the hoped-for start date. It is addressed to the headmaster and supported by the leaving document. Use this guide for the wording and a sample.",
+        "metaTitle": "Pupil Transfer Letter Uganda – Sample",
+        "metaDescription": "Write a letter to transfer a pupil to another school in Uganda: pupil details, previous school, reason, start date and the documents admissions ask for.",
+        "body": [
+          "The purpose of a transfer letter is to open a new file correctly. Admissions staff need to tie your child's name to the record held by the previous school, so every detail — spelling, class, admission number — should match the documents you carry. Where the details align, the new school can verify quickly; where they do not, the application pauses while both offices exchange queries.",
+          "Write to the headmaster of the school you hope to join, date the letter in DD/MM/YYYY and head it APPLICATION FOR ADMISSION BY TRANSFER. Include your relationship to the pupil and a telephone number for callbacks. Ugandan admissions also appreciate knowing whether the pupil has already sat an entrance assessment or is expected to sit one, so mention the position in one line.",
+          "Set out where the child is coming from and the class they have been taking, then state the class you are requesting at the new school. Placement is the receiving school's decision and may depend on its own assessment; asking for a specific class while accepting the school's final placement shows respect for that process and prevents a later dispute.",
+          "Give the reason for the family's move in one constructive sentence. Employers relocate, households move closer to extended family, and academic considerations sometimes point to a different institution — all of these are routine. Criticism of the previous school belongs in no part of this letter, since the admissions office will contact that school for the leaving document anyway.",
+          "Promise the paperwork you know is required: the leaving certificate or transfer document issued by the current school, recent report cards, the admission number and passport photographs, plus anything else the new school lists. Say when you will deliver the set, and tell the admissions office immediately if the current school delays the leaving document so the application is not quietly closed.",
+          "Close with the practical questions: whether an assessment date must be booked, when you may expect confirmation of placement, and the start date. Keep the letter, the school's reply and every receipt in one folder, and write a short follow-up quoting your original date if nothing arrives. Do not send the pupil to the school before registration is confirmed in writing."
+        ],
+        "faq": [
+          {
+            "q": "Which office handles transfer admissions?",
+            "a": "The headmaster's office or the admissions desk, depending on the school. Ask your current school how it releases leaving documents as well, since both ends of the transfer have to move for the pupil to start on time."
+          },
+          {
+            "q": "What papers should I be ready to present?",
+            "a": "The leaving certificate or transfer document, recent report cards, the admission number from the old school and passport photographs are the usual set. Each school adds its own requirements, so obtain the official list in writing."
+          },
+          {
+            "q": "Does my child need to sit an entrance assessment?",
+            "a": "That is the receiving school's policy and varies between institutions. Mention in the letter that you are ready to book or attend any assessment, and ask for the available dates when you request confirmation."
+          },
+          {
+            "q": "Can classes start while the transfer is pending?",
+            "a": "It is better to wait for written confirmation of placement. Attending before registration leaves the pupil out of attendance and assessment records, which causes problems when reports are produced."
+          },
+          {
+            "q": "What if the old school has not released the document?",
+            "a": "Write to them formally, copy the new school's admissions office and follow up once after a reasonable period. Keep the new school informed in writing so the delay is documented rather than discovered."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a pupil transfer letter",
+          "description": "Five steps to an admissions letter that opens the file correctly.",
+          "steps": [
+            {
+              "name": "Address the headmaster and date the letter",
+              "text": "Use today's date in DD/MM/YYYY, a heading such as APPLICATION FOR ADMISSION BY TRANSFER, the school's full name and your relationship to the pupil with a callback number."
+            },
+            {
+              "name": "Give identity details that match the old file",
+              "text": "State the pupil's full name, current class and admission number exactly as the previous school records them, so admissions can cross-check without a query."
+            },
+            {
+              "name": "Request a class and accept the decision",
+              "text": "Ask for the class you have in mind while stating that placement will follow the school's own assessment and confirmation, which avoids disputes after admission."
+            },
+            {
+              "name": "Promise the required paperwork with a date",
+              "text": "List the leaving certificate, report cards, admission number and photographs, say when you will deliver them, and report any delay from the old school immediately."
+            },
+            {
+              "name": "Ask the practical questions and follow up",
+              "text": "Ask about assessment dates, confirmation timelines and the start date, keep the reply in your folder, and send a dated follow-up if no answer arrives."
+            }
+          ]
+        },
+        "sampleLetter": "APPLICATION FOR ADMISSION BY TRANSFER – {{targetSchool}}\n\n{{greeting}}\n\nI am writing to request the admission of my child {{studentName}}, currently in class {{className}} at {{currentSchool}}, into your school at the next available opportunity. The family's reason for the move is {{reason}}.\n\nI will present the leaving certificate, recent report cards, the admission number and passport photographs as required, together with anything else your admissions office specifies. Please confirm the assessment arrangements, the class placement and the intended start date at your convenience.\n\nI am available for a call on the number below and will notify your office promptly should the leaving document be delayed by the current school.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Address the headmaster, date the letter in DD/MM/YYYY and give your relationship to the pupil with a callback number.",
+          "Match the pupil's name, class and admission number to the previous school's records character for character.",
+          "Request a class while accepting that the school's own assessment determines final placement.",
+          "List the leaving certificate, report cards and photographs with the date you will deliver them.",
+          "Mention whether an entrance assessment has been taken or still needs to be booked.",
+          "Keep the letter, the school's reply and receipts together, and follow up with a dated reference if silent."
+        ]
+      }
+    },
+    "rw": {
+      "fr": {
+        "title": "Lettre de changement d'école au Rwanda : modèle pour parents",
+        "description": "Une lettre de changement d'école au Rwanda demande l'inscription d'un enfant dans un nouvel établissement et fournit les informations permettant d'ouvrir le dossier : nom, classe, matricule, école d'origine, motif et date d'entrée souhaitée. Elle s'adresse au directeur et s'appuie sur le document de sortie. Voici la structure et un modèle.",
+        "metaTitle": "Lettre de changement d'école Rwanda – modèle",
+        "metaDescription": "Rédiger une lettre de changement d'école au Rwanda : identité de l'élève, école d'origine, motif, date d'entrée et pièces demandées aux admissions. Modèle complet.",
+        "body": [
+          "L'objet d'une lettre de changement d'école est d'ouvrir un nouveau dossier correctement. Le service des admissions doit relier le nom de votre enfant au dossier tenu par l'école d'origine : chaque détail — orthographe, classe, matricule — doit correspondre aux documents que vous présentez. Si les informations concordent, la vérification est rapide ; sinon, la demande se suspend pendant que les deux services s'échangent des questions.",
+          "Écrivez au directeur de l'établissement que vous souhaitez intégrer, datez le courrier au format JJ/MM/AAAA et intitulez-le DEMANDE D'ADMISSION PAR TRANSFERT. Indiquez votre lien de parenté et un téléphone pour rappel. Les admissions rwandaises souhaitent aussi savoir si l'enfant a déjà passé un test d'entrée ou doit le passer : précisez la situation en une ligne.",
+          "Exposez d'où l'enfant vient et la classe qu'il suivait, puis demandez la classe souhaitée dans la nouvelle école. Le placement revient à l'école recevante et peut dépendre de son propre examen ; demander une classe tout en acceptant la décision finale de l'école témoigne de respect du processus et évite tout litige ultérieur.",
+          "Donnez la raison du déménagement familial en une phrase constructive. Mutations professionnelles, rapprochement de la famille ou projet pédagogique sont ordinaires. Les critiques sur l'école d'origine n'ont pas leur place, puisque le service des admissions contactera de toute façon cet établissement pour le document de sortie.",
+          "Annoncez les pièces que vous savez nécessaires : document de sortie délivré par l'école actuelle, bulletins récents, matricule et photos d'identité, ainsi que tout élément figurant sur la liste de la nouvelle école. Indiquez quand vous remettrez le dossier et signalez immédiatement tout retard du document de sortie pour que la demande ne soit pas classée sans suite.",
+          "Concluez par les questions pratiques : dates de test d'entrée à réserver, délai de confirmation du placement et date d'entrée. Conservez le courrier, la réponse et tous les reçus dans un même dossier, et envoyez une relance datée si rien n'arrive. Ne faites pas commencer l'enfant avant une confirmation écrite de l'inscription."
+        ],
+        "faq": [
+          {
+            "q": "Quel service traite les admissions par transfert ?",
+            "a": "Le bureau du directeur ou le service des admissions, selon l'école. Renseignez-vous aussi auprès de l'école actuelle sur la délivrance du document de sortie : les deux bouts du transfert doivent avancer pour que l'inscription se fasse à temps."
+          },
+          {
+            "q": "Quelles pièces préparer ?",
+            "a": "Le document de sortie ou de transfert, les bulletins récents, le matricule de l'ancienne école et les photos d'identité constituent l'ordinaire. Chaque école ajoute ses exigences : obtenez la liste officielle par écrit."
+          },
+          {
+            "q": "Un test d'entrée est-il obligatoire ?",
+            "a": "C'est la politique de l'école recevante et elle varie. Précisez dans la lettre que vous êtes prêt à réserver ou passer tout test demandé, et demandez les dates disponibles avec la confirmation."
+          },
+          {
+            "q": "L'enfant peut-il commencer avant la confirmation ?",
+            "a": "Mieux vaut attendre une confirmation écrite du placement. Commencer avant l'inscription laisse l'enfant hors des registres de présence et d'évaluation, ce qui pose problème lors des rapports."
+          },
+          {
+            "q": "Et si l'ancienne école ne délivre pas le document ?",
+            "a": "Écrivez-lui formellement, copiez le service des admissions de la nouvelle école et relancez une fois après un délai raisonnable. Tenez la nouvelle école informée par écrit pour que le retard soit tracé."
+          }
+        ],
+        "howTo": {
+          "name": "Comment rédiger une lettre de transfert d'élève",
+          "description": "Cinq étapes pour un courrier d'admission qui ouvre correctement le dossier.",
+          "steps": [
+            {
+              "name": "Adressez-la au directeur et datez-la",
+              "text": "Utilisez la date du jour au format JJ/MM/AAAA, un intitulé comme DEMANDE D'ADMISSION PAR TRANSFERT, le nom complet de l'école et votre lien de parenté avec un téléphone pour rappel."
+            },
+            {
+              "name": "Donnez une identité conforme à l'ancien dossier",
+              "text": "Indiquez nom complet, classe actuelle et matricule exactement comme l'école d'origine les porte, pour que les admissions confrontent sans question."
+            },
+            {
+              "name": "Demandez une classe en acceptant la décision",
+              "text": "Proposez la classe souhaitée tout en précisant que le placement suivra l'examen et la confirmation de l'école, ce qui évite les litiges après admission."
+            },
+            {
+              "name": "Annoncez les pièces avec une date",
+              "text": "Listez le document de sortie, les bulletins, le matricule et les photos, indiquez la date de remise et signalez tout retard de l'école d'origine."
+            },
+            {
+              "name": "Posez les questions pratiques et relancez",
+              "text": "Demandez les dates de test, les délais de confirmation et la date d'entrée, archivez la réponse et envoyez une relance datée en cas de silence."
+            }
+          ]
+        },
+        "sampleLetter": "DEMANDE D'ADMISSION PAR TRANSFERT – {{targetSchool}}\n\n{{greeting}}\n\nJe sollicite l'admission de mon enfant {{studentName}}, actuellement en classe {{className}} à {{currentSchool}}, dans votre établissement à la première rentrée possible. Le motif familial de ce changement est {{reason}}.\n\nJe présenterai le document de sortie, les bulletins récents, le matricule et les photos d'identité, ainsi que tout élément demandé par votre service des admissions. Merci de me confirmer les modalités de test, le placement en classe et la date d'entrée envisagée.\n\nJe suis joignable au numéro ci-dessous et signalerai rapidement à votre bureau tout retard du document de sortie imputable à l'école actuelle.\n\nVeuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Écrivez au directeur, datez au format JJ/MM/AAAA et donnez votre lien de parenté avec un téléphone pour rappel.",
+          "Faites correspondre nom, classe et matricule à l'ancien dossier au caractère près.",
+          "Demandez une classe en acceptant que l'examen de l'école décide du placement final.",
+          "Listez le document de sortie, les bulletins et les photos avec la date de remise prévue.",
+          "Précisez si un test d'entrée a déjà été passé ou reste à réserver.",
+          "Conservez courrier, réponse et reçus ensemble, et relancez avec une référence datée en cas de silence."
+        ]
+      }
+    }
+  }
+}

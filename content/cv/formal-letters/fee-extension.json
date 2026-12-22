@@ -1,0 +1,367 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua ya Kuongeza Muda wa Kulipa Ada Tanzania: Ombi la Mzazi",
+        "description": "Barua ya kuongeza muda wa kulipa ada huandikwa na mzazi au mlezi kuomba shule ipate muda zaidi au kubali malipo ya awamu kwa deni la ada. Tanzania, barua hii hutaja jina la mwanafunzi, darasa, muhula, kiasi kinachodaiwa na mpango wa malipo unaopendekezwa kwa uwazi. Hapa chini unapata mpangilio, mfano na vidokezo vya kuwasiliana na ofisi ya shule.",
+        "metaTitle": "Barua ya Kuongeza Muda wa Kulipa Ada – Mfano",
+        "metaDescription": "Andika barua ya kuongeza muda wa kulipa ada Tanzania kwa Kiswahili: deni, muhula, mpango wa malipo na hatua za kuthibitisha. Mfano kamili, pakua PDF bure.",
+        "body": [
+          "Barua ya kuongeza muda wa kulipa ada ni ombi la mpango, si ombi la kuondolewa deni. Lengo lake ni kumwonyesha mkuu wa shule kuwa unatambua deni, una uwezo wa kulipa kwa awamu na unapendekeza ratiba maalum. Shule nyingi zinapokea mpango ulioandikwa kwa uwazi na wenye tarehe, kwa sababu unaruhusu ofisi kupanga fedha na kuweka kumbukumbu sahihi za malipo.",
+          "Andika kwa kutumia jina lako kamili kama mzazi au mlezi, tarehe ya leo kwa muundo wa DD/MM/YYYY, jina la mwalimu mkuu na shule, kisha kichwa kifupi kama OMBI LA MPANGO WA MALIPO YA ADA. Kwa Kiswahili, mstari wa kuelekeza unatumia mfumo wa YAH: unaomuelekeza kwa mwalimu mkuu, kisha salamu ya heshima kama Mheshimiwa Mwalimu Mkuu.",
+          "Sehemu ya taarifa inataja jina kamili la mwanafunzi, darasa, muhula unaohusika na kiasi kinachodaiwa kwa mujibu wa taarifa ya shule. Taja pia tarehe uliyotoa malipo yako ya mwisho na namba ya risiti ikiwa ipo. Taarifa hizi hufanya ombi liwekwe kwenye kumbukumbu sahihi badala ya kuombwa tena kwa barua nyingine.",
+          "Eleza mpango wa malipo kwa uwazi: awamu ngapi, tarehe za kila awamu na kiasi cha kila awamu. Mpango unaoonekana — kwa mfano malipo matatu sawa yaliyogawanyika kwa miezi mitatu — upokelewa zaidi kuliko ombi la kawaida la kuongeza muda bila ratiba. Kama kuna sababu maalum ya kuchelewa, eleza kwa ufupi bila kuingia kwenye maelezo binafsi yasiyo na nafasi.",
+          "Ambatisha uthibitisho pale unapohitajika, kwa mfano nakala ya kielelezo cha mapato au barua ya kazi, na ueleze hatua nyingine ulizochukua. Kwa shule, ni muhimu kueleza kuwa mwanafunzi ataendelea na masomo wakati wa mpango huo na kwamba utawasilisha ripoti ya malipo kwa mujibu ya ratiba uliyoahidi.",
+          "Epika kuomba kuondolewa deni lote bila malipo, kuandika kwa hisia au kudai upendeleo usio na msingi. Barua yenye mpango, tarehe na namba za simu inapata majibu zaidi. Hifadhi nakala ya barua, jibu la shule na risiti za kila awamu; kumbukumbu hizi ndizo zinazotumika wakati wa kurekebisha makosa ya hesabu."
+        ],
+        "faq": [
+          {
+            "q": "Barua ya mpango wa malipo inaandikwa kwa nani?",
+            "a": "Kwa mwalimu mkuu au mkuu wa fedha wa shule, kulingana na ratiba ya shule. Barua moja inayoeleza mpango na tarehe hupokelewa kuliko mazungumzo ya simu yasiyo na kumbukumbu."
+          },
+          {
+            "q": "Je, lazima nipe uthibitisho wa uwezo wa kulipa?",
+            "a": "Si lazima, lakini unasisitiza ombi. Nakala ya kielelezo cha mapato, barua ya kazi au risiti ya malipo yaliyofanyika huthibitisha kuwa mpango wako ni wa kweli na unafuatika."
+          },
+          {
+            "q": "Je, ada itaongezeka kwa sababu ya kuchelewa?",
+            "a": "Hilo linategemea sera ya shule, kwa hivyo omba maelezo ya kimaandishi kuhusu ada yoyote ya ziada kabla ya kukubali mpango. Andika kuwa utazingatia masharti hayo ukijua kabla ya kusaini."
+          },
+          {
+            "q": "Nini kama shule haikubali mpango wangu?",
+            "a": "Omba mkutano wa ofisini au barua inayoeleza sababu za kukataliwa, kisha pendekeza mpango mpya unaolingana na uwezo wako. Epika kuacha malipo bila kujulishe shule, kwani hali hii inaweza kufikia hatua za nidhamu."
+          },
+          {
+            "q": "Je, mwanafunzi anaendelea na masomo wakati wa mpango?",
+            "a": "Eleza wazi kuwa mwanafunzi ataendelea na masomo na kwamba utawasilisha ripoti ya malipo kwa mujibu wa ratiba uliyoahidi. Hii inatoa uhakika kwa shule na inapunguza sintofahamu."
+          }
+        ],
+        "howTo": {
+          "name": "Jinsi ya kuandika barua ya kuongeza muda wa kulipa ada kwa hatua",
+          "description": "Hatua tano za ombi la mpango ambalo shule hulikubali na kulirekodi.",
+          "steps": [
+            {
+              "name": "Andika kwa ofisi sahihi",
+              "text": "Tumia kichwa kifupi, tarehe ya leo, jina la mwalimu mkuu na shule, kisha mstari wa YAH: unaomuelekeza kwa mwalimu mkuu au mkuu wa fedha wa shule."
+            },
+            {
+              "name": "Taja taarifa za mwanafunzi na deni",
+              "text": "Andika jina la mwanafunzi, darasa, muhula na kiasi kinachodaiwa kwa mujibu wa taarifa ya shule, pamoja na tarehe ya malipo yako ya mwisho."
+            },
+            {
+              "name": "Pendekeza mpango wenye tarehe",
+              "text": "Eleza awamu ngapi, tarehe za kila awamu na kiasi cha kila awamu. Mpango wa namba na tarehe unaonekana zaidi kuliko ombi la kuongeza muda bila ratiba."
+            },
+            {
+              "name": "Ambatisha uthibitisho na hatua zako",
+              "text": "Taja nyaraka ulizoambatisha, kwa mfano kielelezo cha mapato, na eleze hatua nyingine ulizochukua. Hii inaonyesha kuwa mpango wako unategemea hali halisi."
+            },
+            {
+              "name": "Saini na hifadhi kumbukumbu",
+              "text": "Saini barua, weka namba ya simu, peana nakala na hifadhi jibu la shule pamoja na risiti za kila awamu. Fuatilia kwa barua fupi kama awamu moja inachelewa."
+            }
+          ]
+        },
+        "sampleLetter": "OMBI LA MPANGO WA MALIPO YA ADA – {{schoolName}}\n\n{{greeting}}\n\nNaomba shule yenu ione mwanafunzi wangu {{studentName}}, wa darasa la {{className}}, aendeleze masomo kwa muhula wa {{term}} wakati tunatimiza deni la ada lililopo. Kiasi kinachodaiwa kwa mujibu wa taarifa yenu ni {{amountDue}}, na tayari nimepokea taarifa hiyo.\n\nNapendekeza mpango wa malipo ufuatao: {{paymentPlan}}. Nitatoa risiti kwa kila awamu na kuhakikisha malipo yanafanyika kwa tarehe zilizokubaliwa, na kwa maswali nitapatikana kwa simu hiyo iliyotajwa hapo chini.\n\nTafadhali nijulishe kama kuna masharti mengine yanayohitajika kabla ya mpango huu kuanza. Nitashukuru sana kwa kuzingatia ombi hili na kuendelea na mwanafunzi kwenye shule yenu.\n\nKwa heshima,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Andika kwa mwalimu mkuu au mkuu wa fedha wa shule na taja jina la mwanafunzi, darasa na muhula.",
+          "Taja kiasi kinachodaiwa kwa mujibu wa taarifa ya shule na tarehe ya malipo yako ya mwisho.",
+          "Pendekeza mpango wenye awamu, tarehe na kiasi cha kila awamu badala ya kuomba muda tu.",
+          "Ambatisha uthibitisho unaopatikana, kwa mfano kielelezo cha mapato au barua ya kazi, kwa mujibu wa uwezo wako.",
+          "Thibitisha kuwa mwanafunzi ataendelea na masomo na kwamba utawasilisha ripoti ya malipo kwa wakati.",
+          "Saini barua, weka simu ya kuaminika na hifadhi risiti za kila awamu pamoja na jibu la shule."
+        ]
+      },
+      "en": {
+        "title": "School Fees Extension Letter Tanzania: Sample for Parents",
+        "description": "A school fees extension letter in Tanzania asks the headteacher for more time or an instalment plan for the balance owed. It records the pupil, class, term, amount according to the school's statement and the exact payment plan proposed, with dates for each instalment. This guide covers structure, supporting documents and a complete sample.",
+        "metaTitle": "School Fees Extension Letter Tanzania – Sample",
+        "metaDescription": "Write a school fees extension letter in Tanzania: pupil, term, balance and a dated instalment plan the school can record and approve. Full sample for parents.",
+        "body": [
+          "A fees extension letter is a proposal to pay, not a request to be excused. Schools respond well to letters that recognise the balance, state what the family can pay and give dates. By writing the plan down you create a record both sides can follow, which prevents later disagreement about what was agreed and when instalments were due.",
+          "Address the letter to the headteacher or bursar of the school, date it in DD/MM/YYYY and use a subject such as REQUEST FOR FEE PAYMENT PLAN. Tanzanian letters address the headteacher through the YAH: line before a respectful greeting. Include the pupil's admission number where the school uses one, since it places your letter directly against the correct account.",
+          "Give the facts: pupil's full name, class, term, the balance as shown on the school's statement and the date of your last payment with its receipt number if available. Quoting the school's own figures rather than your own estimate shows that you have read the statement and avoids the letter being returned for clarification.",
+          "Set out the instalment plan with dates and amounts. Number the instalments, give the day of each payment and the amount, and make the final instalment fall within the term where possible. A plan with three dated instalments is easier to approve than an open-ended promise to pay later, because the office can plan its cash flow around it.",
+          "Attach what evidence you can — a payslip, a letter from an employer, a receipt for money already paid — and state that the pupil will continue attending classes during the plan. Where an additional charge applies for late payment, ask for it in writing so that the total obligation is clear before you commit to the schedule.",
+          "Keep the letter, the school's written reply and every receipt together, and report on time for each instalment. If a payment will be late, inform the school before the date rather than after it, and offer a revised date in the same letter. Consistent communication keeps the plan alive; silence is what turns an arrangement into a dispute."
+        ],
+        "faq": [
+          {
+            "q": "Who should receive a fees extension letter?",
+            "a": "The headteacher or the bursar, depending on how your school handles fee accounts. Follow the school's stated channel and keep the written reply, because the approval is what protects the agreed schedule."
+          },
+          {
+            "q": "What evidence should I attach?",
+            "a": "Payslips, an employer's letter or receipts for payments already made all support the plan. Evidence is not always mandatory, but it shows the proposal is realistic and speeds up approval."
+          },
+          {
+            "q": "Can the school charge extra for late payment?",
+            "a": "That depends on the school's fee policy. Ask for any additional charge in writing before you sign up to the schedule so the total amount and the dates are clear to both sides."
+          },
+          {
+            "q": "What if I cannot meet an instalment?",
+            "a": "Contact the school before the due date, explain briefly and propose a revised date in writing. Schools generally accommodate a communicated problem more readily than a missed payment nobody was told about."
+          },
+          {
+            "q": "Does an approved plan affect my child's attendance?",
+            "a": "State in the letter that the pupil will continue attending during the plan, and confirm the school's position in writing. Keep the approval with your records so the arrangement can be shown if attendance is queried."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a school fees extension letter",
+          "description": "Five steps for a payment plan a school can approve and record.",
+          "steps": [
+            {
+              "name": "Write to the headteacher or bursar",
+              "text": "Use a clear subject such as REQUEST FOR FEE PAYMENT PLAN, today's date in DD/MM/YYYY, the school's name and address, and the YAH: line addressing the headteacher before the greeting."
+            },
+            {
+              "name": "Quote the school's own figures",
+              "text": "Give the pupil's name, class, admission number, term and the balance exactly as the school's statement shows it, together with the date of your last payment and its receipt number."
+            },
+            {
+              "name": "Propose a dated instalment plan",
+              "text": "Number the instalments, state the amount and the date of each, and aim to finish within the term. Specific dates are far easier to approve than a general promise to pay later."
+            },
+            {
+              "name": "Attach evidence and state attendance",
+              "text": "Attach payslips, an employer's letter or receipts where available, and say that the pupil will continue attending classes throughout the agreed schedule."
+            },
+            {
+              "name": "Keep the reply and report on time",
+              "text": "Keep the school's written approval with the letter and every receipt, contact the office before any due date that will be missed, and confirm revised dates in writing."
+            }
+          ]
+        },
+        "sampleLetter": "REQUEST FOR FEE PAYMENT PLAN – {{schoolName}}\n\n{{greeting}}\n\nI am writing regarding the fee balance for my child {{studentName}}, in class {{className}}, for {{term}}. According to your statement the amount due is {{amountDue}}, and I confirm that I have received and read it.\n\nI propose the following payment plan: {{paymentPlan}}. A receipt will be issued for each instalment and payment will be made on the agreed dates. The pupil will continue to attend classes throughout the period covered by this plan.\n\nPlease confirm your approval in writing and advise whether any additional condition applies, so that the schedule can be recorded against the correct account.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Address the letter to the headteacher or bursar and include the pupil's admission number where used.",
+          "Quote the balance exactly as the school's statement shows it, with the date of your last payment and receipt.",
+          "Propose numbered instalments with dates and amounts, finishing within the term wherever possible.",
+          "Attach payslips, an employer's letter or receipts, and confirm the pupil will keep attending classes.",
+          "Ask in writing about any late-payment charge before committing to the schedule.",
+          "Keep the approval and every receipt together, and inform the school before a due date if a payment will be late."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "School Fees Payment Plan Letter Kenya: Sample for Parents",
+        "description": "A school fees payment plan letter in Kenya asks the headteacher or bursar to accept instalments towards a fee balance. It quotes the school's own statement, proposes dated instalments, attaches supporting evidence and confirms the pupil will continue attending. This guide covers structure, etiquette and a full sample you can edit.",
+        "metaTitle": "School Fees Payment Plan Letter Kenya – Sample",
+        "metaDescription": "Write a school fees payment plan letter in Kenya: quote the balance, propose dated instalments, attach evidence and confirm attendance. Complete sample for parents.",
+        "body": [
+          "A payment plan letter works because it turns a difficult conversation into a schedule. State that you have read the fee statement, recognise the balance and propose instalments with dates and amounts. Bursars can act on a written schedule; they struggle with open promises, because an untracked promise cannot be entered into the fee record or reported to the board.",
+          "Address the letter to the headteacher or bursar, date it in DD/MM/YYYY and use a subject such as REQUEST FOR FEE PAYMENT PLAN. Kenyan letters commonly use RE: for the subject line. Include the pupil's full name, class and admission number so the letter is matched to the correct account without a query.",
+          "Quote the figures from the school's statement rather than your own estimate: the term, the balance, the date of your last payment and the receipt number. Accurate figures show that you have engaged with the account honestly, and they prevent the letter being returned to ask what the amount refers to.",
+          "Set out the instalment schedule precisely. Number each instalment, give the amount and the date, and try to complete payment within the term. Where an instalment depends on an expected payment — a salary date or a client settlement — say so briefly, because it explains the timing without inviting a long discussion of personal finances.",
+          "Attach supporting documents where they help: payslips, an employer's letter or receipts for amounts already paid. Confirm in the same paragraph that the pupil will continue attending classes during the plan, since continuity of attendance is usually the family's main concern and the school's main lever for agreement.",
+          "Close with a request for written confirmation of the approved schedule, and keep that approval with the letter and all receipts. If a payment will slip, write before the due date with a revised date instead of staying silent. Schools respond to advance notice; unexplained missed instalments are what cause accounts to be escalated."
+        ],
+        "faq": [
+          {
+            "q": "Who should receive the payment plan letter?",
+            "a": "The headteacher or bursar, following your school's procedure for fee accounts. Keep the written approval, because it is the record that protects the schedule if the account is queried later."
+          },
+          {
+            "q": "Which documents strengthen the application?",
+            "a": "Payslips, an employer's letter and receipts for payments already made. They are not always required, but they show the plan is realistic and often shorten the approval process."
+          },
+          {
+            "q": "Can the school refuse the plan?",
+            "a": "Yes, fee policies are set by each school. Ask for the reason in writing, offer a revised schedule that fits the policy, and keep the conversation documented rather than informal."
+          },
+          {
+            "q": "What if an instalment will be late?",
+            "a": "Write before the due date, explain briefly and give a revised date. Advance notice is usually accommodated; silence after a missed instalment is what triggers escalation."
+          },
+          {
+            "q": "Will my child continue attending during the plan?",
+            "a": "State in the letter that attendance will continue and ask the school to confirm its position in writing. Keep that confirmation with your records so the arrangement is clear if attendance is questioned."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a fees payment plan letter",
+          "description": "Five steps to a schedule the bursar can record and approve.",
+          "steps": [
+            {
+              "name": "Address the headteacher or bursar",
+              "text": "Use a subject such as REQUEST FOR FEE PAYMENT PLAN, today's date in DD/MM/YYYY and the school's name and address, following the route your school requires for fee correspondence."
+            },
+            {
+              "name": "Quote the statement accurately",
+              "text": "Give the pupil's name, class, admission number, term and the balance exactly as the statement shows, plus your last payment date and receipt number."
+            },
+            {
+              "name": "Number the instalments with dates",
+              "text": "State the amount and date of each instalment and aim to finish within the term. Where a date depends on an expected payment, mention it briefly."
+            },
+            {
+              "name": "Attach evidence and confirm attendance",
+              "text": "Include payslips, an employer's letter or receipts where available, and confirm that the pupil will continue attending classes throughout the plan."
+            },
+            {
+              "name": "Request written approval and keep records",
+              "text": "Ask for the approved schedule in writing, keep it with the letter and every receipt, and write before any due date that will be missed with a revised date."
+            }
+          ]
+        },
+        "sampleLetter": "REQUEST FOR FEE PAYMENT PLAN – {{schoolName}}\n\n{{greeting}}\n\nI write regarding the fee balance for my child {{studentName}}, in class {{className}}, for {{term}}. I have read your statement and confirm that the amount due is {{amountDue}}.\n\nI propose the following instalment plan: {{paymentPlan}}. Receipts will be issued for each instalment, and I will inform the bursar before any date that cannot be met. My child will continue attending classes throughout this period.\n\nPlease confirm the approved schedule in writing so that it can be recorded against the correct account, and let me know if any additional condition applies.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Write to the headteacher or bursar and include the pupil's full name, class and admission number.",
+          "Quote the balance, term and last payment exactly as the school's statement records them.",
+          "Give numbered instalments with amounts and dates, and complete payment within the term where possible.",
+          "Attach payslips or receipts and confirm that the pupil will keep attending classes during the plan.",
+          "Request the approved schedule in writing and keep it with the letter and every receipt.",
+          "Contact the school before any due date that will be missed, and propose a revised date in the same letter."
+        ]
+      }
+    },
+    "ug": {
+      "en": {
+        "title": "School Fees Payment Plan Letter Uganda: Sample for Parents",
+        "description": "A payment plan letter in Uganda asks the headmaster or bursar to accept instalments towards a school fees balance. It quotes the school's own statement, proposes dated instalments, attaches evidence and confirms the pupil will keep attending. This guide covers wording, etiquette and a complete sample you can edit.",
+        "metaTitle": "School Fees Payment Plan Letter Uganda – Sample",
+        "metaDescription": "Write a school fees payment plan letter in Uganda: quote the balance, propose dated instalments, attach evidence and confirm attendance. Full sample for parents.",
+        "body": [
+          "Fees discussions become easier when they move from a corridor conversation to a dated schedule. Open by confirming that you have read the school's statement and accept the balance shown, then present instalments with amounts and dates. A bursar can enter that schedule in the fee ledger; a general promise to pay later cannot be tracked and therefore cannot be approved.",
+          "Address the letter to the headmaster or bursar, date it in DD/MM/YYYY and head it REQUEST FOR FEE PAYMENT PLAN. Include the pupil's full name, class and admission number so the proposal is matched to the correct account without a query. Ugandan school letters are formal in tone, so keep the request respectful even when the situation is stressful.",
+          "Quote the figures exactly as the school records them: the term, the balance, the date of your last payment and any receipt number. Using the school's own numbers shows that you have engaged with the account honestly and removes the most common reason for a letter being returned. Where part of the balance is already disputed, say so briefly and separately rather than mixing it into the plan.",
+          "Lay out the schedule. Number each instalment, state the amount and the day it will be paid, and aim to clear the balance before the term ends where that is realistic. If a payment depends on a salary date or a harvest sale, mention that timing in one line so the dates make sense, without turning the letter into a statement of household finances.",
+          "Attach the documents that support the plan — payslips, an employer's letter, receipts of amounts already paid — and confirm that the pupil will continue attending classes throughout. Schools are most concerned that education continues; a written assurance on that point, paired with credible instalments, is usually what unlocks agreement.",
+          "Request written confirmation of the accepted schedule and keep it with the letter and every receipt. If an instalment will be late, write before the due date with a revised date instead of waiting to be chased. Schools escalate accounts after missed, unexplained payments; advance notice is what keeps a plan in good standing."
+        ],
+        "faq": [
+          {
+            "q": "Who should receive the payment plan letter?",
+            "a": "The bursar or headmaster, using the channel your school specifies for fee matters. Keep the written approval, since it is the record that protects the schedule if the account is queried later."
+          },
+          {
+            "q": "Which documents strengthen the request?",
+            "a": "Payslips, an employer's letter and receipts for amounts already paid. They are not always mandatory, but they show the plan is realistic and often shorten the time to approval."
+          },
+          {
+            "q": "Can the school reject my instalment proposal?",
+            "a": "Yes, fee policy belongs to each school. Ask for the reason in writing, offer a revised schedule that fits the policy and keep the exchange documented rather than settling it verbally."
+          },
+          {
+            "q": "What if I cannot meet an instalment date?",
+            "a": "Write before the due date, explain briefly and propose a replacement date. Schools normally accommodate a communicated problem far more readily than an unexplained missed payment."
+          },
+          {
+            "q": "Does the plan affect my child's schooling?",
+            "a": "State in the letter that the pupil will keep attending and ask the school to confirm its position in writing, then keep that confirmation with your records so attendance is not questioned later."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a fees payment plan letter",
+          "description": "Five steps to a schedule the bursar can record and approve.",
+          "steps": [
+            {
+              "name": "Write to the bursar or headmaster",
+              "text": "Use a heading such as REQUEST FOR FEE PAYMENT PLAN, today's date in DD/MM/YYYY, the school's full name and address, and a respectful opening line."
+            },
+            {
+              "name": "Quote the school's ledger figures",
+              "text": "Give the pupil's name, class, admission number, term and the balance exactly as the statement shows, plus your last payment date and receipt number."
+            },
+            {
+              "name": "Number the instalments",
+              "text": "State the amount and payment day of each instalment and target clearing the balance within the term, noting in one line any timing that depends on an expected income."
+            },
+            {
+              "name": "Attach support and confirm attendance",
+              "text": "Include payslips, an employer's letter or receipts, and confirm in the same letter that the pupil will continue attending classes throughout the schedule."
+            },
+            {
+              "name": "Get the approval in writing",
+              "text": "Ask for the accepted schedule in writing, keep it with the letter and receipts, and contact the bursar before any due date that will be missed."
+            }
+          ]
+        },
+        "sampleLetter": "REQUEST FOR FEE PAYMENT PLAN – {{schoolName}}\n\n{{greeting}}\n\nI write regarding the fees for my child {{studentName}}, in class {{className}}, for {{term}}. I have studied your statement and accept that the amount due is {{amountDue}}.\n\nI propose the following schedule: {{paymentPlan}}. Each instalment will be paid on the stated date with a receipt issued, and I will inform the bursar beforehand if any date is at risk. My child will continue to attend classes throughout this period.\n\nPlease confirm the accepted schedule in writing so that it can be recorded against the correct account, and advise of any condition your policy attaches to this arrangement.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Address the bursar or headmaster and include the pupil's admission number with the class.",
+          "Repeat the term and balance exactly as the school's statement records them, with your last receipt.",
+          "Number the instalments with amounts and payment days, aiming to clear the balance within the term.",
+          "Attach payslips or receipts and state plainly that classes will continue throughout.",
+          "Ask for the accepted schedule in writing and keep it with every receipt you are issued.",
+          "Contact the bursar before a due date that will slip, offering a revised date in the same letter."
+        ]
+      }
+    },
+    "rw": {
+      "fr": {
+        "title": "Échelonnement des frais scolaires au Rwanda : modèle",
+        "description": "Une lettre d'échelonnement des frais scolaires au Rwanda demande au directeur ou au comptable d'accepter des versements échelonnés vers le solde dû. Elle reprend les chiffres du relevé de l'école, propose des dates, joint des preuves et confirme la présence de l'élève. Ce guide présente la structure et un modèle complet.",
+        "metaTitle": "Échelonnement frais scolaires Rwanda – modèle",
+        "metaDescription": "Rédiger une lettre d'échelonnement des frais scolaires au Rwanda : solde exact, versements datés, preuves et maintien de la présence. Modèle pour parents.",
+        "body": [
+          "Les discussions sur les frais deviennent plus simples lorsqu'elles quittent le couloir pour prendre la forme d'un calendrier daté. Commencez par confirmer que vous avez lu le relevé de l'école et acceptez le solde indiqué, puis présentez des versements avec montants et dates. Le comptable peut inscrire ce calendrier au registre ; une promesse vague de payer plus tard ne peut être suivie et ne peut donc être approuvée.",
+          "Adressez la lettre au directeur ou au comptable, datez-la au format JJ/MM/AAAA et intitulez-la DEMANDE D'ÉCHELONNEMENT DES FRAIS. Indiquez le nom complet de l'élève, la classe et le matricule pour que la proposition soit rattachée au bon compte sans question. Le ton reste respectueux, même quand la situation est difficile.",
+          "Reprenez les chiffres exactement comme l'école les porte : le trimestre, le solde, la date de votre dernier versement et le numéro de reçu le cas échéant. Utiliser les chiffres de l'école montre que vous avez lu le relevé avec sérieux et supprime le motif de renvoi le plus fréquent. Si une partie du solde est déjà contestée, dites-le brièvement et à part, sans le mélanger au calendrier.",
+          "Déroulez le calendrier : numérotez chaque versement, indiquez le montant et le jour de paiement, et visez l'extinction du solde avant la fin du trimestre si cela est réaliste. Si un versement dépend d'une date de salaire ou d'une récolte, mentionnez ce calendrier en une ligne, sans transformer le courrier en déclaration de budget familial.",
+          "Joignez les pièces qui étayent la proposition — fiches de paie, courrier d'employeur, reçus des sommes déjà versées — et confirmez que l'élève poursuivra sa présence pendant toute la période. Ce qui inquiète surtout l'école, c'est la continuité de l'enseignement : une assurance écrite sur ce point, associée à des versements crédibles, débloque généralement l'accord.",
+          "Demandez la confirmation écrite du calendrier accepté et conservez-la avec le courrier et chaque reçu. Si un versement sera tardif, écrivez avant l'échéance avec une nouvelle date, plutôt que d'attendre d'être relancé. Les écoles durcissent les comptes après des paiements manqués non expliqués : c'est l'information préalable qui garde le dossier en bonne voie."
+        ],
+        "faq": [
+          {
+            "q": "À qui adresser la lettre d'échelonnement ?",
+            "a": "Au comptable ou au directeur, par le canal prévu par l'école pour les questions de frais. Conservez l'accord écrit, car c'est lui qui protège le calendrier en cas de vérification ultérieure du compte."
+          },
+          {
+            "q": "Quelles pièces appuient la demande ?",
+            "a": "Fiches de paie, courrier d'employeur et reçus des sommes déjà versées. Elles ne sont pas toujours obligatoires, mais elles montrent que le plan est réaliste et accélèrent souvent l'accord."
+          },
+          {
+            "q": "L'école peut-elle refuser ma proposition ?",
+            "a": "Oui, la politique tarifaire appartient à chaque établissement. Demandez le motif par écrit, proposez un calendrier compatible et gardez une trace écrite des échanges plutôt que de conclure verbalement."
+          },
+          {
+            "q": "Que faire si un versement sera manqué ?",
+            "a": "Écrivez avant l'échéance, expliquez brièvement et proposez une date de remplacement. Une difficulté signalée est généralement mieux accueillie qu'un versement manqué sans explication."
+          },
+          {
+            "q": "Le plan affecte-t-il la scolarité ?",
+            "a": "Indiquez dans la lettre que l'élève restera présent et demandez à l'école de confirmer sa position par écrit, puis gardez cette confirmation avec vos documents."
+          }
+        ],
+        "howTo": {
+          "name": "Comment rédiger une lettre d'échelonnement des frais",
+          "description": "Cinq étapes pour un calendrier que le comptable peut enregistrer.",
+          "steps": [
+            {
+              "name": "Écrivez au comptable ou au directeur",
+              "text": "Utilisez un intitulé comme DEMANDE D'ÉCHELONNEMENT DES FRAIS, la date du jour au format JJ/MM/AAAA, le nom complet de l'école et une formule d'ouverture respectueuse."
+            },
+            {
+              "name": "Reprenez les chiffres du registre",
+              "text": "Donnez nom, classe, matricule, trimestre et solde exactement comme le relevé les porte, avec la date du dernier versement et le numéro de reçu."
+            },
+            {
+              "name": "Numérotez les versements",
+              "text": "Indiquez le montant et le jour de chaque versement en visant l'extinction du solde dans le trimestre, en signalant en une ligne tout calendrier lié à un revenu attendu."
+            },
+            {
+              "name": "Joignez les preuves et confirmez la présence",
+              "text": "Ajoutez fiches de paie, courrier d'employeur ou reçus, et confirmez dans le même courrier que l'élève restera présent en classe pendant toute la période."
+            },
+            {
+              "name": "Obtenez l'accord écrit",
+              "text": "Demandez le calendrier accepté par écrit, conservez-le avec le courrier et les reçus, et prévenez le comptable avant toute échéance qui risque d'être manquée."
+            }
+          ]
+        },
+        "sampleLetter": "DEMANDE D'ÉCHELONNEMENT DES FRAIS – {{schoolName}}\n\n{{greeting}}\n\nJe vous écris au sujet des frais de mon enfant {{studentName}}, en classe {{className}}, pour {{term}}. J'ai pris connaissance de votre relevé et j'accepte le montant dû, à savoir {{amountDue}}.\n\nJe propose le calendrier suivant : {{paymentPlan}}. Chaque versement sera effectué à la date indiquée avec délivrance d'un reçu, et je préviendrai le comptable à l'avance si une date était menacée. Mon enfant restera présent en classe pendant toute cette période.\n\nMerci de bien vouloir confirmer par écrit le calendrier accepté afin qu'il soit enregistré sur le bon compte, et de m'indiquer toute condition que votre règlement attache à cet arrangement.\n\nVeuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Écrivez au comptable ou au directeur et donnez le matricule avec la classe de l'élève.",
+          "Reprenez le trimestre et le solde exactement comme le relevé de l'école les porte, avec votre dernier reçu.",
+          "Numérotez les versements avec montants et jours de paiement, en visant l'extinction dans le trimestre.",
+          "Joignez fiches de paie ou reçus et précisez que la présence en classe se poursuit.",
+          "Demandez le calendrier accepté par écrit et gardez-le avec chaque reçu.",
+          "Prévenez le comptable avant une échéance qui glisse, en proposant une nouvelle date dans le même courrier."
+        ]
+      }
+    }
+  }
+}

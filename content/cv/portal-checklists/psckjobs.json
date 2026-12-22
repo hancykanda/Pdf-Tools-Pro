@@ -1,0 +1,196 @@
+{
+  "portal": "psckjobs",
+  "country": "ke",
+  "name": "PSC Kenya Recruitment Portal",
+  "authority": "Public Service Commission of Kenya (PSCIMS)",
+  "officialUrl": "https://www.psckjobs.go.ke/",
+  "lastVerified": "2026-12-22",
+  "localized": {
+    "ke": {
+      "en": {
+        "title": "PSCKjobs requirements: documents checklist for Kenya PSC applications",
+        "seoDescription": "Verified checklist for Public Service Commission of Kenya applications on psckjobs.go.ke: registration, ID details, complete application, advert closing dates, feedback report and interview preparation.",
+        "intro": "This checklist covers the online recruitment and selection system of the Public Service Commission of Kenya, the site commonly called PSCKjobs. It is built only from instructions published on psckjobs.go.ke, including the commission's own quick guiding steps, its active adverts list and its official online video interview instructions, all last checked on 22 December 2026. Every item below carries a link to that official domain and the date it was verified, so you can re-check anything yourself. The portal does not publish a fixed upload size or an accepted file list on its public pages, so we do not guess one: those items tell you to open the advert details instead, where the real requirement for each post is written. Work through the list once before you start filling in the form, then again before you press submit, because the commission states plainly that incomplete applications will not be considered. Pair this checklist with the CV checker, the application document organizer and the application letter generator so your supporting files are in order.",
+        "accuracyNote": "Every item links to an official source verified on 22 December 2026. Upload limits and attachment lists that are not written on the public portal pages are not quoted here; open the advert details instead.",
+        "checklistHeading": "Check before you submit",
+        "progressLabel": "{done} of {total} checked",
+        "resetLabel": "Clear all ticks",
+        "allDoneLabel": "Everything is checked — submit your application before the advert closes.",
+        "requiredLabel": "Required",
+        "recommendedLabel": "Recommended",
+        "sourceLabel": "Source",
+        "verifiedLabel": "Verified {date}",
+        "openPortalLabel": "Open the official portal",
+        "howToHeading": "How to use this checklist",
+        "faqHeading": "PSCKjobs questions",
+        "relatedHeading": "Related tools",
+        "sections": [
+          { "id": "account", "heading": "1. Account and identity" },
+          { "id": "application", "heading": "2. The application itself" },
+          { "id": "after", "heading": "3. After you apply" }
+        ],
+        "howToSteps": [
+          "Register as a first-time user with your ID or passport number, surname, current email address and a password.",
+          "Sign in and open the advert you want, then read Advert Details for the requirements and the closing date.",
+          "Fill in personal details, professional and academic qualifications, experience, professional body membership and referees.",
+          "Check that every field is complete and true, then submit before the advert closure date.",
+          "Print or save your application summary, and keep amending the application while the advert is still open."
+        ],
+        "faqs": [
+          {
+            "q": "How does a first-time user register?",
+            "a": "The commission's quick guiding steps say first-time users of the online recruitment and selection system register by providing their ID or passport number, surname, current email address and a password, which then gives them access to the system.",
+            "sourceUrl": "https://www.psckjobs.go.ke/"
+          },
+          {
+            "q": "What happens if my application is incomplete?",
+            "a": "The commission states that applicants must provide personal details, professional and academic qualifications, experience, membership of professional bodies, referees and any other relevant information before submitting, and that incomplete applications will not be considered.",
+            "sourceUrl": "https://www.psckjobs.go.ke/"
+          },
+          {
+            "q": "Can I change my application after submitting?",
+            "a": "Yes. The system allows applicants to amend or revisit their application at any time before the advert closure date, so review your entries while the advert is still open.",
+            "sourceUrl": "https://www.psckjobs.go.ke/"
+          },
+          {
+            "q": "How do I contact the commission?",
+            "a": "Send an email to contactcentre@publicservice.go.ke with your ID or passport number and full name, or call the landline on +254 (0)20 2223901 / 254 20 2227471, or the call centre on 020 4865000.",
+            "sourceUrl": "https://www.psckjobs.go.ke/"
+          }
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "register",
+      "section": "account",
+      "required": true,
+      "sourceUrl": "https://www.psckjobs.go.ke/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Register as a first-time user"
+      },
+      "help": {
+        "en": "The quick guiding steps say first-time users register with their ID or passport number, surname, current email address and a password. The Register/Sign-up page also asks for identity details such as your ID number, the serial number printed on your ID card, names, date of birth and sex."
+      }
+    },
+    {
+      "id": "login-apply",
+      "section": "account",
+      "required": true,
+      "sourceUrl": "https://www.psckjobs.go.ke/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Sign in with your ID or passport number and password"
+      },
+      "help": {
+        "en": "To apply for any advertised job or internship you log into the system using the ID or passport number and the password you created during registration."
+      }
+    },
+    {
+      "id": "advert-details",
+      "section": "application",
+      "required": true,
+      "sourceUrl": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Open Advert Details and note the closing date"
+      },
+      "help": {
+        "en": "The active adverts list shows the advert number, post, job scale, ministry, number of vacancies, years of experience required, advert category, advert date and advert close date. Open Advert Details for what that post asks you to attach."
+      }
+    },
+    {
+      "id": "complete-application",
+      "section": "application",
+      "required": true,
+      "sourceUrl": "https://www.psckjobs.go.ke/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Complete every part before you submit"
+      },
+      "help": {
+        "en": "Personal details, professional and academic qualifications, experience, membership of professional bodies, referees and any other relevant information must all be provided. The commission states that incomplete applications will not be considered."
+      }
+    },
+    {
+      "id": "true-information",
+      "section": "application",
+      "required": true,
+      "sourceUrl": "https://www.psckjobs.go.ke/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Enter only true and accurate information"
+      },
+      "help": {
+        "en": "Section 100(4) of the Public Service Commission Act 2017 provides that a person who gives false or misleading information to the commission is, on conviction, liable to a fine not exceeding Kshs. 200,000 or to imprisonment for up to two years, or both."
+      }
+    },
+    {
+      "id": "advert-limits",
+      "section": "application",
+      "required": true,
+      "sourceUrl": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Check the advert for attachments and file limits"
+      },
+      "help": {
+        "en": "The public portal pages do not publish an accepted file list or upload size that we could verify, so no number is quoted here. Follow the instructions in Advert Details and on the application form for that post."
+      }
+    },
+    {
+      "id": "print-feedback",
+      "section": "after",
+      "required": false,
+      "sourceUrl": "https://www.psckjobs.go.ke/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Print or save your application summary"
+      },
+      "help": {
+        "en": "Applicants are advised to print and keep a copy of the feedback report (application summary) by clicking the Report tab or the Application Summary link on the application menu."
+      }
+    },
+    {
+      "id": "amend-before-closing",
+      "section": "after",
+      "required": false,
+      "sourceUrl": "https://www.psckjobs.go.ke/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Review and amend while the advert is open"
+      },
+      "help": {
+        "en": "The system allows applicants to amend or revisit their application at any time before the advert closure date, so use that window to correct anything you missed."
+      }
+    },
+    {
+      "id": "video-interview",
+      "section": "after",
+      "required": false,
+      "sourceUrl": "https://www.psckjobs.go.ke/OtherDocs/OnlinInterviewsInstructions.pdf",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Read the official online video interview instructions"
+      },
+      "help": {
+        "en": "The commission's instructions ask you to use a smart device with a working front camera and good audio, headphones where possible, the Cisco Webex Meetings app, reliable internet and a lit, quiet room, and to open the address you are given five minutes early, signing in with your ID number, first name and surname."
+      }
+    },
+    {
+      "id": "puio-jobs",
+      "section": "application",
+      "required": false,
+      "sourceUrl": "https://pscims.publicservice.go.ke/puio/",
+      "lastVerified": "2026-12-22",
+      "label": {
+        "en": "Use the separate system for public university jobs"
+      },
+      "help": {
+        "en": "Jobs in public universities and independent offices are applied for on the commission's separate PSCIMS portal, not on the main advertised jobs page."
+      }
+    }
+  ]
+}

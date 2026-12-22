@@ -1,0 +1,224 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua Pepe ya Maombi ya Mafunzo ya Kazi kwa Wahitimu — Tanzania",
+        "description": [
+          "Programu za mafunzo ya kazi kwa wahitimu nchini Tanzania hutoa mafunzo ya mpangilio kwa kipindi maalum na nafasi zake hutangazwa kwa muda maalum. Wahitimu wengi hawana uzoefu mrefu wa kazi, kwa hiyo barua pepe yako inapaswa kuangazia elimu, miradi ya chuo, uzoefu wa kujitolea na motisha yako ya kazi badala ya kujaribu kuwa kama mwazi mwenye miaka mingi ya kazi.",
+          "Mwongozo huu unakupa vichwa vya mada, mwili wa barua pepe, orodha ya nyaraka za kuambatisha na barua ya kufuatilia kwa nafasi za mafunzo ya kazi. Jaza sehemu hapa chini, nakili matokeo na tuma pamoja na CV yako, nakala ya shahada na matokeo ya chuo. Angalia muda wa mwisho wa kuomba na vikomo vya faili kwenye tangazo rasmi."
+        ],
+        "metaTitle": "Barua Pepe ya Maombi ya Mafunzo ya Kazi — Mwongozo wa Tanzania",
+        "metaDescription": "Violezo vya barua pepe za maombi ya mafunzo ya kazi kwa wahitimu Tanzania: vichwa vya mada, mwili wa barua, orodha ya nyaraka na miongozo ya kufuatilia kwa programu za graduate trainee.",
+        "subjectLines": [
+          "OMBI LA KAZI: {position} — {company}",
+          "YAH: OMBI LA KAZI — {position} — {refNumber}",
+          "Maombi ya programu ya mafunzo ya kazi — {position}",
+          "Barua pepe ya maombi — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nNaomba kuombwa nafasi ya {{position}} kwenye programu ya mafunzo ya kazi ya {{company}}, kama iliyotangazwa kwenye {{source}} (kumbukumbu {{refNumber}}). Nina {{qualification}} na nimemaliza masomo yangu bila kupoteza muda, na nimehusika kwenye {{experience}}.\n\nKati ya mafanikio yangu ni {{achievement}}, ambalo linaonyesha uwezo wa kufanya kazi kwenye timu, kujifunza haraka na kukamilisha kazi kwa wakati. Ninaelewa kuwa programu za mafunzo huchanganya mafunzo ya kitaalamu, kufuata miongozo ya taasisi na kupata mafunzo kutoka kwa wataalamu wenye uzoefu.\n\nNimeambatisha CV, nakala ya shahada, matokeo ya chuo na nyaraka nyingine zinazoombwa, kila faili likiwa na jina wazi. Nimezingatia muda wa mwisho wa kuomba na vikomo vya faili vilivyotolewa kwenye tangazo.\n\n{{closing}}\n\nWako mtiifu,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "CV iliyosasishwa, kama PDF",
+            "note": "Weka elimu, miradi ya chuo na uzoefu wa kujitolea kwanza. Angalia kikomo cha ukubwa kwenye tangazo."
+          },
+          {
+            "file": "Nakala ya shahada au cheti cha kumaliza masomo",
+            "note": "Kama bado hujapata shahada, eleza tatarajio ya kumaliza kwenye CV na ambatisha nakala ya matokeo."
+          },
+          {
+            "file": "Matokeo ya chuo (transcript)",
+            "note": "Nakala yenye matokeo yote na muda wa masomo; panga kwa muundo mmoja unaosomeka."
+          },
+          {
+            "file": "Nakala ya kitambulisho na picha ya pasipoti",
+            "note": "Maombi ya Tanzania mara nyingi yanahitaji kitambulisho na picha; angalia tangazo."
+          },
+          {
+            "file": "Vyeti vya ziada vinavyoombwa",
+            "note": "Kama tangazo linaomba cheti cha kompyuta au lugha, ambatisha kama lavyoomba."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Fuatilia baada ya siku 7 hadi 10 au mara moja muda wa mwisho wa kuomba unapopita.",
+            "Tumia barua pepe moja na ueleze kwa sentensi moja kuwa unaomba kuhakiki upokeaji.",
+            "Kama programu imefungwa, omba kuwepo kwenye kumbukumbu kwa mafunzo yajayo."
+          ],
+          "subject": "Kufuatilia ombi la {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nNikufuatilie kuhusu ombi langu la {{position}} lililotumwa kwa {{company}} kupitia {{source}}. Ningeomba kuhakiki kama taarifa zangu zimepokelewa na kama kuna hatua inayofuata, kwa mfano mtihani au mahojiano, ninayopaswa kujitayarisha nayo.\n\nAsante kwa muda wako.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Sina uzoefu wa kazi, niandike nini kwenye barua pepe?",
+            "a": "Tumia elimu, miradi ya chuo, kazi ya kujitolea na majukumu ya chama cha wanafunzi. Eleza jinsi ulivyotumia ujuzi wako kupata matokeo, kwa mfano mradi uliokamilika au ushirikiano wa timu uliozaa matokeo."
+          },
+          {
+            "q": "Ni nyaraka zipi haziwezi kukosekana?",
+            "a": "Tangazo ndilo huorodhesha. Kwa kawaida CV, nakala ya shahada au matokeo, matokeo ya chuo na kitambulisho hujumuishwa; panga kila faili kwa mpangilio unaolingana na orodha ya tangazo."
+          },
+          {
+            "q": "Kikomo cha faili na muda wa mwisho ni vipi?",
+            "a": "Muda wa mwisho hutangazwa na kikomo cha ukubwa hupimwa rasmi kwenye mfumo. Soma tangazo na maelekezo ya jukwaa, kuwa tayari mapema na punguza faili ukiwa nje ya kikomo badala ya kukisia."
+          },
+          {
+            "q": "Lini nifuatilie?",
+            "a": "Baada ya siku 7 hadi 10 bila majibu. Tuma barua pepe fupi kwa anwani ile ile, uwe na namba ya tangazo kwenye kichwa cha mada."
+          }
+        ],
+        "tips": [
+          "Anza kwa elimu na programu uliyoomba; nafasi za mafunzo zinapima uwezo wa kujifunza zaidi ya uzoefu mrefu.",
+          "Taja mradi mmoja wa chuo au kazi ya kujitolea na matokeo yake, badala ya kuorodhesha masomo yote.",
+          "Onyesha uelewa wa programu: mafunzo ya mpangilio, kufuata miongozo na kupata mafunzo kutoka kwa wataalamu.",
+          "Hakikisha muda wa mwisho wa kuomba: tuma barua pepe siku moja au mbili kabla, si dakika za mwisho.",
+          "Panga nakala za vyeti kwenye faili moja inayosomeka na kuwa na majina wazi."
+        ]
+      },
+      "en": {
+        "title": "Graduate Trainee Application Email — Tanzania",
+        "description": [
+          "Graduate trainee programmes in Tanzania run for a set period and open for applications at fixed times. Most applicants have little full-time work experience, so your email should lead with your degree, class project work, voluntary experience and motivation rather than pretending to a long career.",
+          "This guide gives you subject lines, a body suited to trainee applications, an attachment checklist and a follow-up message. Fill in the fields, copy the result and send it with your CV, degree certificate and transcript. Check the closing date and any file limit in the official advert before you send."
+        ],
+        "metaTitle": "Graduate Trainee Application Email Template — Tanzania",
+        "metaDescription": "Graduate trainee application email templates for Tanzania: subject lines, email body, attachment checklist and follow-up guidance for structured training programmes.",
+        "subjectLines": [
+          "APPLICATION: {position} at {company}",
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "Graduate trainee application: {position} (Advert {refNumber})",
+          "Job application email — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI wish to apply for the {{position}} in the {{company}} trainee programme, as advertised on {{source}} (reference {{refNumber}}). I hold {{qualification}} and have been involved in {{experience}}.\n\nOne achievement I can point to is {{achievement}}, which shows teamwork, fast learning and the ability to deliver on time. I understand the programme combines structured training, following organisational procedures and learning directly from experienced staff.\n\nAttached please find my CV, my degree certificate, my transcript and any other document the advert lists, each named clearly. I have noted the closing date and checked the file requirements in the official advert.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Updated CV saved as PDF",
+            "note": "Put education, class projects and voluntary work first. Check the size limit in the advert."
+          },
+          {
+            "file": "Degree certificate or completion letter",
+            "note": "If you have not yet graduated, state your expected completion date in the CV and attach your current results."
+          },
+          {
+            "file": "Academic transcript",
+            "note": "One readable copy showing all results and the period of study."
+          },
+          {
+            "file": "National ID copy and passport-size photo",
+            "note": "Tanzanian applications often ask for both; follow the advert for background and size."
+          },
+          {
+            "file": "Extra certificates requested by the advert",
+            "note": "Attach computer or language certificates only when the advert lists them."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up 7 to 10 days after applying, or once the closing date has passed.",
+            "Send one email and confirm receipt in a single sentence.",
+            "If the programme has closed, ask to be kept on file for the next intake."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am following up on my application for the {{position}} with {{company}}, sent via {{source}}. I would like to confirm that my details were received and whether there is a next stage, such as a test or interview, that I should prepare for.\n\nThank you for your time.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "I have no work experience — what should the email say?",
+            "a": "Use your degree, class projects, voluntary work and student leadership roles. Explain how you applied your skills to a result, for example a completed project or a team deliverable."
+          },
+          {
+            "q": "Which documents are essential?",
+            "a": "The advert decides. Trainee applications usually include a CV, degree certificate or results, a transcript and identification, arranged in the order the advert lists them."
+          },
+          {
+            "q": "What about closing dates and file limits?",
+            "a": "Closing dates are published in the advert and size limits are set on the application system. Apply a day or two early, read the instructions and compress anything over the limit instead of guessing."
+          },
+          {
+            "q": "When should I follow up?",
+            "a": "After 7 to 10 days with no reply. Send one short email to the same address with the advert reference in the subject line."
+          }
+        ],
+        "tips": [
+          "Lead with your degree and the programme you applied for — trainee panels weigh learning ability first.",
+          "Describe one class project or voluntary role and the result it produced instead of listing every subject.",
+          "Show that you understand the programme: structured training, procedures and mentoring by experienced staff.",
+          "Watch the closing date and send a day or two early, not in the final hours.",
+          "Combine certificates into one ordered, readable PDF with clear file names."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Graduate Trainee Application Email — Kenya",
+        "description": [
+          "Graduate trainee programmes in Kenya open at fixed intakes and close on published dates. Recruiters read your email looking for the degree, the class or grade achieved, evidence that you can work in a team and a clear reason for choosing that employer.",
+          "Use the fields below to build a short, confident email, then check the attachment list and follow-up guidance. Programmes usually ask for a CV, degree certificate, transcript and secondary school results, with any upload limit stated on the advert — verify it there rather than assuming."
+        ],
+        "metaTitle": "Graduate Trainee Application Email Template — Kenya",
+        "metaDescription": "Graduate trainee application email templates for Kenya with subject lines, body text, attachment checklist and follow-up advice for structured entry programmes.",
+        "subjectLines": [
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "Application for {position} — {company} — Ref {refNumber}",
+          "Graduate trainee application: {position} (Advert {refNumber})",
+          "Application: {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI wish to apply for the {{position}} in the {{company}} graduate programme, advertised on {{source}} under reference {{refNumber}}. I hold {{qualification}} and have been involved in {{experience}}.\n\nOne achievement I can point to is {{achievement}}, which shows teamwork, quick learning and the ability to deliver to deadline. I understand the programme combines structured training, rotation across teams and coaching from experienced colleagues.\n\nAttached please find my CV, degree certificate, transcript and the documents the advert lists, each named clearly. I have noted the closing date and checked the file requirements against the official advert.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "CV as a PDF, tailored to the programme",
+            "note": "Put education, projects and internships first. Confirm the upload limit on the advert."
+          },
+          {
+            "file": "Degree certificate or graduation confirmation",
+            "note": "State your expected graduation date in the CV if you are still completing the degree."
+          },
+          {
+            "file": "Academic transcript",
+            "note": "One readable copy covering the full period of study."
+          },
+          {
+            "file": "KCSE certificate (if requested)",
+            "note": "Many programmes ask for secondary school grades. Attach it only when the advert lists it."
+          },
+          {
+            "file": "National ID copy (if requested)",
+            "note": "Share identification only when asked, and only the numbers required."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up 7 to 10 days after applying, or just after the closing date if it has passed.",
+            "Keep the reference in the subject line so your email is filed with the application.",
+            "If the intake is closed, ask to be considered for the next one."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am writing to follow up on my application for the {{position}} in the {{company}} programme, submitted under reference {{refNumber}} via {{source}}. I would appreciate confirmation that my documents were received and whether an aptitude test or interview is scheduled.\n\nThank you for your consideration.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "What if I have no full-time experience?",
+            "a": "Use internships, class projects, university clubs and volunteering. Explain what you did and what changed because of it, in one or two lines with a number where you have one."
+          },
+          {
+            "q": "Which documents do programmes usually ask for?",
+            "a": "The advert is the authority. Commonly it is a CV, degree certificate, transcript and KCSE results, arranged as listed; check the advert for any upload size or format rule."
+          },
+          {
+            "q": "Are closing dates strict?",
+            "a": "Programme intakes have published closing dates and late applications are usually not accepted. Send a day or two early and keep proof of submission."
+          },
+          {
+            "q": "When should I follow up?",
+            "a": "After 7 to 10 days, or just after the closing date. One short email on the same thread, quoting the reference, is enough."
+          }
+        ],
+        "tips": [
+          "Open with your degree and the programme name; entry programmes weigh learning ability above experience.",
+          "Describe one project or internship and the result it produced instead of listing every course.",
+          "Show you understand the programme: rotation, structured training and coaching.",
+          "Watch the closing date and submit early with proof of submission.",
+          "Combine certificates into one ordered PDF with names a recruiter can read at a glance."
+        ]
+      }
+    }
+  }
+}

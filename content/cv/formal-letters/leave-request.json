@@ -1,0 +1,367 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua ya Ombi la Likizo Tanzania: Mfano wa Kiswahili kwa Shule na Ofisi",
+        "description": "Barua ya ombi la likizo ni hati rasmi ya kuomba ruhusa ya likizo kwa muda maalum kwa sababu inayoelezwa kwa ufupi. Tanzania, ombi hili hujikita kwenye aina ya likizo, tarehe za kuanza na kumalizia, na mpango wa kuhamisha majukumu. Hapa chini unapata mwongozo kamili, mfano wa barua kwa Kiswahili na vidokezo vya shule na ofisi.",
+        "metaTitle": "Barua ya Ombi la Likizo Tanzania – Mfano na Vidokezo",
+        "metaDescription": "Andika barua ya ombi la likizo Tanzania: aina za likizo, tarehe, hati za nyuma na mfano wa Kiswahili kwa mwalimu mkuu au mkuu wa kitengo. Pakua PDF bure.",
+        "body": [
+          "Barua ya ombi la likizo inatumwa kabla ya likizo kuanza, si baada yake. Lengo lake ni kumwambia mkuu wako kwa maandishi kuwa unataka kuondoka kwa siku fulani, kwa sababu gani na nani atakayekabidhi majukumu yako. Kwa kawaida taasisi hupokea ombi hili kwa mkuu wa kitengo au kwa mwalimu mkuu shuleni, na nakala hutumwa kwenye ofisi ya utumishi ili kumbukumbu ziwe sawa wakati wa malipo ya likizo au ratiba ya kazi.",
+          "Anza barua na kichwa kifupi kama OMBI LA LIKIZO, tarehe kwa muundo wa DD/MM/YYYY na jina la mpokeaji pamoja na cheo na anwani. Kwa barua za Kiswahili, mstari wa kuelekeza unatumia mfumo wa YAH: kwa mkuu wa kitengo au mwalimu mkuu, kisha salamu ya heshima kama Mheshimiwa. Kichwa kinaeleza aina ya likizo mara moja ili mpokeaji asilazimie kusoma barua yote kujua unachoomba.",
+          "Aina za likizo zinazohitajika mara nyingi ni likizo ya mwaka, likizo ya ugonjwa, likizo ya familia na likizo ya kusoma. Kila taasisi ina sera yake ya siku na masharti, kwa hivyo angalia mkataba wako au sera ya shule kabla ya kuandika. Kama likizo inahitaji hati, eleza kwamba utaambatisha hati husika, kwa mfano ripoti ya daktari kwa ugonjwa, badala ya kuandika maelezo ya kibinafsi ya hali yako ya afya.",
+          "Tarehe lazima ziwe wazi: siku ya kuanza, siku ya kumalizia na jumla ya siku zinazoombwa. Eleza pia jinsi utakavyokuondoka kwa majukumu: nani ataendelea na kazi zinazoendelea, kama umepeana mafunzo kwa mwenzangu na kama utapatikana kwa simu kwa dharura. Mpango huu wa kuhamisha majukumu unaonyesha uwajibikaji na hupunguza sintofahamu wakati likizo inapoanza.",
+          "Omba idhini ya maandishi badala ya kutosheka na kusema kimya kimya. Kama taasisi inahitaji hati ya ziada, ambatisha nakala wakati wa kuwasilisha barua na uhifadhi nakala yako yenye uthibitisho wa kupokelewa. Kwa ugonjwa wa ghafla unaouzunguka usiku, tuma barua asubuhi iliyofuata na uwasilishe nakala kwa mkono; hii inaruhusu ofisi kurekodi tarehe sahihi bila kuchanganya siku.",
+          "Makosa yanayojitokeza mara nyingi ni kutuma ombi siku ya kuanza likizo, kuandika tarehe zisizo wazi, kuacha mrithi bila kujulishwa na kutumia barua ya likizo kuelezea malalamiko ya kazi. Barua ya likizo ni ombi, si sauti ya mgogoro. Ika mtakuwa na mzozo wa haki za likizo, andika barua kando ya ombi hili na uulize utumishi kwa heshima ili suala lipate jibu rasmi."
+        ],
+        "faq": [
+          {
+            "q": "Ombi la likizo linawasilishwa kwa nani Tanzania?",
+            "a": "Kwa kawaida huwasilishwa kwa mkuu wa kitengo wako au kwa mwalimu mkuu shuleni, na nakala hutumwa kwenye ofisi ya utumishi. Kwa walimu, ratiba ya shule ndiyo inayoamua nani anapokea barua; angalia mkataba wako na ratiba ya shule kabla ya kuwasilisha."
+          },
+          {
+            "q": "Nini kama likizo inahitaji hati ya daktari?",
+            "a": "Kwa likizo ya ugonjwa, sera ya taasisi yako mara nyingi inahitaji ripoti ya daktari. Ambatisha nakala ya hati husika wakati wa kuwasilisha barua na uhifadhi yako; usieleze kina cha ugonjwa wako katika barua, kisifupi tu cha sababu."
+          },
+          {
+            "q": "Je, naweza kuondoka kwa likizo bila idhini rasmi?",
+            "a": "Ni hatari. Kuondoka bila idhini inaweza kupewa jina la kuondoka bila ruhusa na kuhesabika kinyume na mkataba wako. Kama hali inakuruhusu, tuma ombi mapema, omba majibu ya maandishi na uhifadhi barua yako pamoja na jibu lake."
+          },
+          {
+            "q": "Je, barua ya ombi la likizo inaweza kutumwa kwa barua pepe?",
+            "a": "Ndiyo, hasa kwa likizo zisizopanga kwa muda mrefu. Tuma kwa anwani sahihi ya mkuu wako, weka kichwa wazi na uhifadhi risiti ya kusomwa. Kwa ombi muhimu la muda mrefu, toa nakala ya mkono pia ili kumbukumbu ziwe na uthibitisho wa tarehe."
+          },
+          {
+            "q": "Je, siku za likizo huchukuliwa kwenye mkataba?",
+            "a": "Ndiyo, kwa kawaida siku za likizo zinapangwa na mkataba na sera ya taasisi yako. Kagua maelezo ya likizo kabla ya kuomba ili uweke idadi sahihi ya siku na tarehe zinazolingana na kipindi chako cha kazi."
+          }
+        ],
+        "howTo": {
+          "name": "Jinsi ya kuandika barua ya ombi la likizo kwa hatua",
+          "description": "Hatua tano za kuandika ombi linalopokelewa bila maswali mengi kwa shule au ofisi.",
+          "steps": [
+            {
+              "name": "Andika kichwa na maelezo ya mpokeaji",
+              "text": "Anza na kichwa kifupi kama OMBI LA LIKIZO, tarehe ya leo kwa muundo wa DD/MM/YYYY, jina na cheo cha mpokeaji pamoja na anwani ya taasisi. Kwa Kiswahili tumia mstari wa YAH: kabla ya jina la mkuu wa kitengo."
+            },
+            {
+              "name": "Eleza aina na tarehe za likizo",
+              "text": "Sema wazi aina ya likizo, siku ya kuanza, siku ya kumalizia na jumla ya siku zinazoombwa. Epika maneno kama 'siku chache' bila tarehe, kwani ofisi hahitaji hesabu sahihi kwa ratiba na malipo."
+            },
+            {
+              "name": "Toa sababu fupi na hati zinazohusika",
+              "text": "Andika sababu kwa sentensi moja au mbili bila maelezo ya kibinafsi. Kama sera inahitaji hati, ambatisha nakala ya hati husika na uambie kuwa nakala hiyo imeambatanishwa na barua."
+            },
+            {
+              "name": "Panga mrithi wako wa kazi",
+              "text": "Eleza nani ataendelea na kazi zinazoendelea, kama umepeana mafunzo na kama utapatikana kwa simu kwa dharura. Mpango huu wa kuhamisha majukumu hupunguza usumbufu na hujenga imani kwa mkuu wako."
+            },
+            {
+              "name": "Wasilisha mapema na hifadhi idhini",
+              "text": "Tuma barua kabla ya tarehe ya kuanza, omba majibu ya maandishi na uhifadhi nakala yako yenye uthibitisho wa kupokelewa. Kama hakuna jibu kwa muda unaofaa, fupi kumbusho la heshima likumbushe ofisi."
+            }
+          ]
+        },
+        "sampleLetter": "OMBI LA LIKIZO – {{organization}}\n\n{{greeting}}\n\nNaomba ruhusa ya likizo ya {{leaveType}} kuanzia tarehe {{startDate}} hadi tarehe {{endDate}} katika nafasi yangu ya kazi {{organization}}. Naandika barua hii mapema ili uongozi upate muda wa kupanga majukumu wakati nipo nje ya kazi.\n\nSababu ya likizo ni {{reason}}. Kabla ya tarehe ya kuanza, nitaandika orodha ya majukumu yangu, nikabidhi kazi zinazoendelea kwa mwenzangu wa timu na nikamilishe kazi muhimu zilizoahirishwa. Wakati wa likizo nitapatikana kwa simu kwa dharura, na nitarejea kazini siku inayofuata baada ya {{endDate}}.\n\nNaomba idhini ya maandishi ipelekwe kwenye faili langu la utumishi, na nitawasilisha hati zinazohusika kulingana na sera ya taasisi. Nitashukuru sana kwa kuzingatia ombi hili.\n\nKwa heshima,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Tuma ombi kabla ya likizo kuanza, si siku ya kuanza, ili ofisi ipate muda wa kupanga majukumu yako.",
+          "Weka siku ya kuanza, siku ya kumalizia na jumla ya siku kwa uwazi; tarehe zisizo wazi husababisha kupokelewa tena kwa barua.",
+          "Eleza aina ya likizo na ambatisha hati inayohusika kulingana na sera, bila kuelezea maelezo ya kibinafsi ya afya.",
+          "Panga mrithi wako: orodha ya majukumu, mafunzo kwa mwenzangu na namna ya kukupata kwa dharura.",
+          "Omba idhini ya maandishi na uhifadhi nakala yenye uthibitisho wa kupokelewa; barua pepe pekee haitoshi kwa ombi muhimu.",
+          "Epika kutumia barua ya likizo kuelezea malalamiko ya kazi; suala lolote la haki tanga kwa utumishi kwa barua tofauti."
+        ]
+      },
+      "en": {
+        "title": "Leave Request Letter Tanzania: Format, Sample and Tips",
+        "description": "A leave request letter tells your employer or school, in writing, exactly which leave you are asking for, the dates involved and who will cover your duties. In Tanzania the letter is usually addressed to the head of department or the headmaster, dated DD/MM/YYYY and copied to the personnel office. Use this guide for the structure, a full sample and practical tips.",
+        "metaTitle": "Leave Request Letter Tanzania – Format and Sample",
+        "metaDescription": "Write a leave request letter in Tanzania: correct addressing with YAH:, dates, supporting documents and a full sample for employers and schools. Download a free PDF.",
+        "body": [
+          "A leave request letter is not a casual message; it is a dated record that your employer or school will keep with your personnel file. Sending it before the leave begins allows the institution to plan around your absence, arrange cover for your classes or duties and process your leave pay correctly. A verbal request is easily forgotten, and when the date arrives nobody can prove what was agreed, so always follow up your conversation with a written letter.",
+          "Open with a short subject line such as LEAVE REQUEST or LEAVE APPLICATION, then the date in the Tanzanian format DD/MM/YYYY, the name and title of the recipient and the institution's address. Tanzanian letters commonly use the YAH: line to address the head of department or the headmaster before the respectful greeting. Keeping the subject line specific means the recipient knows what the letter contains before reading a single paragraph.",
+          "State the type of leave, the first day, the last day and the total number of days requested. Annual leave, sick leave, compassionate leave and study leave are all handled differently, and each institution applies its own policy, so check your contract or staff handbook before you write the figures. If your leave requires a certificate, mention that you have attached it rather than explaining personal medical details in the body of the letter.",
+          "Explain how your work will be kept moving. Name the colleague who will handle your ongoing duties, confirm that you have handed over files and pending tasks, and say whether you can be reached by phone in an emergency. In schools this may also mean confirming that your classes have been reassigned for the period. A clear handover plan is often the difference between a letter that is approved immediately and one that comes back with questions.",
+          "Ask for written approval and keep proof. Deliver a copy to the recipient's office, request a stamp or an acknowledgement of receipt, and keep your copy with that acknowledgement attached. For urgent or unforeseen leave, send the letter by email the same morning and hand in a printed copy as soon as you are able, so the recorded date matches the day you actually left.",
+          "Avoid the common mistakes: asking on the day you want to start, leaving the dates vague, saying nothing about cover, or using the leave letter to raise a grievance. A leave request should fit on one page and answer four questions — what leave, which dates, why briefly, and how your duties are covered. Anything beyond that belongs in a separate conversation or a separate letter to the personnel office."
+        ],
+        "faq": [
+          {
+            "q": "Who should receive a leave request letter in Tanzania?",
+            "a": "Address it to your head of department or, in a school, to the headmaster, with a copy to the personnel or human resources office. Teachers should also follow their school's staff regulations for routing letters, since internal procedures vary between government, private and faith-based schools."
+          },
+          {
+            "q": "Do I need a medical certificate for sick leave?",
+            "a": "Most institutions ask for a medical certificate when sick leave covers more than a day or two. Attach a copy to the letter, keep the original for yourself, and keep the body of the letter brief — the certificate, not your personal story, is the evidence being evaluated."
+          },
+          {
+            "q": "Can I take leave before the letter is approved?",
+            "a": "Not safely. Starting leave without approval can be treated as absence without permission under your contract. If the situation is urgent, speak to your supervisor, send the letter immediately and ask for an email or written confirmation before you stop reporting for duty."
+          },
+          {
+            "q": "Is an emailed leave request enough?",
+            "a": "For planned leave it is usually accepted, provided it goes to the right address with a clear subject line and you keep the read receipt. For long or sensitive leave, hand in a signed copy as well so the file carries your signature and an acknowledgement of the date."
+          },
+          {
+            "q": "How many days of leave am I entitled to?",
+            "a": "Entitlement depends on your contract and the institution's leave policy rather than on a single rule, so check your appointment letter or staff handbook before writing the request and quote the correct number of days for your situation."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a leave request letter step by step",
+          "description": "Five steps for a letter that is approved without a round of follow-up questions.",
+          "steps": [
+            {
+              "name": "Set up the heading correctly",
+              "text": "Write a clear subject line such as LEAVE REQUEST, today's date in DD/MM/YYYY format, and the recipient's name, title and institution address. Use the YAH: addressing line where local practice expects it, followed by a respectful greeting."
+            },
+            {
+              "name": "State leave type and exact dates",
+              "text": "Name the leave type, the first day, the last day and the total number of days. Vague wording such as a few days forces the office to write back and ask for the same information, which delays the approval you are waiting for."
+            },
+            {
+              "name": "Give a short reason and attach evidence",
+              "text": "Explain the reason in one or two professional sentences. If policy requires a certificate or supporting document, say that it is attached rather than describing personal circumstances in detail in the letter itself."
+            },
+            {
+              "name": "Show how your duties will be covered",
+              "text": "Name the colleague taking over, confirm that files and pending tasks have been handed over, and say how you can be reached in an emergency. In a school, mention the arrangement for your classes during the absence."
+            },
+            {
+              "name": "Request approval in writing and keep proof",
+              "text": "Ask for written approval, keep your copy with an acknowledgement of receipt, and follow up politely if no answer arrives in reasonable time. Proof of the request protects your leave record and your leave pay later."
+            }
+          ]
+        },
+        "sampleLetter": "LEAVE REQUEST – {{organization}}\n\n{{greeting}}\n\nI am writing to request {{leaveType}} from {{startDate}} to {{endDate}} in my position at {{organization}}. I am submitting this in good time so that my supervisor can arrange cover before I stop reporting for duty.\n\nThe reason for the request is {{reason}}. Before the start date I will hand over my current files, brief the colleague covering my duties and complete the outstanding tasks already in progress. During the leave I can be reached by phone for genuine emergencies, and I will report back for duty the day after {{endDate}}.\n\nI would appreciate your approval in writing so that it can be placed on my personnel record, and I will attach any document required by the institution's leave policy. Thank you for considering this request.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Send the letter before the leave starts, not on the first day, so cover can be arranged in time.",
+          "Give the first day, the last day and the total number of days; vague dates usually trigger a request for more information.",
+          "Name the leave type exactly as your contract or staff handbook names it, and attach any certificate the policy requires.",
+          "Offer a handover: files, pending tasks and a contact number for emergencies show that the absence has been planned.",
+          "Ask for approval in writing and keep your copy with an acknowledgement of receipt, not just a forwarded email.",
+          "Keep the letter to one page and separate any workplace grievance from the leave request itself."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Leave Request Letter Kenya: Format for Schools and Employers",
+        "description": "A leave request letter in Kenya is a short written application for permission to be away from work or school for specified dates. It goes to your head of department, headteacher or human resources officer, states the type of leave and the cover arrangements, and is supported by documents where policy requires them. This guide covers the structure, a sample and the details Kenyan employers look for.",
+        "metaTitle": "Leave Request Letter Kenya – Sample and Format",
+        "metaDescription": "Write a leave request letter in Kenya for a school or employer: addressing, dates, supporting documents, cover arrangements and an editable sample.",
+        "body": [
+          "In Kenya a leave request is the formal step between telling your supervisor you need time off and actually being away from duty. Employers and schools keep the letter on file because it supports leave records, payroll and, later, any question about why a day was not worked. Handwritten letters are still common in schools, while offices usually accept a printed or emailed application with the same structure.",
+          "Address the letter to the person who approves leave in your institution — the head of department, the headteacher, the principal or the human resources officer — and include your own name, position and staff or admission number where the institution uses them. Subject lines such as APPLICATION FOR LEAVE keep the letter easy to file, and a date in DD/MM/YYYY format matches Kenyan administrative practice.",
+          "The body must answer four questions: which type of leave, which dates, why in a sentence or two, and how your work or classes will be handled while you are away. Kenyan schools and employers distinguish between annual leave, sick leave, compassionate or bereavement leave and maternity or paternity leave, each with its own notice and documentation rules, so confirm the category in your contract or the institution's HR policy before you write.",
+          "Supporting documents matter. Sick leave beyond a short period normally requires a medical report from a registered practitioner, while compassionate leave may require a notice of bereavement. Mention in your letter that the document is attached, keep the original safe and make sure the copy you submit is legible — an unreadable attachment is one of the most common reasons a request comes back incomplete.",
+          "Cover arrangements show professionalism. State who will handle your duties, confirm that you have handed over records, lesson plans, keys or registers as applicable, and give a phone number where you can be reached in a genuine emergency. Teachers should also confirm how their classes will be covered for the period, since timetable clashes are the usual reason a headteacher delays approval.",
+          "Close by asking for approval in writing and by thanking the recipient. Deliver the letter early enough for a response, keep a copy with any acknowledgement, and follow up in person if nothing is said after a few working days. Do not use the leave application to raise unrelated grievances; write separately to the personnel office so that both letters can be processed properly."
+        ],
+        "faq": [
+          {
+            "q": "Who approves a leave request in a Kenyan school?",
+            "a": "The headteacher or deputy headteacher usually approves leave for teaching and support staff, after the head of department or supervisor has confirmed the cover arrangement. Always follow the staff code or school administration's routing for letters so your application reaches the right desk."
+          },
+          {
+            "q": "What document should accompany sick leave?",
+            "a": "For leave longer than a day or two, attach a medical report or certificate from a registered medical practitioner and keep the original for yourself. State in the letter that the report is attached so the file shows the evidence was submitted with the application."
+          },
+          {
+            "q": "How early should I submit the letter?",
+            "a": "For planned leave, submit it as early as your institution's policy allows and at least long enough for cover to be arranged. Last-minute requests are still possible for emergencies, but the letter should be sent the same day and followed by a printed copy."
+          },
+          {
+            "q": "Can I apply for leave by email?",
+            "a": "Many Kenyan offices accept leave by email with a clear subject line and an attachment, while schools often still expect a signed hard copy. Send to the approver with HR copied, keep the read receipt, and submit the signed copy if the institution requires one."
+          },
+          {
+            "q": "Does annual leave expire if I do not use it?",
+            "a": "Carry-over and expiry rules come from your contract and the employer's leave policy rather than one national rule. Check the policy before the end of the year, apply in writing for the dates you want, and keep the approval with your records."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a Kenyan leave request letter",
+          "description": "Five steps from heading to acknowledgement, tailored to schools and employers.",
+          "steps": [
+            {
+              "name": "Identify the approver and your details",
+              "text": "Write to the head of department, headteacher, principal or HR officer who approves leave, and include your name, position and staff number where used. Add a subject line such as APPLICATION FOR LEAVE and today's date in DD/MM/YYYY."
+            },
+            {
+              "name": "Specify leave type and dates",
+              "text": "Name the leave category exactly as your contract or HR policy names it, then give the first day, the last day and the total days. Matching policy terminology avoids the letter being returned for clarification."
+            },
+            {
+              "name": "Give the reason briefly and attach proof",
+              "text": "Explain the reason in one or two sentences and list any attached document, such as a medical report or bereavement notice. Avoid long personal explanations; the supporting document carries the detail."
+            },
+            {
+              "name": "Confirm cover for your duties",
+              "text": "Say who takes over your duties, confirm that registers, records or lesson plans have been handed over, and give an emergency contact number. Teachers should state how classes will be covered during the absence."
+            },
+            {
+              "name": "Request approval and keep your copy",
+              "text": "Ask for written approval, submit the letter in good time and keep a copy with any stamp, signature or read receipt. Follow up politely if no decision has been communicated within a reasonable period."
+            }
+          ]
+        },
+        "sampleLetter": "APPLICATION FOR LEAVE – {{organization}}\n\n{{greeting}}\n\nI wish to apply for {{leaveType}} from {{startDate}} to {{endDate}}. I am submitting the application early so that cover can be arranged for my duties before I begin the leave.\n\nThe reason for the request is {{reason}}. I have handed over my current records and outstanding tasks to the colleague covering my position, and I will confirm the arrangements again before I leave. During the leave I will be reachable by phone for genuine emergencies, and I will resume duty the day after {{endDate}}.\n\nThe documents required by the institution's leave policy are attached for your reference. I would be grateful for your written approval so that the leave can be recorded on my file.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Address the letter to the officer who actually approves leave and copy in human resources where your institution expects it.",
+          "Use the leave category named in your contract or HR policy so the application is filed against the right record.",
+          "Give first day, last day and total days, and check them against your remaining leave balance before submitting.",
+          "Attach the medical report or other evidence and mention the attachment in the letter; keep the original yourself.",
+          "Confirm cover for duties or classes with a named colleague and an emergency contact number.",
+          "Submit early, keep a copy with acknowledgement, and raise any unrelated grievance in a separate letter."
+        ]
+      }
+    },
+    "ug": {
+      "en": {
+        "title": "Leave Application Letter Uganda: Format for Employers and Schools",
+        "description": "A leave application in Uganda requests permission to be away for stated dates and states how your duties or classes will be covered. It goes to your supervisor, headteacher or human resources officer, is dated DD/MM/YYYY and is supported by documents where policy requires them. This guide covers structure, notice and a full sample.",
+        "metaTitle": "Leave Application Letter Uganda – Sample",
+        "metaDescription": "Write a leave application letter in Uganda: leave type, dates, cover arrangements, supporting documents and a complete sample for employers and schools.",
+        "body": [
+          "A leave application converts a conversation into a record. Employers and schools in Uganda keep the letter because it supports leave balances, payroll and the attendance register, and because it shows who approved an absence and when. Submit it before the leave begins, follow the route your institution sets out, and keep a copy with any written approval you receive.",
+          "Address the letter to the officer who approves leave — your supervisor, the headteacher or human resources — and date it in DD/MM/YYYY. Use a subject such as APPLICATION FOR LEAVE, state your name, position or class responsibility and your staff number where used. A precise subject and complete identification mean the application is routed correctly on arrival.",
+          "Name the leave category as your contract or HR policy names it: annual leave, sick leave, compassionate leave, maternity or paternity leave or study leave. Give the first day, the last day and the total number of days. Matching policy terminology avoids the application being returned for clarification, and exact dates let the office record the absence correctly.",
+          "Give the reason briefly and attach the evidence the policy requires — a medical report for illness, a notice for a bereavement — mentioning the attachment in the letter. Keep personal detail out of the body; the document carries the detail, and the letter stays professional. For schools, also confirm how your classes will be covered and who will handle marking during the period.",
+          "Show that your work is covered. Name the colleague taking over, confirm that files, keys and pending tasks are handed over, and give an emergency contact number. A clear cover plan is often the deciding factor in how quickly a request is approved, because it tells the supervisor that the absence has been planned rather than merely announced.",
+          "Close by asking for written approval and thanking the recipient. Keep your copy with an acknowledgement, follow up politely if no decision arrives in reasonable time, and notify the institution immediately if the dates change. Do not begin leave before approval; starting first and regularising afterwards is treated as absence without permission in many institutions."
+        ],
+        "faq": [
+          {
+            "q": "Who approves a leave application in Uganda?",
+            "a": "Your immediate supervisor or human resources for most employers, and the headteacher in schools, following your institution's procedure. Use the stated channel so the application reaches the officer who can approve it."
+          },
+          {
+            "q": "How much notice should I give?",
+            "a": "As much as your policy allows for planned leave, so cover can be arranged. For emergencies, telephone your supervisor and send the letter the same day or the next morning with accurate dates."
+          },
+          {
+            "q": "Which documents should I attach?",
+            "a": "Policy decides — a medical report for sick leave, a bereavement notice or a course invitation for study leave. Mention the attachment in the letter, keep the original and check with HR if you are unsure."
+          },
+          {
+            "q": "Can I take leave before approval?",
+            "a": "Not safely. Starting before approval can be treated as absence without permission. If the situation is urgent, speak to your supervisor first, send the written application immediately and ask for confirmation."
+          },
+          {
+            "q": "What if my dates change after approval?",
+            "a": "Send an updated application with the revised dates and ask for written confirmation before the change takes effect. Keeping approvals matched to actual dates protects your leave record and payroll."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a leave application",
+          "description": "Five steps for an application approved without a round of questions.",
+          "steps": [
+            {
+              "name": "Write to the approving officer",
+              "text": "Address your supervisor, headteacher or human resources, use a subject such as APPLICATION FOR LEAVE, date it in DD/MM/YYYY and include your position and staff number where used."
+            },
+            {
+              "name": "Name the leave category and dates",
+              "text": "Use the category named in your contract, then give the first day, the last day and total days so the office records the absence correctly the first time."
+            },
+            {
+              "name": "Explain briefly and attach evidence",
+              "text": "Give a one or two sentence reason and list the attached document where policy requires one, keeping personal detail out of the letter body."
+            },
+            {
+              "name": "Confirm cover for duties or classes",
+              "text": "Name the colleague taking over, confirm that files and pending tasks are handed over, state how classes or marking will be covered and give an emergency contact number."
+            },
+            {
+              "name": "Request approval in writing",
+              "text": "Ask for written approval, keep your copy with an acknowledgement, follow up politely if no decision arrives, and send a revised application if your dates change."
+            }
+          ]
+        },
+        "sampleLetter": "APPLICATION FOR LEAVE – {{organization}}\n\n{{greeting}}\n\nI wish to apply for {{leaveType}} from {{startDate}} to {{endDate}}, a total of the days indicated. I am submitting the application in good time so that cover can be arranged before I begin the leave.\n\nThe reason for the request is {{reason}}. I will hand over my current files and outstanding tasks to the colleague nominated to cover my duties, and I will confirm the arrangements again before I leave. I can be reached on the emergency number below if something urgent arises.\n\nThe document required by our leave policy is attached. I would appreciate your written approval so that the leave can be recorded on my file, and I will notify you immediately should the dates change.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Submit the application before the leave starts, using the channel your institution specifies.",
+          "Use the leave category named in your contract and give first day, last day and total days.",
+          "Attach the required document and mention it in the letter rather than describing personal detail.",
+          "Name the colleague covering your duties, confirm handover and provide an emergency contact number.",
+          "Ask for written approval and keep your copy with any acknowledgement of receipt.",
+          "Send a revised application before any change in dates instead of starting leave informally."
+        ]
+      }
+    },
+    "rw": {
+      "fr": {
+        "title": "Demande de congé au Rwanda : modèle pour employeurs et écoles",
+        "description": "Une demande de congé au Rwanda sollicite par écrit une autorisation d'absence pour des dates précises et indique la prise en charge de vos tâches ou classes. Elle s'adresse à votre supérieur, au directeur d'école ou aux ressources humaines, est datée JJ/MM/AAAA et accompagnée des pièces exigées. Ce guide présente la structure et un modèle complet.",
+        "metaTitle": "Demande de congé Rwanda – modèle",
+        "metaDescription": "Rédiger une demande de congé au Rwanda : type de congé, dates, remplacement, pièces justificatives et modèle complet pour employeurs et écoles.",
+        "body": [
+          "Une demande de congé transforme une discussion en trace écrite. Les employeurs et écoles rwandais conservent ce document car il justifie les soldes de congés, la paie et le registre de présence, et il montre qui a autorisé l'absence et à quelle date. Remettez-le avant le début du congé, suivez le circuit prévu par l'établissement et gardez une copie avec l'autorisation écrite reçue.",
+          "Adressez la lettre à l'agent qui approuve les congés — votre supérieur, le directeur d'école ou les ressources humaines — et datez-la au format JJ/MM/AAAA. Utilisez un objet clair comme DEMANDE DE CONGE, indiquez votre nom, votre poste et votre matricule. Un objet précis permet un classement immédiat du dossier.",
+          "Nommez la catégorie de congé telle que votre contrat ou le règlement l'appelle : congé annuel, congé de maladie, congé de deuil, congé de maternité ou de paternité ou congé de formation. Donnez le premier jour, le dernier jour et le nombre total de jours. Les intitulés exacts évitent un renvoi de la demande pour complément d'information.",
+          "Donnez le motif en bref et joignez la pièce exigée par le règlement — certificat médical, avis de décès — en le mentionnant dans la lettre. Évitez les détails personnels dans le corps du courrier : la pièce porte le détail. Dans une école, confirmez également la prise en charge des classes et des évaluations pendant l'absence.",
+          "Montrez que le travail est assuré : nommez le collègue qui vous remplace, confirmez la remise des dossiers, clés et tâches en cours, et donnez un numéro d'urgence. Un plan de remplacement clé est souvent déterminant pour l'approbation, car il prouve que l'absence est organisée et non simplement annoncée.",
+          "Concluez par une demande d'autorisation écrite et un remerciement. Conservez votre copie avec l'accusé de réception, relancez poliment si aucune décision n'arrive dans un délai raisonnable et prévenez immédiatement si les dates changent. Ne commencez pas le congé avant l'approbation : partir d'abord et régulariser ensuite est souvent traité comme une absence non autorisée."
+        ],
+        "faq": [
+          {
+            "q": "Qui approuve une demande de congé au Rwanda ?",
+            "a": "Votre supérieur hiérarchique ou les ressources humaines pour la plupart des employeurs, et le directeur d'école pour les établissements scolaires, en suivant la procédure interne. Utilisez le canal prévu pour que la demande atteigne le bon décideur."
+          },
+          {
+            "q": "Quel délai d'anticipation faut-il respecter ?",
+            "a": "Le plus grand possible pour un congé planifié, afin d'organiser le remplacement. En cas d'urgence, appelez votre supérieur et envoyez le courrier le jour même ou le lendemain matin avec des dates exactes."
+          },
+          {
+            "q": "Quelles pièces joindre ?",
+            "a": "Le règlement le précise : certificat médical pour la maladie, avis de décès ou convocation de formation. Mentionnez la pièce jointe dans la lettre, gardez l'original et vérifiez auprès des ressources humaines en cas de doute."
+          },
+          {
+            "q": "Puis-je partir avant l'approbation ?",
+            "a": "C'est risqué. Une absence avant autorisation peut être traitée comme une absence non autorisée. Parlez-en d'abord à votre supérieur, envoyez la demande immédiatement et demandez une confirmation."
+          },
+          {
+            "q": "Que faire si mes dates changent après approbation ?",
+            "a": "Envoyez une demande mise à jour avec les nouvelles dates et demandez une confirmation écrite avant l'application du changement, afin que l'autorisation corresponde toujours aux dates réelles."
+          }
+        ],
+        "howTo": {
+          "name": "Comment rédiger une demande de congé",
+          "description": "Cinq étapes pour une demande approuvée sans aller-retour.",
+          "steps": [
+            {
+              "name": "Écrivez à l'agent compétent",
+              "text": "Adressez la lettre à votre supérieur, au directeur d'école ou aux ressources humaines, avec un objet comme DEMANDE DE CONGÉ, la date du jour au format JJ/MM/AAAA et votre matricule."
+            },
+            {
+              "name": "Indiquez la catégorie et les dates",
+              "text": "Utilisez l'intitulé prévu par votre contrat, puis donnez le premier jour, le dernier jour et le nombre total de jours pour un enregistrement correct de l'absence."
+            },
+            {
+              "name": "Expliquez brièvement et joignez la pièce",
+              "text": "Donnez le motif en une ou deux phrases et mentionnez la pièce jointe exigée, sans exposer de détails personnels dans le corps de la lettre."
+            },
+            {
+              "name": "Confirmez le remplacement",
+              "text": "Nommez le collègue qui vous remplace, confirmez la remise des dossiers et des tâches, précisez la prise en charge des classes et donnez un numéro d'urgence."
+            },
+            {
+              "name": "Demandez l'autorisation écrite",
+              "text": "Demandez une approbation écrite, gardez votre copie avec l'accusé de réception, relancez poliment si aucune décision n'arrive et envoyez une demande mise à jour si les dates changent."
+            }
+          ]
+        },
+        "sampleLetter": "DEMANDE DE CONGÉ – {{organization}}\n\n{{greeting}}\n\nJe sollicite par la présente {{leaveType}} du {{startDate}} au {{endDate}}. Je soumets cette demande en temps utile pour que le remplacement soit organisé avant le début de l'absence.\n\nLe motif de la demande est {{reason}}. Je remettrai mes dossiers et tâches en cours au collègue chargé de me remplacer et je confirmerai à nouveau les arrangements avant mon départ. Je reste joignable au numéro d'urgence indiqué ci-dessous.\n\nLa pièce exigée par notre règlement est jointe. Je vous saurais gré de bien vouloir m'accorder une autorisation écrite afin que le congé soit porté à mon dossier, et je vous informerai immédiatement en cas de changement de dates.\n\nVeuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Remettez la demande avant le début du congé en suivant le canal prévu par l'établissement.",
+          "Utilisez la catégorie de congé prévue au contrat et donnez premier jour, dernier jour et total des jours.",
+          "Joignez la pièce exigée et mentionnez-la dans la lettre sans détails personnels.",
+          "Nommez le remplaçant, confirmez la remisation des dossiers et donnez un numéro d'urgence.",
+          "Demandez une autorisation écrite et gardez votre copie avec l'accusé de réception.",
+          "Envoyez une demande mise à jour avant tout changement de dates plutôt que de partir sans formaliser."
+        ]
+      }
+    }
+  }
+}

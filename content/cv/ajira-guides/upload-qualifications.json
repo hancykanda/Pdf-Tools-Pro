@@ -1,0 +1,114 @@
+{
+  "slug": "upload-qualifications",
+  "status": "draft",
+  "steps": [
+    {
+      "title": "Panga nyaraka zako kabla ya kupakia",
+      "text": "Kusanya nyaraka zinazohitajwa: CV, vyeti vya taasisi, vyeti vya taifa na leseni zozote zinazoombwa na nafasi husika. Fungua kila nyaraka peke yake na uhakiki kuwa jina lako, matokeo na tarihe zinapasika kusomwa. Kila nyaraka iwe safi, kamili na isiwe na ukurasa mmoja tu wa kwanza ukikatika. Tengeneza orodha fupi ya faili unazotarajia kupakia ili usipoteze muda kutafuta wakati wa maombi yanaisha.",
+      "image": "/cv/guides/upload-qualifications/01-prepare-documents.png"
+    },
+    {
+      "title": "Piga picha na uzipate kama PDF",
+      "text": "Kama nyaraka zako ni karatasi, piga picha zenye mwanga wa kutosha, zeny uso mmoja na bila kivuli, kisha zibadilishe kuwa PDF. Kila faili liwe msingi moja (portrait) na lisikatwe pembeni. PDF ndiyo fomati inayopendelewa kwa sababu inalicha herufi na kuratibu, na inafanya msomaji kuona picha yako ile ile kwenye kifaa chochote. Epuka kuchanganya nyaraka nyingi kwenye faili moja kama fomu ina sehemu tofauti kwa kila cheti.",
+      "image": "/cv/guides/upload-qualifications/02-scan-to-pdf.png"
+    },
+    {
+      "title": "Angalia ukubwa wa faili kabla ya kupakia",
+      "text": "Fungua kila faili na angalia ukubwa wake kwenye sifa (properties) au kwenye orodha ya faili. Ikiwa faili ni kubwa zaidi ya kikomo kinachoonyeshwa na portal, punguza ubora wa picha au piga upya hadi faili lingepokeleka. Ukubwa wa kikomo hubadilika, kwa hivyo angalia ujumbe wa portal badala ya kufuata nambari uliyosikia hapo awali. Faili ndogo hupakia haraka zaidi na hupunguza hatari ya kusimama katikati.",
+      "image": "/cv/guides/upload-qualifications/03-check-file-size.png"
+    },
+    {
+      "title": "Ingia kwenye akaunti yako na nenda kwenye sehemu ya nyaraka",
+      "text": "Ingia kwenye Ajira Portal na uende kwenye wasifu wako au sehemu inayoitwa My Documents, My Profile au Upload Documents. Tafuta kipengele cha kupakia nyaraka za taasisi. Kama huna hakika, anza kwenye wasifu wako kwa sababu sehemu hiyo ndiyo hupokea nyaraka zinazohusiana na maombi yako. Kumbuka: usiwe nenosiri lako kwenye kivinjari cha kawaida cha mtu mwingine.",
+      "image": "/cv/guides/upload-qualifications/04-open-my-documents.png"
+    },
+    {
+      "title": "Chagua kundi sahihi kisha pakia faili",
+      "text": "Kwenye orodha ya aina za nyaraka, chagua kundi sahihi kwa kila faili: CV kwa CV, cheti cha taasisi kwa cheti, leseni kwa leseni. Kisha bonyeza Choose file au Browse, chagua faili sahihi kutoka kwenye kifaa chako na uongoze. Hakikisha jina la faili linaonyesha kitu kama 'CV-2026.pdf' ili kujua ulichopakia. Usibadilishe faili wakati wa kupakia na usifunge ukurasa hadi uthibitisho wa mafanikio waonyeshwe.",
+      "image": "/cv/guides/upload-qualifications/05-select-category-upload.png"
+    },
+    {
+      "title": "Thibitisha kuwa faili limepakia",
+      "text": "Baada ya kupakia, angalia orodha ya faili zilizopo na uhakiki kuwa kila faili linaonekana na kundi lake ni sahihi. Pakua au fungua faili lililopakuliwa kwa muda mfupi ili kuhakikisha kuwa halijapotoshwa. Kama faili halionekani au linaonyesha hitilafu, pakia tena badala ya kuacha — nafasi nyingi hazipokelewi bila nyaraka zote. Andika muda uliopakia kwa ajili ya kumbukumbu yako mwenyewe.",
+      "image": "/cv/guides/upload-qualifications/06-confirm-upload.png"
+    }
+  ],
+  "localized": {
+    "sw": {
+      "title": "Jinsi ya kupakia vyeti na nyaraka kwenye Ajira Portal",
+      "description": "Hatua kwa hatua za Kiswahili za kupakia CV, vyeti na leseni kwenye Ajira Portal, pamoja na vidokezo vya PDF, ukubwa wa faili na uthibitisho.",
+      "intro": "Nyaraka zako ndizo zinazothibitisha una sifa za nafasi unaombaga. Mwongozo huu unaonyesha jinsi ya kuandaa nyaraka, kuzipige picha au kuzipanga kama PDF, kuzipakia kwenye kundi sahihi na kuhakikisha zimepokelewa. Kabla ya kuanza, angalia mahitaji ya nafasi husika ili ujue nyaraka zipi haswa zinazohitajika, kwa sababu kila nafasi ina orodha yake.",
+      "tips": [
+        "Pakia mapema, si siku ya mwisho ya maombi — portal nyingi zinazimwa kwa mshtuko wakati wa mwisho.",
+        "Kila faili liwe na jina lako wazi na muda wa kutolewa kwa cheti, ili msomaji apate haraka.",
+        "Usipakishe nyaraka zisizoombwa; nyaraka nyingi zisizohusiana zinaweza kupoteza fursa yako kwenye uchunguzi.",
+        "Hifadhi nakala ya faili uliyopakia kwenye kifaa chako — utaihitaji ikiwa kulitokea hitilafu."
+      ],
+      "faqs": [
+        {
+          "q": "Kipi kizuri zaidi, PDF au picha za JPEG?",
+          "a": "PDF ndiyo inayopendelewa kwa nyaraka maombi: inalicha herufi, inadumisha mpangilio na inafanya faili liwe dogo. Tumia JPEG tu pale fomu inapoomba picha ya wasifu kwa wazi."
+        },
+        {
+          "q": "Nimepaki faili sahihi, lakini halionekani kwenye orodha. Nifanye nini?",
+          "a": "Angalia ujumbe wa hitilafu, uhakiki kundi lililochaguliwa na jaribu kupakia tena. Kama hitilafu inaendelea, pakua nakala ya faili lako, angalia ukubwa wake na uhakiki kuwa halijaharibika, kisha upakie upya."
+        },
+        {
+          "q": "Naweza kupakia nyaraka nyingi kwenye faili moja?",
+          "a": "Epuka. Kila cheti au CV lifike kwenye kundi lake na faili lake, kwa sababu sehemu za portal hupakua faili moja kwa wakati mmoja na kuchanganya nyaraka kunafanya msomaji asione kila kitu."
+        }
+      ]
+    },
+    "en": {
+      "title": "How to upload certificates and documents on Ajira Portal",
+      "description": "Step-by-step English guide to uploading your CV, certificates and licences to Ajira Portal, with PDF, file size and confirmation tips.",
+      "intro": "Your documents are what prove you qualify for the post you are applying for. This guide shows you how to prepare them, scan or combine them into PDFs, upload each one in the right category and confirm it was accepted. Before you start, read the requirements of the specific advert so you know exactly which documents are needed, because every vacancy has its own list.",
+      "steps": [
+        {
+          "title": "Gather your documents first",
+          "text": "Collect what the advert asks for: your CV, institutional certificates, national examination results and any licences listed for the post. Open each document on its own and check that your name, results and dates are legible. Every document should be complete, clean and not cut off after the first page. Make a short list of the files you intend to upload so you are not searching when the deadline is close."
+        },
+        {
+          "title": "Scan or photograph them as PDF",
+          "text": "If your documents are on paper, photograph them in good light, square on, with no shadow, and convert them to PDF. Keep each file in portrait orientation with nothing trimmed at the edges. PDF is preferred because it keeps text crisp, preserves the layout and reads identically on any device. Avoid merging several certificates into one file when the form has a separate slot for each."
+        },
+        {
+          "title": "Check the file size before uploading",
+          "text": "Open each file and look at its size in the file properties or list. If a file is larger than the limit shown by the portal, reduce the image quality or re-scan at a lower resolution until it fits. The limit can change, so trust the message shown on the portal rather than a number you heard elsewhere. Smaller files upload faster and are less likely to fail halfway."
+        },
+        {
+          "title": "Sign in and open the documents section",
+          "text": "Sign in to Ajira Portal and go to your profile or the section named My Documents, My Profile or Upload Documents. Look for the area that accepts application documents. If you are unsure, start from your profile, because that is usually where application-related documents live. Remember: never sign in on someone else's ordinary browser and leave your session open."
+        },
+        {
+          "title": "Pick the right category, then upload the file",
+          "text": "In the document type list, choose the correct category for each file: CV under CV, institutional certificate under certificates, licence under licences. Then click Choose file or Browse, select the right file from your device and confirm. Use a file name such as 'CV-2026.pdf' so you know what you uploaded. Do not change files while uploading and do not close the page until success is shown."
+        },
+        {
+          "title": "Confirm that the file was accepted",
+          "text": "After uploading, check the list of stored files and verify that each one appears under the right category. Open or preview the uploaded file briefly to make sure it was not corrupted. If a file is missing or shows an error, upload it again rather than leaving it — most vacancies are not processed without the full set of documents. Note the upload time for your own records."
+        }
+      ],
+      "tips": [
+        "Upload early, not on the final day of applications — portals often slow down at the last minute.",
+        "Give every file a clear name and date so a reviewer can identify it quickly.",
+        "Do not upload documents that were not requested; unrelated files can distract from your real qualifications.",
+        "Keep a copy of each uploaded file on your device — you will need it if something goes wrong."
+      ],
+      "faqs": [
+        {
+          "q": "PDF or JPEG — which is better?",
+          "a": "PDF is preferred for application documents: it keeps text sharp, preserves layout and stays small. Use JPEG only when the form explicitly asks for a plain profile photo."
+        },
+        {
+          "q": "I uploaded the correct file but it is not in the list. What now?",
+          "a": "Check the error message, confirm the category you selected and try the upload again. If the error persists, download your copy, check its size and confirm it is not damaged, then upload it once more."
+        },
+        {
+          "q": "Can I put several documents in one file?",
+          "a": "Avoid it. Each certificate and your CV should have their own file in the right category, because portal sections download one file at a time and merged documents hide what a reviewer needs to see."
+        }
+      ]
+    }
+  }
+}

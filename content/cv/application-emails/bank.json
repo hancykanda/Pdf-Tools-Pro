@@ -1,0 +1,224 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua Pepe ya Maombi ya Kazi Benki — Tanzania",
+        "description": [
+          "Maombi ya kazi benki nchini Tanzania huenda kwa barua pepe kwa idara ya rasilimali watu au kwenye mfumo wa maombi unaotajwa kwenye tangazo. Benki zinatarajia uandishi mfupi, rasmi na usio na makosa, kwa sababu huduma kwa wateja na usimamizi wa fedha vinahitaji umakini wa kina.",
+          "Hapa chini unapata vichwa vya mada vinavyofaa kwa nafasi za benki, mwili wa barua pepe, orodha ya nyaraka za kuambatisha na barua ya kufuatilia. Jaza sehemu za kujaza, nakili matokeo na tuma pamoja na CV yako. Kikomo cha ukubwa na muundo wa faili hutolewa kwenye tangazo au maelekezo ya mfumo, hivyo angalia kabla ya kupakia."
+        ],
+        "metaTitle": "Barua Pepe ya Maombi ya Kazi Benki — Mwongozo wa Tanzania",
+        "metaDescription": "Violezo vya barua pepe za maombi ya kazi benki Tanzania: vichwa vya mada, mwili wa barua, orodha ya nyaraka za kuambatisha na miongozo ya kufuatilia kwa nafasi za benki.",
+        "subjectLines": [
+          "OMBI LA KAZI: {position} — {company}",
+          "YAH: OMBI LA KAZI — {position} — {refNumber}",
+          "Maombi ya kazi ya {position} (Tangazo {refNumber})",
+          "Barua pepe ya maombi — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nNaomba kuombwa nafasi ya {{position}} katika {{company}}, kama iliyotangazwa kwenye {{source}} (kumbukumbu {{refNumber}}). Nina {{qualification}} na uzoefu wa {{experience}} katika huduma kwa wateja, kushughulikia fedha na kufuata kanuni za taasisi.\n\nMafanikio yangu muhimu ni {{achievement}}, ambalo linaonyesha umakini, uadilifu na uwezo wa kufanya kazi kwa muda kwa usahihi. Ninaelewa kuwa kazi ya benki inahitaji usiri, kuheshimu miongozo ya taasisi na kurejea taarifa kwa wateja kwa uwazi.\n\nNimeambatisha CV, nakala za vyeti na kitambulisho kama faili tofauti yenye majina wazi. Vikomo vya ukubwa na muundo vinatolewa kwenye tangazo au maelekezo ya mfumo wa maombi, kwa hivyo nimezingatia yale.\n\n{{closing}}\n\nWako mtiifu,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "CV iliyosasishwa, kama PDF",
+            "note": "Weka nafasi na namba ya tangazo kwenye CV. Angalia kikomo cha ukubwa kwenye maelekezo ya mfumo kabla ya kupakia."
+          },
+          {
+            "file": "Nakala za vyeti vya taaluma na elimu",
+            "note": "Jumuisha shahada na cheti chochote chenye matokeo ya juu; panga kwa mpangilio wa miaka."
+          },
+          {
+            "file": "Nakala ya kitambulisho cha taifa",
+            "note": "Tumia nakala wazi; kamwe usitume picha yenye namba zisizohitajika kwenye mtiririko wa barua pepe."
+          },
+          {
+            "file": "Picha ya pasipoti",
+            "note": "Maombi ya benki nchini Tanzania mara nyingi yanaomba picha. Angalia tangazo kuhusu background na ukubwa."
+          },
+          {
+            "file": "Vyeti vya ziada vinavyoombwa",
+            "note": "Kama tangazo linaomba cheti cha tabia nzuri au vyeti vya mafunzo ya ziada, ambatisha kama lavyoomba — usiongeze yasiyoombwa."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Fuatilia baada ya siku 7 hadi 10 kama tangazo halijataja muda wa majibu.",
+            "Tumia barua pepe moja tu; mawasiliano mengi hupunguza nafasi ya kupewa kipaumbele.",
+            "Kama umefungwa kwenye hatua ya mtihani, omba taarifa kuwa CV yako imewekwa kwenye kumbukumbu."
+          ],
+          "subject": "Kufuatilia ombi la {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nNikufuatilie kuhusu ombi langu la {{position}} lililotumwa kwa {{company}} kupitia {{source}}. Ningeomba kuhakiki kama taarifa zangu zimepokelewa na kama kuna hatua inayofuata ninayopaswa kujitayarisha kwa ajili yake.\n\nAsante kwa muda wako.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Ni kichwa cha mada kipi kinafaa zaidi kwa nafasi ya benki?",
+            "a": "Kichwa kirefu kinachojumuisha nafasi, kampuni na namba ya tangazo. Mfano: “OMBI LA KAZI: Afisa wa Huduma kwa Wateja — 004/2026”. Vichwa vya mada vinavyotumia “RE:” au “YAH:” hufanya kazi vizuri kwa maombi rasmi."
+          },
+          {
+            "q": "Je, lazima niambatisha cheti cha tabia nzuri?",
+            "a": "Ambatisha pale tu kama tangazo linaomba. Vyeti vya ziada visivyoombwa hupunguza umakini wa mtangazaji na kuongeza hatari ya kushiriki taarifa zisizohitajika."
+          },
+          {
+            "q": "Kikomo cha faili kwenye mfumo wa maombi ni kiasi gani?",
+            "a": "Vikomo hubadilika na hupimwa rasmi kwenye mfumo au tangazo. Soma maelekezo kabla ya kupakia na punguza faili ukiwa nje ya kikomo badala ya kukisia."
+          },
+          {
+            "q": "Lini nifuatilie na nini kifanye ikiwa nitaitwa kwenye mtihani?",
+            "a": "Fuatilia baada ya siku 7 hadi 10. Kama utaitwa kwenye mtihani au mahojiano, thibitisha tarehe na mahali kwa barua pepe fupi, kisha fika mapema na upe namba ya tangazo."
+          }
+        ],
+        "tips": [
+          "Andika kwa lugha safi, bila makosa ya tahajia — benki hupima umakini kwenye mawasiliano ya kila siku.",
+          "Taja uzoefu wa huduma kwa wateja, kuheshimu usiri na kufuata kanuni; hayo ndiyo yanayopimwa zaidi.",
+          "Onyesha mafanikio mmoja wenye namba, kwa mfano ongezeko la wateja au usahihi wa kushughulika fedha.",
+          "Panga faili lako kwa mpangilio wa orodha ya tangazo na kuwa na nakala moja kwa kila cheti kinachoombwa.",
+          "Tuma barua pepe kwenye kipindi cha kazi na weka simu inayopatikana kwenye saini."
+        ]
+      },
+      "en": {
+        "title": "Bank Job Application Email — Tanzania",
+        "description": [
+          "Bank applications in Tanzania go by email to the human resources address given in the advert, or through an application system the advert names. Banks expect short, formal, error-free writing, because customer service and money handling both demand careful attention.",
+          "This guide gives you subject lines suited to banking roles, a body that follows local conventions, an attachment checklist and a follow-up message. Fill in the fields, copy the result and send it with your CV. File size and format limits come from the advert or the application system, so check them before uploading instead of assuming."
+        ],
+        "metaTitle": "Bank Job Application Email Template — Tanzania",
+        "metaDescription": "Bank job application email templates for Tanzania: subject lines, email body, attachment checklist and follow-up guidance for banking and finance roles.",
+        "subjectLines": [
+          "APPLICATION: {position} at {company}",
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "Banking application: {position} (Advert {refNumber})",
+          "Job application email — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI am writing to apply for the {{position}} at {{company}}, as advertised on {{source}} (reference {{refNumber}}). I hold {{qualification}} and have {{experience}} in customer service, handling money accurately and following institutional rules.\n\nMy key achievement is {{achievement}}, which shows attention to integrity, reliability and the ability to work accurately under pressure. I understand that banking work requires confidentiality, respect for internal procedures and clear communication with customers.\n\nAttached please find my CV, certificate copies and identification as separate, clearly named files. Size and format limits are published in the advert or the application system, so I have followed those instructions.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Updated CV saved as PDF",
+            "note": "Keep the post title and reference in the CV header. Check the upload limit in the application instructions before sending."
+          },
+          {
+            "file": "Academic and professional certificate copies",
+            "note": "Include your degree and any finance or banking certificates, in year order."
+          },
+          {
+            "file": "National ID copy",
+            "note": "Use a clear copy and avoid sending ID numbers the advert does not ask for."
+          },
+          {
+            "file": "Passport-size photo",
+            "note": "Bank applications in Tanzania often request a photo. Follow the advert for background and size."
+          },
+          {
+            "file": "Extra certificates requested by the advert",
+            "note": "Attach a certificate of good conduct or training certificates only when the advert lists them."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up 7 to 10 days after applying if no response deadline was given.",
+            "Send one follow-up email; frequent contact reduces your chance of being prioritised.",
+            "If the process has moved to a test stage, ask that your CV be kept on file."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am following up on my application for the {{position}} with {{company}}, sent via {{source}}. I would like to confirm that my details were received and whether there is a next stage I should prepare for.\n\nThank you for your time.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Which subject line works best for a banking job?",
+            "a": "Use a full subject that carries the post, the company and the reference, for example “APPLICATION: Customer Service Officer — 004/2026”. Subject lines starting with “RE:” or “YAH:” also work well for formal applications."
+          },
+          {
+            "q": "Do I need a certificate of good conduct?",
+            "a": "Attach it only when the advert asks for it. Extra documents that were not requested distract the recruiter and expose numbers you did not need to share."
+          },
+          {
+            "q": "What is the file size limit in the application system?",
+            "a": "Limits vary and are set by the system or the advert. Read the instructions before uploading and compress a file that is over the limit rather than guessing a figure."
+          },
+          {
+            "q": "When should I follow up, and what happens if I am shortlisted for a test?",
+            "a": "Follow up after 7 to 10 days. If you are invited for a test or interview, confirm the date and venue with a short reply, arrive early and quote your reference number."
+          }
+        ],
+        "tips": [
+          "Write cleanly, without spelling errors — banks judge attention to detail from everyday communication.",
+          "Emphasise customer service, confidentiality and following procedure; these are what banking roles are assessed on.",
+          "Include one measurable achievement, such as service coverage or accuracy in cash handling.",
+          "Order your files like the advert list and keep one copy per certificate that is requested.",
+          "Send during working hours and keep a reachable phone number in your signature."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Bank Job Application Email — Kenya",
+        "description": [
+          "Bank applications in Kenya are formal and brief. Most adverts name an email address or an online system, ask for a reference number and list the documents they want. Your email has one job: make it easy for the recruiter to match you to the vacancy and open the right file.",
+          "Use the fields below to build a banking email with a clear subject, a two-paragraph body and an attachment list. The follow-up section shows when to write again if the closing date passes. Confirm every requirement — including any upload size or format — against the official advert before you send."
+        ],
+        "metaTitle": "Bank Job Application Email Template — Kenya",
+        "metaDescription": "Bank job application email templates for Kenya with subject lines, body text, attachment checklist and follow-up advice for banking and finance vacancies.",
+        "subjectLines": [
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "Application for {position} — {company} — Ref {refNumber}",
+          "Banking job application: {position} (Advert {refNumber})",
+          "Application: {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI wish to apply for the {{position}} at {{company}}, advertised on {{source}} under reference {{refNumber}}. I hold {{qualification}} and have {{experience}} in customer service, accurate record keeping and working within regulatory procedures.\n\nA result I can point to is {{achievement}}, which demonstrates integrity, attention to detail and composure when volumes are high. I am comfortable with the confidentiality and accuracy that banking work requires.\n\nAttached please find my CV, academic and professional certificates and the identification document listed in the advert, each named clearly. I have verified the file requirements against the official advert and the application instructions.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "CV as a PDF, tailored to the role",
+            "note": "Put the post title and reference in the header. Check the upload limit on the advert or portal before sending."
+          },
+          {
+            "file": "Degree or diploma certificates",
+            "note": "Attach the qualifications the advert names; combine them into one ordered PDF if the system allows."
+          },
+          {
+            "file": "KCSE certificate (if requested)",
+            "note": "Bank adverts often ask for secondary school grades. Attach it only when it appears on the advert."
+          },
+          {
+            "file": "National ID copy and certificate of good conduct (if requested)",
+            "note": "Include these only when listed, and make sure the copies are clear and complete."
+          },
+          {
+            "file": "Passport-size photo (if requested)",
+            "note": "Photos are optional on most Kenyan applications; add one only when the advert or form asks."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up a week after the closing date if the advert promised no reply window.",
+            "Keep the reference number in the subject so your follow-up is filed with the application.",
+            "If recruitment has moved on, ask to be considered for the next vacancy rather than asking for a reason."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am writing to follow up on my application for the {{position}} at {{company}}, submitted under reference {{refNumber}} via {{source}}. I would appreciate confirmation that my documents were received and whether any further step is expected from me.\n\nThank you for your consideration.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Which subject line should I use for a Kenyan bank vacancy?",
+            "a": "Include the post title and the reference exactly as advertised, for example “RE: APPLICATION FOR THE POST OF Relationship Officer — 004/2026”. Recruiters search by reference, so never replace it with a longer description."
+          },
+          {
+            "q": "Do banks require a certificate of good conduct?",
+            "a": "Some do, usually at a later stage. Attach it when the advert asks for it at application stage; otherwise wait until you are requested to provide it."
+          },
+          {
+            "q": "What if the advert does not state a file size limit?",
+            "a": "Do not invent one. Keep files reasonably small, saved as PDF, and read the instructions on the application page before uploading; if nothing is stated, ask through the contact the advert provides."
+          },
+          {
+            "q": "How long should I wait before following up?",
+            "a": "About a week after the closing date. One short email on the same thread, quoting the reference, is enough to confirm receipt."
+          }
+        ],
+        "tips": [
+          "Keep the email formal and short; banks expect precision in writing as well as in figures.",
+          "State your qualification and years of experience in the first paragraph, not the last.",
+          "Attach only the documents the advert lists, and name each file so it sorts correctly.",
+          "If the advert mentions an aptitude test, confirm your availability for the stated dates in one line.",
+          "Follow up once after the closing date, on the same thread, and keep the tone appreciative."
+        ]
+      }
+    }
+  }
+}

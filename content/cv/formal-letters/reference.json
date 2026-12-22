@@ -1,0 +1,363 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua ya Uthibitisho wa Kazi Tanzania: Mfano kwa Mkuu wa Shule na Mkuu wa Kazi",
+        "description": "Barua ya uthibitisho wa kazi hutolewa na mkuu wa zamani kuthibitisha mafanikio, tabia na muda wa kazi wa mtu mwenyewe kwa ajili ya maombi mpya. Tanzania, barua hii hupewa uzito ikieleza muda halisi wa kazi, kazi aliyofanya na tabia anayojulikana nayo, na isisainiwe na mtu ambaye hajawahi kumsimamia. Hapa chini unapata mpangilio, mfano na vidokezo.",
+        "metaTitle": "Barua ya Uthibitisho wa Kazi Tanzania – Mfano",
+        "metaDescription": "Andika barua ya uthibitisho wa kazi Tanzania kwa Kiswahili: muda wa kazi, mafanikio, tabia na mawasiliano ya kuthibitisha. Mfano kamili, pakua PDF bure.",
+        "body": [
+          "Barua ya uthibitisho wa kazi ni uthibitisho wa taasisi, si maoni ya kibinafsi. Inajibu maswali matatu ambayo mtangazaji anayechukua mtu anayeyaji: mtu huyu amefanya kazi nao, amefanya nini hasa, na tunaweza kumwamini kiasi gani. Kwa hiyo barua lazima itajwe na mtu ambaye amesimamia mtu huyo kwa kipindi kimoja, na isipokuwa na vitendo ambavyo hayakuthibitishwa kwenye kumbukumbu za taasisi.",
+          "Andika kwa kutaja tarehe, jina kamili, cheo na muda wa kazi kwa uwazi: tangu lini hadi lini, katika idara gani na kwa nafasi gani. Kwa Kiswahili, tumia mstari wa YAH: unaoelekeza kwa taasisi inayoomba na salamu ya heshima kama Mheshimiwa, kisha kichwa kifupi kama UTHIBITISHO WA KAZI. Taasisi nyingi hupenda kuona pia nambari ya simu ya ofisi ili kuthibitisha barua kwa simu.",
+          "Sehemu ya mafanikio inataja kazi maalum aliyofanya na matokeo yake, si sifa tupu. Badala ya kusema ni mzungumzaji mzuri, andika kwamba aliandaa ripoti za kila mwezi, akasimamia timu ya watu wasaba au akaboresha mfumo wa kumbukumbu na kupunguza makosa. Namba, majukumu na matokeo yanayothibitishwa hufanya uthibitisho kuwa na uzito kuliko sifa zisizo na mfano.",
+          "Taja muda uliokaa na tabia iliyokuwa thabiti. Kwa walimu, eleza masomo aliyofundisha, usimamizi wa madarasa na ushirikiano na wazazi; kwa wafanyakazi wa ofisi, eleza taasisi aliyofanya kazi nazo na jinsi alivyoshirikiana na wenzake. Epika kuandika taarifa ambazo haujawahi kuzisikia wewe mwenyewe, kwa mfano kuhusu mshahara au mambo ya kibinafsi yasiyo na nafasi kwenye barua.",
+          "Weka mawasiliano ya kuthibitisha na wazi. Jina la afisa anayetoa uthibitisho, cheo chake, simu ya ofisi na barua pepe ya taasisi huruhusu mtangazaji kuthibitisha haraka. Kama mtu hana uhusiano wa kazi na mwombaji tena, eleza wazi kuwa uthibitisho unatolewa kwa kipindi cha kazi pekee na si kuhusu hali yake ya sasa ya kazi.",
+          "Epika kuomba uthibitisho kwa mtu ambaye hakuwahi kumsimamia, na epika barua yenye sifa za kupindukazi bila mifano. Nakala fupi yenye muda, kazi na mawasiliano inatosheleza; barua ndefu isiyo na thamani hupoteza nafasi ya kusomwa. Hifadhi nakala ya uthibitisho kwenye faili lako na uhifadhi kibali cha mwombaji kutumia jina lako kama rejea."
+        ],
+        "faq": [
+          {
+            "q": "Nani anapaswa kutoa barua ya uthibitisho wa kazi?",
+            "a": "Mkuu wa zamani aliyekuwa akimsimamia mtu huyo kwa kipindi cha kazi, kwa mfano meneja, mwalimu mkuu au afisa wa utumishi. Uthibitisho unatolewa na mtu anayejua kazi yenyewe, si jirani au ndugu."
+          },
+          {
+            "q": "Je, barua inapaswa kuwa ndefu?",
+            "a": "Hapana. Ukurasa mmoja wenye muda wa kazi, kazi maalum, matokeo na mawasiliano unatosheleza. Urefu hauongezi uzito; kinachoongeza ni maelezo yanayothibitishwa na mifano ya kazi halisi."
+          },
+          {
+            "q": "Je, ninaweza kuomba barua ya uthibitisho kwa mtu aliyefanya kazi na mimi muda mfupi?",
+            "a": "Ndiyo, kwa sharti aeleze wazi kipindi cha kazi na nafasi yake. Kipindi kifupi kina uzito kama kinaelezwa kwa usahihi, lakini kama hakuwahi kumsimamia, bora aandike barua ya kujitambulisha badala ya uthibitisho wa sifa."
+          },
+          {
+            "q": "Je, namba ya simu ya ofisi lazima iwekwe?",
+            "a": "Ni vizuri kuweka simu ya ofisi na jina la afisa anayetoa uthibitisho ili mtangazaji aweze kuthibitisha barua. Kama ofisi hairejei simu, eleza hiyo mapema ili mtangazaji ajue namna nyingine ya kuthibitisha."
+          }
+        ],
+        "howTo": {
+          "name": "Jinsi ya kuandika barua ya uthibitisho kwa hatua",
+          "description": "Hatua tano za barua inayosaidia mwombaji bila kutoa taarifa zisizo za kweli.",
+          "steps": [
+            {
+              "name": "Thibitisha muda na nafasi ya kazi",
+              "text": "Andika tarehe za kuanza na kumalizia, cheo na idara kwa usahihi, ukifuata kumbukumbu za utumishi. Taarifa za muda ndizo mtangazaji anazotumia kwanza kulinganisha na maombi ya mwombaji."
+            },
+            {
+              "name": "Eleza kazi na matokeo kwa mifano",
+              "text": "Taja majukumu maalum na matokeo yake, kwa mfano ripoti zilizoripotiwa au muda uliopunguzwa. Epika sifa tupu kama mzuri sana bila kutoa kitu alichofanya."
+            },
+            {
+              "name": "Taja tabia na ushirikiano kwa vitendo",
+              "text": "Eleza tabia kwa vitendo vilivyoonekana: kufika kwa wakati, kusimamia timu au kushirikiana na wazazi. Epika taarifa za kibinafsi kama mshahara au mambo binafsi yasiyo na nafasi."
+            },
+            {
+              "name": "Weka mawasiliano ya kuthibitisha",
+              "text": "Taja jina lako, cheo, simu ya ofisi na barua pepe ya taasisi. Mawasiliano haya ndiyo yanaruhusu mtangazaji kuhakikisha kuwa barua ni halali kwa simu moja."
+            },
+            {
+              "name": "Saini na peana nakala kwa mwombaji",
+              "text": "Saini barua, toa nakala kwa mwombaji na hifadhi namba ya barua kwenye faili lako. Mwombaji anapaswa kupewa nakala asiyochanganywa na barua nyingine za maombi."
+            }
+          ]
+        },
+        "sampleLetter": "UTHIBITISHO WA KAZI – {{organization}}\n\n{{greeting}}\n\nNinathibitisha kuwa {{candidateName}} amefanya kazi nasi kama {{relationship}} kwa kipindi cha {{period}}. Katika kipindi hicho, alishikilia majukumu yenye uwajibikaji na alionekana kuwa mwalimu au mfanyakazi anayefanya kazi kwa nidhama.\n\nMafanikio makubwa aliyofanya ni {{achievement}}. Pia alionyesha tabia nzuri ya kushirikiana na wenzake, kufika kwa wakati na kusimamia kazi zake bila kusukumwa mara nyingi, jambo ambalo lilitusaidia kupata matunda ya kazi yetu.\n\nNinapatikana kwa simu ya ofisi ili kuthibitisha taarifa hizi ikiwa itahitajika. Nakala ya barua hii imewekwa kwenye faili letu, na ninashukuru kwa kuzingatia mwombaji huyu.\n\nKwa dhati,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Andika uthibitisho kwa mtu aliyekuwa akimsimamia mwombaji, na taja kipindi cha kazi kwa usahihi.",
+          "Toa mifano ya kazi na matokeo badala ya sifa tupu kama mzuri au mwerevu tu.",
+          "Epika taarifa za kibinafsi kama mshahara, magonjwa au mambo ya familia yasiyo na nafasi kwenye barua.",
+          "Weke mawasiliano ya ofisi — simu na barua pepe — ili mtangazaji aweze kuthibitisha barua kwa haraka.",
+          "Kwa walimu, taja masomo, usimamizi wa madarasa na ushirikiano na wazazi; kwa waofisi, taja taasisi na majukumu.",
+          "Hifadhi nakala na kibali cha mwombaji kutumia jina lako kama rejea; barua hii inaweza kutumika tena baadaye."
+        ]
+      },
+      "en": {
+        "title": "Work Reference Letter Tanzania: Sample for Employers and Schools",
+        "description": "A work reference letter in Tanzania is written by a former supervisor to confirm a person's role, length of service, achievements and character for a new application. It is brief, factual and verifiable, with office contact details for confirmation. This guide explains what to include, what to leave out and a full sample you can edit and download as a PDF.",
+        "metaTitle": "Work Reference Letter Tanzania – Sample",
+        "metaDescription": "Write a work reference letter in Tanzania: role, period, achievements, character and verifiable contacts. Full sample for employers and schools, free PDF download.",
+        "body": [
+          "A reference letter is an institutional statement, not a personal compliment. It answers three questions for the reader: did this person work here, what did they actually do, and can they be trusted with responsibility. Write it only for people you have supervised for a real period, and keep every claim inside what your own records and observation can support.",
+          "Open with the facts: full name, position, department and the exact period of employment, from start date to end date. Tanzanian correspondence uses the YAH: line to address the receiving institution, followed by a respectful greeting and a short subject such as WORK REFERENCE. Many readers also look for an office telephone number so they can confirm the letter with one call.",
+          "The substance is a small number of specific achievements. Replace adjectives with activities and results — prepared monthly reports, supervised a team, reduced processing time, managed a class through a full examination cycle — because concrete duties are what a hiring officer can match against the job they are filling. Where numbers are available from your records, use them accurately.",
+          "Include character and working habits in the same factual tone: reliability, punctuality, honesty, ability to work with colleagues and conduct with clients or pupils. For teachers, mention the subjects taught, classes handled and participation in school activities; for office staff, mention systems used and responsibility for records or funds. Avoid commenting on health, family or salary, which are irrelevant and inappropriate in a reference.",
+          "State the capacity of the referee and provide verification details. Give your name, title, institution, office telephone and a professional email, and note that the letter is issued at the candidate's request. If the person no longer works with you, say so plainly, and if your institution requires a formal request from the receiving party, explain how verification is handled.",
+          "Keep the letter to one page. A short reference containing period, duties, results, character and contacts is read in full; a long one full of repeated praise is often set aside. Sign in ink or with a verifiable institutional signature, give the candidate a copy, and keep your own copy with the date of issue so the record stays consistent if verification comes later."
+        ],
+        "faq": [
+          {
+            "q": "Who should write a work reference letter?",
+            "a": "A supervisor who actually managed the person for a meaningful period — a manager, head of department or headmaster. A colleague or relative who never supervised them cannot confirm duties or performance and weakens the reference."
+          },
+          {
+            "q": "How long should the letter be?",
+            "a": "One page is enough. Include the period, main duties, achievements, character and contacts; avoid repeating praise. Hiring officers read short, specific references far more carefully than long general ones."
+          },
+          {
+            "q": "What information should not appear?",
+            "a": "Leave out salary, health details, family circumstances, religion and any unverified opinion. A reference should cover work, conduct and verifiable contacts only, so it stays professional and lawful to share."
+          },
+          {
+            "q": "Can I give a reference for someone who left long ago?",
+            "a": "Yes, if you supervised them and your records support the dates and duties. State the period clearly, note that the person is no longer with the institution, and give contacts so the receiving employer can confirm the details."
+          },
+          {
+            "q": "Does a reference letter replace a certificate?",
+            "a": "No. Certificates prove qualification, while a reference confirms service, duties and conduct. Most applications need both, so remind the candidate to attach their certificates and keep this letter for employment history."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a reference letter step by step",
+          "description": "Five steps for a reference that can be verified and acted on.",
+          "steps": [
+            {
+              "name": "Confirm the facts from your records",
+              "text": "Check the full name, position, department and exact dates of employment before writing. Dates that do not match the personnel file give the receiving employer a reason to question the whole letter."
+            },
+            {
+              "name": "State the relationship and period",
+              "text": "Say clearly that you supervised the person, give your own title, and state the period covered. This establishes why your opinion carries weight and how much of their work you actually observed."
+            },
+            {
+              "name": "Describe duties and achievements",
+              "text": "List the main duties and two or three concrete results using records and accurate figures. Replace general praise with activities a hiring officer can match against the role being filled."
+            },
+            {
+              "name": "Add conduct and verification details",
+              "text": "Note reliability, punctuality and working relationships in the same factual tone, then give your name, title, office telephone and professional email for confirmation."
+            },
+            {
+              "name": "Sign, copy and keep your record",
+              "text": "Sign the letter, give the candidate a copy, and file your own copy with the date of issue. If the candidate has left, say so plainly so the reader knows how to verify the information."
+            }
+          ]
+        },
+        "sampleLetter": "WORK REFERENCE – {{organization}}\n\n{{greeting}}\n\nI confirm that {{candidateName}} served as {{relationship}} with this institution for the period {{period}}, during which time their duties were carried out responsibly and to our satisfaction.\n\nTheir most notable contribution was {{achievement}}. Throughout the period they demonstrated reliability, sound judgement and a willingness to work with colleagues, and their conduct with pupils and members of the public was consistently professional.\n\nI am available on the office telephone should you wish to verify this reference. This letter is issued at the request of the named person for employment purposes.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Write only for people you supervised, and verify names and dates against your personnel records first.",
+          "Give two or three concrete duties and results instead of repeated general praise.",
+          "Exclude salary, health, family and religious details; they are irrelevant and inappropriate in a reference.",
+          "Provide an office telephone number and professional email so the employer can verify the letter quickly.",
+          "Keep it to one page, sign it, give the candidate a copy and file your own copy with the issue date.",
+          "For teachers, mention subjects, classes and school activities; for office staff, mention systems and record-keeping."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Reference Letter Kenya: Sample for Teachers and Employees",
+        "description": "A reference letter in Kenya confirms a former employee's or pupil's role, period of service, achievements and conduct for a new employer or school. It is written by someone who supervised the person, kept to one page and closed with contacts that can be verified. This guide covers what to include, what to avoid and a full sample you can edit and download.",
+        "metaTitle": "Reference Letter Kenya – Sample and Format",
+        "metaDescription": "Write a reference letter in Kenya for a teacher or employee: duties, achievements, conduct, verification contacts and a complete sample you can download as PDF.",
+        "body": [
+          "A Kenyan employer reading a reference wants evidence, not adjectives. The letter should confirm the person's name, role, period of service and the duties they actually performed, then add a short, honest note on conduct. Because recruitment teams verify references by telephone, include your title, an office number and working hours so the check can happen without delays.",
+          "Begin with your institution's letterhead, a subject line such as REFERENCE FOR [name], today's date in DD/MM/YYYY and the receiving organisation's address. Kenyan letters commonly use RE: for the subject. The first paragraph should identify the candidate, your supervisory relationship to them and the exact dates of service, so the reader can immediately compare the letter with the application on file.",
+          "Follow with duties and results. Mention the subjects or functions handled, systems used, teams supported and any measurable outcome your records support — improved processing, successful examinations, sustained attendance. For teachers, note the classes and subjects taught, involvement in clubs or examinations and interaction with parents; keep claims to what your records and your own observation can confirm.",
+          "Add conduct in plain terms: reliability, punctuality, honesty, teamwork and treatment of pupils, clients or colleagues. Avoid areas that are not the employer's business — salary, health, family circumstances, religion or political affiliation — and avoid relaying second-hand gossip. If you have a concern that would make you unable to recommend the person, it is better to decline the reference than to write a vague one.",
+          "Where the person has moved on, say so: state that they are no longer with the institution and give the date of leaving if known. For teachers, registration with the Teachers Service Commission is a matter for the candidate's own certificate and can be noted as held where your records show it, without making claims you cannot verify from your files.",
+          "Close with verification details — your name, position, office telephone, email and hours — and a statement that the letter is issued at the candidate's request. Keep the letter to one page, sign it, and give both the candidate and your file a copy. Retain the reference on file with its date, because verification enquiries often arrive months after the letter was issued."
+        ],
+        "faq": [
+          {
+            "q": "Who is qualified to write a reference letter in Kenya?",
+            "a": "Someone who supervised the person — a headteacher, principal, manager or department head. Colleagues who did not manage the person may write a short character note, but a work reference should come from the supervisor who observed the duties."
+          },
+          {
+            "q": "How much detail should I include about performance?",
+            "a": "Include duties, two or three achievements your records support and a brief note on conduct. Specific, verifiable detail is more useful than long praise, and it keeps the letter within one page."
+          },
+          {
+            "q": "Should I mention the teacher's TSC registration?",
+            "a": "You may note that registration details are held on your records where that is true, but the certificate remains the candidate's proof. Do not state registration numbers or status unless your own records confirm them exactly."
+          },
+          {
+            "q": "What if I would not recommend the person?",
+            "a": "Decline politely rather than writing a vague or misleading reference. If asked for factual confirmation of dates and role only, provide that limited confirmation without performance claims you cannot support."
+          },
+          {
+            "q": "How long does a reference stay valid?",
+            "a": "References do not expire formally, but they age. Keep your copy with the issue date and be ready to confirm dates and role; where circumstances have changed, offer to issue an updated letter instead of relying on an old one."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a reference letter",
+          "description": "Five steps to a reference an employer can verify by phone.",
+          "steps": [
+            {
+              "name": "Verify names, role and dates",
+              "text": "Check the candidate's full name, position and exact dates against your records before writing, and confirm your own title. Mismatches are the fastest way for a reference to lose credibility."
+            },
+            {
+              "name": "State your supervisory relationship",
+              "text": "Say clearly that you supervised the person, give the period covered and your position. This tells the reader how much of the candidate's work you observed directly."
+            },
+            {
+              "name": "Give duties and supported results",
+              "text": "List main duties, systems or subjects handled and two or three outcomes your records support. Replace general praise with facts a recruiter can match to the vacancy."
+            },
+            {
+              "name": "Note conduct and include contacts",
+              "text": "Add reliability, punctuality and teamwork in plain language, then provide your name, position, office telephone, email and working hours for verification."
+            },
+            {
+              "name": "Sign, date and keep a copy",
+              "text": "Sign and date the letter, give the candidate a copy and file your own. If the person has left, state the leaving date so the employer can confirm the record easily."
+            }
+          ]
+        },
+        "sampleLetter": "REFERENCE FOR {{candidateName}} – {{organization}}\n\n{{greeting}}\n\nI write to confirm that {{candidateName}} served as {{relationship}} at this institution for the period {{period}}. During that time their duties were performed faithfully and in line with our standards.\n\nTheir most significant contribution was {{achievement}}. They proved reliable, punctual and collegial, and their conduct with pupils, colleagues and members of the public was consistently professional.\n\nPlease contact me on the office telephone if you wish to verify any detail of this reference. It is issued at the request of the named person for employment purposes.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Write only if you supervised the candidate, and check names and dates against your records first.",
+          "Report duties and two or three verifiable results rather than repeated praise or empty adjectives.",
+          "Leave out salary, health, family, religion and political affiliation; they have no place in a reference.",
+          "Give an office telephone number, email and working hours so the employer can verify without waiting.",
+          "Mention subjects and classes for teachers, systems and records for office roles, and keep the letter to one page.",
+          "Date and sign the letter, give the candidate a copy and retain your own with the issue date."
+        ]
+      }
+    },
+    "ug": {
+      "en": {
+        "title": "Reference Letter Uganda: Sample for Teachers and Employees",
+        "description": "A reference letter in Uganda is written by a former supervisor to confirm a person's role, period of service, achievements and conduct. It is factual, one page long and closed with contacts the employer can verify by telephone. This guide covers what to include, what to leave out and a complete sample you can edit and download.",
+        "metaTitle": "Reference Letter Uganda – Sample and Format",
+        "metaDescription": "Write a reference letter in Uganda for a teacher or employee: duties, achievements, conduct and verification contacts, with a full sample and free PDF.",
+        "body": [
+          "A reference letter carries weight when the person writing it actually supervised the candidate. Its job is to confirm three things: the candidate worked here, what they did, and how they behaved while doing it. Because employers verify by telephone, include your title, an office number and working hours so the check can be completed without waiting for a chain of replies.",
+          "Begin with your institution's letterhead, a subject such as REFERENCE FOR [name], today's date in DD/MM/YYYY and the receiving organisation's address. Ugandan letters commonly use TO: to direct the correspondence. The first paragraph should identify the candidate, your supervisory relationship to them and the exact dates of service, so the reader can compare the letter with the application immediately.",
+          "Follow with duties and results. State the subjects or functions handled, systems used, teams supported and any measurable outcome your records support — a completed examination cycle, improved processing, sustained attendance. For teachers, note classes taught, examinations worked and involvement in school activities; for office roles, note records, budgets or systems under your care. Keep every claim inside what your records confirm.",
+          "Add conduct in plain language: reliability, punctuality, honesty, teamwork and treatment of pupils, clients or colleagues. Avoid matters outside the employer's interest — salary, health, family circumstances, religion or politics — and avoid repeating second-hand stories. If you could not recommend the person, decline the reference instead of writing something vague that the reader has to interpret.",
+          "State the status of the candidate now. If they have left, give the date and say so plainly; if they remain employed, say that the reference is issued at their request with your knowledge. For teachers, mention professional registration only where your own records confirm the detail, and leave the certificate itself to the candidate's file.",
+          "Close with verification details — your name, position, office telephone, email and hours — and a statement that the letter is issued for employment purposes. Keep it to one page, sign it, give the candidate a copy and file your own with the date of issue. Verification enquiries often arrive months later, so the filed copy and consistent dates matter as much as the letter itself."
+        ],
+        "faq": [
+          {
+            "q": "Who should write my reference letter in Uganda?",
+            "a": "A supervisor who managed you for a real period — a manager, head of department or headteacher. A colleague who never supervised you cannot confirm duties, and a family member's letter carries no professional weight."
+          },
+          {
+            "q": "How long should the reference be?",
+            "a": "One page is sufficient. Include the period, main duties, achievements, conduct and contacts; avoid repeating praise, since short specific references are read far more carefully than long general ones."
+          },
+          {
+            "q": "What should not be included?",
+            "a": "Leave out salary, health, family circumstances, religion and political affiliation, and any opinion you cannot support. Restrict the letter to work, conduct and verifiable contacts so it remains professional."
+          },
+          {
+            "q": "Can I give a reference for someone who left years ago?",
+            "a": "Yes, provided you managed them and your personnel records confirm the dates and responsibilities. Give the period, the date they left and your contacts so the employer can run the verification."
+          },
+          {
+            "q": "What if I am asked for a reference but cannot recommend the person?",
+            "a": "Decline politely, or offer to confirm dates and role only. A limited factual confirmation is honest and still useful to the employer, whereas a vague positive letter is misleading to everyone."
+          }
+        ],
+        "howTo": {
+          "name": "How to write a reference letter",
+          "description": "Five steps to a reference an employer can verify.",
+          "steps": [
+            {
+              "name": "Check names, role and dates",
+              "text": "Verify the candidate's full name, position and exact dates against your records, and confirm your own title. Mismatches undermine the reference before the reader reaches the substance."
+            },
+            {
+              "name": "State your supervisory relationship",
+              "text": "State plainly that you managed the candidate, for how long and in what role. The reader uses this to judge which parts of their performance you witnessed first-hand."
+            },
+            {
+              "name": "Give duties and supported results",
+              "text": "List main duties, subjects or systems handled and two or three outcomes your records support, replacing general praise with facts a recruiter can match to the vacancy."
+            },
+            {
+              "name": "Note conduct and give contacts",
+              "text": "Add reliability, punctuality and teamwork in plain language, then provide your name, position, office telephone, email and working hours for verification."
+            },
+            {
+              "name": "Sign, date and keep your copy",
+              "text": "Sign and date the letter, give the candidate a copy and file your own with the issue date, noting any leaving date so the record stays consistent."
+            }
+          ]
+        },
+        "sampleLetter": "REFERENCE FOR {{candidateName}} – {{organization}}\n\n{{greeting}}\n\nI confirm that {{candidateName}} served as {{relationship}} at this institution for {{period}}. Throughout that period their duties were carried out faithfully and in line with the standards expected of the position.\n\nTheir most notable contribution was {{achievement}}. They proved reliable, punctual and easy to work with, and their conduct towards pupils, colleagues and members of the public was consistently professional.\n\nPlease contact me on the office telephone to verify any detail of this reference, which is issued at the request of the named person for employment purposes.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Write only for people you supervised, and verify names and dates against your records first.",
+          "Describe the duties you managed and two or three outcomes your own records can confirm, instead of stacking adjectives.",
+          "Exclude salary, health, family, religion and political affiliation from the letter entirely.",
+          "Give an office telephone, email and working hours so the employer can verify without waiting.",
+          "Mention subjects and classes for teachers, systems and records for office roles, and keep to one page.",
+          "Sign and date the letter, hand a copy to the candidate and keep yours filed with the date it was issued."
+        ]
+      }
+    },
+    "rw": {
+      "fr": {
+        "title": "Lettre de recommandation au Rwanda : modèle",
+        "description": "Une lettre de recommandation au Rwanda est rédigée par un ancien supérieur pour confirmer le poste, la durée, les résultats et la conduite d'un candidat. Elle reste factuelle, tient sur une page et se ferme sur des contacts vérifiables. Ce guide présente le contenu, les exclusions et un modèle complet.",
+        "metaTitle": "Lettre de recommandation Rwanda – modèle",
+        "metaDescription": "Rédiger une lettre de recommandation au Rwanda : fonctions, résultats, conduite et contacts de vérification, avec un modèle complet et PDF gratuit.",
+        "body": [
+          "Une lettre de recommandation vaut tant que son auteur a réellement encadré le candidat. Elle doit confirmer trois choses : le candidat a travaillé ici, ce qu'il a fait et comment il s'est conduit. Comme les employeurs vérifient par téléphone, indiquez votre fonction, un numéro de bureau et les heures de disponibilité pour que le contrôle se fasse sans chaîne de relais.",
+          "Commencez par l'en-tête de l'institution, un objet comme RECOMMANDATION POUR [nom], la date du jour au format JJ/MM/AAAA et l'adresse de l'organisme destinataire. Au Rwanda, on dirige le courrier par À l'attention de avant la formule d'appel. Le premier paragraphe identifie le candidat, votre relation de subordination et les dates exactes de collaboration, afin que le lecteur confronte immédiatement la lettre à la candidature.",
+          "Suivez avec les tâches et les résultats. Précisez les matières ou fonctions assurées, les outils utilisés, les équipes accompagnées et tout résultat mesurable que vos dossiers attestent — une session d'examen achevée, un traitement accéléré, une assiduité maintenue. Pour un enseignant, indiquez les classes, les examens et les activités; pour un poste administratif, indiquez les dossiers, budgets ou systèmes confiés.",
+          "Ajoutez la conduite en termes simples : fiabilité, ponctualité, honnêteté, esprit d'équipe et comportement envers les élèves, clients ou collègues. Évitez le salaire, la santé, la famille, la religion ou la politique, ainsi que les rumeurs. Si vous ne pouvez pas recommander la personne, refusez plutôt que d'écrire une lettre vague que le lecteur devra interpréter.",
+          "Précisez la situation actuelle du candidat. S'il a quitté l'institution, donnez la date et dites-le clairement; s'il y est toujours, indiquez que la lettre est émise à sa demande avec votre connaissance. Pour un enseignant, mentionnez l'agrément professionnel uniquement si vos dossiers le confirment, et laissez le certificat au dossier du candidat.",
+          "Concluez par vos coordonnées — nom, fonction, téléphone du bureau, courriel et heures — et la mention que la lettre est délivrée à des fins professionnelles. Limitez-la à une page, signez-la, remettez une copie au candidat et archivez la vôtre avec la date d'émission. Les vérifications arrivent souvent des mois plus tard : la copie archivée compte autant que la lettre."
+        ],
+        "faq": [
+          {
+            "q": "Qui doit rédiger ma lettre de recommandation au Rwanda ?",
+            "a": "Un supérieur qui vous a encadré pendant une durée réelle — chef de service, directeur ou responsable. Un collègue qui ne vous a pas encadré ne peut pas décrire vos fonctions, et une lettre de famille n'a aucune valeur professionnelle."
+          },
+          {
+            "q": "Quelle longueur adopter ?",
+            "a": "Une page suffit : période, principales tâches, résultats, conduite et contacts. Les recommandations courtes et précises sont lues avec plus d'attention que les longues généralités."
+          },
+          {
+            "q": "Que faut-il exclure ?",
+            "a": "Le salaire, la santé, la famille, la religion et la politique, ainsi que toute opinion non étayée. Restez sur le travail, la conduite et les contacts vérifiables pour garder un ton professionnel."
+          },
+          {
+            "q": "Puis-je recommander une personne partie depuis longtemps ?",
+            "a": "Oui, si vous l'avez encadrée et si vos dossiers confirment les dates et les fonctions. Indiquez la période, la date de départ et vos coordonnées pour permettre la vérification."
+          },
+          {
+            "q": "Et si je ne peux pas recommander la personne ?",
+            "a": "Refusez poliment ou proposez de confirmer uniquement les dates et le poste. Une confirmation factuelle limitée est honnête et utile; une lettre vague l'est pour personne."
+          }
+        ],
+        "howTo": {
+          "name": "Comment rédiger une lettre de recommandation",
+          "description": "Cinq étapes pour une lettre vérifiable par l'employeur.",
+          "steps": [
+            {
+              "name": "Vérifiez nom, poste et dates",
+              "text": "Contrôlez le nom complet, le poste et les dates exactes dans vos dossiers et confirmez votre propre fonction. Une incohérence fragilise la lettre avant même son contenu."
+            },
+            {
+              "name": "Précisez votre relation d'encadrement",
+              "text": "Dites clairement que vous avez encadré la personne, pendant combien de temps et à quel poste, pour que le lecteur sache ce que vous avez observé directement."
+            },
+            {
+              "name": "Donnez tâches et résultats",
+              "text": "Listez les fonctions principales, matières ou outils et deux ou trois résultats attestés par vos dossiers, en remplaçant les éloges généraux par des faits comparables à l'offre."
+            },
+            {
+              "name": "Ajoutez conduite et contacts",
+              "text": "Précisez fiabilité, ponctualité et esprit d'équipe, puis donnez nom, fonction, téléphone du bureau, courriel et heures pour la vérification."
+            },
+            {
+              "name": "Signez, datez et archivez",
+              "text": "Signez et datez la lettre, remettez une copie au candidat et archivez la vôtre avec la date d'émission, en indiquant la date de départ le cas échéant."
+            }
+          ]
+        },
+        "sampleLetter": "RECOMMANDATION POUR {{candidateName}} – {{organization}}\n\n{{greeting}}\n\nJe confirme que {{candidateName}} a occupé le poste de {{relationship}} au sein de notre institution durant {{period}}. Pendant toute cette période, ses fonctions ont été exercées avec sérieux et conformément aux exigences du poste.\n\nSa contribution la plus notable a été {{achievement}}. Il s'est révélé fiable, ponctuel et agréable à collaborer, et son comportement envers les élèves, les collègues et le public est resté constant et professionnel.\n\nJe reste joignable au téléphone du bureau pour vérifier tout élément de la présente recommandation, délivrée à la demande de l'intéressé à des fins professionnelles.\n\nVeuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "N'écrivez que pour des personnes que vous avez encadrées et vérifiez noms et dates dans vos dossiers.",
+          "Décrivez les tâches et deux ou trois résultats vérifiables plutôt que des éloges répétés.",
+          "Excluez salaire, santé, famille, religion et appartenance politique de la lettre.",
+          "Donnez un téléphone de bureau, un courriel et des heures pour une vérification rapide.",
+          "Pour un enseignant, indiquez classes et examens; pour un poste administratif, dossiers et systèmes.",
+          "Signez, datez, remettez une copie au candidat et archivez la vôtre avec la date d'émission."
+        ]
+      }
+    }
+  }
+}

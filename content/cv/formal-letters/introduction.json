@@ -1,0 +1,355 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua ya Utambulisho Tanzania: Mfano wa Kuwakilisha Mtu kwa Taasisi",
+        "description": "Barua ya utambulisho ni hati ya taasisi kuwatambulisha mtu mwenyewe — mfanyakazi, wakala au mkurugenzi — kwa ofisi au kampuni nyingine. Tanzania, barua hii hujenga imani kwa kuweka jina, cheo, kazi na muda wa uhalali wake kwa wazi. Hapa chini unapata mwongozo, mpangilio wa barua na mfano kamili wa Kiswahili unaoweza kupakuliwa kama PDF.",
+        "metaTitle": "Barua ya Utambulisho Tanzania – Mfano na Vidokezo",
+        "metaDescription": "Andika barua ya utambulisho Tanzania kwa Kiswahili: kuwakilisha mfanyakazi au wakala kwa taasisi, mpangilio wa YAH:, muda wa uhalali na mfano kamili. Pakua PDF bure.",
+        "body": [
+          "Barua ya utambulisho inatumwa na taasisi, si na mtu binafsi. Lengo lake ni kumweleza mpokeaji kuwa mtu anayeonekana kwenye barua ni mwakilishi halali wa shirika, na kwamba taasisi inajibikia kwa yale anayofanya ndani ya mamlaka yake. Kwa hiyo barua lazima itajwe na mkuu mwenye cheo, isiwe na miiko ya ziada, na iwekewe muda wa uhalali ili mpokeaji ajue kwa muda gani utambulisho unabaki sahihi.",
+          "Anza na kichwa kifupi kama UTAMBULISHO WA MWAKILISHI, tarehe kwa muundo wa DD/MM/YYYY, jina la mpokeaji na cheo chake, pamoja na anwani ya taasisi. Kwa Kiswahili, mstari wa kuelekeza unatumia mfumo wa YAH: kwa mkuu wa kitengo au ofisi, kisha salamu ya heshima. Kichwa chenye neno utambulisho hurahisisha kufunga barua kwenye faili na kupata jibu kwa haraka zaidi.",
+          "Sehemu kuu ya barua inataja jina kamili la mtu anayetambulishwa, cheo chake, idara au shughuli anayohusika na nini hasa anaruhusiwa kufanya. Kwa mfano, mwalimu anayetambulishwa kwa shule nyingine, afisa anayetembelea Halmashauri au mhasa anayefungua akaunti kwa niaba ya kampuni. Maelezo haya lazima yalingane na kumbukumbu za utumishi ili mtu asipate mamlaka zaidi ya kile kilichoidhishwa.",
+          "Toa muda wa uhalali na mawasiliano ya kuaminika. Barua inapaswa kueleza kuwa utambulisho unatumika kwa kipindi kisicho zaidi ya muda ulioainishwa, na kuweka jina la mtu wa kwanza wa mawasiliano na simu ya ofisi kwa uthibitisho. Kama kuna vikwazo — kwa mfano, mtu hana mamlaka ya kusaini mikataba — weka wazi ili mpokeaji ajue mapema na asimwamini kwa makosa.",
+          "Kwa walimu na wafanyakazi wa shule, barua ya utambulisho hufuatilia utekelezaji: shule inawasilisha mwalimu mpya kwa wazazi au kwa shule nyingine, na kwa walimu wa shule za serikali kuna uthibitisho wa vyeti unaofuata mkataba wao. Andika taarifa rahisi — jina, cheo, somo anayofundisha na tarehe ya kuanza — badala ya kuandika rekodi yote ya mafunzo, kwani barua inahitaji kusomeka kwa sekunde chache.",
+          "Epika kutumia barua ya utambulisho kama nyaraka ya kupendekeza sifa binafsi au kama barua ya maombi ya kazi. Lengo lake ni kuthibitisha utambulisho, si kuhoji mchakato wa ajira. Hifadhi nakala ya barua kwenye faili la taasisi na upe mpokeaji nakala ya kidijitali iliyosainiwa; kumbukumbu hizi ndizo zinazotumika wakati wa kuthibitisha sahihi kwa mara nyingi baadaye."
+        ],
+        "faq": [
+          {
+            "q": "Barua ya utambulisho inaandikwa na nani?",
+            "a": "Huandikwa na taasisi kupitia mkuu mwenye cheo, kwa mfano meneja, kamishina au mwalimu mkuu. Mtu binafsi anaweza kuandika barua ya kujitambulisha kwa ajili yake mwenyewe, lakini barua yenye uzito ni ile inayotoka kwa taasisi na kusainiwa na mkuu wake."
+          },
+          {
+            "q": "Je, barua inapaswa kuwa na muda wa uhalali?",
+            "a": "Ndiyo. Kipindi cha uhalali kinaruhusu mpokeaji kujua hadi lini utambulisho unabaki sahihi, kwa mfano kwa safari maalum au kwa kipindi cha mradi. Kama hakuna kikomo, weka wazi kuwa utambulisho unabaki hadi taasisi itakapotoa barua ya kubatilisha."
+          },
+          {
+            "q": "Je, mtu anayetambulishwa anapaswa kuwepo barua hii?",
+            "a": "Ni vyema barua iwepeshe mtu huyo kuwasiliana na ofisi husika, lakini uthibitisho wa utambulisho hufanywa kwa mawasiliano ya ofisi na saini ya mkuu. Simu pekee au barua pepe isiyosainiwa inaweza kuitwa tu mwaliko wa kufika, si uthibitisho rasmi."
+          },
+          {
+            "q": "Je, barua ya utambulisho inahitaji nembo au kichwa cha taasisi?",
+            "a": "Kwa kawaida hutumia karatasi ya taasisi yenye nembo, jina na anwani, na inasainiwa na mkuu. Hii inaruhusu mpokeaji kuithibitisha kwa simu ya ofisi. Kama hutumii karatasi rasmi, weka nambari ya simu ya ofisi na jina la mtu wa kwanza wa mawasiliano."
+          }
+        ],
+        "howTo": {
+          "name": "Jinsi ya kuandika barua ya utambulisho kwa hatua",
+          "description": "Hatua tano za barua inayothibitisha mwakilishi kwa njia inayokubalika na taasisi.",
+          "steps": [
+            {
+              "name": "Andika kichwa na maelezo ya taasisi",
+              "text": "Tumia karatasi ya taasisi au weka jina na anwani juu, kisha weka kichwa kifupi kama UTAMBULISHO WA MWAKILISHI, tarehe ya leo na mstari wa YAH: unaoelekeza kwa ofisi husika."
+            },
+            {
+              "name": "Taja jina, cheo na idara",
+              "text": "Andika jina kamili la mtu, cheo chake na idara au shughuli anayohusika. Tumia neno moja kwa moja kutoka kwenye kumbukumbu za utumishi ili taasisi zote ziwe na taarifa sawa."
+            },
+            {
+              "name": "Eleza kwa hasa anaruhusiwa kufanya",
+              "text": "Sema ni kazi gani hasa mtu huyo anaruhusiwa kufanya, na kama ana mamlaka ya kusaini. Kikwazo chochote kinachopunguza mamlaka kiwekwe wazi hapa ili mtu asipate imani isiyo ya kweli."
+            },
+            {
+              "name": "Weka muda wa uhalali na mawasiliano",
+              "text": "Toa kipindi ambacho utambulisho unabaki sahihi na weka jina la mtu wa kwanza wa mawasiliano pamoja na simu ya ofisi. Hii inaruhusu mpokeaji kuthibitisha taarifa kwa haraka bila kusubiri siku nyingi."
+            },
+            {
+              "name": "Saini, peana nakala na hifadhi faili",
+              "text": "Saini barua, toa nakala ya mkono au PDF iliyosainiwa na uhifadhi nakala kwenye faili la taasisi. Hifadhi pia barua ya kubatilisha utambulisho wakati mtu aondoka au aache majukumu hayo."
+            }
+          ]
+        },
+        "sampleLetter": "UTAMBULISHO WA MWAKILISHI – {{organization}}\n\n{{greeting}}\n\nHii ni barua rasmi ya kumtambulisha {{introducedName}}, anayeshikilia cheo cha {{introducedRole}}, kama mwakilishi halali wa {{organization}} katika kazi zinazohusiana na {{purpose}}. Taasisi yetu inajibikia kwa taarifa anazotoa katika kipindi hicho.\n\nMwakilishi huyu anaruhusiwa kufanya kazi ya {{purpose}} kwa niaba ya taasisi yetu hadi {{validity}}. Hana mamlaka ya kusaini mikataba au kuingia ahadi za fedha bila idhini ya maandishi kutoka kwa mkuu wa idara yetu, na jambo lolote la ziada linapaswa kuelekezwa kwetu.\n\nTafadhali mtambulishe kwa ofisi yako na mtumie barua hii kuthibitisha utambulisho wake. Kwa maswali, tafadhali wasiliana nasi kwa simu ya ofisi iliyotajwa kwenye karatasi yetu ya taasisi.\n\nKwa heshima,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Andika barua kwa taasisi, isiwe barua binafsi, na isainiwe na mkuu mwenye cheo kutoka idara husika.",
+          "Taja jina kamili, cheo na idara kwa usahihi ili taasisi zote ziwe na taarifa sawa kuhusu mwakilishi.",
+          "Eleza kwa wazi kazi anayoruhusiwa kufanya na kama ana mamlaka ya kusaini mikataba au kuingia ahadi.",
+          "Weka muda wa uhalali na nambari ya simu ya ofisi ili mpokeaji aweze kuthibitisha utambulisho kwa haraka.",
+          "Tumia karatasi ya taasisi na nembo; hii inapunguza wakati wa kutiliwa shaka na kasi ya kupata majibu.",
+          "Hifadhi nakala ya barua na toa barua ya kubatilisha utambulisho wakati mtu aondoka kwenye kazi hiyo."
+        ]
+      },
+      "en": {
+        "title": "Introduction Letter Tanzania: Sample for Staff and Representatives",
+        "description": "An introduction letter in Tanzania confirms that a named person is an authorised representative of your institution and states what they may do on your behalf. It is signed by a senior officer, dated DD/MM/YYYY and usually printed on institution letterhead. This guide explains the structure, the limits you should state and a complete sample you can edit and download as a PDF.",
+        "metaTitle": "Introduction Letter Tanzania – Sample and Format",
+        "metaDescription": "Write an introduction letter in Tanzania for a staff member or representative: authority, validity period, contact verification and a full editable sample.",
+        "body": [
+          "An introduction letter answers one question for the recipient: is this person really who your institution says they are, and what are they allowed to do? Because banks, schools, county offices and suppliers act on that answer, the letter should be factual and bounded. It confirms identity, role and scope of authority, and it names a contact person who can verify the confirmation if anyone needs to check.",
+          "Open on institution letterhead with a short subject line such as INTRODUCTION OF REPRESENTATIVE, today's date in DD/MM/YYYY, the recipient's name and title, and the institution's address. Tanzanian correspondence commonly addresses the office with the YAH: line before the respectful greeting. Using letterhead and a clear subject makes the document easy to file and quick to verify by telephone.",
+          "The core paragraph names the person being introduced, their position, the department they work in and the specific activity they will carry out. Be precise: introduce a person to collect documents, to inspect a site, to deliver training or to open an account, rather than using open-ended wording such as to handle all matters. Precision protects both your institution and the person being introduced.",
+          "State the validity period and the limits of authority. Say how long the introduction applies — a date, a trip or a project phase — and state clearly what the representative may not do, particularly signing contracts or committing funds without written approval. Limitations written into the introduction letter prevent later disputes about who agreed what, and they show the recipient that your institution manages authority carefully.",
+          "For schools and training institutions, an introduction letter often introduces a new teacher, an inspector or a visiting expert to another school or to parents. In those cases keep the letter brief: name, role, subject or assignment, start date and a contact for confirmation. Any professional registration checks remain part of the institution's own process and should not be claimed inside the introduction letter.",
+          "Close with a verification route — an office telephone number and the name of the officer to contact — and invite the recipient to confirm before acting. Keep a copy in your records and issue a revocation letter if the representative leaves the assignment. Avoid promotional language; this letter is a control document, not a marketing note, and every sentence should be one you can defend if challenged."
+        ],
+        "faq": [
+          {
+            "q": "Who should sign an introduction letter?",
+            "a": "A senior officer with authority to commit the institution — a manager, head of department or headmaster — should sign, ideally on letterhead. The signature and an office contact number are what allow the recipient to verify the introduction."
+          },
+          {
+            "q": "How long is an introduction letter valid?",
+            "a": "State a clear period: a date, a single trip or a project phase. If no end date is needed, write that the introduction remains valid until your institution issues a written revocation, so the recipient is never guessing."
+          },
+          {
+            "q": "Can the letter allow the person to sign contracts?",
+            "a": "Only if the signer has that authority and says so explicitly. Most introduction letters limit the representative to specified tasks and require separate written approval for contracts or financial commitments."
+          },
+          {
+            "q": "Does the recipient need to keep the letter?",
+            "a": "Yes, institutions file it because it supports later verification of who visited, collected or acted. Keep your copy too, and send a short revocation note when the assignment ends so no stale authority remains in circulation."
+          }
+        ],
+        "howTo": {
+          "name": "How to write an introduction letter step by step",
+          "description": "Five steps for a confirmation the recipient can act on and verify.",
+          "steps": [
+            {
+              "name": "Use letterhead and a clear subject",
+              "text": "Print the institution's name, address and contact on the page, then add a subject line such as INTRODUCTION OF REPRESENTATIVE, today's date in DD/MM/YYYY and the recipient's name and title."
+            },
+            {
+              "name": "Name the person and their position",
+              "text": "Give the full name, job title and department of the person being introduced, using the same spelling as your personnel records so that identity checks later are straightforward."
+            },
+            {
+              "name": "Define the exact purpose",
+              "text": "State precisely what the person will do — collect documents, inspect a site, deliver training — instead of broad wording. A specific purpose is easier for the recipient to approve and easier for you to withdraw later."
+            },
+            {
+              "name": "Set the validity period and limits",
+              "text": "Write the dates the introduction covers and list what the representative may not do, such as signing contracts or committing funds. Include a revocation sentence for assignments without a fixed end date."
+            },
+            {
+              "name": "Add verification contacts and keep a copy",
+              "text": "Give an office telephone number and the officer to contact for confirmation, sign the letter, issue a copy to the representative and file your copy alongside any later revocation."
+            }
+          ]
+        },
+        "sampleLetter": "INTRODUCTION OF REPRESENTATIVE – {{organization}}\n\n{{greeting}}\n\nThis letter introduces {{introducedName}}, who holds the position of {{introducedRole}} at {{organization}}, as our authorised representative for {{purpose}}. The institution takes responsibility for confirming the information given here.\n\nThe representative is permitted to act on our behalf for {{purpose}} up to {{validity}}. They are not authorised to sign contracts or commit funds without separate written approval from our department, and any matter beyond the stated purpose should be referred back to this office.\n\nPlease confirm receipt to our office telephone before acting on this introduction. We will notify you in writing if the assignment ends before the stated period.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Issue the letter on institution letterhead and have it signed by an officer who can commit the institution.",
+          "Spell the representative's name exactly as it appears in your records so identity checks are simple.",
+          "Describe the purpose narrowly; broad wording such as all matters is hard to withdraw and easy to misuse.",
+          "State the validity period and any limits on signing or spending in the same paragraph as the authority.",
+          "Include an office telephone number and a named officer so the recipient can verify before acting.",
+          "Keep your copy and send a revocation letter when the assignment ends, so no stale authority remains."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Introduction Letter Kenya: Sample for Staff and Visiting Officers",
+        "description": "An introduction letter in Kenya is written by an employer, school or organisation to confirm the identity, position and permitted duties of a staff member or representative. It is signed by a senior officer, dated in DD/MM/YYYY format and kept by both parties as proof of who acted on whose behalf. Use this guide for the structure, the limits to state and a full sample.",
+        "metaTitle": "Introduction Letter Kenya – Sample and Format",
+        "metaDescription": "Write an introduction letter in Kenya for a staff member or representative: scope, validity, verification contacts and a complete sample you can edit and download.",
+        "body": [
+          "Institutions write introduction letters when a person needs to be recognised somewhere they do not work — collecting documents, inspecting a project, delivering training or opening an account. The letter converts an internal appointment into something another party can verify, which is why it carries a signature, a date and a telephone number that the recipient can actually reach. Treat it as a control document rather than a courtesy.",
+          "Start with your institution's letterhead, a subject line such as INTRODUCTION OF STAFF, today's date in DD/MM/YYYY and the recipient's name and title. Kenyan letters commonly use RE: or TO: to direct the letter, followed by a respectful greeting. A precise subject line helps the recipient file the letter correctly and respond without asking you to resend it with a clearer heading.",
+          "The main paragraph gives the person's full name, job title, department and the specific assignment. Be concrete about what they may do: collect signed forms, photograph a site, facilitate a workshop or present a report. Where the institution uses staff or admission numbers, include them, because a matching reference shortens verification and prevents the letter being used by someone with a similar name.",
+          "Define the period and the boundaries. State the dates the introduction covers and spell out what the representative may not do, especially signing contracts, receiving money or approving payments on your behalf. If the assignment has no fixed end, write that the authority continues until your institution issues a written withdrawal, and keep that promise by issuing the withdrawal promptly when the assignment closes.",
+          "Schools often use introduction letters to present a new teacher, an external examiner or a visiting specialist to another school, a cluster meeting or parents. Keep such letters short: name, role, subject or assignment, reporting date and a contact for confirmation. Professional registration and vetting checks belong to the institution's own onboarding process and should not be asserted inside the letter.",
+          "Finish with verification instructions: office telephone, working hours and the officer responsible. Invite the recipient to confirm before acting, keep your copy on file, and issue a revocation letter if the person leaves the role. Avoid adjectives about performance or character — this letter confirms authority and identity, and any recommendation belongs in a separate reference letter written for that purpose."
+        ],
+        "faq": [
+          {
+            "q": "Who signs an introduction letter in Kenya?",
+            "a": "A senior officer with authority to act for the institution — the manager, head of department, principal or headteacher. Sign on letterhead with an office telephone number so the recipient can confirm the letter's authenticity."
+          },
+          {
+            "q": "What should be stated about the representative's authority?",
+            "a": "State exactly what they may do and what they may not, particularly regarding contracts, money and approvals. Narrow, explicit authority prevents disputes and makes it simple to withdraw permission when the assignment ends."
+          },
+          {
+            "q": "How long does the letter remain valid?",
+            "a": "Give dates or a clear event, such as a single visit or a project phase. Where there is no end date, state that the authority continues until a written withdrawal is issued by your institution."
+          },
+          {
+            "q": "Does an introduction letter replace a contract or an offer letter?",
+            "a": "No. It confirms identity and permitted duties for a third party; employment terms, pay and notice remain in the contract or appointment letter. Do not mix the two documents or the recipient may misread the authority granted."
+          }
+        ],
+        "howTo": {
+          "name": "How to write an introduction letter",
+          "description": "Five steps to a letter another institution can verify and act on.",
+          "steps": [
+            {
+              "name": "Put the institution details on the page",
+              "text": "Use letterhead or type the institution name, address and telephone at the top, then add a subject line such as INTRODUCTION OF STAFF, the date in DD/MM/YYYY and the recipient's name and title."
+            },
+            {
+              "name": "Identify the person precisely",
+              "text": "Give full name, position, department and staff number where available, matching your records exactly so that the recipient can verify identity quickly and rule out name confusion."
+            },
+            {
+              "name": "Describe the assignment narrowly",
+              "text": "Write what the representative will actually do, such as collect documents or facilitate a workshop. Avoid broad phrases like handle all matters, which are difficult to withdraw and easy to misuse."
+            },
+            {
+              "name": "Set dates and limits of authority",
+              "text": "State the validity period and any exclusions, especially signing contracts, receiving funds or approving payments. Include a withdrawal sentence when the assignment has no fixed end date."
+            },
+            {
+              "name": "Give verification details and file your copy",
+              "text": "Add the office telephone, working hours and the officer to contact, sign the letter, give the representative a copy, and keep yours with any later revocation notice."
+            }
+          ]
+        },
+        "sampleLetter": "INTRODUCTION OF STAFF – {{organization}}\n\n{{greeting}}\n\nThis letter introduces {{introducedName}}, who serves as {{introducedRole}} at {{organization}}, for the purpose of {{purpose}}. The institution confirms that the information provided here is accurate and may be verified with our office.\n\nOur representative is permitted to carry out {{purpose}} until {{validity}}. They are not authorised to sign agreements or receive payments on our behalf without separate written approval, and any matter outside this purpose should be referred to this office.\n\nPlease verify with our office telephone before acting on this introduction, and we will notify you in writing should the assignment end earlier.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Write on letterhead and have a senior officer sign, with an office telephone the recipient can verify.",
+          "Match the person's name and position to your personnel records and include a staff number where used.",
+          "Limit the assignment to a specific activity rather than broad wording that is hard to withdraw.",
+          "State validity dates and exclusions for contracts, funds and approvals in the same paragraph.",
+          "Keep your copy on file and send a written withdrawal when the assignment closes.",
+          "Leave performance praise out of this letter; send a separate reference letter if a recommendation is needed."
+        ]
+      }
+    },
+    "ug": {
+      "en": {
+        "title": "Introduction Letter Uganda: Sample for Staff and Representatives",
+        "description": "An introduction letter in Uganda confirms that a named person acts for your institution, states the exact purpose and sets a validity period. It is signed by a senior officer on letterhead, dated DD/MM/YYYY and closed with contacts the recipient can verify. This guide covers structure, limits and a complete sample you can edit and download.",
+        "metaTitle": "Introduction Letter Uganda – Sample",
+        "metaDescription": "Write an introduction letter in Uganda: name, role, purpose, validity limits and verification contacts, with a full editable sample for employers and schools.",
+        "body": [
+          "An introduction letter exists so that a third party can verify who is standing in front of them and what that person may do. Because banks, schools, local government offices and suppliers will act on the letter, keep it factual: identity, role, purpose, limits and a telephone number that answers. Anything promotional or vague weakens the document rather than strengthening it.",
+          "Use institution letterhead, a subject line such as INTRODUCTION OF STAFF, today's date in DD/MM/YYYY and the recipient's name and title. Ugandan correspondence usually directs letters with TO: or RE: before a polite greeting. The subject line matters because the recipient will file the letter and may need to retrieve it quickly during a verification call.",
+          "The core paragraph gives the person's full name, job title, department and the specific assignment. Say precisely what they will do — collect signed forms, facilitate a workshop, inspect a site, open a temporary account — instead of broad phrases such as handle all matters. Precision lets the recipient approve the request and gives you something specific to withdraw later.",
+          "State validity and limits in the same section. Give the dates or the event that bounds the introduction, then state what the representative may not do, especially signing agreements, receiving money or approving payments without separate written approval. Where an assignment has no fixed end, write that the authority continues until your institution issues a withdrawal, and issue that withdrawal promptly when the assignment closes.",
+          "Schools commonly use introduction letters to present a new teacher, an examiner or a visiting specialist to another school or to parents. Keep those letters short: name, role, subject or assignment, reporting date and a contact for confirmation. Registration and vetting checks remain part of the institution's own process and should not be asserted inside the letter unless your records support them.",
+          "Close with verification instructions — office telephone, working hours and the officer responsible — and invite the recipient to confirm before acting. Keep a copy on file, issue a revocation when the person leaves the assignment, and leave performance praise to a separate reference letter. This document confirms authority and identity; mixing the two purposes makes both harder to rely on."
+        ],
+        "faq": [
+          {
+            "q": "Who should sign an introduction letter in Uganda?",
+            "a": "A senior officer with authority to commit the institution — a manager, head of department or headteacher — on letterhead, with an office telephone number. The signature and contact allow the recipient to verify authenticity."
+          },
+          {
+            "q": "How long should it remain valid?",
+            "a": "State dates or a clear event such as one visit or a project phase. For open-ended assignments, write that the authority continues until a written withdrawal is issued, so the recipient is never guessing."
+          },
+          {
+            "q": "Can the letter allow the person to sign agreements?",
+            "a": "Only if the signer holds that authority and says so explicitly. Most introduction letters restrict the representative to specified tasks and require separate written approval for contracts or financial commitments."
+          },
+          {
+            "q": "Does it replace an employment contract?",
+            "a": "No. It confirms identity and permitted duties for a third party; terms of employment remain in the contract or appointment letter. Keeping the documents separate prevents the recipient misreading the authority granted."
+          },
+          {
+            "q": "What if the assignment ends early?",
+            "a": "Issue a short written withdrawal to the same recipient, quote the original letter and keep the acknowledgement. That stops stale authority being used after the person has moved on."
+          }
+        ],
+        "howTo": {
+          "name": "How to write an introduction letter",
+          "description": "Five steps to a confirmation another institution can verify.",
+          "steps": [
+            {
+              "name": "Use letterhead and a clear subject",
+              "text": "Print the institution's name, address and telephone, then add a subject such as INTRODUCTION OF STAFF, today's date in DD/MM/YYYY and the recipient's name and title."
+            },
+            {
+              "name": "Identify the person precisely",
+              "text": "Give the full name, position and department exactly as your personnel records show them, so identity checks are quick and name confusion is ruled out."
+            },
+            {
+              "name": "Define the purpose narrowly",
+              "text": "State the specific task the representative will perform rather than broad wording. A narrow purpose is easier to approve, easier to explain and easier to withdraw."
+            },
+            {
+              "name": "Set validity and limits",
+              "text": "Give the dates that bound the introduction and list exclusions such as signing agreements or receiving funds, including a withdrawal sentence where no end date applies."
+            },
+            {
+              "name": "Add contacts and keep records",
+              "text": "Provide the office telephone, working hours and responsible officer, sign the letter, give the representative a copy, and file yours alongside any later revocation."
+            }
+          ]
+        },
+        "sampleLetter": "INTRODUCTION OF STAFF – {{organization}}\n\n{{greeting}}\n\nThis letter introduces {{introducedName}}, who serves as {{introducedRole}} at {{organization}}, for the purpose of {{purpose}}. The institution confirms that this information is accurate and may be verified with our office.\n\nOur representative is permitted to act for {{purpose}} until {{validity}}. They are not authorised to sign agreements or receive funds on our behalf without separate written approval, and any matter outside this purpose should be referred to this office.\n\nPlease verify with our office telephone before acting on this introduction, and we will notify you in writing should the assignment end earlier.\n\nYours faithfully,\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Issue the letter on letterhead with a senior officer's signature and a verifiable office telephone.",
+          "Match the representative's name and position to your personnel records before sending.",
+          "Describe the purpose narrowly; broad wording such as all matters is hard to withdraw.",
+          "State validity dates and exclusions for agreements, funds and approvals in one paragraph.",
+          "Keep your copy and send a written withdrawal as soon as the assignment ends.",
+          "Leave character praise out — send a separate reference letter when a recommendation is needed."
+        ]
+      }
+    },
+    "rw": {
+      "fr": {
+        "title": "Lettre d'introduction au Rwanda : modèle pour employeurs",
+        "description": "Une lettre d'introduction au Rwanda confirme qu'une personne agit pour le compte de votre institution, précise l'objet exact de sa mission et fixe une durée de validité. Elle est signée par un responsable sur papier à en-tête, datée JJ/MM/AAAA et ferme sur des contacts vérifiables. Ce guide présente la structure, les limites et un modèle complet.",
+        "metaTitle": "Lettre d'introduction Rwanda – modèle",
+        "metaDescription": "Rédiger une lettre d'introduction au Rwanda : nom, fonction, objet, durée de validité et contacts de vérification, avec un modèle complet à modifier.",
+        "body": [
+          "Une lettre d'introduction permet à un tiers de vérifier qui se présente et ce que cette personne est autorisée à faire. Les banques, écoles, offices locaux et fournisseurs agissent sur la base de ce document : gardez-le factuel — identité, fonction, objet, limites et un téléphone qui répond. Tout ton promotionnel ou vague affaiblit le document au lieu de le renforcer.",
+          "Utilisez l'en-tête de l'institution, un objet clair comme INTRODUCTION D'UN AGENT, la date du jour au format JJ/MM/AAAA et le nom et la fonction du destinataire. Au Rwanda, on dirige couramment le courrier par À l'attention de ou Réf. avant la formule d'appel. L'objet importe car le destinataire classera la lettre et devra peut-être la retrouver rapidement lors d'un appel de vérification.",
+          "Le paragraphe central donne le nom complet, le poste, le service et la mission précise. Indiquez exactement ce que la personne fera — retirer des formulaires, animer un atelier, inspecter un site, ouvrir un compte provisoire — plutôt que des formules larges comme traiter toutes les affaires. La précision facilite l'accord et vous donne un objet précis à retirer ultérieurement.",
+          "Fixez la durée et les limites dans la même section. Donnez les dates ou l'événement qui borne l'introduction, puis ce que le représentant ne peut pas faire, notamment signer des engagements ou recevoir des fonds sans approbation écrite séparée. Sans date de fin, précisez que le mandat reste valable jusqu'au retrait écrit de l'institution, et émettez ce retrait dès que la mission se termine.",
+          "Les écoles utilisent souvent ce courrier pour présenter un enseignant, un examinateur ou un spécialiste visitant à une autre école ou aux parents. Ces lettres restent courtes : nom, rôle, matière ou mission, date de prise de fonction et contact de vérification. Les agréments et vérifications relèvent du processus interne et ne doivent pas être affirmés sans support.",
+          "Concluez par des modalités de vérification — téléphone du bureau, heures de fonctionnement et agent responsable — et invitez le destinataire à confirmer avant d'agir. Conservez une copie, émettez un retrait si la mission se termine, et laissez les appréciations de performance à une lettre de recommandation séparée : ce document confirme autorité et identité."
+        ],
+        "faq": [
+          {
+            "q": "Qui signe une lettre d'introduction au Rwanda ?",
+            "a": "Un responsable disposant du pouvoir d'engager l'institution — chef de service, directeur ou responsable des opérations — sur papier à en-tête, avec un téléphone de bureau. La signature et le contact permettent au destinataire de vérifier l'authenticité."
+          },
+          {
+            "q": "Quelle durée de validité indiquer ?",
+            "a": "Des dates ou un événement clair, comme une visite unique ou une phase de projet. Pour un mandat ouvert, précisez qu'il reste valable jusqu'au retrait écrit, afin que le destinataire ne devine jamais."
+          },
+          {
+            "q": "La lettre permet-elle de signer des contrats ?",
+            "a": "Seulement si le signataire détient ce pouvoir et le précise explicitement. La plupart des lettres limitent le représentant à des tâches définies et exigent une approbation écrite séparée pour les engagements financiers."
+          },
+          {
+            "q": "Remplace-t-elle un contrat de travail ?",
+            "a": "Non. Elle confirme identité et missions pour un tiers; les conditions de travail restent dans le contrat ou la lettre de nomination. Séparer les documents évite toute mauvaise lecture de l'autorité accordée."
+          },
+          {
+            "q": "Que faire si la mission se termine plus tôt ?",
+            "a": "Émettez un retrait écrit au même destinataire, citez la lettre d'origine et conservez l'accusé de réception. Cela empêche une autorité périmée d'être utilisée après le départ de la personne."
+          }
+        ],
+        "howTo": {
+          "name": "Comment rédiger une lettre d'introduction",
+          "description": "Cinq étapes pour une confirmation qu'un tiers peut vérifier.",
+          "steps": [
+            {
+              "name": "Utilisez l'en-tête et un objet clair",
+              "text": "Indiquez le nom, l'adresse et le téléphone de l'institution, puis ajoutez un objet comme INTRODUCTION D'UN AGENT, la date du jour au format JJ/MM/AAAA et le nom et la fonction du destinataire."
+            },
+            {
+              "name": "Identifiez précisément la personne",
+              "text": "Donnez le nom complet, le poste et le service tels que vos dossiers les portent, afin que la vérification soit rapide et qu'aucune confusion de nom ne subsiste."
+            },
+            {
+              "name": "Délimitez l'objet de la mission",
+              "text": "Indiquez la tâche précise à accomplir plutôt qu'une formule large. Un objet étroit est plus facile à approuver, à expliquer et à retirer."
+            },
+            {
+              "name": "Fixez durée et limites",
+              "text": "Donnez les dates qui bornent l'introduction et les exclusions — signature d'engagements, réception de fonds — en incluant une clause de retrait quand aucune date de fin n'existe."
+            },
+            {
+              "name": "Ajoutez les contacts et archivez",
+              "text": "Fournissez le téléphone du bureau, les heures et l'agent responsable, signez, remettez une copie au représentant et archivez la vôtre avec tout retrait ultérieur."
+            }
+          ]
+        },
+        "sampleLetter": "INTRODUCTION D'UN AGENT – {{organization}}\n\n{{greeting}}\n\nLa présente introduit {{introducedName}}, occupant la fonction de {{introducedRole}} auprès de {{organization}}, dans le cadre de {{purpose}}. L'institution confirme l'exactitude de ces informations, vérifiables auprès de notre bureau.\n\nNotre représentant est autorisé à agir pour {{purpose}} jusqu'au {{validity}}. Il n'est pas habilité à signer des engagements ni à recevoir des fonds en notre nom sans approbation écrite distincte, et tout objet relevant de cette mission doit être renvoyé à notre bureau.\n\nVeuillez vérifier auprès de notre bureau avant toute action fondée sur cette introduction; nous vous informerons par écrit si la mission devait prendre fin plus tôt.\n\nVeuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n{{senderName}}\n{{senderContact}}",
+        "tips": [
+          "Émettez la lettre sur papier à en-tête, signée par un responsable, avec un téléphone de bureau vérifiable.",
+          "Faites correspondre nom et fonction à vos dossiers du personnel avant l'envoi.",
+          "Décrivez l'objet de manière étroite; une formule large est difficile à retirer.",
+          "Indiquez dates de validité et exclusions — engagements, fonds, approbations — dans un seul paragraphe.",
+          "Conservez votre copie et émettez un retrait écrit dès la fin de la mission.",
+          "Laissez les appréciations de performance à une lettre de recommandation distincte."
+        ]
+      }
+    }
+  }
+}

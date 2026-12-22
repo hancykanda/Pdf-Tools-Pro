@@ -230,6 +230,29 @@ async function buildCvSitemapEntries(): Promise<MetadataRoute.Sitemap> {
       }
     }
   }
+  // Phase 2 index pages (only for countries with real localized content).
+  for (const [dir, route, freq] of [
+    ['formal-letters', 'letters', 'monthly'] as const,
+    ['application-emails', 'application-emails', 'monthly'] as const,
+  ]) {
+    const localesByCountry = new Map<string, Set<string>>();
+    for (const file of await readDirNames(path.join(CV_CONTENT_ROOT, dir))) {
+      if (!file.endsWith('.json')) continue;
+      const data = await cvJson(`${dir}/${file}`);
+      if (!data?.localized) continue;
+      for (const [country, byLocale] of Object.entries(data.localized)) {
+        if (!isCvCountry(country) || !byLocale) continue;
+        const set = localesByCountry.get(country) ?? new Set<string>();
+        for (const loc of Object.keys(byLocale)) if (CV_LOCALES.includes(loc as CvLocale)) set.add(loc);
+        localesByCountry.set(country, set);
+      }
+    }
+    for (const [country, set] of localesByCountry) {
+      if (!set.size) continue;
+      const base = `${country}/${route}`;
+      entries.push(cvEntry(`/cv/${base}`, freq, 0.7, cvLangsFor(Object.fromEntries([...set].map((l) => [l, {}])), base, true)));
+    }
+  }
   // Checklist index pages (country-level) — only when the country has checklist content.
   const checklistIndex = await cvJson('portal-checklists/_index.json');
   if (checklistIndex?.localized) {

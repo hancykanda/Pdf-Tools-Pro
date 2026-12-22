@@ -1,0 +1,224 @@
+{
+  "localized": {
+    "tz": {
+      "sw": {
+        "title": "Barua Pepe ya Maombi ya Kazi ya Ualimu — Tanzania",
+        "description": [
+          "Barua pepe ya maombi ya ualimu nchini Tanzania ni hatua ya kwanza kabla ya CV yako kusomwa. Nafasi za walimu huchukuliwa na shule husika na TSC, huku nyingi za umma zikitangazwa kupitia Ajira Portal. Kwa hiyo barua pepe yako lazima itaje kichwa cha nafasi kimewe kama kilivyotangazwa, namba ya kumbukumbu ya tangazo na jina lako kwa mtiririko mmoja, bila kujaza maneno mengi yanayodondoka.",
+          "Mwongozo huu unakupa vichwa vya mada tayari, mwili wa barua pepe unaolingana na mazoea ya Tanzania, orodha ya nyaraka za kuambatisha na barua pepe ya kufuatilia. Jaza sehemu za kujaza hapa chini, nakili matokeo na utume pamoja na CV yako. Kumbuka: kikomo cha ukubwa wa faili na muundo unaotakiwa hutolewa kwenye tangazo rasmi au maelekezo ya jukwaa, hivyo angalia kila mara badala ya kudhani."
+        ],
+        "metaTitle": "Barua Pepe ya Maombi ya Ualimu — Mwongozo wa Tanzania",
+        "metaDescription": "Violezo vya barua pepe za maombi ya ualimu Tanzania: vichwa vya mada, mwili wa barua, orodha ya nyaraka za kuambatisha na miongozo ya kufuatilia kwa Ajira na TSC.",
+        "subjectLines": [
+          "YAH: OMBI LA KAZI — {position} — {refNumber}",
+          "OMBI LA KAZI: {position} — {company}",
+          "Maombi ya ualimu: {position} (Tangazo {refNumber})",
+          "Barua pepe ya maombi — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nNaomba kuombwa nafasi ya {{position}} kwenye {{company}} kama iliyotangazwa kwenye {{source}} (kumbukumbu ya tangazo {{refNumber}}). Nina {{qualification}} na namba yangu ya usajili wa walimu ni {{registration}}.\n\nKwa kipindi cha {{experience}} nimefundisha somo hili kwa wanafunzi wa madarasa tofauti, kupanga masomo kulingana na uwezo wao na kuandaa vithaa vya mtihani. Mafanikio yangu makubwa ni {{achievement}}, jambo linaloonyesha jinsi ninavyoshirikiana na walimu wenzako, wazazi na uongozi wa shule.\n\nNimeambatisha CV yangu, nakala za vyeti na uthibitisho wa usajili kama faili tofauti, kwa mujibu wa maelekezo ya tangazo. Kikomo cha ukubwa wa faili na muundo unaotakiwa hutolewa kwenye tangazo rasmi, hivyo nimepanga nyaraka zangu kulingana na maelekezo hayo.\n\n{{closing}}\n\nWako mtiifu,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "CV iliyosasishwa, kama PDF",
+            "note": "Hifadhi kama PDF ili maandishi yasibadilike wakati wa kupakia. Angalia kikomo cha ukubwa kwenye tangazo rasmi au maelekezo ya jukwaa kabla ya kupakia."
+          },
+          {
+            "file": "Nakala ya cheti cha shahada au ualimu",
+            "note": "Jumuisha shahada na cheti cha mafunzo ya ualimu kwa mpangilio sahihi; kama nafasi inaomba cheti kimoja tu, hakiambatishe vyote."
+          },
+          {
+            "file": "Nakala ya usajili wa TSC",
+            "note": "Taja namba ya usajili kwenye barua pepe pia ili mtangazaji aweze kuihakiki haraka."
+          },
+          {
+            "file": "Picha ya pasipoti na nakala ya kitambulisho",
+            "note": "Maombi mengi ya sekta ya umma ya Tanzania yanaomba picha ya pasipoti. Weka kichwa safi kwa faili na jifunike namba zisizohitajika kwenye nakala."
+          },
+          {
+            "file": "Nakala za vyeti vya elimu ya msingi na sekondari",
+            "note": "Ambatisha pale tu kama tangazo linavyoomba, kwa mpangilio wa miaka na matokeo."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Fuatilia baada ya siku 7 hadi 10 kama tangazo halijataja muda maalum wa majibu.",
+            "Tumia barua pepe moja tu ya kufuatilia; kupiga simu nyingi kunaweza kuathiri taswira ya maombi yako.",
+            "Kama tangazo limefungwa bila majibu, hifadhi taarifa za shule na jaribu tena pale nafasi mpya itakapotangazwa."
+          ],
+          "subject": "Kufuatilia ombi la {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nNikufuatilie kuhusu ombi langu la {{position}} lililotumwa kwa {{company}} hivi karibuni kama {{source}}. Ningeomba kujua kama taarifa zangu zimefika na kama kuna kitu chochote niongeze kabla ya mchakato unapoendelea.\n\nAsante kwa muda wako na kwa fursa ya kuomba.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Niwatumieje kichwa cha mada kama nina namba ya kumbukumbu ya tangazo?",
+            "a": "Weka namba ya kumbukumbu mwishoni mwa kichwa cha mada, kwa mfano “YAH: OMBI LA KAZI — Mwalimu wa Hisabati — 001/2026/10”. Namba hiyo ndiyo mtangazaji anayotumia kupata faili lako kwenye orodha ndefu ya maombi, kwa hivyo usiitoe badala yake kuandika kichwa kirefu."
+          },
+          {
+            "q": "Kikomo cha ukubwa wa faili kwa Ajira ni kiasi gani?",
+            "a": "Vikomo vya ukubwa, muundo na idadi ya faili hubadilika na hupimwa rasmi kwenye jukwaa au kwenye tangazo. Angalia maelekezo ya jukwaa na tangazo rasmi kabla ya kupakia, na upunguze faili ukiwa nje ya kikomo badala ya kudhani kikomo chochote."
+          },
+          {
+            "q": "Lini nifuatilie baada ya kutuma maombi?",
+            "a": "Baada ya siku 7 hadi 10 bila majibu, tuma barua pepe fupi ya kufuatilia yenye kichwa cha mada cha awali na namba ya tangazo. Eleza kwa sentensi moja kuwa unaomba kuhakiki kama taarifa zako zimefika, kisha asante kwa muda wao."
+          },
+          {
+            "q": "Je, lazima nipakie picha ya pasipoti kwenye barua pepe?",
+            "a": "Hapana, picha hutumika kwenye faili zilizopakiwa kwenye jukwaa au kwenye fomu, si kwenye mwili wa barua pepe. Tanzania picha ya pasipoti inaombwa mara nyingi kwenye maombi ya sekta ya umma, kwa hivyo ikiwa tangazo linaomba, ambatisha faili la picha lenye jina wazi."
+          }
+        ],
+        "tips": [
+          "Nakili kichwa cha nafasi hasa kama kilivyotangazwa, ikiwa ni pamoja na namba ya kumbukumbu; tofauti kidogo huweza kupita kwenye vichujio vya maombi.",
+          "Andika kifupi: aya mbili za mwili na sentensi moja ya kufunga. Watangazaji hupitia barua pepe nyingi kwa dakika chache.",
+          "Taja mafanikio mmoja wenye namba, kwa mfano ongezeko la matokeo au idadi ya wanafunzi uliosaidia, badala ya kusema tu “nina uzoefu”.",
+          "Hakikisha majina ya faili yanafaa: “CV_JinaLako.pdf”, “Cheti_Chamaulimu.pdf”. Faili zenye majina ya kiotomati hupoteza muda wa kuchuja.",
+          "Tuma barua pepe kutoka kwa anwani inayoonekana rasmi, na weka namba yako ya simu kwenye saini ili kuweza kupigwa simu."
+        ]
+      },
+      "en": {
+        "title": "Teacher Job Application Email — Tanzania",
+        "description": [
+          "Your teaching application email in Tanzania is read before your CV. Teaching posts are taken by the school concerned and the TSC, while many public posts are advertised through the Ajira Portal. That means your email must carry the exact job title from the advert, the advert reference number and your full name in one clean flow, without padding.",
+          "This guide gives you ready subject lines, a body that follows Tanzanian conventions, an attachment checklist and a follow-up email. Fill in the fields below, copy the result and send it with your CV. Remember: file size and format limits come from the official advert or the portal instructions, so check every time instead of assuming."
+        ],
+        "metaTitle": "Teacher Application Email Template — Tanzania",
+        "metaDescription": "Teacher job application email templates for Tanzania: subject lines, email body, attachment checklist and follow-up guidance for Ajira Portal and TSC applications.",
+        "subjectLines": [
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "APPLICATION: {position} at {company}",
+          "Teaching application: {position} (Advert {refNumber})",
+          "Job application email — {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI am writing to apply for the {{position}} at {{company}}, as advertised on {{source}} (advert reference {{refNumber}}). I hold {{qualification}} and my teaching registration number is {{registration}}.\n\nOver {{experience}} I have taught this subject to learners in different classes, planned lessons around mixed abilities and prepared candidates for set work. My strongest result is {{achievement}}, which shows how I work with fellow teachers, parents and school leadership.\n\nI have attached my CV, copies of my certificates and my registration confirmation as separate files, following the advert instructions. File size and format limits are set by the official advert or the portal, so I have arranged my documents accordingly.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "Updated CV saved as PDF",
+            "note": "Save as PDF so the text cannot shift during upload. Check the size limit in the official advert or portal instructions before you upload."
+          },
+          {
+            "file": "Degree or teaching diploma certificate",
+            "note": "Include the teaching qualification in a clean, readable scan. Attach every certificate only if the advert asks for them."
+          },
+          {
+            "file": "TSC registration certificate",
+            "note": "Quote your registration number in the email body as well so the recruiter can verify it quickly."
+          },
+          {
+            "file": "Passport-size photo and ID copy",
+            "note": "Tanzanian public-sector applications often request a passport photo. Give the file a clear name and hide any ID numbers the advert does not ask for."
+          },
+          {
+            "file": "Primary and secondary school certificates",
+            "note": "Attach these in year order only when the advert asks for them."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up after 7 to 10 days if the advert did not give a closing date for responses.",
+            "Send one follow-up email only; repeated calls can hurt the impression your application makes.",
+            "If the advert closed without a reply, save the school's details and try again when the next post is advertised."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am following up on my application for the {{position}} sent to {{company}} recently via {{source}}. I would like to confirm that my details have been received and whether anything else is needed while the process continues.\n\nThank you for your time and for the opportunity to apply.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "How should I write the subject line when I have an advert reference?",
+            "a": "Put the reference at the end of the subject line, for example “RE: APPLICATION FOR THE POST OF History Teacher — 001/2026/10”. The reference is how the recruiter pulls your file from a long list, so never drop it in favour of a longer subject."
+          },
+          {
+            "q": "What is the Ajira Portal file size limit?",
+            "a": "Size, format and file-count limits change and are set on the platform or in the advert. Read the portal instructions and the official advert before uploading, and compress a file that is over the limit instead of guessing a number."
+          },
+          {
+            "q": "When should I follow up after applying?",
+            "a": "After 7 to 10 days with no reply, send one short follow-up email using the original subject line and reference. Say in a single sentence that you are checking whether your details arrived, then thank them for their time."
+          },
+          {
+            "q": "Should I attach a passport photo to the email?",
+            "a": "No, photos belong in the uploaded files or the application form, not in the email body. Tanzanian public-sector applications often request a passport photo, so attach a clearly named photo file when the advert asks for one."
+          }
+        ],
+        "tips": [
+          "Copy the job title exactly as advertised, including the reference number; small differences can push an application past the filter.",
+          "Keep it short: two body paragraphs and one closing line. Recruiters scan dozens of emails in minutes.",
+          "Include one measurable achievement, such as a pass-rate improvement or the number of learners you supported, instead of only saying you are experienced.",
+          "Name files properly: “CV_JaneDoe.pdf”, “TSC_Certificate.pdf”. Auto-generated names slow down screening.",
+          "Send from a professional-looking address and keep your phone number in the signature so you can be reached quickly."
+        ]
+      }
+    },
+    "ke": {
+      "en": {
+        "title": "Teacher Job Application Email — Kenya",
+        "description": [
+          "A teaching application email in Kenya is short, formal and specific. Teaching posts ask for your TSC number, and many schools and public employers expect the advert reference in the subject line so your file can be found. Your email carries three jobs: name the post exactly, prove you meet the stated requirements in two lines, and list what you have attached.",
+          "Use the fields below to build your email, pick the subject line that matches the advert, then copy and send it with your certificates. The attachment checklist reflects what Kenyan teaching adverts commonly request, and the follow-up section shows when to write again. Always confirm file size and format against the official advert or the portal before uploading."
+        ],
+        "metaTitle": "Teacher Application Email Template — Kenya",
+        "metaDescription": "Teacher job application email templates for Kenya with subject lines, body text, attachment checklist and follow-up advice for TSC-registered and school teaching posts.",
+        "subjectLines": [
+          "RE: APPLICATION FOR THE POST OF {position} — {refNumber}",
+          "Application for {position} — {company} — TSC {registration}",
+          "Teaching job application: {position} (Advert {refNumber})",
+          "Application: {position} — {fullName}"
+        ],
+        "bodyTemplate": "{{greeting}}\n\nI wish to apply for the {{position}} at {{company}}, advertised on {{source}} under reference {{refNumber}}. I hold {{qualification}} and I am registered with the Teachers Service Commission, registration number {{registration}}.\n\nFor {{experience}} I have taught this subject, planned lessons for mixed-ability classes and prepared learners for assessments. One result I am proud of is {{achievement}}, and I would bring the same approach to your learners.\n\nAttached please find my CV, my academic and professional certificates and my TSC registration confirmation, named clearly as separate files. I have checked the file requirements against the official advert, and I can supply any further document on request.\n\n{{closing}}\n\nYours faithfully,\n{{fullName}}\n{{phone}} | {{email}}",
+        "attachments": [
+          {
+            "file": "CV as a PDF, updated for this post",
+            "note": "Match your most recent role and the subject you are applying to teach. Confirm the size limit in the official advert or portal before uploading."
+          },
+          {
+            "file": "Degree or diploma certificates",
+            "note": "Attach clear scans of the qualification named in the advert, in a single file if the portal allows combined PDFs."
+          },
+          {
+            "file": "TSC registration certificate or number",
+            "note": "Teaching posts ask for the TSC number, so quote it in the email and attach the certificate when you have it."
+          },
+          {
+            "file": "KCSE and KCPE certificates",
+            "note": "Attach these when the advert asks for them; many schools also want to see the subject grades you achieved."
+          },
+          {
+            "file": "National ID copy and passport photo (if requested)",
+            "note": "Kenyan adverts treat the photo as optional. Include it only when the advert or form asks, and give both files clear names."
+          }
+        ],
+        "followUp": {
+          "timing": [
+            "Follow up 7 to 10 days after applying if the advert gave no closing date for replies.",
+            "One email is enough; a second call before that point usually adds nothing.",
+            "If the school has hired someone else, ask politely to be kept on file for the next vacancy."
+          ],
+          "subject": "Follow-up: application for {{position}} — {{refNumber}}",
+          "body": "{{greeting}}\n\nI am writing to follow up on my application for the {{position}} at {{company}}, submitted via {{source}}. I would be grateful if you could confirm that my documents were received and advise whether anything further is required.\n\nThank you for considering my application.\n\n{{fullName}}\n{{phone}} | {{email}}"
+        },
+        "faq": [
+          {
+            "q": "Do I have to include my TSC number in the email?",
+            "a": "Yes for teaching posts. Kenya teaching adverts ask for the TSC number, so put it in the body of the email and in your CV as well. If you are not yet registered, say so honestly and state when you expect registration, rather than leaving the field blank."
+          },
+          {
+            "q": "Which documents should I attach for a Kenyan teaching job?",
+            "a": "The advert decides. As a baseline most schools expect a CV, degree or diploma certificates and the TSC registration, with KCSE or KCPE certificates when asked. Attach only what the advert lists and check any upload size or format rule on the official advert or portal."
+          },
+          {
+            "q": "How soon should I follow up?",
+            "a": "After 7 to 10 days if no reply was promised. Use the same subject line and reference, confirm receipt politely and keep the message under five lines."
+          },
+          {
+            "q": "Is a photo required on my application?",
+            "a": "A photo is optional on most Kenyan applications. Include a recent passport-size photo only if the advert or the form asks for one; otherwise your certificates and TSC number matter more."
+          }
+        ],
+        "tips": [
+          "Repeat the exact post title and reference from the advert in the subject line so your email is searchable in the recruiter's inbox.",
+          "State your TSC number early — it is the first thing a Kenyan school checks on a teaching application.",
+          "Keep the body to two short paragraphs; put dates, subjects taught and results in the attached CV.",
+          "Attach certificates as one clearly ordered PDF when the portal allows it, so the recruiter does not open five separate files.",
+          "Send during working hours and follow up once, on the same thread, instead of starting a new email chain."
+        ]
+      }
+    }
+  }
+}
