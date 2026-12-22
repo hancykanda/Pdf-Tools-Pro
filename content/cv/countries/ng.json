@@ -1,0 +1,36 @@
+{
+  "code": "ng",
+  "name": "Nigeria",
+  "letterNotes": [
+    "Open with 'RE: APPLICATION FOR THE POST OF …' and quote the job reference number when the advert gives one.",
+    "Address the letter to the named recruitment manager; use 'Dear Sir/Madam,' only when no name is given.",
+    "Close with 'Yours faithfully,' for an unnamed recipient and 'Yours sincerely,' for a named one.",
+    "Keep the letter to one page and state your availability and notice period in the last paragraph."
+  ],
+  "cvNotes": [
+    "Most private-sector employers no longer want date of birth, marital status or a photo; leave them out unless asked.",
+    "Include your NYSC status (completed, exempted or ongoing) in the education or personal section, since many employers ask about it.",
+    "List professional registrations and their numbers where they apply, for example for nurses, engineers and accountants.",
+    "Use a clear professional summary of three or four lines at the top of the CV."
+  ],
+  "portal": {
+    "name": "Employer and recruitment portals",
+    "urlHint": "Apply through the employer's careers page or the job board named in the advert.",
+    "uploadNote": "Most portals accept PDF or Word files. Keep the file under about 2 MB and name it with your full name."
+  },
+  "authorities": [
+    "Federal Civil Service Commission (public posts)",
+    "National Youth Service Corps (NYSC)",
+    "Private employers and recruitment agencies"
+  ],
+  "phrases": {
+    "en": [
+      "CV format Nigeria",
+      "CV sample Nigeria",
+      "application letter Nigeria",
+      "NYSC CV format",
+      "how to write a CV in Nigeria",
+      "passport photo size Nigeria"
+    ]
+  }
+}

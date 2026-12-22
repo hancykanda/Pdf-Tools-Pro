@@ -1,0 +1,71 @@
+{
+  "name": "English ATS",
+  "title": "English ATS CV Template — South Africa",
+  "description": "A strict English ATS CV for international applications: standard headings, single column, no photo or personal details. Free PDF download for South Africa applications.",
+  "intro": "A strict English ATS CV for international applications — standard headings, single column, no photo or personal details.",
+  "overview": [
+    "The English ATS template always renders English section headings, regardless of the language you are browsing in. It is built for international applications where the parsing software, the recruiter and the working language are all English: Professional Summary, Work Experience, Education, Key Skills, Referees. No photo, no date of birth, no marital status — details that international ATS pipelines ignore or that anti-discrimination practice discourages.",
+    "The layout is the strictest in the suite: one column, one font family, dark headings, single-list skills and right-aligned dates in a consistent format. It prints on A4 by default and switches to US Letter for North American applications. Use it when applying abroad, to multinational portals, or whenever an advert says “ATS-compatible CV” without further detail."
+  ],
+  "countryNote": [
+    "South African practice, shaped by the Employment Equity Act, discourages photos, date of birth, marital status and ID numbers on CVs — leave them out unless explicitly required. A4 is standard; dates may be DD/MM/YYYY or YYYY-MM-DD, but stay consistent. Referees are often listed as “available on request”.",
+    "Recruiters and ATS portals both expect clean, single-column documents with standard headings. Keep to two pages, quantify achievements, and use the paper size the advert implies. For roles targeting North America, switch the builder to US Letter."
+  ],
+  "suits": [
+    "International and multinational applications in English",
+    "Portals that explicitly request an ATS-compatible CV",
+    "Applicants targeting markets where photos and personal details are discouraged"
+  ],
+  "tips": [
+    "Write achievements in English even if your working language is different; keep verbs in past tense for past roles.",
+    "Use standard job titles the market recognises, not internal company ranks.",
+    "Switch paper size to US Letter for US and Canadian applications.",
+    "Keep the file name professional: firstname-lastname-cv.pdf.",
+    "Omit personal details that could enable discrimination — use the space for skills and results instead."
+  ],
+  "mistakes": [
+    "Adding a photo or personal details “to be safe” — they can hurt in these markets.",
+    "Mixing languages in headings, which confuses keyword matching.",
+    "Using creative headings (“My journey”) instead of the standard ones parsers expect."
+  ],
+  "atsNotes": "The strictest ATS layout in the suite: English headings, one column, one font, no graphics, no personal details.",
+  "roles": [
+    "International",
+    "ATS applications",
+    "Multinational",
+    "Remote roles"
+  ],
+  "howTo": {
+    "name": "How to use the English ATS template",
+    "description": "Build a strict English ATS CV for international applications in four steps.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template”; headings will render in English automatically."
+      },
+      {
+        "name": "Write in English",
+        "text": "Enter your details in English with standard job titles and past-tense verbs."
+      },
+      {
+        "name": "Set the paper",
+        "text": "Choose A4 or US Letter to match the destination country."
+      },
+      {
+        "name": "Download",
+        "text": "Download the PDF with a professional file name and upload it to the portal."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

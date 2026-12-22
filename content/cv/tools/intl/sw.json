@@ -1,0 +1,145 @@
+{
+  "locale": "sw",
+  "country": "intl",
+  "photo": {
+    "title": "Kubadilisha Ukubwa wa Picha ya Pasipoti — 35 × 45 mm, Bure",
+    "description": "Kata na mpangia picha yako ukubwa wa kimataifa wa pasipoti (35 × 45 mm, 413 × 531 px, 300 DPI) na upakue JPEG safi. Bure, bila usajili, picha hauhifadhiwi.",
+    "heading": "Kipanga picha ya pasipoti na visa",
+    "intro": "Nchi nyingi — Ulaya, Schengen, Afrika Mashariki na kwingine — zinatumia kipimo kimoja cha pasipoti: 35 × 45 mm. Pata JPEG sahihi ya 300 DPI kwa sekunde, kutoka simu yako.",
+    "guide": "Viwango vya kimataifa (vya ICAO) hunataka picha mpya ya rangi, uso katikati unaoonekana kutoka nywele hadi kidevu, tabia ya kawaida, mdomo umefungwa, bila miwani ya rangi, na mandhari meupe. Kichwa huchukua takriban milimita 32–36 kati ya fremu ya 45 mm. Uwiano wa 35 × 45 mm unaotengenezwa hapa unafaa kwa visa za Schengen, pasipoti za Uingereza na Ulaya, na nchi nyingi za Afrika na Asia; Marekani hutumia mraba wa 2 × 2 inchi — chagua mpangilio mwingine kama fomu yako ni ya Kimarekani. Ukijipiga, kaa mbele ya dirisha, ukutani kufua mita nyuma yako, na picha kutoka kwenye kimo cha kifua. Zana hukata kwa uwiano halisi bila kuvuta, huweka matokeo kwenye mandhari safi na hutoa JPEG ya 300 DPI: tayari kubofwa popote na nyepesi ya kupakia mtandaoni.",
+    "howTo": [
+      "Wacha mpangilio wa pasipoti 35 × 45 mm (au chagua ukubwa wa nchi nyingine).",
+      "Pakia picha ya JPG, PNG au WEBP hadi 10 MB.",
+      "Angalia mstari wa mbele: kichwa na mabega katikati, nafasi safi kuzunguka.",
+      "Pakua JPEG ya 300 DPI.",
+      "Bofya kituo chochote cha picha au upakue kwenye fomu moja kwa moja."
+    ],
+    "faqs": [
+      {
+        "question": "Ninahitaji ukubwa gani kwa fomu yangu?",
+        "answer": "35 × 45 mm inatosha kwa Uingereza, Ulaya, visa za Schengen na pasipoti na CV nyingi za Afrika na Asia. Marekani na India hutumia mraba wa 2 × 2 inchi, Kanada 50 × 70 mm — chagua mpangilio unaolingana kabla ya kupakua."
+      },
+      {
+        "question": "Je, zana hii ni ya faragha?",
+        "answer": "Ndiyo. Picha husindikwa kwenye kumbukumbu, rudishwa kwako kama JPEG, na hauhifadhiwi, hushirikiwi wala kuangaliwa na mtu. Hakuna haja ya akaunti."
+      },
+      {
+        "question": "Naweza kutumia picha hii kwa CV?",
+        "answer": "Ndiyo — popote picha ya CV inavyozoeleka (Afrika, Asia, Ulaya bara), kipimo hiki ndicho kirahisi. Kwa CV za Marekani na Uingereza, ondoa picha kabisa isipokuwa mfanyakazi aiombe."
+      },
+      {
+        "question": "Kwa nini mikono yangu imekatizwa na fremu?",
+        "answer": "Fremu ya 35 × 45 mm hnategemea kichwa kuchukua robo tatu za urefu. Jipige ukiwa mbali kidogo na ukutani ili kichwa na mabega vinao ndani ya fremu."
+      }
+    ],
+    "ui": {
+      "presetHeading": "Ukubwa wa picha",
+      "uploadTitle": "Buruta picha hapa",
+      "uploadHint": "au bofya kuchagua faili (JPG, PNG, WEBP hadi 10 MB)",
+      "replace": "Chagua picha nyingine",
+      "download": "Pakua picha",
+      "processing": "Inasindika…",
+      "doneTitle": "Picha iko tayari",
+      "doneText": "JPEG ya 300 DPI — tayari kubofwa au kupakia mtandaoni.",
+      "specHeading": "Mahitaji ya kimataifa",
+      "widthLabel": "Upana",
+      "heightLabel": "Urefu",
+      "printLabel": "Ukubwa wa kubofya",
+      "formatLabel": "Muundo",
+      "backgroundLabel": "Mandhari",
+      "privacy": "Picha husindikwa kwenye kumbukumbu tu na hauhifadhiwi kwenye seva yetu.",
+      "guideHeading": "Vidokezo kwa picha inayokubalika",
+      "faqHeading": "Maswali yanayoulizwa mara kwa mara",
+      "relatedHeading": "Hatua inayofuata"
+    }
+  },
+  "organizer": {
+    "title": "Unganisha Nyaraka Zote kuwa PDF Moja ya Maombi — Bure",
+    "description": "Unganisha CV, barua ya maombi na vyeti kuwa PDF moja, panga mpangilio na ubane faili ili kutoshea vikomo vya malango. Maandishi hubaki kutafutwa; hakuna kinachohifadhiwa.",
+    "heading": "Kipanga nyaraka za maombi",
+    "intro": "Malango ya ajira duniani hataka PDF moja ndogo badala ya viambatanishi vitano. Panga CV, barua na vyeti vyako, kisha uunganishe kuwa faili moja tayari kwa lango.",
+    "guide": "Mpangilio unaokubalika kila mahali: CV kwanza (iwe na maandishi yanayotafutwa — usitumie kurasa za picha pekee), kisha barua ya maombi iliyoelekezwa kwa cheo husika, kisha nyaraka za support katika mpangilio ulioombwa kwenye tangazo — kwa kawaida shahada ya juu kwanza, kisha vibali, kisha transkripti. Kipanga hiki huchukua PDF na picha pekee; faili la Word lazima kwanza litolewe kuwa PDF, ambalo zana ya bure ya Word kuwa PDF hufanya kwa sekunde. Washa mgandamizo ukiwa na skani kubwa: picha hushushwa hadi takriban pikseli 1400 upana — za kutosha kusomwa kwenye skrini — ilhali kurasa za maandishi zinahifadhi ubora na kutafutwa. Kila mwendo unachukua faili hadi 15 na jumla ya 50 MB, hupima ukubwa wa mwisho dhidi ya kikomo chako, na husindikwa kwenye kumbukumbu — nyaraka zako hazikaandikwi kwenye diski.",
+    "howTo": [
+      "Pakia CV, barua na vyeti kama PDF, JPG au PNG.",
+      "Tumia mishale kupanga mpangilio wa kurasa.",
+      "Washa \"Bana ili kutoshea kikomo\" kwa nyaraka zilizogunguliwa.",
+      "Bofya \"Unganisha kuwa PDF moja\" — pakio litaanza kiotomatiki.",
+      "Thibitisha ukubwa ulioripotiwa dhidi ya kikomo cha lango."
+    ],
+    "faqs": [
+      {
+        "question": "Ninaweza kuunganisha faili la Word?",
+        "answer": "Mojawapo — kipanga huchukua PDF na picha tu. Badilisha faili kwa zana ya bure ya Word kuwa PDF, kisha liunganishe na mengine."
+      },
+      {
+        "question": "Kikomo cha pakio kinatakiwa kuwa kiasi gani?",
+        "answer": "Takriban 2–5 MB kwa faili hutosha mifumo mingi ya maombi; zana hulinganisha ukubwa wa PDF yako na kikomo cha nchi uliyochagua ili ubane kabla ya kupakia."
+      },
+      {
+        "question": "Je, PDF iliyunganishwa inabaki ya kutafutwa?",
+        "answer": "Ndiyo. Kurasa za PDF zinamonakiliwa bila kugeuzwa picha, kwa hivyo maandishi yanabaki kuchaguliwa kwa vichujio vya ATS; picha pekee ndizo zinazopunguzwa mgandamizo ukiwasha."
+      },
+      {
+        "question": "Faili zangu zinaenda wapi baada ya kuunganisha?",
+        "answer": "Hakuna mahali — zinaunganishwa kwenye kumbukumbu, zirudishwa kama PDF moja, na kufutwa ombi linalipwa."
+      }
+    ],
+    "ui": {
+      "addTitle": "Buruta nyaraka hapa",
+      "addHint": "au bofya kuchagua PDF, JPG au PNG (hadi faili 15, jumla 50 MB)",
+      "orderHeading": "Mpangilio wa nyaraka",
+      "moveUp": "Sogeza juu",
+      "moveDown": "Sogeza chini",
+      "remove": "Ondoa",
+      "compressLabel": "Bana ili kutoshea kikomo cha lango",
+      "compressHint": "Hupunguza picha na kuondoa data ya ziada ya PDF.",
+      "mergeBtn": "Unganisha kuwa PDF moja",
+      "merging": "Inaunganisha…",
+      "resultTitle": "PDF ya maombi iko tayari",
+      "fitsNote": "{size} — ndani ya kikomo ({limit} MB).",
+      "overNote": "{size} yanazidi kikomo ({limit} MB). Washa mgandamizo na ujaribu tena.",
+      "retryCompress": "Jaribu tena na mgandamizo",
+      "startOver": "Anza upya",
+      "filesLabel": "Faili {count}",
+      "totalLabel": "Jumla ya ukubwa",
+      "privacy": "Faili husindikwa kwenye kumbukumbu na hauhifadhiwi baada ya kupakua.",
+      "guideHeading": "Jinsi ya kupanga kifurushi",
+      "faqHeading": "Maswali yanayoulizwa mara kwa mara",
+      "relatedHeading": "Zana zinazohusiana"
+    }
+  },
+  "cvToPdf": {
+    "title": "CV kuwa PDF — Geuza Ombi Lako kuwa PDF Bure",
+    "description": "Zana zote za bure za ZevPdf za kugeuza CV kuwa kifurushi kamili cha maombi: kijengee cha CV, eksipoti ya PDF, ukubwa wa picha, kuunganisha na kubana nyaraka.",
+    "heading": "Kituo cha CV kuwa PDF",
+    "intro": "Umeshamaliza kuandika? Kituo hiki kinakusanya zana zote za bure za kuleta ombi lako kama PDF safi — CV, barua, picha na vyeti — bila kusanidua kitu.",
+    "guide": "Kifurushi kamili cha maombi hujengwa kwa hatua tano: jenga au kagua CV ili itolewe kama PDF yenye maandishi yanayotafutwa; geuza barua ya maombi kuwa PDF; pangia picha ya pasipoti ukubwa wa mkoa wako; geuza skani za vyeti kuwa kurasa za PDF na uondoe mbovu; kisha unganisha vyote kuwa faili moja ubane hadi chini ya kikomo cha lango. ZevPdf inashughulikia kila hatua kwa zana ya bure ya kivinjari — hakuna kusanidua, hakuna akaunti, na nyaraka za watumiaji hazihifadhiwi. Kwa maombi ya mtindo wa Marekani na Uingereza, ruka picha na taarifa za kibinafsi kabisa, wanisha CV kuwa kurasa mbili, na hitimisha kwa jina la faili lenye jina lako ili mkufutaji akupate kirahisi kwenye sanduku la barua lililojaa.",
+    "howTo": [
+      "Jenga au rekebisha CV, kisha itoe kuwa PDF.",
+      "Geuza barua ya maombi kuwa PDF.",
+      "Pangia picha ya pasipoti ukubwa wa mkoa wako.",
+      "Geuza skani za vyeti kuwa PDF na uunganishe vyote.",
+      "Bana chini ya kikomo cha lango, kisha wasilisha."
+    ],
+    "faqs": [
+      {
+        "question": "Kwa nini CV iwe PDF?",
+        "answer": "PDF huhifadhi fonti, nafasi na mpangilio kwenye vifaa vyote na husomwa vyema na mifumo ya ATS — mradi maandishi yawe yanayochaguliwa, si picha iliyogunguliwa."
+      },
+      {
+        "question": "Nahitaji zana ipi kwa hali yangu?",
+        "answer": "Unaanza kutoka sifuri? Anza na kijengee cha CV. Uko na faili la Word? Tumia Word kuwa PDF. Unataka kuunganisha? Tumia kipanga nyaraka. Ni kubwa tu? Tumia kipunguza ukubwa wa PDF."
+      },
+      {
+        "question": "Je, zana hizi ni za kweli bila malipo?",
+        "answer": "Ndiyo — kila zana iliyounganishwa hufanya kazi bure kwenye kivinjari bila usajili. Premium huongeza vitu kama eksipoti ya DOCX pekee."
+      }
+    ],
+    "ui": {
+      "builderHeading": "Jenga na utoe",
+      "toolsHeading": "Zana za PDF",
+      "guideHeading": "Mpangilio wa kazi wa kifurushi kamili",
+      "faqHeading": "Maswali yanayoulizwa mara kwa mara"
+    }
+  }
+}

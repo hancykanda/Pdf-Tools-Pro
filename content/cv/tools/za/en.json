@@ -1,0 +1,96 @@
+{
+  "locale": "en",
+  "country": "za",
+  "photo": {
+    "title": "Passport Photo Size for South Africa — Free Resizer",
+    "description": "Resize a photo to the 35 × 45 mm passport standard (413 × 531 px at 300 DPI) used by South African IDs, passports and visas. Free tool — and a note on why CVs in SA skip photos.",
+    "heading": "Passport photo resizer for South Africa",
+    "intro": "South African CVs generally leave photos out — but IDs, passports and visa applications still need the exact crop. Prepare a correct 300 DPI JPEG in seconds.",
+    "guide": "Under the Employment Equity Act, South African employers are discouraged from asking for photos, dates of birth or marital status, so a headshot on your CV can actually count against you at shortlisting. Keep your CV photo-free unless the advert explicitly requests one. You still need the passport geometry for everything else: the South African ID and passport format is 35 × 45 mm — 413 × 531 pixels at 300 DPI — on a plain white or cream background, face forward, neutral expression, no caps or tinted glasses. A phone photo against a blank wall in daylight works fine; the resizer crops to the exact ratio, saves onto a plain background and exports a print-ready JPEG. The same file serves Home Affairs-style forms, work-permit dossiers and most embassy applications, which all reuse the 35 × 45 mm shape.",
+    "howTo": [
+      "Use the passport 35 × 45 mm preset — the standard for IDs, passports and visas.",
+      "Upload a JPG, PNG or WEBP image up to 10 MB.",
+      "Confirm the crop centres your head and shoulders without stretching.",
+      "Download the 300 DPI JPEG.",
+      "Print it for Home Affairs forms or attach it to the dossier."
+    ],
+    "faqs": [
+      {
+        "question": "Should I put a photo on my South African CV?",
+        "answer": "Usually no. Employment Equity practice discourages photos, dates of birth and marital status on CVs; recruiters in SA expect a photo-free document unless the advert specifically asks."
+      },
+      {
+        "question": "What size photo does a South African passport or ID need?",
+        "answer": "The 35 × 45 mm format — 413 × 531 pixels at 300 DPI — on a plain white or cream background. That is what this tool outputs, and it also suits most visa forms."
+      },
+      {
+        "question": "Is my photo uploaded somewhere?",
+        "answer": "No. It is resized in memory and returned to you as a JPEG; nothing is stored, and no account is required."
+      },
+      {
+        "question": "Can I wear a headscarf in the photo?",
+        "answer": "Yes, if you wear it daily for religious reasons — the face must remain fully visible from hairline to chin. Remove hats worn for fashion and any tinted eyewear."
+      }
+    ]
+  },
+  "organizer": {
+    "title": "Merge CV, Cover Letter & Certificates into One PDF — South Africa",
+    "description": "Combine your CV, motivation letter, certified qualifications and reference list into one PDF, reorder and compress to fit job-portal limits (about 2 MB). Files processed in memory, never stored.",
+    "heading": "Application document organizer for South Africa",
+    "intro": "SA job portals and HR inboxes want one attachment in the right order. Merge CV, motivation letter and certified qualifications into a single, portal-sized PDF.",
+    "guide": "South African packs read best in this order: CV first — two pages, qualifications with SAQA equivalence noted for foreign degrees, references listed as \"available on request\" — then the motivation letter tailored to the advert with the reference number in the subject line, then certified copies of your highest qualifications (the commissioner's stamp should be within the validity window the advert states). The organizer merges PDFs and images only, so convert a Word letter with the free Word to PDF tool before adding it. Most portals cap uploads near 2 MB, so switch compression on when including certified scans; images shrink to about 1400 px wide and remain legible to reviewers. Every run is limited to 15 files and 50 MB, is assembled in memory, and reports the final size against that guideline before you submit.",
+    "howTo": [
+      "Upload CV, motivation letter and certified qualifications (PDF, JPG or PNG).",
+      "Set the order with the arrows: CV, letter, then certificates.",
+      "Enable “Compress to fit the portal limit” for scans.",
+      "Click “Merge into one PDF” — the file downloads automatically.",
+      "Check the reported size against the portal's limit."
+    ],
+    "faqs": [
+      {
+        "question": "Can the tool merge my Word CV?",
+        "answer": "It takes PDF and image files only. Run the Word document through the free Word to PDF converter first, then merge it with your letter and certificates."
+      },
+      {
+        "question": "How big may the attachment be?",
+        "answer": "Around 2 MB is the safe target for SA job sites and HR mailboxes; government vacancies vary. The organizer displays your final size next to that guideline."
+      },
+      {
+        "question": "Are my qualifications stored?",
+        "answer": "No — documents are merged in memory, streamed back as one PDF and never retained on the server."
+      },
+      {
+        "question": "Do references belong in the merged PDF?",
+        "answer": "Prefer \"available on request\" on the CV and supply reference letters only when the advert asks — it keeps the pack small and standard for SA practice."
+      }
+    ]
+  },
+  "cvToPdf": {
+    "title": "CV to PDF — Complete Application Pack for South Africa",
+    "description": "Convert your CV, motivation letter and certified qualifications into portal-ready PDFs for South African job applications — Employment-Equity aware, correctly sized, free tools.",
+    "heading": "CV to PDF and application-ready files",
+    "intro": "South African recruiters scan a lot of attachments quickly. Get yours into small, clean, bias-free PDFs — CV, motivation letter and qualifications — with these free browser tools.",
+    "guide": "Here is the sequence that survives SA shortlisting: (1) build a two-page CV in the CV builder — no photo, no date of birth, no marital status, since Employment Equity practice treats them as red flags — and export a searchable PDF; (2) write a motivation letter naming the advert's reference number and export it to PDF; (3) convert certified qualification scans into PDFs, noting SAQA evaluation for foreign degrees; (4) merge the pieces with the document organizer and compress until the pack clears the portal's ~2 MB limit; (5) rename the file like a professional: Mokoane-Thandiwe-CV.pdf. References stay \"available on request\" until asked. All processing happens in memory and nothing is retained — and because the pack is one tidy PDF, email applications to government departments and agencies land cleanly in the inbox.",
+    "howTo": [
+      "Export a photo-free, searchable CV as PDF.",
+      "Write the motivation letter with the advert reference and export to PDF.",
+      "Convert certified qualification scans to PDF.",
+      "Merge the pack with the document organizer and compress.",
+      "Rename professionally and verify the final size."
+    ],
+    "faqs": [
+      {
+        "question": "Why do SA CVs avoid photos and birthdays?",
+        "answer": "Under the Employment Equity Act, personal characteristics like appearance, age and marital status should not influence hiring. Omitting them is standard — and expected — practice."
+      },
+      {
+        "question": "PDF or Word for a South African CV?",
+        "answer": "PDF unless the vacancy states otherwise: it keeps formatting intact and passes applicant tracking systems when the text is selectable."
+      },
+      {
+        "question": "The upload failed on the portal?",
+        "answer": "Almost always size or format. Compress the merged PDF, drop oversized certified scans, confirm the file is a PDF, and re-check the portal's live limit before the closing date."
+      }
+    ]
+  }
+}

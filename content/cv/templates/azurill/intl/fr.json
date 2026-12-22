@@ -1,0 +1,72 @@
+{
+  "name": "Azurill (colonne latérale)",
+  "title": "Modèle de CV Azurill (colonne latérale) — International",
+  "description": "Un CV en deux colonnes avec une barre latérale colorée pour les coordonnées, compétences et langues — une mise en page inspirée de Reactive Resume. Téléchargement PDF gratuit pour les candidatures : International.",
+  "intro": "Un CV en deux colonnes avec une barre latérale colorée pour les coordonnées, compétences et langues — une mise en page inspirée de Reactive Resume.",
+  "overview": [
+    "Azurill place votre nom, photo, coordonnées, compétences, langues et certifications dans une colonne gauche colorée, laissant la large colonne droite au profil, à l’expérience et à la formation. La mise en page est adaptée du concept Azurill de Reactive Resume, projet open source sous licence MIT d’Amruth Pillai ; cette implémentation est un HTML/CSS original écrit pour ZevPdf.",
+    "La barre latérale simplifie l’information dense : le recruteur voit vos compétences et vos langues avant de lire une seule ligne. Cette force est aussi sa limite — certains anciens systèmes ATS lisent les colonnes dans le mauvais ordre. Azurill convient donc aux candidatures directes, aux envois par e-mail et aux postes créatifs ou en contact client, plutôt qu’aux portails ATS stricts. C’est un modèle premium : les utilisateurs gratuits peuvent le prévisualiser et passer premium pour le télécharger."
+  ],
+  "countryNote": [
+    "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+    "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+  ],
+  "suits": [
+    "Les postes de design, marketing et relation client où la présentation compte",
+    "Les candidatures directes envoyées par e-mail à un responsable recrutement",
+    "Les candidats avec de solides listes de compétences et de langues à mettre en valeur"
+  ],
+  "tips": [
+    "Gardez des entrées courtes dans la barre latérale — un ou deux mots par compétence.",
+    "N’utilisez la photo que si le marché l’attend ; les candidatures publiques d’Afrique de l’Est la demandent souvent.",
+    "Choisissez une couleur d’accent profonde ; le texte blanc a besoin de contraste pour rester lisible à l’impression.",
+    "Pour les portails, passez à ATS Classique ou ATS anglais et gardez Azurill pour l’exemplaire d’entretien.",
+    "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+  ],
+  "mistakes": [
+    "Déposer un CV deux colonnes sur un portail ATS strict qui lit en travers des colonnes.",
+    "Trop remplir la barre latérale jusqu’à ce qu’elle dépasse la colonne principale.",
+    "Utiliser une couleur d’accent pâle qui rend le texte blanc illisible."
+  ],
+  "atsNotes": "Non compatible ATS : les mises en page deux colonnes peuvent être analysées dans le désordre. Réservez-le aux lecteurs humains et aux candidatures directes ; choisissez une colonne pour les portails.",
+  "roles": [
+    "Design",
+    "Marketing",
+    "Créatif",
+    "Relation client",
+    "Général"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle Azurill",
+    "description": "Créez un CV en deux colonnes avec barre latérale colorée et téléchargez-le en PDF.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple Azurill (modèle premium)."
+      },
+      {
+        "name": "Remplissez la barre latérale",
+        "text": "Ajoutez compétences, langues et certifications en entrées courtes de quelques mots."
+      },
+      {
+        "name": "Choisissez couleur et photo",
+        "text": "Choisissez une couleur profonde et n’ajoutez une photo que si la candidature l’attend."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Vérifiez les deux colonnes, puis téléchargez le PDF pour les candidatures directes."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

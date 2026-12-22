@@ -1,0 +1,73 @@
+{
+  "name": "Accountant",
+  "title": "Accountant CV Template — Nigeria",
+  "description": "An experience-led accountant CV with a certifications block for CPA/ACCA progress and quantified, scannable achievements. Free PDF download for Nigeria applications.",
+  "intro": "An experience-led accountant CV with a dedicated certifications block for CPA/ACCA progress and quantified achievements.",
+  "overview": [
+    "The Accountant template opens with a tight summary, then goes straight into work experience, education, certifications and skills. Finance recruiters hire for demonstrated accuracy: reconciliations completed, audits supported, filings submitted on time. The layout gives each role room for two or three numbered achievements while keeping the whole CV to one or two A4 pages.",
+    "The certifications section sits between education and skills so part-qualified status (CPA sections, ACCA papers) is visible without dominating the page. Skills print as a compact list of real text — software names, tax types, reporting standards — which keeps keyword matching honest for both ATS parsers and human readers.",
+    "A note on honesty: accounting shortlists verify qualifications and exam status, so the template keeps claims separate from evidence. List the reconciliations you actually completed, the returns you actually filed and the systems you can demonstrate in a test. That discipline reads as professionalism, and it protects you in the interview."
+  ],
+  "countryNote": [
+    "Nigerian applications commonly include NYSC discharge or exemption details — state your service year and status where relevant. Private-sector employers in Lagos and Abuja generally prefer CVs without photo, date of birth or marital status; A4 and DD/MM/YYYY are standard.",
+    "Recruiters skim for role titles, employers and measurable results, and many portals parse the PDF into fields. Keep one column, standard headings and a professional file name. Referees are usually “available on request” unless the advert asks for them upfront."
+  ],
+  "suits": [
+    "Accountants, auditors and finance officers in practice or industry",
+    "Part-qualified CPA/ACCA candidates showing exam progress",
+    "Bookkeepers moving up to full accounting roles"
+  ],
+  "tips": [
+    "Name the systems you actually use: QuickBooks, Sage, SAP, Excel — exactly as the advert spells them.",
+    "Quantify: value of budgets reconciled, number of branches, size of audit samples.",
+    "Show exam progress honestly (“CPA Part II completed”) rather than implying full qualification.",
+    "Keep tax types explicit (VAT, PAYE, corporate tax) — they are common screening keywords.",
+    "Quote your NYSC status clearly — many graduate schemes filter on it before reading anything else."
+  ],
+  "mistakes": [
+    "Listing “good with numbers” instead of named software and standards.",
+    "Burying certifications below referees where shortlists never reach.",
+    "Rounding achievements into vagueness (“managed budgets”) instead of figures."
+  ],
+  "atsNotes": "ATS-friendly: one column, real text, standard headings. Keep software names as plain text, not logos.",
+  "roles": [
+    "Accountant",
+    "Auditor",
+    "Finance officer",
+    "Bookkeeper",
+    "Tax assistant"
+  ],
+  "howTo": {
+    "name": "How to use the Accountant template",
+    "description": "Build an experience-led accounting CV with certifications and download it as PDF.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the accountant sample."
+      },
+      {
+        "name": "Quantify experience",
+        "text": "Add budgets reconciled, filings submitted and audits supported with figures."
+      },
+      {
+        "name": "Show exam progress",
+        "text": "List CPA/ACCA sections completed honestly in the certifications block."
+      },
+      {
+        "name": "Download",
+        "text": "Check software keywords against the advert, then download the PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

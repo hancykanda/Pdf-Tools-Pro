@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "intl",
+  "locale": "sw",
+  "title": "Kizalishaji cha Barua ya Maombi ya Kimataifa (PDF Bure)",
+  "seoDescription": "Andika barua ya maombi ya kimataifa kwa Kiswahili: muundo safi wa ATS, ajira za mbali, mishahara, Vikao vya Umoja wa Mataifa na kampuni — pakua PDF bure.",
+  "intro": [
+    "Maombi ya kimataifa huhitaji muundo rahisi na wa kitaaluma: maelezo yako juu, tarehe, mpokeaji, mada yenye jina kamili la cheo, aya tatu fupi na mwisho wa heshima. Mifumo ya kuchuja CV (ATS) husoma muundo huu bila matatizo, na waajiri katika soko lolote huutambua papo hapo.",
+    "Zana hii huandaa barua kwa hali tisa: cheo za umma na mashirika ya kimataifa (Umoja wa Mataifa, ubalozi), ufundishaji na ESL, benki na fedha, NGO na misaada ya kibinadamu, dereva na lojisti, vipindi vya mafunzo (internship), udhamini wa masomo, kazi za sekta binafsi na programu za wahitimu. Maneno yako — jina, cheo, kampuni, uzoefu na ujuzi — hujazwa kiotomatiki.",
+    "Matokeo ni maandishi halisi katika mpangilio safi: unaweza kuyabandika kwenye fomu za wavuti, kupakia PDF (bure) kwenye milango ya maombi, au kupakua DOCX (Premium) kwa ajili ya barua pepe ya recruiter. Kumbuka: kwa waajiri wa Marekani, Uingereza, Kanada na Australia usiweke picha, tarehe ya kuzaliwa wala hali ya ndoa — viwekwe tu nchi zinazovihitaji."
+  ],
+  "authorities": ["Mashirika ya Umoja wa Mataifa", "Mabalozi na Halmashauri Kuu", "Waajiri wa kimataifa", "Vyuo vikuu na bodi za udhamini"],
+  "addressing": {
+    "salutationLabel": "YAH:",
+    "salutationLabels": ["Kwa:", "Barua yako kwa"],
+    "dateLabel": "Tarehe:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Meneja wa Uajiri,",
+    "greetingNamed": "Mheshimiwa {{greetingName}},",
+    "signatureLabel": "Kwa heshima,"
+  },
+  "samples": {
+    "fullName": "Alex Mensah",
+    "address": "Kigali / Kazi ya mbali — GMT+2",
+    "phone": "+250 78 123 4567",
+    "email": "alex.mensah@example.com",
+    "recipient": "Timu ya Uajiri",
+    "recipientAddress": "Global Health Partners\nWashington, DC, Marekani",
+    "authority": "Global Health Partners",
+    "greetingName": "Bi Alvarez",
+    "jobTitle": "Afisa Programu",
+    "refNumber": "GHP-2026-114",
+    "experience": "7",
+    "skills": "usimamizi wa miradi, unafuatiliaji na tathmini, ripoti za wafadhili na kazi za mbali"
+  },
+  "ui": {
+    "headings": {
+      "type": "Unaoomba nini?",
+      "sender": "Maelezo yako",
+      "recipient": "Maelezo ya mpokeaji",
+      "job": "Maelezo ya kazi",
+      "preview": "Barua yako (hariri hapa)",
+      "letterhead": "Muundo wa kichwa cha barua",
+      "accent": "Rangi ya mwonekano",
+      "tips": "Vidokezo kwa aina hii",
+      "faq": "Maswali Yanayoulizwa Mara kwa Mara",
+      "related": "Hatua zinazofuata"
+    },
+    "fields": {
+      "fullName": "Jina kamili (kama kwenye pasipoti/CV)",
+      "address": "Anwani au mstari wa 'Mji — Mbali'",
+      "phone": "Simu yenye nambari ya nchi",
+      "email": "Barua pepe",
+      "date": "Tarehe ya barua",
+      "recipient": "Timu au mtu anayepokea",
+      "recipientAddress": "Taasisi na anwani yake",
+      "authority": "Taasisi inayoajiri",
+      "greetingName": "Jina la meneja wa uajiri (hiari)",
+      "jobTitle": "Jina kamili la cheo kama lilivyoutangazwa",
+      "refNumber": "Nambari ya maombi/tangazo",
+      "experience": "Miaka ya uzoefu husika",
+      "skills": "Ujuzi muhimu (tenganisha kwa koma)"
+    },
+    "help": {
+      "editNote": "Uhariri wowote kwenye onyesho utabakivilivyo.",
+      "staleNote": "Umeihariri barua. Mabadiliko mapya ya fomu hayajaongezwa kiotomatiki.",
+      "regenerate": "Tengeneza upya kutoka kwenye kiolezo",
+      "keepEdits": "Weka mabadiliko yangu",
+      "variant": "Onyesha toleo jingine",
+      "authorityHint": "Andika jina la kampuni, shirika au chuo."
+    },
+    "buttons": {
+      "copy": "Nakili maandishi",
+      "print": "Chapisha",
+      "pdf": "Pakua PDF (bure)",
+      "docx": "Pakua DOCX",
+      "copied": "Imenakiliwa!",
+      "pdfBusy": "Inatengeneza PDF…",
+      "docxBusy": "Inatengeneza DOCX…",
+      "failed": "Samahani, hitilafu imetokea. Jaribu tena."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX ni ya Premium",
+      "upgradeBody": "PDF ni bure kwa wote. Premium huongeza DOCX bila watermark.",
+      "upgradeCta": "Fungua Premium"
+    },
+    "letterheads": {
+      "classic": "Kiafrika (katikati)",
+      "modern": "Ya kisasa",
+      "minimal": "Bila mapambo (ATS)"
+    },
+    "links": {
+      "templates": "Kiolezo za CV",
+      "checker": "Kikaguzi cha CV",
+      "jobs": "Orodha ya ajira",
+      "siblingTool": "Kiolezo cha barua ya uthibitisho"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Sekta ya umma na mashirika ya kimataifa",
+      "subjectLines": [
+        "OMBASHO: MAOMBIO YA {{jobTitle}} (REQ {{refNumber}}) – {{authority}}",
+        "OMBASHO: KUGOMBIA CHEO CHA {{jobTitle}} – {{authority}}"
+      ],
+      "openings": [
+        "Ninawasilisha maombi ya cheo cha {{jobTitle}} (nambari ya mahitaji {{refNumber}}) katika {{authority}}. Shahada yangu na miaka {{experience}} ya uzoefu vinaendana na vigezo muhimu vya tangazo.",
+        "Tafadhali kubali maombi yangu ya {{jobTitle}}. Nina uwezo uliothibitishwa wa {{skills}} katika mazingira ya taasisi za umma na kimataifa."
+      ],
+      "bodyParagraphs": [
+        "Katika miaka {{experience}} nimetekeleza majukumu ya {{skills}} nikizingatia kanuni za taasisi, msimamo wa maadili na viwango vya ripoti, nikifanya kazi na timu za tamaduni nyingi.",
+        "Ninaweza kufanya kazi kwa Kiingereza (na lugha ya kikanda), hulinda taarifa siri na hujizoea miongozo mipya na mazingira ya kazi nje ya nchi.",
+        "Ninaambatanisha CV na nyaraka zinazohitajika kwenye lango. Nipo tayari kwa vipimo na mahojiano kwa muda mfupi, ikiwemo safari za kimataifa."
+      ],
+      "closings": [
+        "Asanteni kwa kuzingatia; ninatajia fursa ya kuchangia.",
+        "Tafadhali chukua barua hii kama maombi rasmi ya cheo kilichotangazwa."
+      ],
+      "tips": [
+        "Taja nambari ya req — mifumo ya UN na ubalozi hupanga maombi kwa namba hiyo.",
+        "Tumia maneno ya uwezo kutoka kwenye tangazo (mf. 'client orientation', 'teamwork').",
+        "Kwa milango kama ya UNDP, jaza kila sehemu ya fomu — barua pekee si maombi kamili."
+      ]
+    },
+    "teacher": {
+      "label": "Ufundishaji na ESL kimataifa",
+      "subjectLines": [
+        "OMBASHO: MWALIMI WA {{jobTitle}} – {{company}} (REF {{refNumber}})",
+        "OMBASHO: KUFUNDISHA {{jobTitle}} – {{company}}"
+      ],
+      "openings": [
+        "Ninaomba cheo cha mwalimu wa {{jobTitle}} katika {{company}}. Nina cheti kinachotambulika cha ufundishaji na miaka {{experience}} ya kufundisha mtaala wa kimataifa na wa kitaifa.",
+        "Dhamira na programu ya shule yenu ndivyo vilivyonivutia: uzoefu wangu wa {{skills}} unaendana na cheo cha {{jobTitle}}."
+      ],
+      "bodyParagraphs": [
+        "Nimefundisha {{jobTitle}} katika mtaala wa IB/Cambridge/taifa kwa miaka {{experience}}, nikibuni vipimo vya vitengo, kutumia data katika tathmini na kusaidia wanafunzi wa lugha.",
+        "Ninachangia maisha ya shule kupitia klabu, programu za kubadilishana na mawasiliano na wazazi, na hushirikiana na waalimu wenzangu.",
+        "CV, shahada zilizothibitishwa na majina ya marejeo yameambatanishwa; niko tayari kuhamia na kufuata ratiba ya viza."
+      ],
+      "closings": [
+        "Nitafurahi kusomesha darasa la majaribio au mahojiano.",
+        "Asanteni kwa kuzingatia maombi yangu."
+      ],
+      "tips": [
+        "Andika aina ya cheti chako (QTS, PGCE, TEFL/TESOL saa ngapi) mwanzoni — waajiri husoma hapo kwanza.",
+        "taja mtaala hasa (IB MYP, Cambridge IGCSE) badala ya 'shule za kimataifa' ujumla.",
+        "Maswali ya kuhamia na viza hujirudia — jibu mapema katika barua."
+      ]
+    },
+    "bank": {
+      "label": "Benki, fedha na fintech",
+      "subjectLines": [
+        "OMBASHO: {{jobTitle}} – {{company}} (REF {{refNumber}})",
+        "OMBASHO: KUGOMBIA {{jobTitle}} – {{company}}"
+      ],
+      "openings": [
+        "Ninaomba cheo cha {{jobTitle}} katika {{company}} (req {{refNumber}}). Nina miaka {{experience}} katika utendaji wa kibanki, hatari na huduma za wateja katika masoko yanayosimamiwa.",
+        "Ukubwa na nidhamu ya {{company}} ndio viniongevutia; rekodi yangu ya {{skills}} inaendana na majukumu ya cheo hiki."
+      ],
+      "bodyParagraphs": [
+        "Nimeshughulikia ufunguzi wa akaunti, udhibiti wa AML/KYC, uchambuzi wa mikopo na ripoti za kigeni, matokeo ya ukaguzi yakiwa safi kwa miaka {{experience}}.",
+        "Nina uhakika kwenye mifumo ya benki na uchambuzi, ninaleta maboresho yanayopimika katika {{skills}} na huwasilisha matokeo kwa uongozi.",
+        "CV, shahada na vyeti (CFA/ACCA kiwango) vimejumuishwa; niko tayari kuhama maeneo na saa tofauti."
+      ],
+      "closings": [
+        "Nitathamini mahojiano; marejeo yapo kwa ombi.",
+        "Asanteni kwa muda wenu na kuzingatia."
+      ],
+      "tips": [
+        "Benki hutaka namba: asilimia zilizookolewa, mikopo mibaya iliyopunguzwa — weka moja.",
+        "Linganisha ngazi uliyoomba kwenye req ('associate', 'VP'); ATS hujishughulisha na neno hilo.",
+        "Barua ifuatwe na CV — na iwe chini ya maneno 300; sekta ya fedha husoma haraka."
+      ]
+    },
+    "ngo": {
+      "label": "NGO na misaada ya kibinadamu",
+      "subjectLines": [
+        "OMBASHO: {{jobTitle}} – {{company}} (REF {{refNumber}})",
+        "OMBASHO: MAHITAJI YA KUSHIRIKI: {{jobTitle}}, {{company}}"
+      ],
+      "openings": [
+        "Ninaomba cheo cha {{jobTitle}} katika {{company}}. Kwa miaka {{experience}} ya utekelezaji wa programu, uwiano na ripoti za wafadhini, nitaichangia dhamira yenu.",
+        "Kazi ya {{company}} katika kanda hii inaendana na dhamira yangu ya kitaaluma na uzoefu wa nyanjani; ninaomba kuchukuliwa."
+      ],
+      "bodyParagraphs": [
+        "Nimetekeleza programu katika mizunguko kamili — muundo, bajeti, usimamizi na ripoti — kwa wafadhili kama EU, USAID/BHA, FCDO na mashirika ya UN, nikizingatia fremu ya matokeo.",
+        "Ninaleta {{skills}}, uwiano wa nyanjani na mamlaka na vikundi vya kazi, na uandishi safi wa Kiingereza.",
+        "Nimefunzwa kinga, PSEA na ulinzi wa data; nina leseni halali ya kuendesha na niko tayari kipeo cha haraka."
+      ],
+      "closings": [
+        "Asanteni kwa kuzingatia; niko tayari kwa tathmini.",
+        "Nitafurahi kujadili mchango wangu katika malengo ya {{company}}."
+      ],
+      "tips": [
+        "Mashirika kimataifa hutafuta majina ya wafadhili na fremu — yataje sahihi.",
+        "Jumuisha uwezo wa kazi za ngumu (hardship duty) uliyonayo.",
+        "Barua iwe fupi; hadithi ya mafanikio ni ya CV na fomu ya P11."
+      ]
+    },
+    "driver": {
+      "label": "Udereva, vituo vya usafirishaji na lojisti",
+      "subjectLines": [
+        "OMBASHO: DEREVA {{jobTitle}} – {{company}} (REF {{refNumber}})",
+        "OMBASHO: CHEO CHA DEREVA – {{company}}"
+      ],
+      "openings": [
+        "Ninaomba cheo cha dereva {{jobTitle}} katika {{company}}. Nina leseni halali inayokubalika kimataifa na miaka {{experience}} bila ajali.",
+        "Shughuli zenu zinahitaji uaminifu na usalama; rekodi yangu inayothibitisha vyote viwili."
+      ],
+      "bodyParagraphs": [
+        "Nimeendesha vanji, lori na magari ya 4x4 nyanjani na mijini, nikifuata mipango ya safari, sheria za takigrafu na viwango vya usalama wa mizigo.",
+        "Ninakagua gari kila siku, kuvihifadhi vyema kumbukumbu za safari na mafuta, kuripoti tukio papo hapo.",
+        "Nakala ya leseni, taarifa ya rekodi safi na marejeo vimeambatanishwa; niko tayari mizunguko na nchi nyingine."
+      ],
+      "closings": [
+        "Niko tayari jaribio la uendeshaji.",
+        "Asanteni kwa kuzingatia."
+      ],
+      "tips": [
+        "Thibitisha halali ya leseni kuvuka mipaka (IDP, kubadilishwa ndani).",
+        "Taja cheti cha HGV/CE, ADR ikiwa upo.",
+        "Waajiri wa nyanjani hupa uzito utunzaji wa magari — taja ushahidi mmoja."
+      ]
+    },
+    "internship": {
+      "label": "Internship / fungo kimataifa",
+      "subjectLines": [
+        "OMBASHO: FUNGO LA {{jobTitle}} – {{company}}",
+        "OMBASHO: KUOMBWA NAFASI YA {{jobTitle}} (REF {{refNumber}})"
+      ],
+      "openings": [
+        "Mimi ni mwanafunzi/mhitimu wa {{jobTitle}} nikiomba fungo katika {{company}}. Natamani kutumia masomo yangu katika timu ya kitaaluma na kujifunza kwa wataalamu wenu.",
+        "Ninaomba kipindi cha miezi mitatu hadi sita katika idara ya {{jobTitle}}; ninajifunza haraka na huheshimu siri za kazi."
+      ],
+      "bodyParagraphs": [
+        "Masomo yangu yanazingatia {{skills}}; miradi na kazi za hiari zenijenga utaratibu wa ripoti na kazi ya timu.",
+        "Nikichukuliwa, nitatekeleza kazi kwa ukarimu, kuhudhuria kwa wakati na kutoa taarifa fupi za kila wiki kwa msimamizi.",
+        "Nitatoa barua ya taasisi yangu na uthibitisho wa bima; niko tayari kuanza papo hapo."
+      ],
+      "closings": [
+        "Asanteni kwa kuzingatia ombi langu; nina hamu ya kujifunza.",
+        "Ninasubiri jibu chanya."
+      ],
+      "tips": [
+        "Kwa vipindi vya mbali, taja eneo la saa (timezone) na vifaa vyako.",
+        "Eleza wazi vikwazo vya viza ikiwa upo.",
+        "Ombwa uthibitisho wa mwisho wa fungo — ni kawaida."
+      ]
+    },
+    "scholarship": {
+      "label": "Udhamini na masomo ya juu",
+      "subjectLines": [
+        "OMBASHO: UDHAMINI WA {{jobTitle}} – {{authority}}",
+        "OMBASHO: KUOMBWA UFADAILI WA KUSOMA {{jobTitle}} ({{refNumber}})"
+      ],
+      "openings": [
+        "Ninaomba kuchukuliwa kwa tuzo ya udhamini wa {{authority}} kusoma {{jobTitle}}. Matokeo yangu ni mazuri, haja yangu ni halisi na malengo yangu yanaendana na mpango.",
+        "Ninaomba ufadhili wa kusoma {{jobTitle}} katika chuo kinachotambulika, ikiwa na mpango wa wazi wa kuchangia baada ya kuhitimu."
+      ],
+      "bodyParagraphs": [
+        "Nimehitimu nyakati za awali kwa matokeo ya heshima katika {{skills}}, ikiwemo utafiti unaohusiana na programu ninayotaka.",
+        "Bila ufadhili siwezi kugharamia ada na maisha; udhamini utageuza uwezo kuwa kumaliza masomo.",
+        "Baada ya kuhitimu nitalenga kazi katika sekta ya {{company}} na kuhamisha maarifa kwa jamii na nchi yangu."
+      ],
+      "closings": [
+        "Asanteni kwa kuwekeza katika viongozi wa kesho; ninasubiri uamuzi.",
+        "Kubali barua hii kama maombi rasmi ya tuzo."
+      ],
+      "tips": [
+        "Tuzo kama Chevening/Commonwealth hutaka hadithi za uongozi zenye ushahidi — taja jukumu mmoja na tokeo.",
+        "Angalia kiwango cha mtihani wa lugha (IELTS/TOEFL) kinachohitajika na ujumuishe.",
+        "Badilisha barua kwa kila mtoaji — barua moja hushinda michakato miwili mara chache."
+      ]
+    },
+    "private": {
+      "label": "Sekta binafsi na kampuni (jumla)",
+      "subjectLines": [
+        "OMBASHO: {{jobTitle}} – {{company}} (REF {{refNumber}})",
+        "OMBASHO: KUGOMBIA {{jobTitle}} – {{company}}"
+      ],
+      "openings": [
+        "Ninaomba cheo cha {{jobTitle}} katika {{company}} (ref {{refNumber}}). Miaka {{experience}} ya uzoefu inaendana moja kwa moja na mahitaji yaliyoorodheshwa.",
+        "Mwelekeo wa {{company}} katika soko hili ni wa kuvutia; uzoefu wangu wa {{skills}} unaendana na cheo hiki."
+      ],
+      "bodyParagraphs": [
+        "Awali nimeshughulikia {{skills}}, nimeboresha kasi ya huduma na kupunguza gharama — marejeo yangu yanaweza kuthibitisha.",
+        "Ninajifunza mifumo mipya haraka, ninafanya kazi katika eneo la saa tofauti na huripoti uaminifu chini ya shinikizo.",
+        "Niko tayari kwa mahojiano kwa muda mfupi na kubadilika kwa mkataba au eneo."
+      ],
+      "closings": [
+        "Asanteni kwa muda wenu; ninasubiri mawasiliano.",
+        "Nitafurahi kujadili mchango wangu."
+      ],
+      "tips": [
+        "Kwa kazi za mbali: taja eneo la saa na uwezo wa mtandao mstari mmoja.",
+        "Nakili maneno 2–3 kutoka kwenye tangazo kwa ajili ya ATS.",
+        "Ukurasa mmoja, mpangilio rahisi, jina la faili 'Jina-Kampuni-Cheo.pdf'."
+      ]
+    },
+    "graduate": {
+      "label": "Programu za wahitimu (kimataifa)",
+      "subjectLines": [
+        "OMBASHO: MPANGO WA WAHITIMU {{company}} ({{jobTitle}})",
+        "OMBASHO: MAOMBIO YA WAHITIMU – REF {{refNumber}}"
+      ],
+      "openings": [
+        "Nimehitimu {{jobTitle}} na ninaomba kujiunga na mpango wa wahitimu wa {{company}} ili kujifunza haraka, kuchangia maarifa mapya na kujenga taaluma yenu.",
+        "Ninawasilisha maombi ya kujiunga kwenye kipindi kilichotangazwa (ref {{refNumber}}); masomo na uongozi wangu vinaendana na mtako wenu."
+      ],
+      "bodyParagraphs": [
+        "Choni nilijikita katika {{skills}}, nikafanya mradi wa mwisho wenye tuma kwa sekta yenu na uongozi wa wanafunzi wenye matokeo.",
+        "Ninajifunza haraka, hufanya kazi tamaduni nyingi na niliongoza miradi ya hiari hadi mwisho.",
+        "Nilichagua {{company}} kwa muundo wa mafunzo na nafasi ya soko; niko tayari mizunguko na kuhamia."
+      ],
+      "closings": [
+        "Nitathamini fursa ya mahojiano.",
+        "Asanteni kwa kuzingatia maombi yangu."
+      ],
+      "tips": [
+        "Programu kimataifa hufungua kwa kalenda maalum — tuma juma la kwanza.",
+        "Andika daraja/taslia na tarehe ya kuhitimu wazi — vichujio husoma hapo kwanza.",
+        "Mrejeo mmoja wa kazi bora kuliko walimu watatu."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Ni muundo upi unaoenda kila nchi?",
+      "a": "Barua rahisi ya biashara: maelezo yako, tarehe, mpokeaji, mada yenye jina kamili la cheo, aya tatu fupi, 'Kwa heshima' na jina lako. Inachapika A4 na Letter na inasomwa na ATS yote. Epuka safu wima, jedwali na picha."
+    },
+    {
+      "q": "Niwekeje picha, tarehe ya kuzaliwa au hali ya ndoa?",
+      "a": "Kwa Marekani, Uingereza, Kanada na Australia — hapana; taarifa hizo zinaweza kuondoa maombi chini ya sheria za ubaguzi. Nchi nyingine (Gulf, Afrika Mashariki) huzihitaji; fuata desturi ya nchi unayoomba, si yako."
+    },
+    {
+      "q": "PDF au Word kwa recruiter?",
+      "a": "Tuma PDF isipokuwa tangazo liombe nyingine — mpangilio hushikama kifaa chochote. DOCX ya Premium itumie mtu akaomba faili .doc/.docx."
+    },
+    {
+      "q": "PDF ya bure ni halisi?",
+      "a": "Ndiyo. Kila barua hupakuliwa kama PDF yenye maandishi halisi bila malipo (na watermark ndogo). Premium huondoa watermark na kuongeza DOCX."
+    },
+    {
+      "q": "Barua ya kimataifa iwe ndefu kiasi gani?",
+      "a": "Maneno 200–350. Waajiri hutumia sekunde chache kwa barua; shikilia lengo, ushahidi miwili-tatu na mwisho wa heshima."
+    }
+  ]
+}

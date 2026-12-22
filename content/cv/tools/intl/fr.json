@@ -1,0 +1,145 @@
+{
+  "locale": "fr",
+  "country": "intl",
+  "photo": {
+    "title": "Convertisseur de photo d'identité — 35 × 45 mm, gratuit",
+    "description": "Recadrez une photo au format international passeport 35 × 45 mm (413 × 531 px à 300 DPI) et téléchargez un JPEG propre. Gratuit, sans inscription, image jamais conservée.",
+    "heading": "Redimensionneur de photo passeport et visa",
+    "intro": "L'essentiel du monde — Union européenne, Royaume-Uni, visas Schengen, Afrique et Asie — partage la même géométrie : 35 × 45 mm. Obtenez un JPEG 300 DPI correctement recadré en quelques secondes.",
+    "guide": "Les normes internationales (issues de l'OCACI) exigent une photo récente en couleur, visage de face centré, visible du haut du crâne au menton, expression neutre, bouche fermée, sans lunettes teintées, sur fond clair uni ; la tête doit mesurer environ 32 à 36 mm sur les 45 mm du cadre. Le ratio 35 × 45 mm produit ici convient aux visas Schengen, aux passeports britanniques et européens et à la plupart des dossiers africains et asiatiques ; les documents américains utilisent le carré 2 × 2 pouces — choisissez alors un autre format. Pour vous photographier, faites face à une fenêtre, restez à un mètre d'un mur nu et prenez la vue à hauteur de poitrine. L'outil recadre au ratio exact sans déformer, enregistre sur fond uni et exporte un JPEG 300 DPI : imprimable en cabine, léger pour les portails en ligne.",
+    "howTo": [
+      "Gardez le format passeport 35 × 45 mm (ou choisissez celui d'un autre pays).",
+      "Téléversez une photo JPG, PNG ou WEBP de 10 Mo maximum.",
+      "Vérifiez l'aperçu : tête et épaules centrées, fond dégagé autour.",
+      "Téléchargez le JPEG 300 DPI.",
+      "Imprimez en cabine photo ou joignez-le au formulaire en ligne."
+    ],
+    "faqs": [
+      {
+        "question": "Quel format exige mon formulaire ?",
+        "answer": "35 × 45 mm couvre le Royaume-Uni, l'UE, les visas Schengen et la plupart des passeports et CV d'Afrique et d'Asie. Les États-Unis et l'Inde utilisent le 2 × 2 pouces carré, le Canada le 50 × 70 mm — sélectionnez le format correspondant avant de télécharger."
+      },
+      {
+        "question": "L'outil est-il confidentiel ?",
+        "answer": "Oui. La photo est traitée en mémoire puis renvoyée en JPEG : aucun stockage, aucune consultation humaine, aucune inscription."
+      },
+      {
+        "question": "Puis-je utiliser cette photo pour un CV ?",
+        "answer": "Oui — partout où la photo est d'usage (Afrique, Asie, Europe continentale), ce recadrage est le format retenu. Pour les CV américains ou britanniques, supprimez la photo sauf demande expresse."
+      },
+      {
+        "question": "Pourquoi mes oreilles sont-elles coupées ?",
+        "answer": "Le cadre 35 × 45 mm suppose que la tête occupe environ les trois quarts de la hauteur. Éloignez-vous du mur à la prise de vue pour que tête et épaules tiennent dans le cadre."
+      }
+    ],
+    "ui": {
+      "presetHeading": "Format de photo",
+      "uploadTitle": "Déposez votre photo ici",
+      "uploadHint": "ou cliquez pour choisir un fichier (JPG, PNG, WEBP jusqu'à 10 Mo)",
+      "replace": "Choisir une autre photo",
+      "download": "Télécharger la photo",
+      "processing": "Traitement…",
+      "doneTitle": "Photo prête",
+      "doneText": "JPEG 300 DPI — prêt à imprimer ou à téléverser.",
+      "specHeading": "Exigences internationales",
+      "widthLabel": "Largeur",
+      "heightLabel": "Hauteur",
+      "printLabel": "Format d'impression",
+      "formatLabel": "Format",
+      "backgroundLabel": "Fond",
+      "privacy": "Votre photo est traitée en mémoire et jamais enregistrée sur nos serveurs.",
+      "guideHeading": "Conseils pour une photo acceptée",
+      "faqHeading": "Questions fréquentes",
+      "relatedHeading": "Étapes suivantes"
+    }
+  },
+  "organizer": {
+    "title": "Fusionnez vos documents en un seul PDF de candidature",
+    "description": "Combinez CV, lettre de motivation et diplômes en un PDF unique, réordonnez les fichiers et compressez pour tenir dans les limites des portails. Texte reste recherchant ; rien n'est stocké.",
+    "heading": "Organiseur de documents de candidature",
+    "intro": "Les portails d'emploi du monde entier attendent un petit PDF unique plutôt que cinq pièces jointes. Ordonnez CV, lettre et diplômes, puis fusionnez-les en un fichier prêt à téléverser.",
+    "guide": "L'ordre qui fonctionne partout : le CV d'abord (texte sélectionnable — évitez les pages entièrement imagées), puis la lettre de motivation adaptée au poste, enfin les pièces justificatives dans l'ordre demandé par l'annonce — normalement le diplôme le plus élevé, puis les licences, puis les relevés de notes. L'organiseur n'accepte que des PDF et des images : exportez d'abord un document Word en PDF avec le convertisseur gratuit. Activez la compression pour les scans haute définition : les images embarquées passent à environ 1 400 px de large, suffisantes pour une lecture à l'écran, tandis que les pages texte restent nettes et recherchables. Chaque lot accepte jusqu'à 15 fichiers et 50 Mo, compare la taille finale à la limite du portail et traite tout en mémoire — vos documents ne sont jamais écrits sur disque.",
+    "howTo": [
+      "Téléversez CV, lettre et diplômes aux formats PDF, JPG ou PNG.",
+      "Réordonnez les pages avec les flèches.",
+      "Activez « Compresser pour tenir dans la limite » pour les scans.",
+      "Cliquez sur « Fusionner en un seul PDF » — le téléchargement démarre.",
+      "Comparez la taille annoncée à la limite du portail."
+    ],
+    "faqs": [
+      {
+        "question": "Puis-je fusionner un document Word ?",
+        "answer": "Pas directement — l'organiseur traite les PDF et les images. Convertissez d'abord le document avec l'outil gratuit « Word en PDF », puis ajoutez-le au lot."
+      },
+      {
+        "question": "Quelle limite de taille viser ?",
+        "answer": "2 à 5 Mo par fichier couvrent la plupart des systèmes de candidature ; l'outil compare la taille de votre PDF fusionné à la limite de votre pays avant le téléversement."
+      },
+      {
+        "question": "Le PDF fusionné reste-t-il lisible par un ATS ?",
+        "answer": "Oui. Les pages PDF existantes sont copiées sans rastérisation, donc le texte reste sélectionnable ; seules les images embarquées sont réduites quand la compression est active."
+      },
+      {
+        "question": "Où vont mes fichiers après la fusion ?",
+        "answer": "Nulle part : assemblés en mémoire, renvoyés en un seul PDF, puis supprimés dès la fin de la requête."
+      }
+    ],
+    "ui": {
+      "addTitle": "Déposez vos documents ici",
+      "addHint": "ou cliquez pour choisir PDF, JPG ou PNG (15 fichiers, 50 Mo au total)",
+      "orderHeading": "Ordre des documents",
+      "moveUp": "Monter",
+      "moveDown": "Descendre",
+      "remove": "Retirer",
+      "compressLabel": "Compresser pour tenir dans la limite du portail",
+      "compressHint": "Réduit les images embarquées et nettoie les données superflues.",
+      "mergeBtn": "Fusionner en un seul PDF",
+      "merging": "Fusion en cours…",
+      "resultTitle": "PDF de candidature prêt",
+      "fitsNote": "{size} — sous la limite ({limit} Mo).",
+      "overNote": "{size} dépasse la limite ({limit} Mo). Activez la compression et réessayez.",
+      "retryCompress": "Réessayer avec compression",
+      "startOver": "Recommencer",
+      "filesLabel": "{count} fichier(s)",
+      "totalLabel": "Taille totale",
+      "privacy": "Les fichiers sont traités en mémoire et non conservés après le téléchargement.",
+      "guideHeading": "Bien ordonner son dossier",
+      "faqHeading": "Questions fréquentes",
+      "relatedHeading": "Outils liés"
+    }
+  },
+  "cvToPdf": {
+    "title": "CV en PDF — Convertissez et préparez votre candidature",
+    "description": "Tous les outils gratuits ZevPdf pour transformer un CV en dossier de candidature PDF complet : générateur de CV, export PDF, photo, fusion et compression.",
+    "heading": "Hub CV en PDF",
+    "intro": "Rédaction terminée ? Ce hub réunit chaque outil gratuit pour livrer votre candidature en PDF propres — CV, lettre, photo et diplômes — sans rien installer.",
+    "guide": "Un dossier complet se construit en cinq étapes : soignez le CV pour l'exporter en PDF au texte sélectionnable ; convertissez la lettre de motivation en PDF ; mettez la photo d'identité au format de votre région ; transformez les scans de diplômes en pages PDF et éliminez les ratés ; fusionnez l'ensemble en un seul fichier et compressez-le sous la limite du portail. ZevPdf couvre chaque étape avec un outil gratuit dans le navigateur — sans installation, sans compte, et sans conservation de vos documents. Pour les candidatures de type américain ou britannique, otez la photo et les informations personnelles, limitez le CV à deux pages et nommez le fichier final d'après votre nom pour rester repérable dans une boîte de réception saturée.",
+    "howTo": [
+      "Créez ou relisez le CV, puis exportez-le en PDF.",
+      "Convertissez la lettre de motivation en PDF.",
+      "Mettez la photo au format de votre région.",
+      "Convertissez les scans de diplômes en PDF et fusionnez.",
+      "Compressez sous la limite du portail, puis envoyez."
+    ],
+    "faqs": [
+      {
+        "question": "Pourquoi un CV au format PDF ?",
+        "answer": "Le PDF fige polices, espacement et mise en page sur tous les appareils et se parse correctement dans les ATS — pourvu que le texte soit sélectionnable et non scanné."
+      },
+      {
+        "question": "Quel outil correspond à ma situation ?",
+        "answer": "Vous partez de zéro ? Commencez par le générateur de CV. Vous avez un fichier Word ? Utilisez « Word en PDF ». Il faut tout combiner ? L'organiseur de documents. C'est juste trop lourd ? Le compresseur PDF."
+      },
+      {
+        "question": "Ces outils sont-ils vraiment gratuits ?",
+        "answer": "Oui — chaque outil lié fonctionne gratuitement dans le navigateur, sans inscription. L'offre premium n'ajoute que des extras comme l'export DOCX."
+      }
+    ],
+    "ui": {
+      "builderHeading": "Créer et exporter",
+      "toolsHeading": "Outils PDF",
+      "guideHeading": "Le dossier complet, étape par étape",
+      "faqHeading": "Questions fréquentes"
+    }
+  }
+}

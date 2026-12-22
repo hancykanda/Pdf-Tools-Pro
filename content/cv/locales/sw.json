@@ -1,0 +1,102 @@
+{
+  "locale": "sw",
+  "ui": {
+    "sectionTitle": "Zana za CV",
+    "breadcrumbHome": "Mwanzo",
+    "switcher": {
+      "label": "Nchi na lugha",
+      "country": "Nchi",
+      "language": "Lugha",
+      "auto": "Tambua kiotomatiki"
+    },
+    "toolNav": {
+      "label": "Zana za CV"
+    },
+    "hub": {
+      "title": "Zana za bure za CV na maombi ya kazi kwa Afrika",
+      "intro": "Andika barua ya maombi ya kazi, kagua CV yako kulingana na kanuni za ajira za nchini kwako, badilisha ukubwa wa picha ya pasipoti na uunganishe nyaraka zako kuwa PDF moja. Chagua nchi yako ili upate mpangilio wa picha, tarehe, marejeo na barua ambao waajiri na mifumo ya utumishi wa umma wa nchi hiyo wanautumia. Kiswahili, Kiingereza na Kifaransa vinapatikana.",
+      "detected": "Tunaona uko {country}, kwa hiyo tumechagua mpangilio wa {country} na {language}. Unaweza kubadilisha hili wakati wowote hapo juu.",
+      "defaultNote": "Chagua nchi na lugha yako hapo juu, au acha uchaguzi wa kiotomatiki.",
+      "countriesHeading": "Chagua nchi",
+      "toolsHeading": "Zana",
+      "resourcesHeading": "Zaidi kutoka ZevPdf",
+      "jobsLink": "Kazi za kila siku",
+      "toolsLink": "Zana zote za PDF za bure",
+      "creditsLink": "Shukrani na leseni"
+    },
+    "tools": {
+      "application-letter": {
+        "name": "Barua ya maombi ya kazi",
+        "description": "Andika barua ya maombi ya kazi yenye salamu, mada na hitimisho sahihi kwa nchi yako, kisha uipakue kama PDF."
+      },
+      "reference-letter": {
+        "name": "Barua ya uthibitisho",
+        "description": "Tengeneza barua za uthibitisho kutoka kwa mwajiri, mwalimu, mdhamini au kwa ajili ya udhamini wa masomo, tayari kusainiwa."
+      },
+      "cv-checker": {
+        "name": "Kikagua CV",
+        "description": "Bandika maandishi ya CV yako upate alama kulingana na kanuni, pamoja na marekebisho ya urefu, anwani, picha, tarehe na tahajia. Hakuna kinachohifadhiwa."
+      },
+      "cv-builder": {
+        "name": "Mjenzi wa CV",
+        "description": "Tengeneza CV inayosomeka na mifumo ya kuchuja waombaji, yenye sehemu ambazo waajiri wa nchi yako wanazotarajia."
+      },
+      "cv-to-pdf": {
+        "name": "CV kuwa PDF",
+        "description": "Geuza CV yako iliyokamilika kuwa PDF safi, tayari kuchapishwa kwenye karatasi ya A4 au Letter."
+      },
+      "passport-photo": {
+        "name": "Picha ya pasipoti",
+        "description": "Kata na ubadilishe ukubwa wa picha kuwa ukubwa wa picha ya pasipoti au CV ya nchi yako, kwenye mandharinyuma tupu."
+      },
+      "document-organizer": {
+        "name": "Mpangaji wa nyaraka za maombi",
+        "description": "Unganisha CV, vyeti na barua zako kuwa PDF moja kwa mpangilio unaouchagua, pamoja na ukaguzi wa ukubwa dhidi ya kikomo cha mfumo."
+      },
+      "interview-questions": {
+        "name": "Maswali ya mahojiano",
+        "description": "Maswali ya kawaida ya mahojiano na majibu ya mfano kwa kazi za ualimu, utumishi wa umma, benki, NGO, udereva na wahitimu."
+      }
+    },
+    "premium": {
+      "badge": "Premium",
+      "note": "Premium inaongeza mifano ya ziada ya CV, upakuaji wa DOCX, bila alama ya maji na nyaraka zilizohifadhiwa.",
+      "cta": "Angalia mipango ya Premium"
+    },
+    "buttons": {
+      "openTool": "Fungua zana",
+      "useTemplate": "Tumia mfano huu",
+      "readGuide": "Soma mwongozo"
+    }
+  },
+  "commonWords": [
+    "na", "ya", "wa", "kwa", "katika", "ni", "la", "za", "cha", "vya", "kwenye", "au", "hadi", "kutoka",
+    "wasifu", "barua", "kazi", "uzoefu", "elimu", "ujuzi", "mafunzo", "cheti", "vyeti", "lugha", "kompyuta",
+    "marejeleo", "anwani", "simu", "jina", "umri", "taaluma", "shahada", "stashahada", "diploma",
+    "kidato", "mshahara", "malengo", "maombi", "mwombaji", "ofisi", "kampuni", "shirika", "majukumu",
+    "mafanikio", "uongozi", "mawasiliano", "ushirikiano", "kumbukumbu", "tarehe", "mahali", "kuzaliwa",
+    "hali", "ndoa", "uraia", "kiingereza", "kiswahili", "kifaransa", "mwalimu", "mwajiri", "meneja",
+    "msimamizi", "mhasibu", "daktari", "muuguzi", "dereva", "mwandishi", "mtafiti", "mkurugenzi", "afisa",
+    "mratibu", "mjumbe", "kujitolea", "mradi", "miradi", "timu", "wateja", "ripoti", "usimamizi", "fedha",
+    "bajeti", "uhasibu", "masoko", "mauzo", "usalama", "wako", "mtiifu", "ndugu", "asante", "nakala",
+    "ambatanisha", "ninaomba", "ninaweza", "nina", "nimekuwa", "nilifanya"
+  ],
+  "misspellings": {
+    "wasifi": "wasifu",
+    "uzoefi": "uzoefu",
+    "komputa": "kompyuta",
+    "marejeo": "marejeleo",
+    "anuani": "anwani",
+    "mawasiliyano": "mawasiliano",
+    "mwjiri": "mwajiri",
+    "kingereza": "kiingereza",
+    "kiswahil": "kiswahili",
+    "mshahra": "mshahara",
+    "majukumuu": "majukumu",
+    "ushirikiyano": "ushirikiano",
+    "kumbukumu": "kumbukumbu",
+    "taaluna": "taaluma",
+    "shahdaa": "shahada",
+    "mafunzoo": "mafunzo"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "locale": "fr",
+  "country": "rw",
+  "photo": {
+    "title": "Photo d'identité au bon format — Rwanda (CV et passeport)",
+    "description": "Redimensionnez votre photo aux normes rwandaises : 35 × 45 mm (413 × 531 px à 300 DPI), fond uni, JPEG propre. Outil gratuit pour les candidatures au Rwanda — sans inscription, rien n'est stocké.",
+    "heading": "Redimensionneur de photo d'identité et de CV",
+    "intro": "Les annonces d'emploi, MIFOTRA et les formulaires administratifs rwandais exigent une photo d'identité nette. Téléversez la vôtre et obtenez un JPEG 300 DPI au bon format en quelques secondes.",
+    "guide": "La photo reste fréquemment demandée sur les formulaires de la fonction publique rwandaise et chez certains employeurs privés : format passeport, 35 × 45 mm, visage centré, fond blanc ou gris clair, prise récente et sans sourire. Pas besoin de studio : placez-vous face à une fenêtre pour une lumière régulière, à un mètre d'un mur uni, en tenue de travail, expression neutre, sans lunettes teintées ni couverture de tête sauf motif religieux. Cet outil recadre au ratio exact sans déformer le visage, aplatit l'image sur un fond uni à l'enregistrement et produit un JPEG 300 DPI — assez net pour l'impression, assez léger pour les portails d'emploi. Le même fichier convient aux cartes d'identité, passeports et dossiers de visa, qui suivent la même géométrie.",
+    "howTo": [
+      "Gardez le format passeport 35 × 45 mm, sauf indication contraire de l'annonce.",
+      "Déposez une photo JPG, PNG ou WEBP de 10 Mo maximum.",
+      "Vérifiez l'aperçu : tête et épaules doivent remplir l'encadré.",
+      "Téléchargez le JPEG recadré à 300 DPI.",
+      "Imprimez-le en boutique ou joignez-le au dossier en ligne."
+    ],
+    "faqs": [
+      {
+        "question": "La CV au Rwanda doit-il contenir une photo ?",
+        "answer": "Souvent oui, en particulier pour les offres publiques et parapubliques. Lorsque l'annonce ne précise rien, une photo d'identité discrète en tête de page reste acceptée ; l'important est qu'elle soit récente, sur fond uni."
+      },
+      {
+        "question": "Quel est le format officiel de la photo d'identité ?",
+        "answer": "35 × 45 mm, soit 413 × 531 pixels en 300 DPI, sur fond blanc ou gris clair. C'est le format du passeport, également accepté pour les CV et la plupart des dossiers administratifs."
+      },
+      {
+        "question": "Ma photo est-elle conservée sur vos serveurs ?",
+        "answer": "Non. Elle est traitée en mémoire et renvoyée immédiatement sous forme de JPEG. Aucun stockage, aucune revue humaine, aucune inscription requise."
+      },
+      {
+        "question": "Puis-je détourer une photo prise en extérieur ?",
+        "answer": "L'outil place le résultat sur un fond uni mais ne détoure pas proprement une silhouette devant un décor chargé. Pour un rendu net, photographiez-vous devant un mur uni."
+      }
+    ],
+    "ui": {
+      "presetHeading": "Format de photo",
+      "uploadTitle": "Déposez votre photo ici",
+      "uploadHint": "ou cliquez pour choisir un fichier (JPG, PNG, WEBP jusqu'à 10 Mo)",
+      "replace": "Choisir une autre photo",
+      "download": "Télécharger la photo",
+      "processing": "Traitement…",
+      "doneTitle": "Photo prête",
+      "doneText": "JPEG 300 DPI — prêt à imprimer ou à téléverser sur le portail.",
+      "specHeading": "Exigences — {country}",
+      "widthLabel": "Largeur",
+      "heightLabel": "Hauteur",
+      "printLabel": "Format d'impression",
+      "formatLabel": "Format",
+      "backgroundLabel": "Fond",
+      "privacy": "Votre photo est traitée en mémoire et n'est jamais enregistrée sur nos serveurs.",
+      "guideHeading": "Conseils pour une photo acceptée",
+      "faqHeading": "Questions fréquentes",
+      "relatedHeading": "Étapes suivantes"
+    }
+  },
+  "organizer": {
+    "title": "Fusionner CV, lettre et diplômes en un seul PDF — Rwanda",
+    "description": "Combinez votre CV, votre lettre de motivation et vos diplômes en un PDF unique, réordonnez les documents et compressez pour respecter les limites des portails rwandais (environ 2 Mo). Traitement en mémoire, aucun stockage.",
+    "heading": "Organiseur de documents de candidature",
+    "intro": "MIFOTRA et les institutions rwandaises attendent un dossier PDF compact et bien ordonné. Fusionnez CV, lettre et diplômes en un seul fichier, à la bonne taille.",
+    "guide": "Construisez le dossier dans cet ordre : le CV d'abord — bilingue français/anglais si l'offre le suggère — puis la lettre de motivation avec l'objet « Objet : Candidature au poste de … » adressée à l'autorité nommée dans l'annonce, enfin les diplômes et attestations, du plus élevé au plus récent, dans l'ordre demandé. L'outil ne fusionne que des PDF et des images : passez d'abord une lettre Word par le convertisseur Word en PDF, gratuit. Activez la compression si vos diplômes sont scannés au téléphone : les images passent à environ 1 400 px de large, largement lisibles pour un recruteur. La taille finale est affichée face à la limite usuelle des portails (≈ 2 Mo) avant tout envoi — jusqu'à 15 fichiers et 50 Mo par lots, assemblés entièrement en mémoire.",
+    "howTo": [
+      "Téléversez CV, lettre et diplômes aux formats PDF, JPG ou PNG.",
+      "Réordonnez avec les flèches : CV, lettre, puis diplômes.",
+      "Cochez « Compresser pour tenir dans la limite » si vous avez des scans.",
+      "Cliquez sur « Fusionner en un seul PDF » — le téléchargement démarre.",
+      "Comparez la taille affichée à la limite du portail avant d'envoyer."
+    ],
+    "faqs": [
+      {
+        "question": "Puis-je fusionner une lettre au format Word ?",
+        "answer": "Seuls les PDF et images sont acceptés ici. Convertissez d'abord la lettre avec l'outil gratuit « Word en PDF », puis fusionnez-la avec le reste du dossier."
+      },
+      {
+        "question": "Quelle taille maximale pour les portails rwandais ?",
+        "answer": "Comptez environ 2 Mo par fichier comme règle pratique ; les limites varient selon les institutions. Vérifiez l'annonce en cours — l'outil affiche toujours la taille de votre PDF final à côté de ce repère."
+      },
+      {
+        "question": "Mes diplômes sont-ils en sécurité ?",
+        "answer": "Oui : rien n'est enregistré. Les fichiers sont assemblés en mémoire, renvoyés sous forme d'un PDF unique, puis supprimés à la fin de la requête."
+      },
+      {
+        "question": "Faut-il légaliser les copies de diplômes ?",
+        "answer": "Les offres publiques demandent souvent des copies certifiées conformes. Pour le portail, un scan de la copie certifiée suffit ; gardez les originaux pour la vérification à l'étape suivante."
+      }
+    ],
+    "ui": {
+      "addTitle": "Déposez vos documents ici",
+      "addHint": "ou cliquez pour choisir PDF, JPG ou PNG (15 fichiers, 50 Mo au total)",
+      "orderHeading": "Ordre des documents",
+      "moveUp": "Monter",
+      "moveDown": "Descendre",
+      "remove": "Retirer",
+      "compressLabel": "Compresser pour tenir dans la limite du portail",
+      "compressHint": "Réduit les images embarquées et nettoie les données superflues du PDF.",
+      "mergeBtn": "Fusionner en un seul PDF",
+      "merging": "Fusion en cours…",
+      "resultTitle": "PDF de candidature prêt",
+      "fitsNote": "{size} — sous la limite de {portal} ({limit} Mo).",
+      "overNote": "{size} dépasse la limite de {portal} ({limit} Mo). Activez la compression et réessayez.",
+      "retryCompress": "Réessayer avec compression",
+      "startOver": "Recommencer",
+      "filesLabel": "{count} fichier(s)",
+      "totalLabel": "Taille totale",
+      "privacy": "Les fichiers sont traités en mémoire et non conservés après le téléchargement.",
+      "guideHeading": "Bien ordonner son dossier",
+      "faqHeading": "Questions fréquentes",
+      "relatedHeading": "Outils liés"
+    }
+  },
+  "cvToPdf": {
+    "title": "CV en PDF — Dossier de candidature complet (Rwanda)",
+    "description": "Transformez CV, lettre, photo et diplômes en PDF conformes pour MIFOTRA et les employeurs rwandais, avec les outils gratuits de ZevPdf — sans installation ni inscription.",
+    "heading": "CV en PDF et dossier prêt à envoyer",
+    "intro": "Votre CV est rédigé — reste à le livrer au format que MIFOTRA et les employeurs rwandais acceptent. Les outils ci-dessous sont gratuits et fonctionnent dans le navigateur.",
+    "guide": "Le flux gagnant pour une candidature rwandaise : (1) rédigez ou soignez le CV avec le générateur de CV, puis exportez-le en PDF — format A4, texte sélectionnable pour les filtres ATS ; (2) rédigez la lettre de motivation avec « Objet : Candidature au poste de … » et l'adresse de l'autorité citée dans l'annonce, et exportez-la en PDF ; (3) mettez la photo au format passeport si elle est demandée ; (4) convertissez les scans de diplômes en PDF et assemblez le tout dans l'organiseur de documents ; (5) compressez jusqu'à rester sous la limite du portail, souvent autour de 2 Mo. Tout se fait dans le navigateur : rien à installer, rien de conservé sur nos serveurs. Conservez une copie exacte du dossier envoyé — les convocations aux tests citent la référence de l'annonce.",
+    "howTo": [
+      "Créez ou relisez votre CV, puis exportez-le en PDF.",
+      "Rédigez la lettre de motivation et exportez-la en PDF.",
+      "Mettez la photo au format passeport si l'annonce la demande.",
+      "Convertissez les scans de diplômes en PDF, puis fusionnez le dossier.",
+      "Compressez et vérifiez la taille avant l'envoi."
+    ],
+    "faqs": [
+      {
+        "question": "CV en PDF ou en Word pour le Rwanda ?",
+        "answer": "Le PDF, sauf demande contraire de l'annonce. Il fige la mise en page et passe dans tous les portails ; MIFOTRA et les grandes institutions n'acceptent que des PDF."
+      },
+      {
+        "question": "Comment convertir gratuitement un CV en PDF ?",
+        "answer": "Exportez depuis le générateur de CV ZevPdf, passez un fichier Word par l'outil « Word en PDF », ou utilisez Imprimer → Enregistrer en PDF. Gratuit et sans inscription."
+      },
+      {
+        "question": "Le portail refuse mon fichier — que vérifier ?",
+        "answer": "La taille d'abord, puis le format. Compressez le PDF, écartez les scans inutiles, confirmez qu'il s'agit bien d'un PDF et non d'un DOCX, puis retentez avant la date limite."
+      }
+    ],
+    "ui": {
+      "builderHeading": "Créer et exporter",
+      "toolsHeading": "Outils PDF",
+      "guideHeading": "Le dossier complet, étape par étape",
+      "faqHeading": "Questions fréquentes"
+    }
+  }
+}

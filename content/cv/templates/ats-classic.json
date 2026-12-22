@@ -1,0 +1,955 @@
+{
+  "slug": "ats-classic",
+  "localized": {
+    "intl": {
+      "en": {
+        "name": "ATS Classic",
+        "title": "ATS Classic CV Template — International",
+        "description": "A plain single-column CV built for applicant tracking systems: real text, one font, standard headings and clean dates. Free PDF download for International applications.",
+        "intro": "A plain, single-column CV built to pass applicant tracking systems and still read well for human recruiters.",
+        "overview": [
+          "The ATS Classic template keeps everything in one column with standard headings: Professional Summary, Work Experience, Education, Key Skills, Certifications and Referees. There are no tables, text boxes, icons or graphics that can confuse parsing software, and every word is real, selectable text. When a job portal or company career site extracts your CV into fields, this layout survives intact.",
+          "The design is deliberately quiet: one font family, dark headings with a thin rule, and consistent date alignment on the right. That restraint is a feature. Recruiters scanning dozens of applications can find your role, employer and dates in seconds, and the same file prints cleanly on A4 or US Letter without reflowing. Use it whenever the job advert mentions an online application system."
+        ],
+        "countryNote": [
+          "For international applications, default to an ATS-safe document: one column, standard English headings, no photo, date of birth or marital status. A4 suits most of the world; switch to US Letter for the United States and Canada. Keep dates consistent and the file name professional.",
+          "Multinational portals parse your PDF into fields before a human sees it, so avoid tables, graphics and creative headings. Tailor the summary and skills to each advert, and keep a master CV from which you cut a focused two-page version per application."
+        ],
+        "suits": [
+          "Applicants uploading CVs to job portals and career sites",
+          "Administration, customer service and general office roles",
+          "Anyone asked for an “ATS-friendly” or “machine-readable” CV"
+        ],
+        "tips": [
+          "Mirror the exact keywords from the job advert in your skills and summary, but only where they are true.",
+          "Start every experience bullet with a verb and add a number where you can: pupils taught, tickets resolved, cash handled.",
+          "Keep dates in one format (MM/YYYY) throughout so parsers and readers see the same timeline.",
+          "Export to PDF from the builder rather than printing a screenshot; the text layer must stay selectable.",
+          "Match the paper size and spelling conventions to the destination country before downloading."
+        ],
+        "mistakes": [
+          "Adding a photo, logo or decorative table that breaks the parser’s reading order.",
+          "Using two columns or a sidebar “to look modern” when the advert asks for ATS-friendly.",
+          "Writing duties only (“responsible for filing”) instead of results (“cut retrieval time by half”)."
+        ],
+        "atsNotes": "Fully ATS-friendly: single column, real text, one font family, standard section headings and no graphics. Skills print as a single list so parsing order matches reading order.",
+        "roles": [
+          "General",
+          "Administration",
+          "Customer service",
+          "Office support",
+          "Data entry"
+        ],
+        "howTo": {
+          "name": "How to use the ATS Classic template",
+          "description": "Build an ATS-safe CV in four steps and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to open the CV builder with an editable sample."
+            },
+            {
+              "name": "Replace the sample",
+              "text": "Work through the tabs and replace every sample field with your own details."
+            },
+            {
+              "name": "Match the advert",
+              "text": "Adjust your summary and skills to echo the keywords in the job advert."
+            },
+            {
+              "name": "Download and upload",
+              "text": "Download the PDF and upload it to the portal with a simple file name."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "ATS Classic",
+        "title": "Kiolezo cha CV — ATS Classic (Kimataifa)",
+        "description": "CV ya safu wima moja iliyojengwa kwa mifumo ya ATS: maandishi halisi, fonti moja, vichwa vya kawaida na tarehe safi. Pakua PDF bure kwa maombi ya Kimataifa.",
+        "intro": "CV safi ya safu wima moja iliyojengwa kupita mifumo ya ufuatiliaji wa maombi (ATS) na bado kusomeka vizuri kwa waajiri.",
+        "overview": [
+          "Kiolezo cha ATS Classic huweka kila kitu katika safu wima moja na vichwa vya kawaida: Muhtasari wa Kitaaluma, Uzoefu wa Kazi, Elimu, Ujuzi Muhimu, Vyeti na Wadhamini. Hakuna jedwali, visanduku vya maandishi, aikoni au picha za mapambo zinazoweza kuchanganya programu za uchanganuzi, na kila neno ni maandishi halisi yanayoweza kuchaguliwa. Mfumo wa ajira unapochukua CV yako kuwa sehemu, muundo huu hubaki sawa.",
+          "Muundo umekusudiwa kuwa mtulivu: familia moja ya fonti, vichwa vyeusi na mstari mwembamba, na tarehe zilizopangwa upande wa kulia. Utulivu huo ni faida. Waajiri wanaopitia maombi mengi wanaweza kupata cheo chako, mwajiri na tarehe kwa sekunde chache, na faili hiyo hiyo huchapishwa vizuri kwenye A4 au US Letter bila kubadilika. Itumie wakati wowote tangazo la kazi linapotaja mfumo wa maombi wa mtandaoni."
+        ],
+        "countryNote": [
+          "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+          "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+        ],
+        "suits": [
+          "Waombaji wanaopakia CV kwenye mifumo ya ajira na tovuti za kampuni",
+          "Nafasi za utawala, huduma kwa wateja na ofisi kwa ujumla",
+          "Mtu yeyote anayeombwa CV “inayofaa ATS” au “inayosomeka na mashine”"
+        ],
+        "tips": [
+          "Tumia maneno kamili ya tangazo la kazi katika ujuzi na muhtasari wako, lakini pale yalipo ya kweli tu.",
+          "Anza kila mstari wa uzoefu kwa kitenzi na ongeza namba uwezapo: wanafunzi uliofundisha, tiketi zilizotatuliwa, fedha ulizoshughulikia.",
+          "Weka tarehe katika muundo mmoja (MM/YYYY) kote ili programu na wasomaji waone ratiba moja.",
+          "Pakua PDF kutoka kwa mtengenezaji badala ya kuchapa picha ya skrini; maandishi lazima yaweze kuchaguliwa.",
+          "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+        ],
+        "mistakes": [
+          "Kuongeza picha, nembo au jedwali la mapambo linalovuruga mpangilio wa usomaji wa programu.",
+          "Kutumia safu wima mbili au upande wa pembeni “kuonekana wa kisasa” wakati tangazo linaomba ATS.",
+          "Kuandika majukumu tu (“nilikuwa na jukumu la faili”) badala ya matokeo (“nilipunguza muda wa kutafuta kwa nusu”)."
+        ],
+        "atsNotes": "Inafaa ATS kikamilifu: safu wima moja, maandishi halisi, familia moja ya fonti, vichwa vya kawaida na hakuna picha za mapambo. Ujuzi huchapishwa kama orodha moja ili mpangilio wa uchanganuzi ufanane na usomaji.",
+        "roles": [
+          "Kwa ujumla",
+          "Utawala",
+          "Huduma kwa wateja",
+          "Msaada wa ofisi",
+          "Uingizaji data"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha ATS Classic",
+          "description": "Tengeneza CV salama kwa ATS kwa hatua nne na uipakue kama PDF.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kufungua mtengenezaji wa CV na mfano unaoweza kuhaririwa."
+            },
+            {
+              "name": "Badilisha mfano",
+              "text": "Pitia tabo zote na ubadilishe kila sehemu ya mfano na taarifa zako mwenyewe."
+            },
+            {
+              "name": "Linganisha na tangazo",
+              "text": "Rekebisha muhtasari na ujuzi wako kuakisi maneno muhimu ya tangazo la kazi."
+            },
+            {
+              "name": "Pakua na upakie",
+              "text": "Pakua PDF na uipakie kwenye mfumo wa ajira kwa jina rahisi la faili."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      },
+      "fr": {
+        "name": "ATS Classique",
+        "title": "Modèle de CV ATS Classique — International",
+        "description": "Un CV sobre, en une colonne, conçu pour les systèmes ATS : texte réel, une police, des titres standards et des dates nettes. Téléchargement PDF gratuit pour les candidatures : International.",
+        "intro": "Un CV sobre, en une seule colonne, conçu pour passer les systèmes de suivi des candidatures tout en restant agréable à lire.",
+        "overview": [
+          "Le modèle ATS Classique garde tout sur une colonne avec des titres standards : profil professionnel, expérience, formation, compétences, certifications et références. Ni tableaux, ni zones de texte, ni icônes ou graphismes susceptibles de perturber les logiciels d’analyse : chaque mot est du texte réel et sélectionnable. Quand un portail d’emploi extrait votre CV en champs, cette mise en page survit intacte.",
+          "Le design est volontairement discret : une seule famille de police, des titres sombres avec un filet fin et des dates alignées à droite. Cette sobriété est un atout. Les recruteurs qui parcourent des dizaines de candidatures trouvent votre poste, votre employeur et vos dates en quelques secondes, et le même fichier s’imprime proprement en A4 ou US Letter. Utilisez-le dès que l’annonce mentionne un système de candidature en ligne."
+        ],
+        "countryNote": [
+          "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+          "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+        ],
+        "suits": [
+          "Les candidats qui déposent leur CV sur des portails d’emploi",
+          "Les postes d’administration, de service client et de bureau",
+          "Toute personne à qui l’on demande un CV « compatible ATS »"
+        ],
+        "tips": [
+          "Reprenez les mots-clés exacts de l’offre dans vos compétences et votre profil, uniquement quand ils sont vrais.",
+          "Commencez chaque ligne d’expérience par un verbe et ajoutez un chiffre : élèves enseignés, tickets résolus, montants gérés.",
+          "Gardez un seul format de date (MM/AAAA) partout pour que logiciels et lecteurs voient la même chronologie.",
+          "Exportez en PDF depuis le créateur plutôt qu’une capture d’écran ; le texte doit rester sélectionnable.",
+          "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+        ],
+        "mistakes": [
+          "Ajouter une photo, un logo ou un tableau décoratif qui casse l’ordre de lecture du logiciel.",
+          "Utiliser deux colonnes « pour faire moderne » quand l’annonce demande un CV compatible ATS.",
+          "Écrire seulement des missions (« responsable du classement ») au lieu de résultats (« temps de recherche réduit de moitié »)."
+        ],
+        "atsNotes": "Entièrement compatible ATS : une colonne, texte réel, une police, titres standards, aucun graphisme. Les compétences s’impriment en une seule liste pour que l’ordre d’analyse suive l’ordre de lecture.",
+        "roles": [
+          "Général",
+          "Administration",
+          "Service client",
+          "Support de bureau",
+          "Saisie de données"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle ATS Classique",
+          "description": "Créez un CV compatible ATS en quatre étapes et téléchargez-le en PDF.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour ouvrir le créateur de CV avec un exemple modifiable."
+            },
+            {
+              "name": "Remplacez l’exemple",
+              "text": "Parcourez les onglets et remplacez chaque champ d’exemple par vos propres informations."
+            },
+            {
+              "name": "Adaptez à l’offre",
+              "text": "Ajustez votre profil et vos compétences pour reprendre les mots-clés de l’annonce."
+            },
+            {
+              "name": "Téléchargez et déposez",
+              "text": "Téléchargez le PDF et déposez-le sur le portail avec un nom de fichier simple."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "ke": {
+      "en": {
+        "name": "ATS Classic",
+        "title": "ATS Classic CV Template — Kenya",
+        "description": "A plain single-column CV built for applicant tracking systems: real text, one font, standard headings and clean dates. Free PDF download for Kenya applications.",
+        "intro": "A plain, single-column CV built to pass applicant tracking systems and still read well for human recruiters.",
+        "overview": [
+          "The ATS Classic template keeps everything in one column with standard headings: Professional Summary, Work Experience, Education, Key Skills, Certifications and Referees. There are no tables, text boxes, icons or graphics that can confuse parsing software, and every word is real, selectable text. When a job portal or company career site extracts your CV into fields, this layout survives intact.",
+          "The design is deliberately quiet: one font family, dark headings with a thin rule, and consistent date alignment on the right. That restraint is a feature. Recruiters scanning dozens of applications can find your role, employer and dates in seconds, and the same file prints cleanly on A4 or US Letter without reflowing. Use it whenever the job advert mentions an online application system."
+        ],
+        "countryNote": [
+          "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+          "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+        ],
+        "suits": [
+          "Applicants uploading CVs to job portals and career sites",
+          "Administration, customer service and general office roles",
+          "Anyone asked for an “ATS-friendly” or “machine-readable” CV"
+        ],
+        "tips": [
+          "Mirror the exact keywords from the job advert in your skills and summary, but only where they are true.",
+          "Start every experience bullet with a verb and add a number where you can: pupils taught, tickets resolved, cash handled.",
+          "Keep dates in one format (MM/YYYY) throughout so parsers and readers see the same timeline.",
+          "Export to PDF from the builder rather than printing a screenshot; the text layer must stay selectable.",
+          "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+        ],
+        "mistakes": [
+          "Adding a photo, logo or decorative table that breaks the parser’s reading order.",
+          "Using two columns or a sidebar “to look modern” when the advert asks for ATS-friendly.",
+          "Writing duties only (“responsible for filing”) instead of results (“cut retrieval time by half”)."
+        ],
+        "atsNotes": "Fully ATS-friendly: single column, real text, one font family, standard section headings and no graphics. Skills print as a single list so parsing order matches reading order.",
+        "roles": [
+          "General",
+          "Administration",
+          "Customer service",
+          "Office support",
+          "Data entry"
+        ],
+        "howTo": {
+          "name": "How to use the ATS Classic template",
+          "description": "Build an ATS-safe CV in four steps and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to open the CV builder with an editable sample."
+            },
+            {
+              "name": "Replace the sample",
+              "text": "Work through the tabs and replace every sample field with your own details."
+            },
+            {
+              "name": "Match the advert",
+              "text": "Adjust your summary and skills to echo the keywords in the job advert."
+            },
+            {
+              "name": "Download and upload",
+              "text": "Download the PDF and upload it to the portal with a simple file name."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "ATS Classic",
+        "title": "Kiolezo cha CV — ATS Classic (Kenya)",
+        "description": "CV ya safu wima moja iliyojengwa kwa mifumo ya ATS: maandishi halisi, fonti moja, vichwa vya kawaida na tarehe safi. Pakua PDF bure kwa maombi ya Kenya.",
+        "intro": "CV safi ya safu wima moja iliyojengwa kupita mifumo ya ufuatiliaji wa maombi (ATS) na bado kusomeka vizuri kwa waajiri.",
+        "overview": [
+          "Kiolezo cha ATS Classic huweka kila kitu katika safu wima moja na vichwa vya kawaida: Muhtasari wa Kitaaluma, Uzoefu wa Kazi, Elimu, Ujuzi Muhimu, Vyeti na Wadhamini. Hakuna jedwali, visanduku vya maandishi, aikoni au picha za mapambo zinazoweza kuchanganya programu za uchanganuzi, na kila neno ni maandishi halisi yanayoweza kuchaguliwa. Mfumo wa ajira unapochukua CV yako kuwa sehemu, muundo huu hubaki sawa.",
+          "Muundo umekusudiwa kuwa mtulivu: familia moja ya fonti, vichwa vyeusi na mstari mwembamba, na tarehe zilizopangwa upande wa kulia. Utulivu huo ni faida. Waajiri wanaopitia maombi mengi wanaweza kupata cheo chako, mwajiri na tarehe kwa sekunde chache, na faili hiyo hiyo huchapishwa vizuri kwenye A4 au US Letter bila kubadilika. Itumie wakati wowote tangazo la kazi linapotaja mfumo wa maombi wa mtandaoni."
+        ],
+        "countryNote": [
+          "Maombi ya Kenya hupitia Tume ya Utumishi wa Umma na, kwa walimu, Tume ya Huduma kwa Walimu (TSC) — taja namba yako ya TSC pale inapohusika. Wadhamini wanatarajiwa (watatu ni kawaida), tarehe hufuata DD/MM/YYYY, na A4 ndiyo karatasi ya kawaida. Picha ni hiari kwa nafasi nyingi za sekta binafsi.",
+          "Soko la sekta binafsi Nairobi linakwenda kasi: waajiri mara nyingi huangalia vyeo, waajiri na tarehe kwanza. Weka CV kuwa kurasa mbili, weka namba kwenye mafanikio, na bebe nakala zilizochapishwa kwenye mahojiano — kamati mara nyingi huomba nakala ngumu hata baada ya upakiaji wa mtandaoni."
+        ],
+        "suits": [
+          "Waombaji wanaopakia CV kwenye mifumo ya ajira na tovuti za kampuni",
+          "Nafasi za utawala, huduma kwa wateja na ofisi kwa ujumla",
+          "Mtu yeyote anayeombwa CV “inayofaa ATS” au “inayosomeka na mashine”"
+        ],
+        "tips": [
+          "Tumia maneno kamili ya tangazo la kazi katika ujuzi na muhtasari wako, lakini pale yalipo ya kweli tu.",
+          "Anza kila mstari wa uzoefu kwa kitenzi na ongeza namba uwezapo: wanafunzi uliofundisha, tiketi zilizotatuliwa, fedha ulizoshughulikia.",
+          "Weka tarehe katika muundo mmoja (MM/YYYY) kote ili programu na wasomaji waone ratiba moja.",
+          "Pakua PDF kutoka kwa mtengenezaji badala ya kuchapa picha ya skrini; maandishi lazima yaweze kuchaguliwa.",
+          "Kwa maombi ya TSC, hakikisha namba ya usajili kwenye CV inafanana kabisa na cheti chako cha TSC."
+        ],
+        "mistakes": [
+          "Kuongeza picha, nembo au jedwali la mapambo linalovuruga mpangilio wa usomaji wa programu.",
+          "Kutumia safu wima mbili au upande wa pembeni “kuonekana wa kisasa” wakati tangazo linaomba ATS.",
+          "Kuandika majukumu tu (“nilikuwa na jukumu la faili”) badala ya matokeo (“nilipunguza muda wa kutafuta kwa nusu”)."
+        ],
+        "atsNotes": "Inafaa ATS kikamilifu: safu wima moja, maandishi halisi, familia moja ya fonti, vichwa vya kawaida na hakuna picha za mapambo. Ujuzi huchapishwa kama orodha moja ili mpangilio wa uchanganuzi ufanane na usomaji.",
+        "roles": [
+          "Kwa ujumla",
+          "Utawala",
+          "Huduma kwa wateja",
+          "Msaada wa ofisi",
+          "Uingizaji data"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha ATS Classic",
+          "description": "Tengeneza CV salama kwa ATS kwa hatua nne na uipakue kama PDF.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kufungua mtengenezaji wa CV na mfano unaoweza kuhaririwa."
+            },
+            {
+              "name": "Badilisha mfano",
+              "text": "Pitia tabo zote na ubadilishe kila sehemu ya mfano na taarifa zako mwenyewe."
+            },
+            {
+              "name": "Linganisha na tangazo",
+              "text": "Rekebisha muhtasari na ujuzi wako kuakisi maneno muhimu ya tangazo la kazi."
+            },
+            {
+              "name": "Pakua na upakie",
+              "text": "Pakua PDF na uipakie kwenye mfumo wa ajira kwa jina rahisi la faili."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ng": {
+      "en": {
+        "name": "ATS Classic",
+        "title": "ATS Classic CV Template — Nigeria",
+        "description": "A plain single-column CV built for applicant tracking systems: real text, one font, standard headings and clean dates. Free PDF download for Nigeria applications.",
+        "intro": "A plain, single-column CV built to pass applicant tracking systems and still read well for human recruiters.",
+        "overview": [
+          "The ATS Classic template keeps everything in one column with standard headings: Professional Summary, Work Experience, Education, Key Skills, Certifications and Referees. There are no tables, text boxes, icons or graphics that can confuse parsing software, and every word is real, selectable text. When a job portal or company career site extracts your CV into fields, this layout survives intact.",
+          "The design is deliberately quiet: one font family, dark headings with a thin rule, and consistent date alignment on the right. That restraint is a feature. Recruiters scanning dozens of applications can find your role, employer and dates in seconds, and the same file prints cleanly on A4 or US Letter without reflowing. Use it whenever the job advert mentions an online application system."
+        ],
+        "countryNote": [
+          "Nigerian applications commonly include NYSC discharge or exemption details — state your service year and status where relevant. Private-sector employers in Lagos and Abuja generally prefer CVs without photo, date of birth or marital status; A4 and DD/MM/YYYY are standard.",
+          "Recruiters skim for role titles, employers and measurable results, and many portals parse the PDF into fields. Keep one column, standard headings and a professional file name. Referees are usually “available on request” unless the advert asks for them upfront."
+        ],
+        "suits": [
+          "Applicants uploading CVs to job portals and career sites",
+          "Administration, customer service and general office roles",
+          "Anyone asked for an “ATS-friendly” or “machine-readable” CV"
+        ],
+        "tips": [
+          "Mirror the exact keywords from the job advert in your skills and summary, but only where they are true.",
+          "Start every experience bullet with a verb and add a number where you can: pupils taught, tickets resolved, cash handled.",
+          "Keep dates in one format (MM/YYYY) throughout so parsers and readers see the same timeline.",
+          "Export to PDF from the builder rather than printing a screenshot; the text layer must stay selectable.",
+          "Quote your NYSC status clearly — many graduate schemes filter on it before reading anything else."
+        ],
+        "mistakes": [
+          "Adding a photo, logo or decorative table that breaks the parser’s reading order.",
+          "Using two columns or a sidebar “to look modern” when the advert asks for ATS-friendly.",
+          "Writing duties only (“responsible for filing”) instead of results (“cut retrieval time by half”)."
+        ],
+        "atsNotes": "Fully ATS-friendly: single column, real text, one font family, standard section headings and no graphics. Skills print as a single list so parsing order matches reading order.",
+        "roles": [
+          "General",
+          "Administration",
+          "Customer service",
+          "Office support",
+          "Data entry"
+        ],
+        "howTo": {
+          "name": "How to use the ATS Classic template",
+          "description": "Build an ATS-safe CV in four steps and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to open the CV builder with an editable sample."
+            },
+            {
+              "name": "Replace the sample",
+              "text": "Work through the tabs and replace every sample field with your own details."
+            },
+            {
+              "name": "Match the advert",
+              "text": "Adjust your summary and skills to echo the keywords in the job advert."
+            },
+            {
+              "name": "Download and upload",
+              "text": "Download the PDF and upload it to the portal with a simple file name."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    },
+    "rw": {
+      "en": {
+        "name": "ATS Classic",
+        "title": "ATS Classic CV Template — Rwanda",
+        "description": "A plain single-column CV built for applicant tracking systems: real text, one font, standard headings and clean dates. Free PDF download for Rwanda applications.",
+        "intro": "A plain, single-column CV built to pass applicant tracking systems and still read well for human recruiters.",
+        "overview": [
+          "The ATS Classic template keeps everything in one column with standard headings: Professional Summary, Work Experience, Education, Key Skills, Certifications and Referees. There are no tables, text boxes, icons or graphics that can confuse parsing software, and every word is real, selectable text. When a job portal or company career site extracts your CV into fields, this layout survives intact.",
+          "The design is deliberately quiet: one font family, dark headings with a thin rule, and consistent date alignment on the right. That restraint is a feature. Recruiters scanning dozens of applications can find your role, employer and dates in seconds, and the same file prints cleanly on A4 or US Letter without reflowing. Use it whenever the job advert mentions an online application system."
+        ],
+        "countryNote": [
+          "Rwandan public applications go through MIFOTRA and service commissions, and French is often the working language of the file — but many Kigali employers accept English. Match the CV language to the advert, keep A4 and DD/MM/YYYY, and include reachable referees. A photo is frequently requested.",
+          "The NGO and private sectors in Kigali skim quickly: lead with the most relevant role, quantify results and keep to two pages. Check the portal’s stated upload limit before attaching diplomas and certificates to the same PDF."
+        ],
+        "suits": [
+          "Applicants uploading CVs to job portals and career sites",
+          "Administration, customer service and general office roles",
+          "Anyone asked for an “ATS-friendly” or “machine-readable” CV"
+        ],
+        "tips": [
+          "Mirror the exact keywords from the job advert in your skills and summary, but only where they are true.",
+          "Start every experience bullet with a verb and add a number where you can: pupils taught, tickets resolved, cash handled.",
+          "Keep dates in one format (MM/YYYY) throughout so parsers and readers see the same timeline.",
+          "Export to PDF from the builder rather than printing a screenshot; the text layer must stay selectable.",
+          "For MIFOTRA files, repeat the exact job title and recruitment reference from the advert."
+        ],
+        "mistakes": [
+          "Adding a photo, logo or decorative table that breaks the parser’s reading order.",
+          "Using two columns or a sidebar “to look modern” when the advert asks for ATS-friendly.",
+          "Writing duties only (“responsible for filing”) instead of results (“cut retrieval time by half”)."
+        ],
+        "atsNotes": "Fully ATS-friendly: single column, real text, one font family, standard section headings and no graphics. Skills print as a single list so parsing order matches reading order.",
+        "roles": [
+          "General",
+          "Administration",
+          "Customer service",
+          "Office support",
+          "Data entry"
+        ],
+        "howTo": {
+          "name": "How to use the ATS Classic template",
+          "description": "Build an ATS-safe CV in four steps and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to open the CV builder with an editable sample."
+            },
+            {
+              "name": "Replace the sample",
+              "text": "Work through the tabs and replace every sample field with your own details."
+            },
+            {
+              "name": "Match the advert",
+              "text": "Adjust your summary and skills to echo the keywords in the job advert."
+            },
+            {
+              "name": "Download and upload",
+              "text": "Download the PDF and upload it to the portal with a simple file name."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "fr": {
+        "name": "ATS Classique",
+        "title": "Modèle de CV ATS Classique — Rwanda",
+        "description": "Un CV sobre, en une colonne, conçu pour les systèmes ATS : texte réel, une police, des titres standards et des dates nettes. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+        "intro": "Un CV sobre, en une seule colonne, conçu pour passer les systèmes de suivi des candidatures tout en restant agréable à lire.",
+        "overview": [
+          "Le modèle ATS Classique garde tout sur une colonne avec des titres standards : profil professionnel, expérience, formation, compétences, certifications et références. Ni tableaux, ni zones de texte, ni icônes ou graphismes susceptibles de perturber les logiciels d’analyse : chaque mot est du texte réel et sélectionnable. Quand un portail d’emploi extrait votre CV en champs, cette mise en page survit intacte.",
+          "Le design est volontairement discret : une seule famille de police, des titres sombres avec un filet fin et des dates alignées à droite. Cette sobriété est un atout. Les recruteurs qui parcourent des dizaines de candidatures trouvent votre poste, votre employeur et vos dates en quelques secondes, et le même fichier s’imprime proprement en A4 ou US Letter. Utilisez-le dès que l’annonce mentionne un système de candidature en ligne."
+        ],
+        "countryNote": [
+          "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+          "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+        ],
+        "suits": [
+          "Les candidats qui déposent leur CV sur des portails d’emploi",
+          "Les postes d’administration, de service client et de bureau",
+          "Toute personne à qui l’on demande un CV « compatible ATS »"
+        ],
+        "tips": [
+          "Reprenez les mots-clés exacts de l’offre dans vos compétences et votre profil, uniquement quand ils sont vrais.",
+          "Commencez chaque ligne d’expérience par un verbe et ajoutez un chiffre : élèves enseignés, tickets résolus, montants gérés.",
+          "Gardez un seul format de date (MM/AAAA) partout pour que logiciels et lecteurs voient la même chronologie.",
+          "Exportez en PDF depuis le créateur plutôt qu’une capture d’écran ; le texte doit rester sélectionnable.",
+          "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+        ],
+        "mistakes": [
+          "Ajouter une photo, un logo ou un tableau décoratif qui casse l’ordre de lecture du logiciel.",
+          "Utiliser deux colonnes « pour faire moderne » quand l’annonce demande un CV compatible ATS.",
+          "Écrire seulement des missions (« responsable du classement ») au lieu de résultats (« temps de recherche réduit de moitié »)."
+        ],
+        "atsNotes": "Entièrement compatible ATS : une colonne, texte réel, une police, titres standards, aucun graphisme. Les compétences s’impriment en une seule liste pour que l’ordre d’analyse suive l’ordre de lecture.",
+        "roles": [
+          "Général",
+          "Administration",
+          "Service client",
+          "Support de bureau",
+          "Saisie de données"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle ATS Classique",
+          "description": "Créez un CV compatible ATS en quatre étapes et téléchargez-le en PDF.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour ouvrir le créateur de CV avec un exemple modifiable."
+            },
+            {
+              "name": "Remplacez l’exemple",
+              "text": "Parcourez les onglets et remplacez chaque champ d’exemple par vos propres informations."
+            },
+            {
+              "name": "Adaptez à l’offre",
+              "text": "Ajustez votre profil et vos compétences pour reprendre les mots-clés de l’annonce."
+            },
+            {
+              "name": "Téléchargez et déposez",
+              "text": "Téléchargez le PDF et déposez-le sur le portail avec un nom de fichier simple."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "tz": {
+      "en": {
+        "name": "ATS Classic",
+        "title": "ATS Classic CV Template — Tanzania",
+        "description": "A plain single-column CV built for applicant tracking systems: real text, one font, standard headings and clean dates. Free PDF download for Tanzania applications.",
+        "intro": "A plain, single-column CV built to pass applicant tracking systems and still read well for human recruiters.",
+        "overview": [
+          "The ATS Classic template keeps everything in one column with standard headings: Professional Summary, Work Experience, Education, Key Skills, Certifications and Referees. There are no tables, text boxes, icons or graphics that can confuse parsing software, and every word is real, selectable text. When a job portal or company career site extracts your CV into fields, this layout survives intact.",
+          "The design is deliberately quiet: one font family, dark headings with a thin rule, and consistent date alignment on the right. That restraint is a feature. Recruiters scanning dozens of applications can find your role, employer and dates in seconds, and the same file prints cleanly on A4 or US Letter without reflowing. Use it whenever the job advert mentions an online application system."
+        ],
+        "countryNote": [
+          "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+          "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+        ],
+        "suits": [
+          "Applicants uploading CVs to job portals and career sites",
+          "Administration, customer service and general office roles",
+          "Anyone asked for an “ATS-friendly” or “machine-readable” CV"
+        ],
+        "tips": [
+          "Mirror the exact keywords from the job advert in your skills and summary, but only where they are true.",
+          "Start every experience bullet with a verb and add a number where you can: pupils taught, tickets resolved, cash handled.",
+          "Keep dates in one format (MM/YYYY) throughout so parsers and readers see the same timeline.",
+          "Export to PDF from the builder rather than printing a screenshot; the text layer must stay selectable.",
+          "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+        ],
+        "mistakes": [
+          "Adding a photo, logo or decorative table that breaks the parser’s reading order.",
+          "Using two columns or a sidebar “to look modern” when the advert asks for ATS-friendly.",
+          "Writing duties only (“responsible for filing”) instead of results (“cut retrieval time by half”)."
+        ],
+        "atsNotes": "Fully ATS-friendly: single column, real text, one font family, standard section headings and no graphics. Skills print as a single list so parsing order matches reading order.",
+        "roles": [
+          "General",
+          "Administration",
+          "Customer service",
+          "Office support",
+          "Data entry"
+        ],
+        "howTo": {
+          "name": "How to use the ATS Classic template",
+          "description": "Build an ATS-safe CV in four steps and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to open the CV builder with an editable sample."
+            },
+            {
+              "name": "Replace the sample",
+              "text": "Work through the tabs and replace every sample field with your own details."
+            },
+            {
+              "name": "Match the advert",
+              "text": "Adjust your summary and skills to echo the keywords in the job advert."
+            },
+            {
+              "name": "Download and upload",
+              "text": "Download the PDF and upload it to the portal with a simple file name."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "ATS Classic",
+        "title": "Kiolezo cha CV — ATS Classic (Tanzania)",
+        "description": "CV ya safu wima moja iliyojengwa kwa mifumo ya ATS: maandishi halisi, fonti moja, vichwa vya kawaida na tarehe safi. Pakua PDF bure kwa maombi ya Tanzania.",
+        "intro": "CV safi ya safu wima moja iliyojengwa kupita mifumo ya ufuatiliaji wa maombi (ATS) na bado kusomeka vizuri kwa waajiri.",
+        "overview": [
+          "Kiolezo cha ATS Classic huweka kila kitu katika safu wima moja na vichwa vya kawaida: Muhtasari wa Kitaaluma, Uzoefu wa Kazi, Elimu, Ujuzi Muhimu, Vyeti na Wadhamini. Hakuna jedwali, visanduku vya maandishi, aikoni au picha za mapambo zinazoweza kuchanganya programu za uchanganuzi, na kila neno ni maandishi halisi yanayoweza kuchaguliwa. Mfumo wa ajira unapochukua CV yako kuwa sehemu, muundo huu hubaki sawa.",
+          "Muundo umekusudiwa kuwa mtulivu: familia moja ya fonti, vichwa vyeusi na mstari mwembamba, na tarehe zilizopangwa upande wa kulia. Utulivu huo ni faida. Waajiri wanaopitia maombi mengi wanaweza kupata cheo chako, mwajiri na tarehe kwa sekunde chache, na faili hiyo hiyo huchapishwa vizuri kwenye A4 au US Letter bila kubadilika. Itumie wakati wowote tangazo la kazi linapotaja mfumo wa maombi wa mtandaoni."
+        ],
+        "countryNote": [
+          "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+          "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+        ],
+        "suits": [
+          "Waombaji wanaopakia CV kwenye mifumo ya ajira na tovuti za kampuni",
+          "Nafasi za utawala, huduma kwa wateja na ofisi kwa ujumla",
+          "Mtu yeyote anayeombwa CV “inayofaa ATS” au “inayosomeka na mashine”"
+        ],
+        "tips": [
+          "Tumia maneno kamili ya tangazo la kazi katika ujuzi na muhtasari wako, lakini pale yalipo ya kweli tu.",
+          "Anza kila mstari wa uzoefu kwa kitenzi na ongeza namba uwezapo: wanafunzi uliofundisha, tiketi zilizotatuliwa, fedha ulizoshughulikia.",
+          "Weka tarehe katika muundo mmoja (MM/YYYY) kote ili programu na wasomaji waone ratiba moja.",
+          "Pakua PDF kutoka kwa mtengenezaji badala ya kuchapa picha ya skrini; maandishi lazima yaweze kuchaguliwa.",
+          "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+        ],
+        "mistakes": [
+          "Kuongeza picha, nembo au jedwali la mapambo linalovuruga mpangilio wa usomaji wa programu.",
+          "Kutumia safu wima mbili au upande wa pembeni “kuonekana wa kisasa” wakati tangazo linaomba ATS.",
+          "Kuandika majukumu tu (“nilikuwa na jukumu la faili”) badala ya matokeo (“nilipunguza muda wa kutafuta kwa nusu”)."
+        ],
+        "atsNotes": "Inafaa ATS kikamilifu: safu wima moja, maandishi halisi, familia moja ya fonti, vichwa vya kawaida na hakuna picha za mapambo. Ujuzi huchapishwa kama orodha moja ili mpangilio wa uchanganuzi ufanane na usomaji.",
+        "roles": [
+          "Kwa ujumla",
+          "Utawala",
+          "Huduma kwa wateja",
+          "Msaada wa ofisi",
+          "Uingizaji data"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha ATS Classic",
+          "description": "Tengeneza CV salama kwa ATS kwa hatua nne na uipakue kama PDF.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kufungua mtengenezaji wa CV na mfano unaoweza kuhaririwa."
+            },
+            {
+              "name": "Badilisha mfano",
+              "text": "Pitia tabo zote na ubadilishe kila sehemu ya mfano na taarifa zako mwenyewe."
+            },
+            {
+              "name": "Linganisha na tangazo",
+              "text": "Rekebisha muhtasari na ujuzi wako kuakisi maneno muhimu ya tangazo la kazi."
+            },
+            {
+              "name": "Pakua na upakie",
+              "text": "Pakua PDF na uipakie kwenye mfumo wa ajira kwa jina rahisi la faili."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ug": {
+      "en": {
+        "name": "ATS Classic",
+        "title": "ATS Classic CV Template — Uganda",
+        "description": "A plain single-column CV built for applicant tracking systems: real text, one font, standard headings and clean dates. Free PDF download for Uganda applications.",
+        "intro": "A plain, single-column CV built to pass applicant tracking systems and still read well for human recruiters.",
+        "overview": [
+          "The ATS Classic template keeps everything in one column with standard headings: Professional Summary, Work Experience, Education, Key Skills, Certifications and Referees. There are no tables, text boxes, icons or graphics that can confuse parsing software, and every word is real, selectable text. When a job portal or company career site extracts your CV into fields, this layout survives intact.",
+          "The design is deliberately quiet: one font family, dark headings with a thin rule, and consistent date alignment on the right. That restraint is a feature. Recruiters scanning dozens of applications can find your role, employer and dates in seconds, and the same file prints cleanly on A4 or US Letter without reflowing. Use it whenever the job advert mentions an online application system."
+        ],
+        "countryNote": [
+          "Ugandan public-service applications go through the Public Service Commission and district service boards; referees with reachable phone numbers carry real weight. A4 and DD/MM/YYYY are standard, and a photo is optional unless the advert asks for one.",
+          "Kampala’s NGO and private sectors both skim quickly, so lead with the most relevant role and keep the CV to two pages. Attachments and internships count as experience for graduate schemes — list them with dates and tasks, not as a footnote."
+        ],
+        "suits": [
+          "Applicants uploading CVs to job portals and career sites",
+          "Administration, customer service and general office roles",
+          "Anyone asked for an “ATS-friendly” or “machine-readable” CV"
+        ],
+        "tips": [
+          "Mirror the exact keywords from the job advert in your skills and summary, but only where they are true.",
+          "Start every experience bullet with a verb and add a number where you can: pupils taught, tickets resolved, cash handled.",
+          "Keep dates in one format (MM/YYYY) throughout so parsers and readers see the same timeline.",
+          "Export to PDF from the builder rather than printing a screenshot; the text layer must stay selectable.",
+          "For PSC forms, mirror the exact job title and reference number from the advert on your CV header."
+        ],
+        "mistakes": [
+          "Adding a photo, logo or decorative table that breaks the parser’s reading order.",
+          "Using two columns or a sidebar “to look modern” when the advert asks for ATS-friendly.",
+          "Writing duties only (“responsible for filing”) instead of results (“cut retrieval time by half”)."
+        ],
+        "atsNotes": "Fully ATS-friendly: single column, real text, one font family, standard section headings and no graphics. Skills print as a single list so parsing order matches reading order.",
+        "roles": [
+          "General",
+          "Administration",
+          "Customer service",
+          "Office support",
+          "Data entry"
+        ],
+        "howTo": {
+          "name": "How to use the ATS Classic template",
+          "description": "Build an ATS-safe CV in four steps and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to open the CV builder with an editable sample."
+            },
+            {
+              "name": "Replace the sample",
+              "text": "Work through the tabs and replace every sample field with your own details."
+            },
+            {
+              "name": "Match the advert",
+              "text": "Adjust your summary and skills to echo the keywords in the job advert."
+            },
+            {
+              "name": "Download and upload",
+              "text": "Download the PDF and upload it to the portal with a simple file name."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "ATS Classic",
+        "title": "Kiolezo cha CV — ATS Classic (Uganda)",
+        "description": "CV ya safu wima moja iliyojengwa kwa mifumo ya ATS: maandishi halisi, fonti moja, vichwa vya kawaida na tarehe safi. Pakua PDF bure kwa maombi ya Uganda.",
+        "intro": "CV safi ya safu wima moja iliyojengwa kupita mifumo ya ufuatiliaji wa maombi (ATS) na bado kusomeka vizuri kwa waajiri.",
+        "overview": [
+          "Kiolezo cha ATS Classic huweka kila kitu katika safu wima moja na vichwa vya kawaida: Muhtasari wa Kitaaluma, Uzoefu wa Kazi, Elimu, Ujuzi Muhimu, Vyeti na Wadhamini. Hakuna jedwali, visanduku vya maandishi, aikoni au picha za mapambo zinazoweza kuchanganya programu za uchanganuzi, na kila neno ni maandishi halisi yanayoweza kuchaguliwa. Mfumo wa ajira unapochukua CV yako kuwa sehemu, muundo huu hubaki sawa.",
+          "Muundo umekusudiwa kuwa mtulivu: familia moja ya fonti, vichwa vyeusi na mstari mwembamba, na tarehe zilizopangwa upande wa kulia. Utulivu huo ni faida. Waajiri wanaopitia maombi mengi wanaweza kupata cheo chako, mwajiri na tarehe kwa sekunde chache, na faili hiyo hiyo huchapishwa vizuri kwenye A4 au US Letter bila kubadilika. Itumie wakati wowote tangazo la kazi linapotaja mfumo wa maombi wa mtandaoni."
+        ],
+        "countryNote": [
+          "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+          "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+        ],
+        "suits": [
+          "Waombaji wanaopakia CV kwenye mifumo ya ajira na tovuti za kampuni",
+          "Nafasi za utawala, huduma kwa wateja na ofisi kwa ujumla",
+          "Mtu yeyote anayeombwa CV “inayofaa ATS” au “inayosomeka na mashine”"
+        ],
+        "tips": [
+          "Tumia maneno kamili ya tangazo la kazi katika ujuzi na muhtasari wako, lakini pale yalipo ya kweli tu.",
+          "Anza kila mstari wa uzoefu kwa kitenzi na ongeza namba uwezapo: wanafunzi uliofundisha, tiketi zilizotatuliwa, fedha ulizoshughulikia.",
+          "Weka tarehe katika muundo mmoja (MM/YYYY) kote ili programu na wasomaji waone ratiba moja.",
+          "Pakua PDF kutoka kwa mtengenezaji badala ya kuchapa picha ya skrini; maandishi lazima yaweze kuchaguliwa.",
+          "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+        ],
+        "mistakes": [
+          "Kuongeza picha, nembo au jedwali la mapambo linalovuruga mpangilio wa usomaji wa programu.",
+          "Kutumia safu wima mbili au upande wa pembeni “kuonekana wa kisasa” wakati tangazo linaomba ATS.",
+          "Kuandika majukumu tu (“nilikuwa na jukumu la faili”) badala ya matokeo (“nilipunguza muda wa kutafuta kwa nusu”)."
+        ],
+        "atsNotes": "Inafaa ATS kikamilifu: safu wima moja, maandishi halisi, familia moja ya fonti, vichwa vya kawaida na hakuna picha za mapambo. Ujuzi huchapishwa kama orodha moja ili mpangilio wa uchanganuzi ufanane na usomaji.",
+        "roles": [
+          "Kwa ujumla",
+          "Utawala",
+          "Huduma kwa wateja",
+          "Msaada wa ofisi",
+          "Uingizaji data"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha ATS Classic",
+          "description": "Tengeneza CV salama kwa ATS kwa hatua nne na uipakue kama PDF.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kufungua mtengenezaji wa CV na mfano unaoweza kuhaririwa."
+            },
+            {
+              "name": "Badilisha mfano",
+              "text": "Pitia tabo zote na ubadilishe kila sehemu ya mfano na taarifa zako mwenyewe."
+            },
+            {
+              "name": "Linganisha na tangazo",
+              "text": "Rekebisha muhtasari na ujuzi wako kuakisi maneno muhimu ya tangazo la kazi."
+            },
+            {
+              "name": "Pakua na upakie",
+              "text": "Pakua PDF na uipakie kwenye mfumo wa ajira kwa jina rahisi la faili."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "za": {
+      "en": {
+        "name": "ATS Classic",
+        "title": "ATS Classic CV Template — South Africa",
+        "description": "A plain single-column CV built for applicant tracking systems: real text, one font, standard headings and clean dates. Free PDF download for South Africa applications.",
+        "intro": "A plain, single-column CV built to pass applicant tracking systems and still read well for human recruiters.",
+        "overview": [
+          "The ATS Classic template keeps everything in one column with standard headings: Professional Summary, Work Experience, Education, Key Skills, Certifications and Referees. There are no tables, text boxes, icons or graphics that can confuse parsing software, and every word is real, selectable text. When a job portal or company career site extracts your CV into fields, this layout survives intact.",
+          "The design is deliberately quiet: one font family, dark headings with a thin rule, and consistent date alignment on the right. That restraint is a feature. Recruiters scanning dozens of applications can find your role, employer and dates in seconds, and the same file prints cleanly on A4 or US Letter without reflowing. Use it whenever the job advert mentions an online application system."
+        ],
+        "countryNote": [
+          "South African practice, shaped by the Employment Equity Act, discourages photos, date of birth, marital status and ID numbers on CVs — leave them out unless explicitly required. A4 is standard; dates may be DD/MM/YYYY or YYYY-MM-DD, but stay consistent. Referees are often listed as “available on request”.",
+          "Recruiters and ATS portals both expect clean, single-column documents with standard headings. Keep to two pages, quantify achievements, and use the paper size the advert implies. For roles targeting North America, switch the builder to US Letter."
+        ],
+        "suits": [
+          "Applicants uploading CVs to job portals and career sites",
+          "Administration, customer service and general office roles",
+          "Anyone asked for an “ATS-friendly” or “machine-readable” CV"
+        ],
+        "tips": [
+          "Mirror the exact keywords from the job advert in your skills and summary, but only where they are true.",
+          "Start every experience bullet with a verb and add a number where you can: pupils taught, tickets resolved, cash handled.",
+          "Keep dates in one format (MM/YYYY) throughout so parsers and readers see the same timeline.",
+          "Export to PDF from the builder rather than printing a screenshot; the text layer must stay selectable.",
+          "Omit personal details that could enable discrimination — use the space for skills and results instead."
+        ],
+        "mistakes": [
+          "Adding a photo, logo or decorative table that breaks the parser’s reading order.",
+          "Using two columns or a sidebar “to look modern” when the advert asks for ATS-friendly.",
+          "Writing duties only (“responsible for filing”) instead of results (“cut retrieval time by half”)."
+        ],
+        "atsNotes": "Fully ATS-friendly: single column, real text, one font family, standard section headings and no graphics. Skills print as a single list so parsing order matches reading order.",
+        "roles": [
+          "General",
+          "Administration",
+          "Customer service",
+          "Office support",
+          "Data entry"
+        ],
+        "howTo": {
+          "name": "How to use the ATS Classic template",
+          "description": "Build an ATS-safe CV in four steps and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to open the CV builder with an editable sample."
+            },
+            {
+              "name": "Replace the sample",
+              "text": "Work through the tabs and replace every sample field with your own details."
+            },
+            {
+              "name": "Match the advert",
+              "text": "Adjust your summary and skills to echo the keywords in the job advert."
+            },
+            {
+              "name": "Download and upload",
+              "text": "Download the PDF and upload it to the portal with a simple file name."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,955 @@
+{
+  "slug": "azurill",
+  "localized": {
+    "intl": {
+      "en": {
+        "name": "Azurill Sidebar",
+        "title": "Azurill Sidebar CV Template — International",
+        "description": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume. Free PDF download for International applications.",
+        "intro": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar puts your name, photo, contact details, skills, languages and certifications in a coloured left column, leaving the wide right column for your summary, experience and education. The layout is adapted from the Azurill template concept in Reactive Resume, an MIT-licensed open-source project by Amruth Pillai; this implementation is original HTML/CSS written for ZevPdf.",
+          "The sidebar makes short work of dense information: a recruiter sees your skills and languages before reading a single bullet. That strength is also its trade-off — some older applicant tracking systems read columns in the wrong order, so Azurill is best for direct applications, email submissions and creative or client-facing roles rather than strict ATS portals. It is a premium template; free users can preview it and upgrade to download."
+        ],
+        "countryNote": [
+          "For international applications, default to an ATS-safe document: one column, standard English headings, no photo, date of birth or marital status. A4 suits most of the world; switch to US Letter for the United States and Canada. Keep dates consistent and the file name professional.",
+          "Multinational portals parse your PDF into fields before a human sees it, so avoid tables, graphics and creative headings. Tailor the summary and skills to each advert, and keep a master CV from which you cut a focused two-page version per application."
+        ],
+        "suits": [
+          "Design, marketing and client-facing roles where presentation matters",
+          "Direct applications emailed to a hiring manager",
+          "Candidates with strong skill and language lists worth showcasing"
+        ],
+        "tips": [
+          "Keep sidebar entries short — one or two words per skill so the column stays narrow.",
+          "Use the photo slot only when the market expects it; public-sector East African applications often do.",
+          "Pick a deep accent colour; white sidebar text needs contrast to stay readable in print.",
+          "For portal uploads, switch to ATS Classic or English ATS and keep Azurill for the interview copy.",
+          "Match the paper size and spelling conventions to the destination country before downloading."
+        ],
+        "mistakes": [
+          "Uploading a two-column CV to a strict ATS portal that reads across columns.",
+          "Overfilling the sidebar until it runs longer than the main column.",
+          "Using a pale accent colour that makes white sidebar text unreadable."
+        ],
+        "atsNotes": "Not ATS-safe: two-column layouts can be parsed out of order. Use it for human readers and direct applications; choose a single-column template for portals.",
+        "roles": [
+          "Design",
+          "Marketing",
+          "Creative",
+          "Client-facing",
+          "General"
+        ],
+        "howTo": {
+          "name": "How to use the Azurill Sidebar template",
+          "description": "Create a two-column CV with a coloured sidebar and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the Azurill sample (premium template)."
+            },
+            {
+              "name": "Fill the sidebar",
+              "text": "Add short skills, languages and certifications; keep each entry to a few words."
+            },
+            {
+              "name": "Choose colour and photo",
+              "text": "Pick a deep accent colour and add a photo only if the application expects one."
+            },
+            {
+              "name": "Download",
+              "text": "Preview both columns, then download the PDF for direct applications."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Azurill (Upande)",
+        "title": "Kiolezo cha CV — Azurill (Upande) (Kimataifa)",
+        "description": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume. Pakua PDF bure kwa maombi ya Kimataifa.",
+        "intro": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar huweka jina lako, picha, mawasiliano, ujuzi, lugha na vyeti katika safu wima ya kushoto yenye rangi, na kuiacha safu wima pana ya kulia kwa muhtasari, uzoefu na elimu. Muundo umerekebishwa kutoka dhana ya kiolezo cha Azurill katika Reactive Resume, mradi wa chanzo huria wenye leseni ya MIT na Amruth Pillai; utekelezaji huu ni HTML/CSS ya asili iliyoandikwa kwa ZevPdf.",
+          "Upande wa pembeni hufanya kazi ya taarifa nyingi kuwa rahisi: mwajiri huona ujuzi na lugha zako kabla ya kusoma mstari mmoja wa maelezo. Nguvu hiyo pia ni changamoto yake — mifumo mingine ya zamani ya ATS husoma safu wima kwa mpangilio usio sahihi, hivyo Azurill inafaa zaidi kwa maombi ya moja kwa moja, barua pepe na nafasi za ubunifu au za kuhudumia wateja kuliko mifumo mikali ya ATS. Ni kiolezo cha premium; watumiaji wa bure wanaweza kukiona na kuboresha ili kupakua."
+        ],
+        "countryNote": [
+          "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+          "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+        ],
+        "suits": [
+          "Nafasi za ubunifu, masoko na kuhudumia wateja ambapo muundo unahusika",
+          "Maombi ya moja kwa moja yanayotumwa kwa barua pepe kwa meneja wa ajira",
+          "Waombaji wenye orodha nzuri za ujuzi na lugha zinazostahili kuonyeshwa"
+        ],
+        "tips": [
+          "Weka vipengele vya upande wa pembeni vifupi — neno moja au mawili kwa ujuzi ili safu wima ibaki nyembamba.",
+          "Tumia nafasi ya picha tu wakati soko linaitarajia; maombi ya sekta ya umma Afrika Mashariki mara nyingi huitaka.",
+          "Chagua rangi kuu ya kina; maandishi meupe ya upande wa pembeni yanahitaji utofauti ili yasomeke katika chapisho.",
+          "Kwa upakiaji wa mifumo, badilisha hadi ATS Classic au ATS ya Kiingereza na uweke Azurill kwa nakala ya mahojiano.",
+          "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+        ],
+        "mistakes": [
+          "Kupakia CV ya safu wima mbili kwenye mfumo mkali wa ATS unaosoma kuvuka safu wima.",
+          "Kujaza upande wa pembeni kupita kiasi hadi uwe mrefu kuliko safu wima kuu.",
+          "Kutumia rangi kuu hafifu inayofanya maandishi meupe ya upande wa pembeni yasosomeke."
+        ],
+        "atsNotes": "Si salama kwa ATS: miundo ya safu wima mbili inaweza kuchanganuliwa kwa mpangilio usio sahihi. Itumie kwa wasomaji na maombi ya moja kwa moja; chagua kiolezo cha safu wima moja kwa mifumo.",
+        "roles": [
+          "Ubunifu",
+          "Masoko",
+          "Ubunifu wa kazi",
+          "Kuhudumia wateja",
+          "Kwa ujumla"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Azurill Sidebar",
+          "description": "Tengeneza CV ya safu wima mbili yenye upande wa rangi na uipakue kama PDF.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa Azurill (kiolezo cha premium)."
+            },
+            {
+              "name": "Jaza upande wa pembeni",
+              "text": "Ongeza ujuzi, lugha na vyeti vifupi; weka kila kipengele kuwa maneno machache."
+            },
+            {
+              "name": "Chagua rangi na picha",
+              "text": "Chagua rangi kuu ya kina na ongeza picha tu kama ombi linaitaka."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua safu wima zote mbili, kisha pakua PDF kwa maombi ya moja kwa moja."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      },
+      "fr": {
+        "name": "Azurill (colonne latérale)",
+        "title": "Modèle de CV Azurill (colonne latérale) — International",
+        "description": "Un CV en deux colonnes avec une barre latérale colorée pour les coordonnées, compétences et langues — une mise en page inspirée de Reactive Resume. Téléchargement PDF gratuit pour les candidatures : International.",
+        "intro": "Un CV en deux colonnes avec une barre latérale colorée pour les coordonnées, compétences et langues — une mise en page inspirée de Reactive Resume.",
+        "overview": [
+          "Azurill place votre nom, photo, coordonnées, compétences, langues et certifications dans une colonne gauche colorée, laissant la large colonne droite au profil, à l’expérience et à la formation. La mise en page est adaptée du concept Azurill de Reactive Resume, projet open source sous licence MIT d’Amruth Pillai ; cette implémentation est un HTML/CSS original écrit pour ZevPdf.",
+          "La barre latérale simplifie l’information dense : le recruteur voit vos compétences et vos langues avant de lire une seule ligne. Cette force est aussi sa limite — certains anciens systèmes ATS lisent les colonnes dans le mauvais ordre. Azurill convient donc aux candidatures directes, aux envois par e-mail et aux postes créatifs ou en contact client, plutôt qu’aux portails ATS stricts. C’est un modèle premium : les utilisateurs gratuits peuvent le prévisualiser et passer premium pour le télécharger."
+        ],
+        "countryNote": [
+          "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+          "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+        ],
+        "suits": [
+          "Les postes de design, marketing et relation client où la présentation compte",
+          "Les candidatures directes envoyées par e-mail à un responsable recrutement",
+          "Les candidats avec de solides listes de compétences et de langues à mettre en valeur"
+        ],
+        "tips": [
+          "Gardez des entrées courtes dans la barre latérale — un ou deux mots par compétence.",
+          "N’utilisez la photo que si le marché l’attend ; les candidatures publiques d’Afrique de l’Est la demandent souvent.",
+          "Choisissez une couleur d’accent profonde ; le texte blanc a besoin de contraste pour rester lisible à l’impression.",
+          "Pour les portails, passez à ATS Classique ou ATS anglais et gardez Azurill pour l’exemplaire d’entretien.",
+          "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+        ],
+        "mistakes": [
+          "Déposer un CV deux colonnes sur un portail ATS strict qui lit en travers des colonnes.",
+          "Trop remplir la barre latérale jusqu’à ce qu’elle dépasse la colonne principale.",
+          "Utiliser une couleur d’accent pâle qui rend le texte blanc illisible."
+        ],
+        "atsNotes": "Non compatible ATS : les mises en page deux colonnes peuvent être analysées dans le désordre. Réservez-le aux lecteurs humains et aux candidatures directes ; choisissez une colonne pour les portails.",
+        "roles": [
+          "Design",
+          "Marketing",
+          "Créatif",
+          "Relation client",
+          "Général"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle Azurill",
+          "description": "Créez un CV en deux colonnes avec barre latérale colorée et téléchargez-le en PDF.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple Azurill (modèle premium)."
+            },
+            {
+              "name": "Remplissez la barre latérale",
+              "text": "Ajoutez compétences, langues et certifications en entrées courtes de quelques mots."
+            },
+            {
+              "name": "Choisissez couleur et photo",
+              "text": "Choisissez une couleur profonde et n’ajoutez une photo que si la candidature l’attend."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Vérifiez les deux colonnes, puis téléchargez le PDF pour les candidatures directes."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "ke": {
+      "en": {
+        "name": "Azurill Sidebar",
+        "title": "Azurill Sidebar CV Template — Kenya",
+        "description": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume. Free PDF download for Kenya applications.",
+        "intro": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar puts your name, photo, contact details, skills, languages and certifications in a coloured left column, leaving the wide right column for your summary, experience and education. The layout is adapted from the Azurill template concept in Reactive Resume, an MIT-licensed open-source project by Amruth Pillai; this implementation is original HTML/CSS written for ZevPdf.",
+          "The sidebar makes short work of dense information: a recruiter sees your skills and languages before reading a single bullet. That strength is also its trade-off — some older applicant tracking systems read columns in the wrong order, so Azurill is best for direct applications, email submissions and creative or client-facing roles rather than strict ATS portals. It is a premium template; free users can preview it and upgrade to download."
+        ],
+        "countryNote": [
+          "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+          "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+        ],
+        "suits": [
+          "Design, marketing and client-facing roles where presentation matters",
+          "Direct applications emailed to a hiring manager",
+          "Candidates with strong skill and language lists worth showcasing"
+        ],
+        "tips": [
+          "Keep sidebar entries short — one or two words per skill so the column stays narrow.",
+          "Use the photo slot only when the market expects it; public-sector East African applications often do.",
+          "Pick a deep accent colour; white sidebar text needs contrast to stay readable in print.",
+          "For portal uploads, switch to ATS Classic or English ATS and keep Azurill for the interview copy.",
+          "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+        ],
+        "mistakes": [
+          "Uploading a two-column CV to a strict ATS portal that reads across columns.",
+          "Overfilling the sidebar until it runs longer than the main column.",
+          "Using a pale accent colour that makes white sidebar text unreadable."
+        ],
+        "atsNotes": "Not ATS-safe: two-column layouts can be parsed out of order. Use it for human readers and direct applications; choose a single-column template for portals.",
+        "roles": [
+          "Design",
+          "Marketing",
+          "Creative",
+          "Client-facing",
+          "General"
+        ],
+        "howTo": {
+          "name": "How to use the Azurill Sidebar template",
+          "description": "Create a two-column CV with a coloured sidebar and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the Azurill sample (premium template)."
+            },
+            {
+              "name": "Fill the sidebar",
+              "text": "Add short skills, languages and certifications; keep each entry to a few words."
+            },
+            {
+              "name": "Choose colour and photo",
+              "text": "Pick a deep accent colour and add a photo only if the application expects one."
+            },
+            {
+              "name": "Download",
+              "text": "Preview both columns, then download the PDF for direct applications."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Azurill (Upande)",
+        "title": "Kiolezo cha CV — Azurill (Upande) (Kenya)",
+        "description": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume. Pakua PDF bure kwa maombi ya Kenya.",
+        "intro": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar huweka jina lako, picha, mawasiliano, ujuzi, lugha na vyeti katika safu wima ya kushoto yenye rangi, na kuiacha safu wima pana ya kulia kwa muhtasari, uzoefu na elimu. Muundo umerekebishwa kutoka dhana ya kiolezo cha Azurill katika Reactive Resume, mradi wa chanzo huria wenye leseni ya MIT na Amruth Pillai; utekelezaji huu ni HTML/CSS ya asili iliyoandikwa kwa ZevPdf.",
+          "Upande wa pembeni hufanya kazi ya taarifa nyingi kuwa rahisi: mwajiri huona ujuzi na lugha zako kabla ya kusoma mstari mmoja wa maelezo. Nguvu hiyo pia ni changamoto yake — mifumo mingine ya zamani ya ATS husoma safu wima kwa mpangilio usio sahihi, hivyo Azurill inafaa zaidi kwa maombi ya moja kwa moja, barua pepe na nafasi za ubunifu au za kuhudumia wateja kuliko mifumo mikali ya ATS. Ni kiolezo cha premium; watumiaji wa bure wanaweza kukiona na kuboresha ili kupakua."
+        ],
+        "countryNote": [
+          "Maombi ya Kenya hupitia Tume ya Utumishi wa Umma na, kwa walimu, Tume ya Huduma kwa Walimu (TSC) — taja namba yako ya TSC pale inapohusika. Wadhamini wanatarajiwa (watatu ni kawaida), tarehe hufuata DD/MM/YYYY, na A4 ndiyo karatasi ya kawaida. Picha ni hiari kwa nafasi nyingi za sekta binafsi.",
+          "Soko la sekta binafsi Nairobi linakwenda kasi: waajiri mara nyingi huangalia vyeo, waajiri na tarehe kwanza. Weka CV kuwa kurasa mbili, weka namba kwenye mafanikio, na bebe nakala zilizochapishwa kwenye mahojiano — kamati mara nyingi huomba nakala ngumu hata baada ya upakiaji wa mtandaoni."
+        ],
+        "suits": [
+          "Nafasi za ubunifu, masoko na kuhudumia wateja ambapo muundo unahusika",
+          "Maombi ya moja kwa moja yanayotumwa kwa barua pepe kwa meneja wa ajira",
+          "Waombaji wenye orodha nzuri za ujuzi na lugha zinazostahili kuonyeshwa"
+        ],
+        "tips": [
+          "Weka vipengele vya upande wa pembeni vifupi — neno moja au mawili kwa ujuzi ili safu wima ibaki nyembamba.",
+          "Tumia nafasi ya picha tu wakati soko linaitarajia; maombi ya sekta ya umma Afrika Mashariki mara nyingi huitaka.",
+          "Chagua rangi kuu ya kina; maandishi meupe ya upande wa pembeni yanahitaji utofauti ili yasomeke katika chapisho.",
+          "Kwa upakiaji wa mifumo, badilisha hadi ATS Classic au ATS ya Kiingereza na uweke Azurill kwa nakala ya mahojiano.",
+          "Kwa maombi ya TSC, hakikisha namba ya usajili kwenye CV inafanana kabisa na cheti chako cha TSC."
+        ],
+        "mistakes": [
+          "Kupakia CV ya safu wima mbili kwenye mfumo mkali wa ATS unaosoma kuvuka safu wima.",
+          "Kujaza upande wa pembeni kupita kiasi hadi uwe mrefu kuliko safu wima kuu.",
+          "Kutumia rangi kuu hafifu inayofanya maandishi meupe ya upande wa pembeni yasosomeke."
+        ],
+        "atsNotes": "Si salama kwa ATS: miundo ya safu wima mbili inaweza kuchanganuliwa kwa mpangilio usio sahihi. Itumie kwa wasomaji na maombi ya moja kwa moja; chagua kiolezo cha safu wima moja kwa mifumo.",
+        "roles": [
+          "Ubunifu",
+          "Masoko",
+          "Ubunifu wa kazi",
+          "Kuhudumia wateja",
+          "Kwa ujumla"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Azurill Sidebar",
+          "description": "Tengeneza CV ya safu wima mbili yenye upande wa rangi na uipakue kama PDF.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa Azurill (kiolezo cha premium)."
+            },
+            {
+              "name": "Jaza upande wa pembeni",
+              "text": "Ongeza ujuzi, lugha na vyeti vifupi; weka kila kipengele kuwa maneno machache."
+            },
+            {
+              "name": "Chagua rangi na picha",
+              "text": "Chagua rangi kuu ya kina na ongeza picha tu kama ombi linaitaka."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua safu wima zote mbili, kisha pakua PDF kwa maombi ya moja kwa moja."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ng": {
+      "en": {
+        "name": "Azurill Sidebar",
+        "title": "Azurill Sidebar CV Template — Nigeria",
+        "description": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume. Free PDF download for Nigeria applications.",
+        "intro": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar puts your name, photo, contact details, skills, languages and certifications in a coloured left column, leaving the wide right column for your summary, experience and education. The layout is adapted from the Azurill template concept in Reactive Resume, an MIT-licensed open-source project by Amruth Pillai; this implementation is original HTML/CSS written for ZevPdf.",
+          "The sidebar makes short work of dense information: a recruiter sees your skills and languages before reading a single bullet. That strength is also its trade-off — some older applicant tracking systems read columns in the wrong order, so Azurill is best for direct applications, email submissions and creative or client-facing roles rather than strict ATS portals. It is a premium template; free users can preview it and upgrade to download."
+        ],
+        "countryNote": [
+          "Nigerian applications commonly include NYSC discharge or exemption details — state your service year and status where relevant. Private-sector employers in Lagos and Abuja generally prefer CVs without photo, date of birth or marital status; A4 and DD/MM/YYYY are standard.",
+          "Recruiters skim for role titles, employers and measurable results, and many portals parse the PDF into fields. Keep one column, standard headings and a professional file name. Referees are usually “available on request” unless the advert asks for them upfront."
+        ],
+        "suits": [
+          "Design, marketing and client-facing roles where presentation matters",
+          "Direct applications emailed to a hiring manager",
+          "Candidates with strong skill and language lists worth showcasing"
+        ],
+        "tips": [
+          "Keep sidebar entries short — one or two words per skill so the column stays narrow.",
+          "Use the photo slot only when the market expects it; public-sector East African applications often do.",
+          "Pick a deep accent colour; white sidebar text needs contrast to stay readable in print.",
+          "For portal uploads, switch to ATS Classic or English ATS and keep Azurill for the interview copy.",
+          "Quote your NYSC status clearly — many graduate schemes filter on it before reading anything else."
+        ],
+        "mistakes": [
+          "Uploading a two-column CV to a strict ATS portal that reads across columns.",
+          "Overfilling the sidebar until it runs longer than the main column.",
+          "Using a pale accent colour that makes white sidebar text unreadable."
+        ],
+        "atsNotes": "Not ATS-safe: two-column layouts can be parsed out of order. Use it for human readers and direct applications; choose a single-column template for portals.",
+        "roles": [
+          "Design",
+          "Marketing",
+          "Creative",
+          "Client-facing",
+          "General"
+        ],
+        "howTo": {
+          "name": "How to use the Azurill Sidebar template",
+          "description": "Create a two-column CV with a coloured sidebar and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the Azurill sample (premium template)."
+            },
+            {
+              "name": "Fill the sidebar",
+              "text": "Add short skills, languages and certifications; keep each entry to a few words."
+            },
+            {
+              "name": "Choose colour and photo",
+              "text": "Pick a deep accent colour and add a photo only if the application expects one."
+            },
+            {
+              "name": "Download",
+              "text": "Preview both columns, then download the PDF for direct applications."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    },
+    "rw": {
+      "en": {
+        "name": "Azurill Sidebar",
+        "title": "Azurill Sidebar CV Template — Rwanda",
+        "description": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume. Free PDF download for Rwanda applications.",
+        "intro": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar puts your name, photo, contact details, skills, languages and certifications in a coloured left column, leaving the wide right column for your summary, experience and education. The layout is adapted from the Azurill template concept in Reactive Resume, an MIT-licensed open-source project by Amruth Pillai; this implementation is original HTML/CSS written for ZevPdf.",
+          "The sidebar makes short work of dense information: a recruiter sees your skills and languages before reading a single bullet. That strength is also its trade-off — some older applicant tracking systems read columns in the wrong order, so Azurill is best for direct applications, email submissions and creative or client-facing roles rather than strict ATS portals. It is a premium template; free users can preview it and upgrade to download."
+        ],
+        "countryNote": [
+          "Rwandan public applications go through MIFOTRA and service commissions, and French is often the working language of the file — but many Kigali employers accept English. Match the CV language to the advert, keep A4 and DD/MM/YYYY, and include reachable referees. A photo is frequently requested.",
+          "The NGO and private sectors in Kigali skim quickly: lead with the most relevant role, quantify results and keep to two pages. Check the portal’s stated upload limit before attaching diplomas and certificates to the same PDF."
+        ],
+        "suits": [
+          "Design, marketing and client-facing roles where presentation matters",
+          "Direct applications emailed to a hiring manager",
+          "Candidates with strong skill and language lists worth showcasing"
+        ],
+        "tips": [
+          "Keep sidebar entries short — one or two words per skill so the column stays narrow.",
+          "Use the photo slot only when the market expects it; public-sector East African applications often do.",
+          "Pick a deep accent colour; white sidebar text needs contrast to stay readable in print.",
+          "For portal uploads, switch to ATS Classic or English ATS and keep Azurill for the interview copy.",
+          "For MIFOTRA files, repeat the exact job title and recruitment reference from the advert."
+        ],
+        "mistakes": [
+          "Uploading a two-column CV to a strict ATS portal that reads across columns.",
+          "Overfilling the sidebar until it runs longer than the main column.",
+          "Using a pale accent colour that makes white sidebar text unreadable."
+        ],
+        "atsNotes": "Not ATS-safe: two-column layouts can be parsed out of order. Use it for human readers and direct applications; choose a single-column template for portals.",
+        "roles": [
+          "Design",
+          "Marketing",
+          "Creative",
+          "Client-facing",
+          "General"
+        ],
+        "howTo": {
+          "name": "How to use the Azurill Sidebar template",
+          "description": "Create a two-column CV with a coloured sidebar and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the Azurill sample (premium template)."
+            },
+            {
+              "name": "Fill the sidebar",
+              "text": "Add short skills, languages and certifications; keep each entry to a few words."
+            },
+            {
+              "name": "Choose colour and photo",
+              "text": "Pick a deep accent colour and add a photo only if the application expects one."
+            },
+            {
+              "name": "Download",
+              "text": "Preview both columns, then download the PDF for direct applications."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "fr": {
+        "name": "Azurill (colonne latérale)",
+        "title": "Modèle de CV Azurill (colonne latérale) — Rwanda",
+        "description": "Un CV en deux colonnes avec une barre latérale colorée pour les coordonnées, compétences et langues — une mise en page inspirée de Reactive Resume. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+        "intro": "Un CV en deux colonnes avec une barre latérale colorée pour les coordonnées, compétences et langues — une mise en page inspirée de Reactive Resume.",
+        "overview": [
+          "Azurill place votre nom, photo, coordonnées, compétences, langues et certifications dans une colonne gauche colorée, laissant la large colonne droite au profil, à l’expérience et à la formation. La mise en page est adaptée du concept Azurill de Reactive Resume, projet open source sous licence MIT d’Amruth Pillai ; cette implémentation est un HTML/CSS original écrit pour ZevPdf.",
+          "La barre latérale simplifie l’information dense : le recruteur voit vos compétences et vos langues avant de lire une seule ligne. Cette force est aussi sa limite — certains anciens systèmes ATS lisent les colonnes dans le mauvais ordre. Azurill convient donc aux candidatures directes, aux envois par e-mail et aux postes créatifs ou en contact client, plutôt qu’aux portails ATS stricts. C’est un modèle premium : les utilisateurs gratuits peuvent le prévisualiser et passer premium pour le télécharger."
+        ],
+        "countryNote": [
+          "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+          "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+        ],
+        "suits": [
+          "Les postes de design, marketing et relation client où la présentation compte",
+          "Les candidatures directes envoyées par e-mail à un responsable recrutement",
+          "Les candidats avec de solides listes de compétences et de langues à mettre en valeur"
+        ],
+        "tips": [
+          "Gardez des entrées courtes dans la barre latérale — un ou deux mots par compétence.",
+          "N’utilisez la photo que si le marché l’attend ; les candidatures publiques d’Afrique de l’Est la demandent souvent.",
+          "Choisissez une couleur d’accent profonde ; le texte blanc a besoin de contraste pour rester lisible à l’impression.",
+          "Pour les portails, passez à ATS Classique ou ATS anglais et gardez Azurill pour l’exemplaire d’entretien.",
+          "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+        ],
+        "mistakes": [
+          "Déposer un CV deux colonnes sur un portail ATS strict qui lit en travers des colonnes.",
+          "Trop remplir la barre latérale jusqu’à ce qu’elle dépasse la colonne principale.",
+          "Utiliser une couleur d’accent pâle qui rend le texte blanc illisible."
+        ],
+        "atsNotes": "Non compatible ATS : les mises en page deux colonnes peuvent être analysées dans le désordre. Réservez-le aux lecteurs humains et aux candidatures directes ; choisissez une colonne pour les portails.",
+        "roles": [
+          "Design",
+          "Marketing",
+          "Créatif",
+          "Relation client",
+          "Général"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle Azurill",
+          "description": "Créez un CV en deux colonnes avec barre latérale colorée et téléchargez-le en PDF.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple Azurill (modèle premium)."
+            },
+            {
+              "name": "Remplissez la barre latérale",
+              "text": "Ajoutez compétences, langues et certifications en entrées courtes de quelques mots."
+            },
+            {
+              "name": "Choisissez couleur et photo",
+              "text": "Choisissez une couleur profonde et n’ajoutez une photo que si la candidature l’attend."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Vérifiez les deux colonnes, puis téléchargez le PDF pour les candidatures directes."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "tz": {
+      "en": {
+        "name": "Azurill Sidebar",
+        "title": "Azurill Sidebar CV Template — Tanzania",
+        "description": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume. Free PDF download for Tanzania applications.",
+        "intro": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar puts your name, photo, contact details, skills, languages and certifications in a coloured left column, leaving the wide right column for your summary, experience and education. The layout is adapted from the Azurill template concept in Reactive Resume, an MIT-licensed open-source project by Amruth Pillai; this implementation is original HTML/CSS written for ZevPdf.",
+          "The sidebar makes short work of dense information: a recruiter sees your skills and languages before reading a single bullet. That strength is also its trade-off — some older applicant tracking systems read columns in the wrong order, so Azurill is best for direct applications, email submissions and creative or client-facing roles rather than strict ATS portals. It is a premium template; free users can preview it and upgrade to download."
+        ],
+        "countryNote": [
+          "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+          "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+        ],
+        "suits": [
+          "Design, marketing and client-facing roles where presentation matters",
+          "Direct applications emailed to a hiring manager",
+          "Candidates with strong skill and language lists worth showcasing"
+        ],
+        "tips": [
+          "Keep sidebar entries short — one or two words per skill so the column stays narrow.",
+          "Use the photo slot only when the market expects it; public-sector East African applications often do.",
+          "Pick a deep accent colour; white sidebar text needs contrast to stay readable in print.",
+          "For portal uploads, switch to ATS Classic or English ATS and keep Azurill for the interview copy.",
+          "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+        ],
+        "mistakes": [
+          "Uploading a two-column CV to a strict ATS portal that reads across columns.",
+          "Overfilling the sidebar until it runs longer than the main column.",
+          "Using a pale accent colour that makes white sidebar text unreadable."
+        ],
+        "atsNotes": "Not ATS-safe: two-column layouts can be parsed out of order. Use it for human readers and direct applications; choose a single-column template for portals.",
+        "roles": [
+          "Design",
+          "Marketing",
+          "Creative",
+          "Client-facing",
+          "General"
+        ],
+        "howTo": {
+          "name": "How to use the Azurill Sidebar template",
+          "description": "Create a two-column CV with a coloured sidebar and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the Azurill sample (premium template)."
+            },
+            {
+              "name": "Fill the sidebar",
+              "text": "Add short skills, languages and certifications; keep each entry to a few words."
+            },
+            {
+              "name": "Choose colour and photo",
+              "text": "Pick a deep accent colour and add a photo only if the application expects one."
+            },
+            {
+              "name": "Download",
+              "text": "Preview both columns, then download the PDF for direct applications."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Azurill (Upande)",
+        "title": "Kiolezo cha CV — Azurill (Upande) (Tanzania)",
+        "description": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume. Pakua PDF bure kwa maombi ya Tanzania.",
+        "intro": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar huweka jina lako, picha, mawasiliano, ujuzi, lugha na vyeti katika safu wima ya kushoto yenye rangi, na kuiacha safu wima pana ya kulia kwa muhtasari, uzoefu na elimu. Muundo umerekebishwa kutoka dhana ya kiolezo cha Azurill katika Reactive Resume, mradi wa chanzo huria wenye leseni ya MIT na Amruth Pillai; utekelezaji huu ni HTML/CSS ya asili iliyoandikwa kwa ZevPdf.",
+          "Upande wa pembeni hufanya kazi ya taarifa nyingi kuwa rahisi: mwajiri huona ujuzi na lugha zako kabla ya kusoma mstari mmoja wa maelezo. Nguvu hiyo pia ni changamoto yake — mifumo mingine ya zamani ya ATS husoma safu wima kwa mpangilio usio sahihi, hivyo Azurill inafaa zaidi kwa maombi ya moja kwa moja, barua pepe na nafasi za ubunifu au za kuhudumia wateja kuliko mifumo mikali ya ATS. Ni kiolezo cha premium; watumiaji wa bure wanaweza kukiona na kuboresha ili kupakua."
+        ],
+        "countryNote": [
+          "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+          "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+        ],
+        "suits": [
+          "Nafasi za ubunifu, masoko na kuhudumia wateja ambapo muundo unahusika",
+          "Maombi ya moja kwa moja yanayotumwa kwa barua pepe kwa meneja wa ajira",
+          "Waombaji wenye orodha nzuri za ujuzi na lugha zinazostahili kuonyeshwa"
+        ],
+        "tips": [
+          "Weka vipengele vya upande wa pembeni vifupi — neno moja au mawili kwa ujuzi ili safu wima ibaki nyembamba.",
+          "Tumia nafasi ya picha tu wakati soko linaitarajia; maombi ya sekta ya umma Afrika Mashariki mara nyingi huitaka.",
+          "Chagua rangi kuu ya kina; maandishi meupe ya upande wa pembeni yanahitaji utofauti ili yasomeke katika chapisho.",
+          "Kwa upakiaji wa mifumo, badilisha hadi ATS Classic au ATS ya Kiingereza na uweke Azurill kwa nakala ya mahojiano.",
+          "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+        ],
+        "mistakes": [
+          "Kupakia CV ya safu wima mbili kwenye mfumo mkali wa ATS unaosoma kuvuka safu wima.",
+          "Kujaza upande wa pembeni kupita kiasi hadi uwe mrefu kuliko safu wima kuu.",
+          "Kutumia rangi kuu hafifu inayofanya maandishi meupe ya upande wa pembeni yasosomeke."
+        ],
+        "atsNotes": "Si salama kwa ATS: miundo ya safu wima mbili inaweza kuchanganuliwa kwa mpangilio usio sahihi. Itumie kwa wasomaji na maombi ya moja kwa moja; chagua kiolezo cha safu wima moja kwa mifumo.",
+        "roles": [
+          "Ubunifu",
+          "Masoko",
+          "Ubunifu wa kazi",
+          "Kuhudumia wateja",
+          "Kwa ujumla"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Azurill Sidebar",
+          "description": "Tengeneza CV ya safu wima mbili yenye upande wa rangi na uipakue kama PDF.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa Azurill (kiolezo cha premium)."
+            },
+            {
+              "name": "Jaza upande wa pembeni",
+              "text": "Ongeza ujuzi, lugha na vyeti vifupi; weka kila kipengele kuwa maneno machache."
+            },
+            {
+              "name": "Chagua rangi na picha",
+              "text": "Chagua rangi kuu ya kina na ongeza picha tu kama ombi linaitaka."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua safu wima zote mbili, kisha pakua PDF kwa maombi ya moja kwa moja."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ug": {
+      "en": {
+        "name": "Azurill Sidebar",
+        "title": "Azurill Sidebar CV Template — Uganda",
+        "description": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume. Free PDF download for Uganda applications.",
+        "intro": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar puts your name, photo, contact details, skills, languages and certifications in a coloured left column, leaving the wide right column for your summary, experience and education. The layout is adapted from the Azurill template concept in Reactive Resume, an MIT-licensed open-source project by Amruth Pillai; this implementation is original HTML/CSS written for ZevPdf.",
+          "The sidebar makes short work of dense information: a recruiter sees your skills and languages before reading a single bullet. That strength is also its trade-off — some older applicant tracking systems read columns in the wrong order, so Azurill is best for direct applications, email submissions and creative or client-facing roles rather than strict ATS portals. It is a premium template; free users can preview it and upgrade to download."
+        ],
+        "countryNote": [
+          "Ugandan public-service applications go through the Public Service Commission and district service boards; referees with reachable phone numbers carry real weight. A4 and DD/MM/YYYY are standard, and a photo is optional unless the advert asks for one.",
+          "Kampala’s NGO and private sectors both skim quickly, so lead with the most relevant role and keep the CV to two pages. Attachments and internships count as experience for graduate schemes — list them with dates and tasks, not as a footnote."
+        ],
+        "suits": [
+          "Design, marketing and client-facing roles where presentation matters",
+          "Direct applications emailed to a hiring manager",
+          "Candidates with strong skill and language lists worth showcasing"
+        ],
+        "tips": [
+          "Keep sidebar entries short — one or two words per skill so the column stays narrow.",
+          "Use the photo slot only when the market expects it; public-sector East African applications often do.",
+          "Pick a deep accent colour; white sidebar text needs contrast to stay readable in print.",
+          "For portal uploads, switch to ATS Classic or English ATS and keep Azurill for the interview copy.",
+          "For PSC forms, mirror the exact job title and reference number from the advert on your CV header."
+        ],
+        "mistakes": [
+          "Uploading a two-column CV to a strict ATS portal that reads across columns.",
+          "Overfilling the sidebar until it runs longer than the main column.",
+          "Using a pale accent colour that makes white sidebar text unreadable."
+        ],
+        "atsNotes": "Not ATS-safe: two-column layouts can be parsed out of order. Use it for human readers and direct applications; choose a single-column template for portals.",
+        "roles": [
+          "Design",
+          "Marketing",
+          "Creative",
+          "Client-facing",
+          "General"
+        ],
+        "howTo": {
+          "name": "How to use the Azurill Sidebar template",
+          "description": "Create a two-column CV with a coloured sidebar and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the Azurill sample (premium template)."
+            },
+            {
+              "name": "Fill the sidebar",
+              "text": "Add short skills, languages and certifications; keep each entry to a few words."
+            },
+            {
+              "name": "Choose colour and photo",
+              "text": "Pick a deep accent colour and add a photo only if the application expects one."
+            },
+            {
+              "name": "Download",
+              "text": "Preview both columns, then download the PDF for direct applications."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Azurill (Upande)",
+        "title": "Kiolezo cha CV — Azurill (Upande) (Uganda)",
+        "description": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume. Pakua PDF bure kwa maombi ya Uganda.",
+        "intro": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar huweka jina lako, picha, mawasiliano, ujuzi, lugha na vyeti katika safu wima ya kushoto yenye rangi, na kuiacha safu wima pana ya kulia kwa muhtasari, uzoefu na elimu. Muundo umerekebishwa kutoka dhana ya kiolezo cha Azurill katika Reactive Resume, mradi wa chanzo huria wenye leseni ya MIT na Amruth Pillai; utekelezaji huu ni HTML/CSS ya asili iliyoandikwa kwa ZevPdf.",
+          "Upande wa pembeni hufanya kazi ya taarifa nyingi kuwa rahisi: mwajiri huona ujuzi na lugha zako kabla ya kusoma mstari mmoja wa maelezo. Nguvu hiyo pia ni changamoto yake — mifumo mingine ya zamani ya ATS husoma safu wima kwa mpangilio usio sahihi, hivyo Azurill inafaa zaidi kwa maombi ya moja kwa moja, barua pepe na nafasi za ubunifu au za kuhudumia wateja kuliko mifumo mikali ya ATS. Ni kiolezo cha premium; watumiaji wa bure wanaweza kukiona na kuboresha ili kupakua."
+        ],
+        "countryNote": [
+          "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+          "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+        ],
+        "suits": [
+          "Nafasi za ubunifu, masoko na kuhudumia wateja ambapo muundo unahusika",
+          "Maombi ya moja kwa moja yanayotumwa kwa barua pepe kwa meneja wa ajira",
+          "Waombaji wenye orodha nzuri za ujuzi na lugha zinazostahili kuonyeshwa"
+        ],
+        "tips": [
+          "Weka vipengele vya upande wa pembeni vifupi — neno moja au mawili kwa ujuzi ili safu wima ibaki nyembamba.",
+          "Tumia nafasi ya picha tu wakati soko linaitarajia; maombi ya sekta ya umma Afrika Mashariki mara nyingi huitaka.",
+          "Chagua rangi kuu ya kina; maandishi meupe ya upande wa pembeni yanahitaji utofauti ili yasomeke katika chapisho.",
+          "Kwa upakiaji wa mifumo, badilisha hadi ATS Classic au ATS ya Kiingereza na uweke Azurill kwa nakala ya mahojiano.",
+          "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+        ],
+        "mistakes": [
+          "Kupakia CV ya safu wima mbili kwenye mfumo mkali wa ATS unaosoma kuvuka safu wima.",
+          "Kujaza upande wa pembeni kupita kiasi hadi uwe mrefu kuliko safu wima kuu.",
+          "Kutumia rangi kuu hafifu inayofanya maandishi meupe ya upande wa pembeni yasosomeke."
+        ],
+        "atsNotes": "Si salama kwa ATS: miundo ya safu wima mbili inaweza kuchanganuliwa kwa mpangilio usio sahihi. Itumie kwa wasomaji na maombi ya moja kwa moja; chagua kiolezo cha safu wima moja kwa mifumo.",
+        "roles": [
+          "Ubunifu",
+          "Masoko",
+          "Ubunifu wa kazi",
+          "Kuhudumia wateja",
+          "Kwa ujumla"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Azurill Sidebar",
+          "description": "Tengeneza CV ya safu wima mbili yenye upande wa rangi na uipakue kama PDF.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa Azurill (kiolezo cha premium)."
+            },
+            {
+              "name": "Jaza upande wa pembeni",
+              "text": "Ongeza ujuzi, lugha na vyeti vifupi; weka kila kipengele kuwa maneno machache."
+            },
+            {
+              "name": "Chagua rangi na picha",
+              "text": "Chagua rangi kuu ya kina na ongeza picha tu kama ombi linaitaka."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua safu wima zote mbili, kisha pakua PDF kwa maombi ya moja kwa moja."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "za": {
+      "en": {
+        "name": "Azurill Sidebar",
+        "title": "Azurill Sidebar CV Template — South Africa",
+        "description": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume. Free PDF download for South Africa applications.",
+        "intro": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume.",
+        "overview": [
+          "Azurill Sidebar puts your name, photo, contact details, skills, languages and certifications in a coloured left column, leaving the wide right column for your summary, experience and education. The layout is adapted from the Azurill template concept in Reactive Resume, an MIT-licensed open-source project by Amruth Pillai; this implementation is original HTML/CSS written for ZevPdf.",
+          "The sidebar makes short work of dense information: a recruiter sees your skills and languages before reading a single bullet. That strength is also its trade-off — some older applicant tracking systems read columns in the wrong order, so Azurill is best for direct applications, email submissions and creative or client-facing roles rather than strict ATS portals. It is a premium template; free users can preview it and upgrade to download."
+        ],
+        "countryNote": [
+          "South African practice, shaped by the Employment Equity Act, discourages photos, date of birth, marital status and ID numbers on CVs — leave them out unless explicitly required. A4 is standard; dates may be DD/MM/YYYY or YYYY-MM-DD, but stay consistent. Referees are often listed as “available on request”.",
+          "Recruiters and ATS portals both expect clean, single-column documents with standard headings. Keep to two pages, quantify achievements, and use the paper size the advert implies. For roles targeting North America, switch the builder to US Letter."
+        ],
+        "suits": [
+          "Design, marketing and client-facing roles where presentation matters",
+          "Direct applications emailed to a hiring manager",
+          "Candidates with strong skill and language lists worth showcasing"
+        ],
+        "tips": [
+          "Keep sidebar entries short — one or two words per skill so the column stays narrow.",
+          "Use the photo slot only when the market expects it; public-sector East African applications often do.",
+          "Pick a deep accent colour; white sidebar text needs contrast to stay readable in print.",
+          "For portal uploads, switch to ATS Classic or English ATS and keep Azurill for the interview copy.",
+          "Omit personal details that could enable discrimination — use the space for skills and results instead."
+        ],
+        "mistakes": [
+          "Uploading a two-column CV to a strict ATS portal that reads across columns.",
+          "Overfilling the sidebar until it runs longer than the main column.",
+          "Using a pale accent colour that makes white sidebar text unreadable."
+        ],
+        "atsNotes": "Not ATS-safe: two-column layouts can be parsed out of order. Use it for human readers and direct applications; choose a single-column template for portals.",
+        "roles": [
+          "Design",
+          "Marketing",
+          "Creative",
+          "Client-facing",
+          "General"
+        ],
+        "howTo": {
+          "name": "How to use the Azurill Sidebar template",
+          "description": "Create a two-column CV with a coloured sidebar and download it as a PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the Azurill sample (premium template)."
+            },
+            {
+              "name": "Fill the sidebar",
+              "text": "Add short skills, languages and certifications; keep each entry to a few words."
+            },
+            {
+              "name": "Choose colour and photo",
+              "text": "Pick a deep accent colour and add a photo only if the application expects one."
+            },
+            {
+              "name": "Download",
+              "text": "Preview both columns, then download the PDF for direct applications."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    }
+  }
+}

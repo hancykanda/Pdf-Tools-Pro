@@ -1,0 +1,71 @@
+{
+  "name": "ATS anglais",
+  "title": "Modèle de CV ATS anglais — International",
+  "description": "Un CV ATS strict en anglais pour les candidatures internationales : titres standards, une colonne, sans photo ni informations personnelles. Téléchargement PDF gratuit pour les candidatures : International.",
+  "intro": "Un CV ATS strict en anglais pour les candidatures internationales — titres standards, une colonne, sans photo ni informations personnelles.",
+  "overview": [
+    "Le modèle ATS anglais affiche toujours les titres de sections en anglais, quelle que soit la langue de navigation. Il est conçu pour les candidatures internationales où le logiciel d’analyse, le recruteur et la langue de travail sont tous en anglais : Professional Summary, Work Experience, Education, Key Skills, Referees. Pas de photo, pas de date de naissance, pas d’état civil — des détails que les pipelines ATS internationaux ignorent ou que les pratiques antidiscrimination déconseillent.",
+    "La mise en page est la plus stricte de la suite : une colonne, une famille de police, des titres sombres, des compétences en liste simple et des dates alignées à droite dans un format constant. Il s’imprime en A4 par défaut et passe en US Letter pour l’Amérique du Nord. Utilisez-le pour postuler à l’étranger, sur les portails multinationaux, ou dès qu’une annonce demande un « CV compatible ATS » sans plus de détails."
+  ],
+  "countryNote": [
+    "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+    "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+  ],
+  "suits": [
+    "Les candidatures internationales et multinationales en anglais",
+    "Les portails qui demandent explicitement un CV compatible ATS",
+    "Les candidats visant des marchés où photo et informations personnelles sont déconseillées"
+  ],
+  "tips": [
+    "Rédigez vos résultats en anglais même si votre langue de travail diffère ; verbes au passé pour les postes passés.",
+    "Utilisez des intitulés de poste standards reconnus par le marché, pas des grades internes.",
+    "Passez au format US Letter pour les candidatures aux États-Unis et au Canada.",
+    "Gardez un nom de fichier professionnel : prenom-nom-cv.pdf.",
+    "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+  ],
+  "mistakes": [
+    "Ajouter une photo ou des informations personnelles « par sécurité » — cela peut nuire sur ces marchés.",
+    "Mélanger les langues dans les titres, ce qui perturbe la correspondance des mots-clés.",
+    "Utiliser des titres créatifs (« Mon parcours ») au lieu des titres standards attendus."
+  ],
+  "atsNotes": "La mise en page ATS la plus stricte de la suite : titres anglais, une colonne, une police, aucun graphisme, aucune information personnelle.",
+  "roles": [
+    "International",
+    "Candidatures ATS",
+    "Multinational",
+    "Postes à distance"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle ATS anglais",
+    "description": "Créez un CV ATS strict en anglais pour les candidatures internationales en quatre étapes.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » ; les titres s’affichent automatiquement en anglais."
+      },
+      {
+        "name": "Rédigez en anglais",
+        "text": "Saisissez vos informations en anglais avec des intitulés standards et des verbes au passé."
+      },
+      {
+        "name": "Réglez le papier",
+        "text": "Choisissez A4 ou US Letter selon le pays de destination."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Téléchargez le PDF avec un nom de fichier professionnel et déposez-le sur le portail."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

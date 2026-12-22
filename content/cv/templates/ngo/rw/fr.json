@@ -1,0 +1,73 @@
+{
+  "name": "ONG et développement",
+  "title": "Modèle de CV ONG et développement — Rwanda",
+  "description": "Un CV de programme et de terrain pour les ONG, avec résultats de reporting bailleurs et une section langues. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+  "intro": "Un CV de programme et de terrain pour les ONG, avec des résultats de reporting bailleurs et une section langues.",
+  "overview": [
+    "Le modèle ONG est conçu pour le travail de développement : profil, expérience, formation, compétences, langues et références. Les chargés de programme, assistants de terrain et agents de suivi-évaluation sont recrutés sur des preuves de livraison — ménages touchés, rapports remis à temps, enquêtes terminées — la section expérience est donc structurée pour des résultats de projet chiffrés plutôt que des descriptions de poste.",
+    "Les langues ont leur propre section car les employeurs du développement dans la région filtrent couramment le kiswahili, l’anglais, le français et les langues locales avant la présélection. La mise en page reste en une colonne, texte compatible ATS sur A4, adaptée aux portails de recrutement UN et ONG comme aux dossiers imprimés. Les références doivent inclure un superviseur pouvant confirmer votre travail de terrain et vos rapports.",
+    "La confidentialité compte dans le développement : ne nommez programmes et bailleurs que si vos contrats le permettent, et décrivez les données des bénéficiaires de façon agrégée. Les lignes chiffrées du modèle fonctionnent aussi avec des fourchettes et des arrondis, ce qui garde votre CV honnête, conforme aux règles de protection des données et convaincant pour les responsables de programme."
+  ],
+  "countryNote": [
+    "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+    "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+  ],
+  "suits": [
+    "Les chargés de programme, de projet et de terrain dans les ONG et OBC",
+    "Les postes de suivi-évaluation et de reporting bailleurs",
+    "Les mobilisateurs communautaires et animateurs de formation"
+  ],
+  "tips": [
+    "Nommez les bailleurs et cadres sous lesquels vous avez rapporté, quand la confidentialité le permet.",
+    "Chiffrez la portée : ménages, villages, bénéficiaires, formations animées.",
+    "Listez les langues avec des niveaux honnêtes — les postes terrain les testent en entretien.",
+    "N’incluez le vocabulaire S&E (indicateurs, enquêtes de base, cadres logiques) que si vous l’avez utilisé.",
+    "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+  ],
+  "mistakes": [
+    "Copier un CV d’entreprise qui cache le travail communautaire et les langues.",
+    "Des lignes vagues « travaillé avec les communautés » sans chiffres ni lieux.",
+    "Lister des langues dans lesquelles vous ne pouvez pas réellement travailler."
+  ],
+  "atsNotes": "Texte compatible ATS en une colonne ; la section langues utilise des titres standards pour être capturée par les portails.",
+  "roles": [
+    "Chargé de programme",
+    "Agent de terrain",
+    "Assistant S&E",
+    "Mobilisateur communautaire",
+    "Assistant projet"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle ONG et développement",
+    "description": "Créez un CV du développement avec portée chiffrée et langues, puis téléchargez-le.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple ONG."
+      },
+      {
+        "name": "Chiffrez la livraison",
+        "text": "Ajoutez ménages touchés, rapports remis et enquêtes terminées."
+      },
+      {
+        "name": "Listez les langues",
+        "text": "Saisissez les langues avec des niveaux honnêtes dans l’onglet compétences."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Ajoutez une référence superviseur, puis téléchargez le PDF pour les portails."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

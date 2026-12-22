@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "intl",
+  "locale": "en",
+  "title": "International Application Letter Generator (ATS-Friendly, Free PDF)",
+  "seoDescription": "Create a clean, ATS-friendly application letter in English for any country — remote jobs, embassies, UN agencies and private employers — with free real-text PDF export.",
+  "intro": [
+    "For cross-border and remote applications, the safe universal format is a plain business letter: contact block, date, recipient, a subject naming the exact job title, three tight paragraphs and 'Sincerely'. Applicant Tracking Systems parse it without complaint, and hiring managers in any market recognise the shape instantly.",
+    "This generator writes that letter for nine scenarios: public-sector and intergovernmental applications (UN agencies, embassies, civil service), teaching and ESL roles, banking and corporate finance, NGOs and humanitarian work, driving and field logistics, internships, scholarship and graduate-school funding, private-sector roles and graduate trainee programmes. All personal placeholders — name, job title, company, experience, skills — are filled from your entries.",
+    "Because the output is real text in a clean layout, you can paste it into web forms, upload the free PDF to portals with strict file rules, or export DOCX (Premium) for a recruiter's inbox. A4 or Letter print cleanly with the plain letterhead; skip photos, date of birth and marital status for UK, US, Canadian and Australian employers, and add them only where the destination country expects them."
+  ],
+  "authorities": ["UN & intergovernmental agencies", "Embassies & high commissions", "Global employers", "Universities & scholarship boards"],
+  "addressing": {
+    "salutationLabel": "ATTENTION:",
+    "salutationLabels": ["To:", "For the attention of"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Dear Hiring Manager,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Sincerely,"
+  },
+  "samples": {
+    "fullName": "Alex Mensah",
+    "address": "Rue 27, Kigali / Remote — GMT+2",
+    "phone": "+250 78 123 4567",
+    "email": "alex.mensah@example.com",
+    "recipient": "Talent Acquisition Team",
+    "recipientAddress": "Global Health Partners\n1100 17th Street NW, Washington, DC",
+    "authority": "Global Health Partners",
+    "greetingName": "Ms. Alvarez",
+    "jobTitle": "Programme Officer",
+    "refNumber": "GHP-2026-114",
+    "experience": "7",
+    "skills": "project management, M&E, donor reporting and remote coordination"
+  },
+  "ui": {
+    "headings": {
+      "type": "What are you applying for?",
+      "sender": "Your details",
+      "recipient": "Recipient details",
+      "job": "Job details",
+      "preview": "Your letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Full name (as on passport/CV)",
+      "address": "Address or 'City — Remote' line",
+      "phone": "Phone with country code",
+      "email": "Email address",
+      "date": "Letter date",
+      "recipient": "Recipient team or person",
+      "recipientAddress": "Organisation and address",
+      "authority": "Hiring organisation or agency",
+      "greetingName": "Hiring manager's name (optional)",
+      "jobTitle": "Job title exactly as posted",
+      "refNumber": "Requisition / advert number",
+      "experience": "Years of relevant experience",
+      "skills": "Key skills (comma-separated)"
+    },
+    "help": {
+      "editNote": "Rewrite anything in the preview — your edits stay in place.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Type the employer, agency or university name."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is Premium",
+      "upgradeBody": "PDF is free for everyone. Premium adds watermark-free Word (DOCX) export.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Classic (centred)",
+      "modern": "Modern",
+      "minimal": "Plain ATS"
+    },
+    "links": {
+      "templates": "CV templates",
+      "checker": "CV checker",
+      "jobs": "Job listings",
+      "siblingTool": "Reference letter tool"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Public sector, embassies & international organisations",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} (REQ {{refNumber}}) – {{authority}}",
+        "CANDIDATURE FOR {{jobTitle}} AT {{authority}}"
+      ],
+      "openings": [
+        "I write to apply for the position of {{jobTitle}} (requisition {{refNumber}}) at {{authority}}. My qualifications and {{experience}} years of experience correspond to the essential criteria listed in the vacancy.",
+        "Please accept my application for {{jobTitle}}. I bring demonstrated competence in {{skills}} within multilateral and public-institution environments."
+      ],
+      "bodyParagraphs": [
+        "Across {{experience}} years I have delivered {{skills}} duties with strict adherence to institutional rules, codes of conduct and reporting standards, serving multicultural teams and external stakeholders.",
+        "I work fluently in English (and one regional language), handle confidential information responsibly, and adapt quickly to new policy frameworks and duty stations.",
+        "I attach my CV and supporting documents as requested by the portal. I am available for assessment centres and interviews at short notice, including international travel."
+      ],
+      "closings": [
+        "Thank you for your consideration; I look forward to the opportunity to contribute.",
+        "Please treat this letter as my formal application for the advertised position."
+      ],
+      "tips": [
+        "Quote the requisition number — UN and embassy systems route applications by it.",
+        "Mirror the vacancy's competence language (e.g. 'client orientation', 'teamwork') in your body paragraphs.",
+        "For UNICEF/UNDP-type portals, complete every online field; the PDF letter alone is not an application."
+      ]
+    },
+    "teacher": {
+      "label": "Teaching, ESL & international schools",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} TEACHER – {{company}} (REF {{refNumber}})",
+        "CANDIDATURE: {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I am applying for the {{jobTitle}} teaching position at {{company}}. I hold a recognised teaching qualification and {{experience}} years of experience in international and national curricula.",
+        "Your school's mission and programme attracted this application: my background in {{skills}} fits the {{jobTitle}} vacancy closely."
+      ],
+      "bodyParagraphs": [
+        "I have taught {{jobTitle}} across IB/Cambridge/national curricula for {{experience}} years, designing units, using data-driven assessment and supporting English-acquisition learners.",
+        "I contribute to school life through clubs, exchange activities and parent communication, and I collaborate well with homeroom and support staff.",
+        "My CV, certified degrees and references are attached; I am open to relocation and visa timelines as required."
+      ],
+      "closings": [
+        "I would welcome a demo lesson or interview at your convenience.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "State your qualification type (QTS, PGCE, TEFL/TESOL hours) early — recruiters scan for it.",
+        "Mention curriculum experience precisely (IB MYP, Cambridge IGCSE) rather than generic 'international schools'.",
+        "Relocation readiness and visa status questions recur — answer them proactively."
+      ]
+    },
+    "bank": {
+      "label": "Banking, finance & fintech (global)",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} – {{company}} (REF {{refNumber}})",
+        "{{jobTitle}} CANDIDATURE – {{company}}"
+      ],
+      "openings": [
+        "I am applying for the {{jobTitle}} role at {{company}} (req {{refNumber}}). I bring {{experience}} years across banking operations, risk and client coverage in regulated markets.",
+        "{{company}}'s scale and discipline attract me; my record in {{skills}} supports the responsibilities of this role."
+      ],
+      "bodyParagraphs": [
+        "I have managed client onboarding, AML/KYC controls, credit analysis and regulatory reporting with audit-clean results across {{experience}} years.",
+        "I work confidently on core banking and analytics stacks, deliver measurable improvements in {{skills}} and communicate findings to senior stakeholders.",
+        "My CV, degree certificates and any certifications (CFA/ACCA level) are enclosed; I am mobile across locations and time zones."
+      ],
+      "closings": [
+        "I would value the chance to interview and can provide references on request.",
+        "Thank you for your time and consideration."
+      ],
+      "tips": [
+        "Global banks want numbers: basis points saved, NPL reduced, cost-to-income moved — use one.",
+        "Match the req's seniority words ('associate', 'VP') exactly; ATS filters on them.",
+        "Keep the letter under 300 words; finance recruiters skim."
+      ]
+    },
+    "ngo": {
+      "label": "NGO, humanitarian & development (global)",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} – {{company}} (REF {{refNumber}})",
+        "EXPRESSION OF INTEREST: {{jobTitle}}, {{company}}"
+      ],
+      "openings": [
+        "I wish to apply for the {{jobTitle}} position with {{company}}. With {{experience}} years in programme delivery, coordination and donor reporting, I can contribute to your mandate from day one.",
+        "{{company}}'s work in this region aligns with my professional purpose and field experience; I request consideration for the advertised role."
+      ],
+      "bodyParagraphs": [
+        "I have implemented programmes through full cycles — design, budget, adaptive management and reporting — for institutional donors including EU, USAID/BHA, FCDO and UN agencies, within logframe targets.",
+        "I bring {{skills}}, field-tested coordination with authorities and clusters, and clear writing in English.",
+        "I am trained in safeguarding, PSEA and data protection, hold a valid driving licence, and can begin on short deployment notice."
+      ],
+      "closings": [
+        "Thank you for considering my application; I am available for an assessment interview.",
+        "I would be glad to discuss my contribution to {{company}}'s objectives."
+      ],
+      "tips": [
+        "International NGOs search for donor names and frameworks — list yours precisely.",
+        "Include deployment readiness and hardship-post experience if you have it.",
+        "Keep the cover letter short; the achievement narrative belongs in the CV/P11-style form."
+      ]
+    },
+    "driver": {
+      "label": "Driving, delivery & field logistics",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} DRIVER – {{company}} (REF {{refNumber}})",
+        "DRIVER POSITION – {{company}}"
+      ],
+      "openings": [
+        "I apply for the {{jobTitle}} driver position at {{company}}. I hold a valid international-compliant licence and {{experience}} years of accident-free driving.",
+        "Your operations demand reliability and safety discipline; my record supports both."
+      ],
+      "bodyParagraphs": [
+        "I have driven light vans, trucks and 4x4 field vehicles in urban and rough-road conditions, following route plans, tachograph rules and load security standards.",
+        "I maintain daily checklists, accurate trip logs and fuel records, and report incidents immediately through proper channels.",
+        "My licence copy, clean-record statement and references are attached; I accept shift and outstation assignments."
+      ],
+      "closings": [
+        "I am available for a practical driving assessment.",
+        "Thank you for your consideration."
+      ],
+      "tips": [
+        "Confirm licence equivalence where the job crosses borders (IDP, local conversion).",
+        "Mention HGV/CE, ADR or safety certifications prominently if held.",
+        "Field employers value vehicle-care evidence — include one concrete record."
+      ]
+    },
+    "internship": {
+      "label": "Internship / placement (global)",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} INTERNSHIP – {{company}}",
+        "REQUEST FOR PLACEMENT IN {{jobTitle}} (REF {{refNumber}})"
+      ],
+      "openings": [
+        "I am a {{jobTitle}} student/graduate seeking an internship with {{company}}. I want to apply my academic foundation in a professional team and learn from your specialists.",
+        "I respectfully request a placement of three to six months in your {{jobTitle}} area; I am quick to learn and respectful of workplace confidentiality."
+      ],
+      "bodyParagraphs": [
+        "My studies centre on {{skills}}; I have completed projects and volunteering that built reporting discipline and teamwork.",
+        "If accepted, I will execute assigned work carefully, keep schedules, and produce brief weekly updates to my supervisor.",
+        "I can supply an institutional letter and proof of insurance, and I can begin immediately for the stated window."
+      ],
+      "closings": [
+        "Thank you for considering my request; I am excited by this learning opportunity.",
+        "I look forward to a favourable response."
+      ],
+      "tips": [
+        "For remote internships, state your timezone and equipment readiness.",
+        "Visa/work-permit limits for students should be named honestly in the letter.",
+        "End-of-internship confirmation letters are standard — ask for one."
+      ]
+    },
+    "scholarship": {
+      "label": "Scholarship & graduate school funding",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} SCHOLARSHIP – {{authority}}",
+        "REQUEST FOR SPONSORSHIP FOR {{jobTitle}} STUDIES ({{refNumber}})"
+      ],
+      "openings": [
+        "I wish to be considered for the {{authority}} award to pursue {{jobTitle}}. My academic record is strong, my need is real, and my goals match the scheme's mission.",
+        "I am applying for funding to study {{jobTitle}} at a recognised institution, with a clear plan for post-graduation contribution."
+      ],
+      "bodyParagraphs": [
+        "I completed prior degrees with distinctions in {{skills}}, including research relevant to the programme I seek.",
+        "Without funding, I cannot meet tuition and living costs; a scholarship converts potential into completion.",
+        "After graduation I plan to work in the {{company}} field, transferring skills to my community and country."
+      ],
+      "closings": [
+        "Thank you for investing in future leaders; I look forward to your decision.",
+        "Please accept this as my formal application for the award."
+      ],
+      "tips": [
+        "Chevening/Commonwealth/Erasmus-type awards ask for leadership stories with evidence — name one role and result.",
+        "Check the required English test score line (IELTS/TOEFL) and include it if competitive.",
+        "Tailor each funder: the same generic letter rarely wins two schemes."
+      ]
+    },
+    "private": {
+      "label": "Private & corporate roles (general)",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} – {{company}} (REF {{refNumber}})",
+        "{{jobTitle}} CANDIDATURE – {{company}}"
+      ],
+      "openings": [
+        "I am applying for the {{jobTitle}} position at {{company}} (ref {{refNumber}}). My {{experience}} years of experience map directly to the listed requirements.",
+        "{{company}}'s trajectory in this market is impressive; my background in {{skills}} fits the role you are hiring for."
+      ],
+      "bodyParagraphs": [
+        "In previous roles I owned {{skills}}, improved throughput and reduced cost — results my references can confirm.",
+        "I adapt quickly to new tools, work clearly across time zones and report honestly under pressure.",
+        "I am available for an interview at short notice and flexible on contract form and location."
+      ],
+      "closings": [
+        "Thank you for your time; I look forward to hearing from you.",
+        "I would welcome the chance to discuss my contribution."
+      ],
+      "tips": [
+        "Remote-first jobs: mention your timezone overlap and connectivity in one line.",
+        "Mirror two or three phrases from the job ad for ATS scoring.",
+        "One page, plain layout, file name 'Name-Company-Role.pdf'."
+      ]
+    },
+    "graduate": {
+      "label": "Graduate trainee & entry programmes",
+      "subjectLines": [
+        "APPLICATION: {{company}} GRADUATE PROGRAMME ({{jobTitle}})",
+        "GRADUATE INTAKE APPLICATION – REF {{refNumber}}"
+      ],
+      "openings": [
+        "Having graduated in {{jobTitle}}, I wish to join {{company}}'s graduate programme to learn fast, contribute fresh knowledge and build a long-term career with you.",
+        "I submit my application for the advertised graduate intake (ref {{refNumber}}); my academics and leadership record match your profile."
+      ],
+      "bodyParagraphs": [
+        "At university I specialised in {{skills}}, completed an applied final project and led student initiatives with measurable outcomes.",
+        "I learn quickly, collaborate across cultures and delivered volunteer work end to end.",
+        "I chose {{company}} for its development structure and market position; I am ready for rotations and relocation."
+      ],
+      "closings": [
+        "I would value the opportunity to be interviewed.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "Global graduate schemes open on fixed calendars — apply the week postings launch.",
+        "State grade/percentage and graduation date plainly; filters read them first.",
+        "One referee from an internship beats three academic references."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "What letter format works across countries?",
+      "a": "A plain business letter: contact block, date, recipient, subject with the exact job title, three short paragraphs, 'Sincerely', and your name. It prints correctly on A4 and Letter and is parsed by every major ATS. Avoid columns, tables and graphics."
+    },
+    {
+      "q": "Should I include a photo, date of birth or marital status?",
+      "a": "For US, UK, Canada and Australia — no; those details can get an application removed under anti-discrimination rules. For much of continental Europe, the Gulf and East Africa they may be requested; when applying internationally, follow the destination country's norm, not your own."
+    },
+    {
+      "q": "PDF or Word for the recruiter?",
+      "a": "Send PDF unless the job ad says otherwise — formatting stays fixed on every device. Premium DOCX export is there when a recruiter or ATS explicitly asks for a .doc/.docx file."
+    },
+    {
+      "q": "Is the free PDF really free?",
+      "a": "Yes. Every letter exports to PDF with selectable text at no cost (with a small watermark). Paying once for Premium removes the watermark and unlocks DOCX."
+    },
+    {
+      "q": "How long should an international application letter be?",
+      "a": "200–350 words. Recruiters in global processes spend seconds per letter; keep to purpose, two or three proof points, and a courteous close."
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "rw",
+  "locale": "en",
+  "title": "Rwanda Application Letter Generator (Free PDF)",
+  "seoDescription": "Write a job-winning Rwanda application letter in English with MIFOTRA/REB references, proper attention blocks and a free real-text PDF download.",
+  "intro": [
+    "Rwandan employers — from MIFOTRA and ministry HR teams to school boards and Kigali companies — expect a letter that reads like an official document: your contact block, the date line, a clear attention line naming the correct office holder, a subject quoting the advertisement reference, and a respectful closing. Applications that arrive as unstructured emails are frequently skipped before the CV is opened.",
+    "This tool writes that letter in English for the position you are pursuing: public service and local government roles, teaching under REB or private schools, banking and microfinance (BNR-regulated), NGOs and development partners, driving and logistics, internship placements under the graduates' internship programme, scholarships and graduate trainee intakes, and general private-sector applications. Your name, job title, reference number, experience and skills are inserted automatically.",
+    "The preview is fully editable — rewrite any sentence, choose a classic, modern or plain ATS letterhead, then download an A4 PDF with selectable text at no cost, sized for portal uploads and printing. DOCX (Word) export is available with Premium. Rwandan CVs often include a photograph, language skills (Kinyarwanda/English/French) and three referees; the letter supports the CV, it does not replace it."
+  ],
+  "authorities": ["MIFOTRA (Public Service)", "MINUB/REB", "Districts & City of Kigali", "BNR"],
+  "addressing": {
+    "salutationLabel": "ATTENTION:",
+    "salutationLabels": ["To:", "The"],
+    "dateLabel": "Kigali,",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Dear Sir/Madam,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Alice Mukamana",
+    "address": "P.O. Box 1234, Nyamirambo, Kigali",
+    "phone": "078 123 4567",
+    "email": "alice.mukamana@example.rw",
+    "recipient": "The Minister for Public Service and Labour",
+    "recipientAddress": "MIFOTRA\nP.O. Box 404, Kigali",
+    "authority": "MIFOTRA",
+    "greetingName": "Minister",
+    "jobTitle": "Human Resources Administration Officer",
+    "refNumber": "MIFOTRA/2026/045",
+    "experience": "5",
+    "skills": "staff records, payroll administration, reporting and bilingual communication (English/French)"
+  },
+  "ui": {
+    "headings": {
+      "type": "Type of position",
+      "sender": "Your details",
+      "recipient": "Recipient",
+      "job": "Job details",
+      "preview": "Your letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Full name (as on your CV and ID)",
+      "address": "Postal address",
+      "phone": "Phone number",
+      "email": "Email address",
+      "date": "Letter date",
+      "recipient": "Recipient title (attention block)",
+      "recipientAddress": "Institution and postal address",
+      "authority": "Recruiting authority or body",
+      "greetingName": "Recipient name or title (optional)",
+      "jobTitle": "Position applied for",
+      "refNumber": "Advertisement reference",
+      "experience": "Years of experience",
+      "skills": "Key skills (comma-separated)"
+    },
+    "help": {
+      "editNote": "You can rewrite any sentence in the preview; your edits are kept.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Another version",
+      "authorityHint": "Pick or type the body: MIFOTRA, REB, a district, or the company."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX export is a Premium feature",
+      "upgradeBody": "PDF is free for everyone. Upgrade to Premium for an editable Word (DOCX) file without a watermark.",
+      "upgradeCta": "Upgrade to Premium"
+    },
+    "letterheads": {
+      "classic": "Classic (centred)",
+      "modern": "Modern",
+      "minimal": "Plain ATS"
+    },
+    "links": {
+      "templates": "Rwanda CV templates",
+      "checker": "CV checker",
+      "jobs": "Rwanda job listings",
+      "siblingTool": "Reference letter tool"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Public service (MIFOTRA, ministries, districts)",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE POSITION OF {{jobTitle}} (REF. {{refNumber}})",
+        "RE: APPLICATION FOR {{jobTitle}} UNDER {{authority}}"
+      ],
+      "openings": [
+        "Following recruitment notice No. {{refNumber}} issued by {{authority}}, I respectfully submit my application for the position of {{jobTitle}}. I meet the academic, experience and integrity requirements set out in the notice.",
+        "I wish to apply for the post of {{jobTitle}}. With {{experience}} years of experience in {{skills}}, I am confident I can meet the responsibilities of this position."
+      ],
+      "bodyParagraphs": [
+        "During {{experience}} years in public institutions and the private sector I have carried out {{skills}} duties with discipline, guided by the Code of Conduct for public servants and the values of integrity and service.",
+        "I am proficient in {{skills}}, digital management tools and official correspondence in both English and French. I respect deadlines, protect confidential information and collaborate loyally with colleagues.",
+        "Attached are my CV, certified copies of my diplomas, my national ID and the other documents required by the notice. I am available for an interview as scheduled."
+      ],
+      "closings": [
+        "I look forward to your favourable consideration and remain at your disposal.",
+        "Please accept this letter as my formal application for the position above."
+      ],
+      "tips": [
+        "Quote the exact MIFOTRA notice reference in the subject — files without it are often misclassified.",
+        "Address the actual office holder (Minister, District Mayor, Director General); invented titles hurt credibility.",
+        "Attach certified copies and list every enclosure at the end of the letter."
+      ]
+    },
+    "teacher": {
+      "label": "Teaching (REB, public and private schools)",
+      "subjectLines": [
+        "RE: APPLICATION FOR TEACHER OF {{jobTitle}} (REF. {{refNumber}})",
+        "RE: APPLICATION TO TEACH {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I wish to apply for the position of teacher of {{jobTitle}} at your school, advertised by {{authority}} (Ref. {{refNumber}}). I hold a teaching qualification and have {{experience}} years of classroom experience.",
+        "I am writing to apply for the {{jobTitle}} teaching vacancy at {{company}}. My training and national examination results give a solid guarantee of quality teaching."
+      ],
+      "bodyParagraphs": [
+        "I have taught {{jobTitle}} for {{experience}} years under the competency-based curriculum, preparing lessons, running continuous assessment and supporting each learner's progress.",
+        "My strengths include {{skills}}, classroom management based on respect, parental involvement and club activities.",
+        "I hold the required teaching and clearance documents and can supply three referees who can attest to my professional and personal conduct."
+      ],
+      "closings": [
+        "I would welcome a teaching demonstration or interview at your convenience.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "List your exact subject combination and levels — school hiring works by combination, not by name.",
+        "State your teaching language (English or French) and familiarity with the current curriculum.",
+        "Mention REB or CTE trainings you have completed; they stand out at shortlisting."
+      ]
+    },
+    "bank": {
+      "label": "Banking & financial institutions",
+      "subjectLines": [
+        "RE: APPLICATION FOR {{jobTitle}} AT {{company}}",
+        "RE: {{jobTitle}} POSITION (REF. {{refNumber}})"
+      ],
+      "openings": [
+        "In response to your advertisement (Ref. {{refNumber}}), I apply for the position of {{jobTitle}} at {{company}}. I bring {{experience}} years in customer service, credit and BNR compliance.",
+        "{{company}} is known for service quality and staff development. My record in {{skills}} positions me to contribute from day one."
+      ],
+      "bodyParagraphs": [
+        "I have handled account opening, KYC/AML checks, credit appraisal and exception reporting, with audits closed without major findings.",
+        "I am fluent in core banking systems and {{skills}}, consistently meeting targets within strict internal control.",
+        "My CV, degrees and professional certificates (CPA where held) are attached. I am mobile across all districts."
+      ],
+      "closings": [
+        "I look forward to an interview and thank you for your consideration.",
+        "Please accept this as my formal application."
+      ],
+      "tips": [
+        "Cite any AML/KYC or Basel training — the regulator makes compliance a screening point.",
+        "State CPA, CIS or ACCA progress; it lifts you above general applicants.",
+        "Use the exact job title from the advert in the subject line."
+      ]
+    },
+    "ngo": {
+      "label": "NGO & development organisations",
+      "subjectLines": [
+        "RE: APPLICATION FOR {{jobTitle}} – {{company}}",
+        "RE: EXPRESSION OF INTEREST: {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I wish to apply for the {{jobTitle}} position with {{company}}. My {{experience}} years in project management, monitoring & evaluation and coordination with local authorities match the duties described in the notice.",
+        "Your programmes in my region of experience motivated this application: I know donor expectations and district-level field work."
+      ],
+      "bodyParagraphs": [
+        "I have supported projects from design to donor reporting (USAID, EU, Global Fund) within budgets and results frameworks.",
+        "I contribute skills in {{skills}}, reliable writing in English and French, and respectful community engagement.",
+        "I understand safeguarding and data protection requirements; three professional references are available on request."
+      ],
+      "closings": [
+        "Thank you for your consideration; I am available for an interview at your convenience.",
+        "I would be glad to discuss my contribution to {{company}}'s objectives."
+      ],
+      "tips": [
+        "Name a specific sector or district where {{company}} operates — local knowledge decides shortlists in Rwanda.",
+        "Quantify one project result (households reached, budget managed).",
+        "If the notice lists child safeguarding or PSEA training, attach the certificates."
+      ]
+    },
+    "driver": {
+      "label": "Driving & logistics",
+      "subjectLines": [
+        "RE: APPLICATION FOR DRIVER POSITION ({{jobTitle}}) – {{company}}",
+        "RE: DRIVER VACANCY (REF. {{refNumber}})"
+      ],
+      "openings": [
+        "I apply for the position of {{jobTitle}} driver at {{company}}. I hold a valid Rwandan driving licence and have {{experience}} years of accident-free driving on urban and inter-district routes.",
+        "Your advert for a reliable driver matches my profile: clean record, RTDA-verified licence and careful vehicle upkeep."
+      ],
+      "bodyParagraphs": [
+        "I have driven cargo trucks, passenger minivans and service vehicles in Kigali and on the Ruhengeri, Gitarama and Rwamagana corridors, strictly respecting traffic rules.",
+        "I perform daily checks, report faults early and keep accurate logbooks and fuel records.",
+        "Available for out-of-town assignments, I attach licence copy, clearance and referees."
+      ],
+      "closings": [
+        "I am ready for a practical driving test at your convenience.",
+        "Kindly accept this application; I can start immediately."
+      ],
+      "tips": [
+        "State licence category (A–F) and expiry; employers verify with RTDA.",
+        "Mention vehicle types and long routes you know (Kigali–Gisenyi, Gatuna border runs).",
+        "Add first-aid or defensive driving certificates for NGO or construction fleets."
+      ]
+    },
+    "internship": {
+      "label": "Internship / attachment",
+      "subjectLines": [
+        "RE: APPLICATION FOR INTERNSHIP IN {{jobTitle}} – {{company}}",
+        "RE: REQUEST FOR {{jobTitle}} ATTACHMENT PLACEMENT"
+      ],
+      "openings": [
+        "A graduate/student in {{jobTitle}}, I request an internship at {{company}} to put my studies into practice and learn from your teams.",
+        "I respectfully apply for a three- to six-month attachment in your {{jobTitle}} department under the graduates' internship programme."
+      ],
+      "bodyParagraphs": [
+        "My coursework covered {{skills}}; a final-year project and volunteering introduced me to teamwork and deadline discipline.",
+        "If accepted, I commit to carrying out assigned tasks diligently, punctually and discreetly, in line with the internship rules.",
+        "I can provide an institutional introduction letter and valid insurance for the period, starting immediately."
+      ],
+      "closings": [
+        "I look forward to a favourable response and thank you for this opportunity.",
+        "Thank you for considering my request."
+      ],
+      "tips": [
+        "The graduates' internship runs through universities and districts — attach the introduction letter when you apply.",
+        "Give exact dates so supervisors can plan your rotation.",
+        "Ask for an end-of-placement report; it feeds your first serious job applications."
+      ]
+    },
+    "scholarship": {
+      "label": "Scholarship & funding applications",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE {{jobTitle}} SCHOLARSHIP – {{authority}}",
+        "RE: REQUEST FOR SPONSORSHIP TO STUDY {{jobTitle}} ({{refNumber}})"
+      ],
+      "openings": [
+        "I wish to be considered for the {{authority}} scholarship to study {{jobTitle}} at the next intake. My academic record is strong and my financial need is genuine.",
+        "To build a career in {{jobTitle}}, I am applying for {{authority}} support at a recognised institution, with a clear plan to return and contribute to Rwanda."
+      ],
+      "bodyParagraphs": [
+        "I completed my studies with excellent grades in {{skills}} subjects and, if selected, will sustain that standard while contributing to campus life.",
+        "My family cannot meet tuition costs; I have studied with partial support. This scholarship would remove that barrier entirely.",
+        "After graduation I intend to work in the {{company}} sector and contribute to national priorities, especially in {{skills}}."
+      ],
+      "closings": [
+        "Thank you for investing in Rwanda's youth; I look forward to a favourable decision.",
+        "Please treat this letter as my formal scholarship application."
+      ],
+      "tips": [
+        "Government and partner scholarships ask for degree certificates, transcripts and ID — list your enclosures precisely.",
+        "Tie your field to national priorities (Vision 2050, priority sectors); panels score alignment.",
+        "Confirm your chosen institution and programme are on the funder's approved list."
+      ]
+    },
+    "private": {
+      "label": "Private sector (general application)",
+      "subjectLines": [
+        "RE: APPLICATION FOR {{jobTitle}} – {{company}}",
+        "RE: INTEREST IN THE {{jobTitle}} ROLE AT {{company}}"
+      ],
+      "openings": [
+        "I am applying for the {{jobTitle}} position at {{company}} (advert Ref. {{refNumber}}). With {{experience}} years of hands-on experience aligned to the notice, I can deliver from the start.",
+        "{{company}} is growing quickly in the Rwandan market. My background in {{skills}} fits the profile you seek."
+      ],
+      "bodyParagraphs": [
+        "In previous roles I managed {{skills}}, cut avoidable costs and improved customer satisfaction — results my referees can confirm.",
+        "I pick up new tools fast, communicate clearly and perform well under pressure.",
+        "Available to start promptly, I attach my CV and referees."
+      ],
+      "closings": [
+        "I would be glad to present my motivation in an interview.",
+        "Thank you for your time and consideration."
+      ],
+      "tips": [
+        "Include at least one number (sales, savings, time reduced) — Kigali recruiters shortlist on evidence.",
+        "Without an advert reference, state the date and source of the advert.",
+        "One A4 page, saved as a PDF with a professional file name."
+      ]
+    },
+    "graduate": {
+      "label": "Graduate trainee programmes",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE GRADUATE TRAINEE PROGRAMME ({{jobTitle}}) – {{company}}",
+        "RE: GRADUATE INTAKE APPLICATION (REF. {{refNumber}})"
+      ],
+      "openings": [
+        "As a graduate in {{jobTitle}}, I wish to join {{company}}'s graduate programme to apply my knowledge, learn your business and serve with commitment.",
+        "I submit my application for the graduate intake (Ref. {{refNumber}}). My studies and campus leadership record match the profile you advertise."
+      ],
+      "bodyParagraphs": [
+        "At university I focused on {{skills}}, wrote a dissertation linked to your sector and held student leadership roles with measurable outcomes.",
+        "I learn fast, collaborate across departments and ran volunteer projects end to end.",
+        "I chose {{company}} for its investment in young talent and structured rotations. I am ready to serve in any province."
+      ],
+      "closings": [
+        "I would be grateful for an interview opportunity.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "Trainee schemes (banks, utilities, regulators) set class-of-degree and age criteria — state yours plainly.",
+        "Reference one recent {{company}} initiative to show commercial awareness.",
+        "Include at least one referee from an internship, not only lecturers."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "How do I structure an application letter for Rwanda?",
+      "a": "Contact block first, then the date line (often 'Kigali, DD/MM/YYYY'), an ATTENTION/To: line naming the office holder and address, a subject quoting position and advert reference, the salutation, three short paragraphs, a formal closing and your signature. Keep it to one A4 page."
+    },
+    {
+      "q": "Should the letter be in English or French?",
+      "a": "Rwanda works in Kinyarwanda, English and French, and adverts usually state the language of application. Follow the advert; this tool also offers a French version of the same page if the notice asks for one."
+    },
+    {
+      "q": "Do I need the MIFOTRA reference number?",
+      "a": "For public competitions and government recruitment yes — put the reference (e.g. MIFOTRA/2026/045) in the subject so your file is matched to the right list. Private adverts sometimes have none; cite the date and source instead."
+    },
+    {
+      "q": "Can I export the letter to PDF for a portal?",
+      "a": "Yes. 'Download PDF (free)' creates a lightweight A4 file with real selectable text, within upload limits. Free PDFs include a discreet watermark; watermark-free DOCX export is part of Premium."
+    },
+    {
+      "q": "What closing phrase should I use?",
+      "a": "'Yours faithfully' when you did not name the recipient, 'Yours sincerely' when you did. For very formal public applications a two-line courtesy ('I look forward to your favourable consideration') reads well in the Rwandan context."
+    }
+  ]
+}

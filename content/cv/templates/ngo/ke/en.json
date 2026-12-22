@@ -1,0 +1,73 @@
+{
+  "name": "NGO & Development",
+  "title": "NGO & Development CV Template — Kenya",
+  "description": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section. Free PDF download for Kenya applications.",
+  "intro": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section.",
+  "overview": [
+    "The NGO template is built for development work: summary, experience, education, skills, languages and referees. Programme officers, field assistants and M&E staff are hired on evidence of delivery — households reached, reports submitted on time, surveys completed — so the experience section is structured for quantified project outcomes rather than job descriptions.",
+    "Languages get their own section because development employers in the region routinely screen for Kiswahili, English, French and local languages before shortlisting. The layout remains single-column, ATS-safe text on A4, suitable for UN and NGO recruitment portals as well as printed applications. Referees should include a supervisor who can confirm your field work and reporting.",
+    "Confidentiality matters in development work: name programmes and donors only where your contracts allow, and describe beneficiary data in aggregate. The template’s quantified bullets work just as well with ranges and rounded figures, which keeps your CV honest, compliant with data-protection rules and still convincing to programme managers."
+  ],
+  "countryNote": [
+    "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+    "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+  ],
+  "suits": [
+    "Programme, project and field officers in NGOs and CBOs",
+    "Monitoring & evaluation and donor-reporting roles",
+    "Community mobilisers and training facilitators"
+  ],
+  "tips": [
+    "Name donors and frameworks you have reported under, where confidentiality allows.",
+    "Quantify reach: households, villages, beneficiaries, trainings facilitated.",
+    "List languages with honest levels — field roles test them in interviews.",
+    "Include M&E vocabulary (indicators, baselines, logframes) only if you have used it.",
+    "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+  ],
+  "mistakes": [
+    "Copying a corporate CV that hides community work and languages.",
+    "Vague “worked with communities” bullets with no numbers or places.",
+    "Listing languages you cannot actually work in."
+  ],
+  "atsNotes": "ATS-friendly single-column text; the languages section uses standard headings so portals capture it.",
+  "roles": [
+    "Programme officer",
+    "Field officer",
+    "M&E assistant",
+    "Community mobiliser",
+    "Project assistant"
+  ],
+  "howTo": {
+    "name": "How to use the NGO & Development template",
+    "description": "Build a development-sector CV with quantified reach and languages, then download it.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the NGO sample."
+      },
+      {
+        "name": "Quantify delivery",
+        "text": "Add households reached, reports submitted and surveys completed."
+      },
+      {
+        "name": "List languages",
+        "text": "Enter languages with honest levels in the skills tab."
+      },
+      {
+        "name": "Download",
+        "text": "Add a supervisor referee, then download the PDF for portals."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

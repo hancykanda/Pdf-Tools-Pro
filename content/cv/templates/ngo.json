@@ -1,0 +1,968 @@
+{
+  "slug": "ngo",
+  "localized": {
+    "intl": {
+      "en": {
+        "name": "NGO & Development",
+        "title": "NGO & Development CV Template — International",
+        "description": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section. Free PDF download for International applications.",
+        "intro": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section.",
+        "overview": [
+          "The NGO template is built for development work: summary, experience, education, skills, languages and referees. Programme officers, field assistants and M&E staff are hired on evidence of delivery — households reached, reports submitted on time, surveys completed — so the experience section is structured for quantified project outcomes rather than job descriptions.",
+          "Languages get their own section because development employers in the region routinely screen for Kiswahili, English, French and local languages before shortlisting. The layout remains single-column, ATS-safe text on A4, suitable for UN and NGO recruitment portals as well as printed applications. Referees should include a supervisor who can confirm your field work and reporting.",
+          "Confidentiality matters in development work: name programmes and donors only where your contracts allow, and describe beneficiary data in aggregate. The template’s quantified bullets work just as well with ranges and rounded figures, which keeps your CV honest, compliant with data-protection rules and still convincing to programme managers."
+        ],
+        "countryNote": [
+          "For international applications, default to an ATS-safe document: one column, standard English headings, no photo, date of birth or marital status. A4 suits most of the world; switch to US Letter for the United States and Canada. Keep dates consistent and the file name professional.",
+          "Multinational portals parse your PDF into fields before a human sees it, so avoid tables, graphics and creative headings. Tailor the summary and skills to each advert, and keep a master CV from which you cut a focused two-page version per application."
+        ],
+        "suits": [
+          "Programme, project and field officers in NGOs and CBOs",
+          "Monitoring & evaluation and donor-reporting roles",
+          "Community mobilisers and training facilitators"
+        ],
+        "tips": [
+          "Name donors and frameworks you have reported under, where confidentiality allows.",
+          "Quantify reach: households, villages, beneficiaries, trainings facilitated.",
+          "List languages with honest levels — field roles test them in interviews.",
+          "Include M&E vocabulary (indicators, baselines, logframes) only if you have used it.",
+          "Match the paper size and spelling conventions to the destination country before downloading."
+        ],
+        "mistakes": [
+          "Copying a corporate CV that hides community work and languages.",
+          "Vague “worked with communities” bullets with no numbers or places.",
+          "Listing languages you cannot actually work in."
+        ],
+        "atsNotes": "ATS-friendly single-column text; the languages section uses standard headings so portals capture it.",
+        "roles": [
+          "Programme officer",
+          "Field officer",
+          "M&E assistant",
+          "Community mobiliser",
+          "Project assistant"
+        ],
+        "howTo": {
+          "name": "How to use the NGO & Development template",
+          "description": "Build a development-sector CV with quantified reach and languages, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the NGO sample."
+            },
+            {
+              "name": "Quantify delivery",
+              "text": "Add households reached, reports submitted and surveys completed."
+            },
+            {
+              "name": "List languages",
+              "text": "Enter languages with honest levels in the skills tab."
+            },
+            {
+              "name": "Download",
+              "text": "Add a supervisor referee, then download the PDF for portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "NGO na Maendeleo",
+        "title": "Kiolezo cha CV — NGO na Maendeleo (Kimataifa)",
+        "description": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha. Pakua PDF bure kwa maombi ya Kimataifa.",
+        "intro": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha.",
+        "overview": [
+          "Kiolezo cha NGO kimejengwa kwa kazi za maendeleo: muhtasari, uzoefu, elimu, ujuzi, lugha na wadhamini. Maafisa programu, wasaidizi wa uwandani na wafanyakazi wa ufuatiliaji na tathmini huajiriwa kwa ushahidi wa utekelezaji — kaya zilizofikiwa, ripoti zilizowasilishwa kwa wakati, tafiti zilizokamilika — hivyo sehemu ya uzoefu imepangwa kwa matokeo ya miradi yenye namba badala ya maelezo ya kazi.",
+          "Lugha zina sehemu yake kwa sababu waajiri wa maendeleo katika ukanda huwa wanachuja Kiswahili, Kiingereza, Kifaransa na lugha za kienyeji kabla ya kuorodhesha. Muundo unabaki maandishi salama kwa ATS ya safu wima moja kwenye A4, inayofaa kwa mifumo ya ajira ya UN na NGO pamoja na maombi yaliyochapishwa. Wadhamini wajumuishe msimamizi anayeweza kuthibitisha kazi yako ya uwandani na ripoti.",
+          "Usiri ni muhimu katika kazi za maendeleo: taja programu na wafadhili tu pale mikataba yako inaporuhusu, na eleza data ya wanufaika kwa jumla. Mistari yenye namba ya kiolezo hufanya kazi vivyo hivyo kwa makadirio na tarakimu za kuzungushwa, jambo linaloweka CV yako kuwa ya kweli, inayofuata sheria za ulinzi wa data na bado kushawishi wasimamizi wa programu."
+        ],
+        "countryNote": [
+          "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+          "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+        ],
+        "suits": [
+          "Maafisa programu, miradi na uwandani katika NGO na CBO",
+          "Nafasi za ufuatiliaji na tathmini na ripoti kwa wafadhili",
+          "Wahamasishaji wa jamii na wezeshaji wa mafunzo"
+        ],
+        "tips": [
+          "Taja wafadhili na mifumo uliyoripoti chini yake, pale usiri unaporuhusu.",
+          "Weka namba za ufikiaji: kaya, vijiji, wanufaika, mafunzo uliyowezesha.",
+          "Orodhesha lugha na viwango vya uaminifu — nafasi za uwandani huzijaribu kwenye mahojiano.",
+          "Jumuisha msamiati wa ufuatiliaji na tathmini (viashiria, misingi, logframes) tu kama umeutumia.",
+          "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+        ],
+        "mistakes": [
+          "Kunakili CV ya kampuni inayoficha kazi za jamii na lugha.",
+          "Mistari isiyo wazi ya “nilifanya kazi na jamii” bila namba au mahali.",
+          "Kuorodhesha lugha ambazo huwezi kuzifanyia kazi kweli."
+        ],
+        "atsNotes": "Maandishi yanayofaa ATS ya safu wima moja; sehemu ya lugha ina vichwa vya kawaida ili mifumo iinasa.",
+        "roles": [
+          "Afisa programu",
+          "Afisa uwandani",
+          "Msaidizi wa ufuatiliaji na tathmini",
+          "Mhamasishaji wa jamii",
+          "Msaidizi wa mradi"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha NGO na Maendeleo",
+          "description": "Tengeneza CV ya sekta ya maendeleo yenye ufikiaji wa namba na lugha, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa NGO."
+            },
+            {
+              "name": "Weka namba za utekelezaji",
+              "text": "Ongeza kaya zilizofikiwa, ripoti zilizowasilishwa na tafiti zilizokamilika."
+            },
+            {
+              "name": "Orodhesha lugha",
+              "text": "Weka lugha na viwango vya uaminifu kwenye tabo ya ujuzi."
+            },
+            {
+              "name": "Pakua",
+              "text": "Ongeza mdhamini msimamizi, kisha pakua PDF kwa mifumo."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      },
+      "fr": {
+        "name": "ONG et développement",
+        "title": "Modèle de CV ONG et développement — International",
+        "description": "Un CV de programme et de terrain pour les ONG, avec résultats de reporting bailleurs et une section langues. Téléchargement PDF gratuit pour les candidatures : International.",
+        "intro": "Un CV de programme et de terrain pour les ONG, avec des résultats de reporting bailleurs et une section langues.",
+        "overview": [
+          "Le modèle ONG est conçu pour le travail de développement : profil, expérience, formation, compétences, langues et références. Les chargés de programme, assistants de terrain et agents de suivi-évaluation sont recrutés sur des preuves de livraison — ménages touchés, rapports remis à temps, enquêtes terminées — la section expérience est donc structurée pour des résultats de projet chiffrés plutôt que des descriptions de poste.",
+          "Les langues ont leur propre section car les employeurs du développement dans la région filtrent couramment le kiswahili, l’anglais, le français et les langues locales avant la présélection. La mise en page reste en une colonne, texte compatible ATS sur A4, adaptée aux portails de recrutement UN et ONG comme aux dossiers imprimés. Les références doivent inclure un superviseur pouvant confirmer votre travail de terrain et vos rapports.",
+          "La confidentialité compte dans le développement : ne nommez programmes et bailleurs que si vos contrats le permettent, et décrivez les données des bénéficiaires de façon agrégée. Les lignes chiffrées du modèle fonctionnent aussi avec des fourchettes et des arrondis, ce qui garde votre CV honnête, conforme aux règles de protection des données et convaincant pour les responsables de programme."
+        ],
+        "countryNote": [
+          "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+          "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+        ],
+        "suits": [
+          "Les chargés de programme, de projet et de terrain dans les ONG et OBC",
+          "Les postes de suivi-évaluation et de reporting bailleurs",
+          "Les mobilisateurs communautaires et animateurs de formation"
+        ],
+        "tips": [
+          "Nommez les bailleurs et cadres sous lesquels vous avez rapporté, quand la confidentialité le permet.",
+          "Chiffrez la portée : ménages, villages, bénéficiaires, formations animées.",
+          "Listez les langues avec des niveaux honnêtes — les postes terrain les testent en entretien.",
+          "N’incluez le vocabulaire S&E (indicateurs, enquêtes de base, cadres logiques) que si vous l’avez utilisé.",
+          "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+        ],
+        "mistakes": [
+          "Copier un CV d’entreprise qui cache le travail communautaire et les langues.",
+          "Des lignes vagues « travaillé avec les communautés » sans chiffres ni lieux.",
+          "Lister des langues dans lesquelles vous ne pouvez pas réellement travailler."
+        ],
+        "atsNotes": "Texte compatible ATS en une colonne ; la section langues utilise des titres standards pour être capturée par les portails.",
+        "roles": [
+          "Chargé de programme",
+          "Agent de terrain",
+          "Assistant S&E",
+          "Mobilisateur communautaire",
+          "Assistant projet"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle ONG et développement",
+          "description": "Créez un CV du développement avec portée chiffrée et langues, puis téléchargez-le.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple ONG."
+            },
+            {
+              "name": "Chiffrez la livraison",
+              "text": "Ajoutez ménages touchés, rapports remis et enquêtes terminées."
+            },
+            {
+              "name": "Listez les langues",
+              "text": "Saisissez les langues avec des niveaux honnêtes dans l’onglet compétences."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Ajoutez une référence superviseur, puis téléchargez le PDF pour les portails."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "ke": {
+      "en": {
+        "name": "NGO & Development",
+        "title": "NGO & Development CV Template — Kenya",
+        "description": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section. Free PDF download for Kenya applications.",
+        "intro": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section.",
+        "overview": [
+          "The NGO template is built for development work: summary, experience, education, skills, languages and referees. Programme officers, field assistants and M&E staff are hired on evidence of delivery — households reached, reports submitted on time, surveys completed — so the experience section is structured for quantified project outcomes rather than job descriptions.",
+          "Languages get their own section because development employers in the region routinely screen for Kiswahili, English, French and local languages before shortlisting. The layout remains single-column, ATS-safe text on A4, suitable for UN and NGO recruitment portals as well as printed applications. Referees should include a supervisor who can confirm your field work and reporting.",
+          "Confidentiality matters in development work: name programmes and donors only where your contracts allow, and describe beneficiary data in aggregate. The template’s quantified bullets work just as well with ranges and rounded figures, which keeps your CV honest, compliant with data-protection rules and still convincing to programme managers."
+        ],
+        "countryNote": [
+          "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+          "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+        ],
+        "suits": [
+          "Programme, project and field officers in NGOs and CBOs",
+          "Monitoring & evaluation and donor-reporting roles",
+          "Community mobilisers and training facilitators"
+        ],
+        "tips": [
+          "Name donors and frameworks you have reported under, where confidentiality allows.",
+          "Quantify reach: households, villages, beneficiaries, trainings facilitated.",
+          "List languages with honest levels — field roles test them in interviews.",
+          "Include M&E vocabulary (indicators, baselines, logframes) only if you have used it.",
+          "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+        ],
+        "mistakes": [
+          "Copying a corporate CV that hides community work and languages.",
+          "Vague “worked with communities” bullets with no numbers or places.",
+          "Listing languages you cannot actually work in."
+        ],
+        "atsNotes": "ATS-friendly single-column text; the languages section uses standard headings so portals capture it.",
+        "roles": [
+          "Programme officer",
+          "Field officer",
+          "M&E assistant",
+          "Community mobiliser",
+          "Project assistant"
+        ],
+        "howTo": {
+          "name": "How to use the NGO & Development template",
+          "description": "Build a development-sector CV with quantified reach and languages, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the NGO sample."
+            },
+            {
+              "name": "Quantify delivery",
+              "text": "Add households reached, reports submitted and surveys completed."
+            },
+            {
+              "name": "List languages",
+              "text": "Enter languages with honest levels in the skills tab."
+            },
+            {
+              "name": "Download",
+              "text": "Add a supervisor referee, then download the PDF for portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "NGO na Maendeleo",
+        "title": "Kiolezo cha CV — NGO na Maendeleo (Kenya)",
+        "description": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha. Pakua PDF bure kwa maombi ya Kenya.",
+        "intro": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha.",
+        "overview": [
+          "Kiolezo cha NGO kimejengwa kwa kazi za maendeleo: muhtasari, uzoefu, elimu, ujuzi, lugha na wadhamini. Maafisa programu, wasaidizi wa uwandani na wafanyakazi wa ufuatiliaji na tathmini huajiriwa kwa ushahidi wa utekelezaji — kaya zilizofikiwa, ripoti zilizowasilishwa kwa wakati, tafiti zilizokamilika — hivyo sehemu ya uzoefu imepangwa kwa matokeo ya miradi yenye namba badala ya maelezo ya kazi.",
+          "Lugha zina sehemu yake kwa sababu waajiri wa maendeleo katika ukanda huwa wanachuja Kiswahili, Kiingereza, Kifaransa na lugha za kienyeji kabla ya kuorodhesha. Muundo unabaki maandishi salama kwa ATS ya safu wima moja kwenye A4, inayofaa kwa mifumo ya ajira ya UN na NGO pamoja na maombi yaliyochapishwa. Wadhamini wajumuishe msimamizi anayeweza kuthibitisha kazi yako ya uwandani na ripoti.",
+          "Usiri ni muhimu katika kazi za maendeleo: taja programu na wafadhili tu pale mikataba yako inaporuhusu, na eleza data ya wanufaika kwa jumla. Mistari yenye namba ya kiolezo hufanya kazi vivyo hivyo kwa makadirio na tarakimu za kuzungushwa, jambo linaloweka CV yako kuwa ya kweli, inayofuata sheria za ulinzi wa data na bado kushawishi wasimamizi wa programu."
+        ],
+        "countryNote": [
+          "Maombi ya Kenya hupitia Tume ya Utumishi wa Umma na, kwa walimu, Tume ya Huduma kwa Walimu (TSC) — taja namba yako ya TSC pale inapohusika. Wadhamini wanatarajiwa (watatu ni kawaida), tarehe hufuata DD/MM/YYYY, na A4 ndiyo karatasi ya kawaida. Picha ni hiari kwa nafasi nyingi za sekta binafsi.",
+          "Soko la sekta binafsi Nairobi linakwenda kasi: waajiri mara nyingi huangalia vyeo, waajiri na tarehe kwanza. Weka CV kuwa kurasa mbili, weka namba kwenye mafanikio, na bebe nakala zilizochapishwa kwenye mahojiano — kamati mara nyingi huomba nakala ngumu hata baada ya upakiaji wa mtandaoni."
+        ],
+        "suits": [
+          "Maafisa programu, miradi na uwandani katika NGO na CBO",
+          "Nafasi za ufuatiliaji na tathmini na ripoti kwa wafadhili",
+          "Wahamasishaji wa jamii na wezeshaji wa mafunzo"
+        ],
+        "tips": [
+          "Taja wafadhili na mifumo uliyoripoti chini yake, pale usiri unaporuhusu.",
+          "Weka namba za ufikiaji: kaya, vijiji, wanufaika, mafunzo uliyowezesha.",
+          "Orodhesha lugha na viwango vya uaminifu — nafasi za uwandani huzijaribu kwenye mahojiano.",
+          "Jumuisha msamiati wa ufuatiliaji na tathmini (viashiria, misingi, logframes) tu kama umeutumia.",
+          "Kwa maombi ya TSC, hakikisha namba ya usajili kwenye CV inafanana kabisa na cheti chako cha TSC."
+        ],
+        "mistakes": [
+          "Kunakili CV ya kampuni inayoficha kazi za jamii na lugha.",
+          "Mistari isiyo wazi ya “nilifanya kazi na jamii” bila namba au mahali.",
+          "Kuorodhesha lugha ambazo huwezi kuzifanyia kazi kweli."
+        ],
+        "atsNotes": "Maandishi yanayofaa ATS ya safu wima moja; sehemu ya lugha ina vichwa vya kawaida ili mifumo iinasa.",
+        "roles": [
+          "Afisa programu",
+          "Afisa uwandani",
+          "Msaidizi wa ufuatiliaji na tathmini",
+          "Mhamasishaji wa jamii",
+          "Msaidizi wa mradi"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha NGO na Maendeleo",
+          "description": "Tengeneza CV ya sekta ya maendeleo yenye ufikiaji wa namba na lugha, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa NGO."
+            },
+            {
+              "name": "Weka namba za utekelezaji",
+              "text": "Ongeza kaya zilizofikiwa, ripoti zilizowasilishwa na tafiti zilizokamilika."
+            },
+            {
+              "name": "Orodhesha lugha",
+              "text": "Weka lugha na viwango vya uaminifu kwenye tabo ya ujuzi."
+            },
+            {
+              "name": "Pakua",
+              "text": "Ongeza mdhamini msimamizi, kisha pakua PDF kwa mifumo."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ng": {
+      "en": {
+        "name": "NGO & Development",
+        "title": "NGO & Development CV Template — Nigeria",
+        "description": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section. Free PDF download for Nigeria applications.",
+        "intro": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section.",
+        "overview": [
+          "The NGO template is built for development work: summary, experience, education, skills, languages and referees. Programme officers, field assistants and M&E staff are hired on evidence of delivery — households reached, reports submitted on time, surveys completed — so the experience section is structured for quantified project outcomes rather than job descriptions.",
+          "Languages get their own section because development employers in the region routinely screen for Kiswahili, English, French and local languages before shortlisting. The layout remains single-column, ATS-safe text on A4, suitable for UN and NGO recruitment portals as well as printed applications. Referees should include a supervisor who can confirm your field work and reporting.",
+          "Confidentiality matters in development work: name programmes and donors only where your contracts allow, and describe beneficiary data in aggregate. The template’s quantified bullets work just as well with ranges and rounded figures, which keeps your CV honest, compliant with data-protection rules and still convincing to programme managers."
+        ],
+        "countryNote": [
+          "Nigerian applications commonly include NYSC discharge or exemption details — state your service year and status where relevant. Private-sector employers in Lagos and Abuja generally prefer CVs without photo, date of birth or marital status; A4 and DD/MM/YYYY are standard.",
+          "Recruiters skim for role titles, employers and measurable results, and many portals parse the PDF into fields. Keep one column, standard headings and a professional file name. Referees are usually “available on request” unless the advert asks for them upfront."
+        ],
+        "suits": [
+          "Programme, project and field officers in NGOs and CBOs",
+          "Monitoring & evaluation and donor-reporting roles",
+          "Community mobilisers and training facilitators"
+        ],
+        "tips": [
+          "Name donors and frameworks you have reported under, where confidentiality allows.",
+          "Quantify reach: households, villages, beneficiaries, trainings facilitated.",
+          "List languages with honest levels — field roles test them in interviews.",
+          "Include M&E vocabulary (indicators, baselines, logframes) only if you have used it.",
+          "Quote your NYSC status clearly — many graduate schemes filter on it before reading anything else."
+        ],
+        "mistakes": [
+          "Copying a corporate CV that hides community work and languages.",
+          "Vague “worked with communities” bullets with no numbers or places.",
+          "Listing languages you cannot actually work in."
+        ],
+        "atsNotes": "ATS-friendly single-column text; the languages section uses standard headings so portals capture it.",
+        "roles": [
+          "Programme officer",
+          "Field officer",
+          "M&E assistant",
+          "Community mobiliser",
+          "Project assistant"
+        ],
+        "howTo": {
+          "name": "How to use the NGO & Development template",
+          "description": "Build a development-sector CV with quantified reach and languages, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the NGO sample."
+            },
+            {
+              "name": "Quantify delivery",
+              "text": "Add households reached, reports submitted and surveys completed."
+            },
+            {
+              "name": "List languages",
+              "text": "Enter languages with honest levels in the skills tab."
+            },
+            {
+              "name": "Download",
+              "text": "Add a supervisor referee, then download the PDF for portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    },
+    "rw": {
+      "en": {
+        "name": "NGO & Development",
+        "title": "NGO & Development CV Template — Rwanda",
+        "description": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section. Free PDF download for Rwanda applications.",
+        "intro": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section.",
+        "overview": [
+          "The NGO template is built for development work: summary, experience, education, skills, languages and referees. Programme officers, field assistants and M&E staff are hired on evidence of delivery — households reached, reports submitted on time, surveys completed — so the experience section is structured for quantified project outcomes rather than job descriptions.",
+          "Languages get their own section because development employers in the region routinely screen for Kiswahili, English, French and local languages before shortlisting. The layout remains single-column, ATS-safe text on A4, suitable for UN and NGO recruitment portals as well as printed applications. Referees should include a supervisor who can confirm your field work and reporting.",
+          "Confidentiality matters in development work: name programmes and donors only where your contracts allow, and describe beneficiary data in aggregate. The template’s quantified bullets work just as well with ranges and rounded figures, which keeps your CV honest, compliant with data-protection rules and still convincing to programme managers."
+        ],
+        "countryNote": [
+          "Rwandan public applications go through MIFOTRA and service commissions, and French is often the working language of the file — but many Kigali employers accept English. Match the CV language to the advert, keep A4 and DD/MM/YYYY, and include reachable referees. A photo is frequently requested.",
+          "The NGO and private sectors in Kigali skim quickly: lead with the most relevant role, quantify results and keep to two pages. Check the portal’s stated upload limit before attaching diplomas and certificates to the same PDF."
+        ],
+        "suits": [
+          "Programme, project and field officers in NGOs and CBOs",
+          "Monitoring & evaluation and donor-reporting roles",
+          "Community mobilisers and training facilitators"
+        ],
+        "tips": [
+          "Name donors and frameworks you have reported under, where confidentiality allows.",
+          "Quantify reach: households, villages, beneficiaries, trainings facilitated.",
+          "List languages with honest levels — field roles test them in interviews.",
+          "Include M&E vocabulary (indicators, baselines, logframes) only if you have used it.",
+          "For MIFOTRA files, repeat the exact job title and recruitment reference from the advert."
+        ],
+        "mistakes": [
+          "Copying a corporate CV that hides community work and languages.",
+          "Vague “worked with communities” bullets with no numbers or places.",
+          "Listing languages you cannot actually work in."
+        ],
+        "atsNotes": "ATS-friendly single-column text; the languages section uses standard headings so portals capture it.",
+        "roles": [
+          "Programme officer",
+          "Field officer",
+          "M&E assistant",
+          "Community mobiliser",
+          "Project assistant"
+        ],
+        "howTo": {
+          "name": "How to use the NGO & Development template",
+          "description": "Build a development-sector CV with quantified reach and languages, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the NGO sample."
+            },
+            {
+              "name": "Quantify delivery",
+              "text": "Add households reached, reports submitted and surveys completed."
+            },
+            {
+              "name": "List languages",
+              "text": "Enter languages with honest levels in the skills tab."
+            },
+            {
+              "name": "Download",
+              "text": "Add a supervisor referee, then download the PDF for portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "fr": {
+        "name": "ONG et développement",
+        "title": "Modèle de CV ONG et développement — Rwanda",
+        "description": "Un CV de programme et de terrain pour les ONG, avec résultats de reporting bailleurs et une section langues. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+        "intro": "Un CV de programme et de terrain pour les ONG, avec des résultats de reporting bailleurs et une section langues.",
+        "overview": [
+          "Le modèle ONG est conçu pour le travail de développement : profil, expérience, formation, compétences, langues et références. Les chargés de programme, assistants de terrain et agents de suivi-évaluation sont recrutés sur des preuves de livraison — ménages touchés, rapports remis à temps, enquêtes terminées — la section expérience est donc structurée pour des résultats de projet chiffrés plutôt que des descriptions de poste.",
+          "Les langues ont leur propre section car les employeurs du développement dans la région filtrent couramment le kiswahili, l’anglais, le français et les langues locales avant la présélection. La mise en page reste en une colonne, texte compatible ATS sur A4, adaptée aux portails de recrutement UN et ONG comme aux dossiers imprimés. Les références doivent inclure un superviseur pouvant confirmer votre travail de terrain et vos rapports.",
+          "La confidentialité compte dans le développement : ne nommez programmes et bailleurs que si vos contrats le permettent, et décrivez les données des bénéficiaires de façon agrégée. Les lignes chiffrées du modèle fonctionnent aussi avec des fourchettes et des arrondis, ce qui garde votre CV honnête, conforme aux règles de protection des données et convaincant pour les responsables de programme."
+        ],
+        "countryNote": [
+          "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+          "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+        ],
+        "suits": [
+          "Les chargés de programme, de projet et de terrain dans les ONG et OBC",
+          "Les postes de suivi-évaluation et de reporting bailleurs",
+          "Les mobilisateurs communautaires et animateurs de formation"
+        ],
+        "tips": [
+          "Nommez les bailleurs et cadres sous lesquels vous avez rapporté, quand la confidentialité le permet.",
+          "Chiffrez la portée : ménages, villages, bénéficiaires, formations animées.",
+          "Listez les langues avec des niveaux honnêtes — les postes terrain les testent en entretien.",
+          "N’incluez le vocabulaire S&E (indicateurs, enquêtes de base, cadres logiques) que si vous l’avez utilisé.",
+          "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+        ],
+        "mistakes": [
+          "Copier un CV d’entreprise qui cache le travail communautaire et les langues.",
+          "Des lignes vagues « travaillé avec les communautés » sans chiffres ni lieux.",
+          "Lister des langues dans lesquelles vous ne pouvez pas réellement travailler."
+        ],
+        "atsNotes": "Texte compatible ATS en une colonne ; la section langues utilise des titres standards pour être capturée par les portails.",
+        "roles": [
+          "Chargé de programme",
+          "Agent de terrain",
+          "Assistant S&E",
+          "Mobilisateur communautaire",
+          "Assistant projet"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle ONG et développement",
+          "description": "Créez un CV du développement avec portée chiffrée et langues, puis téléchargez-le.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple ONG."
+            },
+            {
+              "name": "Chiffrez la livraison",
+              "text": "Ajoutez ménages touchés, rapports remis et enquêtes terminées."
+            },
+            {
+              "name": "Listez les langues",
+              "text": "Saisissez les langues avec des niveaux honnêtes dans l’onglet compétences."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Ajoutez une référence superviseur, puis téléchargez le PDF pour les portails."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "tz": {
+      "en": {
+        "name": "NGO & Development",
+        "title": "NGO & Development CV Template — Tanzania",
+        "description": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section. Free PDF download for Tanzania applications.",
+        "intro": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section.",
+        "overview": [
+          "The NGO template is built for development work: summary, experience, education, skills, languages and referees. Programme officers, field assistants and M&E staff are hired on evidence of delivery — households reached, reports submitted on time, surveys completed — so the experience section is structured for quantified project outcomes rather than job descriptions.",
+          "Languages get their own section because development employers in the region routinely screen for Kiswahili, English, French and local languages before shortlisting. The layout remains single-column, ATS-safe text on A4, suitable for UN and NGO recruitment portals as well as printed applications. Referees should include a supervisor who can confirm your field work and reporting.",
+          "Confidentiality matters in development work: name programmes and donors only where your contracts allow, and describe beneficiary data in aggregate. The template’s quantified bullets work just as well with ranges and rounded figures, which keeps your CV honest, compliant with data-protection rules and still convincing to programme managers."
+        ],
+        "countryNote": [
+          "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+          "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+        ],
+        "suits": [
+          "Programme, project and field officers in NGOs and CBOs",
+          "Monitoring & evaluation and donor-reporting roles",
+          "Community mobilisers and training facilitators"
+        ],
+        "tips": [
+          "Name donors and frameworks you have reported under, where confidentiality allows.",
+          "Quantify reach: households, villages, beneficiaries, trainings facilitated.",
+          "List languages with honest levels — field roles test them in interviews.",
+          "Include M&E vocabulary (indicators, baselines, logframes) only if you have used it.",
+          "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+        ],
+        "mistakes": [
+          "Copying a corporate CV that hides community work and languages.",
+          "Vague “worked with communities” bullets with no numbers or places.",
+          "Listing languages you cannot actually work in."
+        ],
+        "atsNotes": "ATS-friendly single-column text; the languages section uses standard headings so portals capture it.",
+        "roles": [
+          "Programme officer",
+          "Field officer",
+          "M&E assistant",
+          "Community mobiliser",
+          "Project assistant"
+        ],
+        "howTo": {
+          "name": "How to use the NGO & Development template",
+          "description": "Build a development-sector CV with quantified reach and languages, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the NGO sample."
+            },
+            {
+              "name": "Quantify delivery",
+              "text": "Add households reached, reports submitted and surveys completed."
+            },
+            {
+              "name": "List languages",
+              "text": "Enter languages with honest levels in the skills tab."
+            },
+            {
+              "name": "Download",
+              "text": "Add a supervisor referee, then download the PDF for portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "NGO na Maendeleo",
+        "title": "Kiolezo cha CV — NGO na Maendeleo (Tanzania)",
+        "description": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha. Pakua PDF bure kwa maombi ya Tanzania.",
+        "intro": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha.",
+        "overview": [
+          "Kiolezo cha NGO kimejengwa kwa kazi za maendeleo: muhtasari, uzoefu, elimu, ujuzi, lugha na wadhamini. Maafisa programu, wasaidizi wa uwandani na wafanyakazi wa ufuatiliaji na tathmini huajiriwa kwa ushahidi wa utekelezaji — kaya zilizofikiwa, ripoti zilizowasilishwa kwa wakati, tafiti zilizokamilika — hivyo sehemu ya uzoefu imepangwa kwa matokeo ya miradi yenye namba badala ya maelezo ya kazi.",
+          "Lugha zina sehemu yake kwa sababu waajiri wa maendeleo katika ukanda huwa wanachuja Kiswahili, Kiingereza, Kifaransa na lugha za kienyeji kabla ya kuorodhesha. Muundo unabaki maandishi salama kwa ATS ya safu wima moja kwenye A4, inayofaa kwa mifumo ya ajira ya UN na NGO pamoja na maombi yaliyochapishwa. Wadhamini wajumuishe msimamizi anayeweza kuthibitisha kazi yako ya uwandani na ripoti.",
+          "Usiri ni muhimu katika kazi za maendeleo: taja programu na wafadhili tu pale mikataba yako inaporuhusu, na eleza data ya wanufaika kwa jumla. Mistari yenye namba ya kiolezo hufanya kazi vivyo hivyo kwa makadirio na tarakimu za kuzungushwa, jambo linaloweka CV yako kuwa ya kweli, inayofuata sheria za ulinzi wa data na bado kushawishi wasimamizi wa programu."
+        ],
+        "countryNote": [
+          "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+          "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+        ],
+        "suits": [
+          "Maafisa programu, miradi na uwandani katika NGO na CBO",
+          "Nafasi za ufuatiliaji na tathmini na ripoti kwa wafadhili",
+          "Wahamasishaji wa jamii na wezeshaji wa mafunzo"
+        ],
+        "tips": [
+          "Taja wafadhili na mifumo uliyoripoti chini yake, pale usiri unaporuhusu.",
+          "Weka namba za ufikiaji: kaya, vijiji, wanufaika, mafunzo uliyowezesha.",
+          "Orodhesha lugha na viwango vya uaminifu — nafasi za uwandani huzijaribu kwenye mahojiano.",
+          "Jumuisha msamiati wa ufuatiliaji na tathmini (viashiria, misingi, logframes) tu kama umeutumia.",
+          "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+        ],
+        "mistakes": [
+          "Kunakili CV ya kampuni inayoficha kazi za jamii na lugha.",
+          "Mistari isiyo wazi ya “nilifanya kazi na jamii” bila namba au mahali.",
+          "Kuorodhesha lugha ambazo huwezi kuzifanyia kazi kweli."
+        ],
+        "atsNotes": "Maandishi yanayofaa ATS ya safu wima moja; sehemu ya lugha ina vichwa vya kawaida ili mifumo iinasa.",
+        "roles": [
+          "Afisa programu",
+          "Afisa uwandani",
+          "Msaidizi wa ufuatiliaji na tathmini",
+          "Mhamasishaji wa jamii",
+          "Msaidizi wa mradi"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha NGO na Maendeleo",
+          "description": "Tengeneza CV ya sekta ya maendeleo yenye ufikiaji wa namba na lugha, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa NGO."
+            },
+            {
+              "name": "Weka namba za utekelezaji",
+              "text": "Ongeza kaya zilizofikiwa, ripoti zilizowasilishwa na tafiti zilizokamilika."
+            },
+            {
+              "name": "Orodhesha lugha",
+              "text": "Weka lugha na viwango vya uaminifu kwenye tabo ya ujuzi."
+            },
+            {
+              "name": "Pakua",
+              "text": "Ongeza mdhamini msimamizi, kisha pakua PDF kwa mifumo."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ug": {
+      "en": {
+        "name": "NGO & Development",
+        "title": "NGO & Development CV Template — Uganda",
+        "description": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section. Free PDF download for Uganda applications.",
+        "intro": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section.",
+        "overview": [
+          "The NGO template is built for development work: summary, experience, education, skills, languages and referees. Programme officers, field assistants and M&E staff are hired on evidence of delivery — households reached, reports submitted on time, surveys completed — so the experience section is structured for quantified project outcomes rather than job descriptions.",
+          "Languages get their own section because development employers in the region routinely screen for Kiswahili, English, French and local languages before shortlisting. The layout remains single-column, ATS-safe text on A4, suitable for UN and NGO recruitment portals as well as printed applications. Referees should include a supervisor who can confirm your field work and reporting.",
+          "Confidentiality matters in development work: name programmes and donors only where your contracts allow, and describe beneficiary data in aggregate. The template’s quantified bullets work just as well with ranges and rounded figures, which keeps your CV honest, compliant with data-protection rules and still convincing to programme managers."
+        ],
+        "countryNote": [
+          "Ugandan public-service applications go through the Public Service Commission and district service boards; referees with reachable phone numbers carry real weight. A4 and DD/MM/YYYY are standard, and a photo is optional unless the advert asks for one.",
+          "Kampala’s NGO and private sectors both skim quickly, so lead with the most relevant role and keep the CV to two pages. Attachments and internships count as experience for graduate schemes — list them with dates and tasks, not as a footnote."
+        ],
+        "suits": [
+          "Programme, project and field officers in NGOs and CBOs",
+          "Monitoring & evaluation and donor-reporting roles",
+          "Community mobilisers and training facilitators"
+        ],
+        "tips": [
+          "Name donors and frameworks you have reported under, where confidentiality allows.",
+          "Quantify reach: households, villages, beneficiaries, trainings facilitated.",
+          "List languages with honest levels — field roles test them in interviews.",
+          "Include M&E vocabulary (indicators, baselines, logframes) only if you have used it.",
+          "For PSC forms, mirror the exact job title and reference number from the advert on your CV header."
+        ],
+        "mistakes": [
+          "Copying a corporate CV that hides community work and languages.",
+          "Vague “worked with communities” bullets with no numbers or places.",
+          "Listing languages you cannot actually work in."
+        ],
+        "atsNotes": "ATS-friendly single-column text; the languages section uses standard headings so portals capture it.",
+        "roles": [
+          "Programme officer",
+          "Field officer",
+          "M&E assistant",
+          "Community mobiliser",
+          "Project assistant"
+        ],
+        "howTo": {
+          "name": "How to use the NGO & Development template",
+          "description": "Build a development-sector CV with quantified reach and languages, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the NGO sample."
+            },
+            {
+              "name": "Quantify delivery",
+              "text": "Add households reached, reports submitted and surveys completed."
+            },
+            {
+              "name": "List languages",
+              "text": "Enter languages with honest levels in the skills tab."
+            },
+            {
+              "name": "Download",
+              "text": "Add a supervisor referee, then download the PDF for portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "NGO na Maendeleo",
+        "title": "Kiolezo cha CV — NGO na Maendeleo (Uganda)",
+        "description": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha. Pakua PDF bure kwa maombi ya Uganda.",
+        "intro": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha.",
+        "overview": [
+          "Kiolezo cha NGO kimejengwa kwa kazi za maendeleo: muhtasari, uzoefu, elimu, ujuzi, lugha na wadhamini. Maafisa programu, wasaidizi wa uwandani na wafanyakazi wa ufuatiliaji na tathmini huajiriwa kwa ushahidi wa utekelezaji — kaya zilizofikiwa, ripoti zilizowasilishwa kwa wakati, tafiti zilizokamilika — hivyo sehemu ya uzoefu imepangwa kwa matokeo ya miradi yenye namba badala ya maelezo ya kazi.",
+          "Lugha zina sehemu yake kwa sababu waajiri wa maendeleo katika ukanda huwa wanachuja Kiswahili, Kiingereza, Kifaransa na lugha za kienyeji kabla ya kuorodhesha. Muundo unabaki maandishi salama kwa ATS ya safu wima moja kwenye A4, inayofaa kwa mifumo ya ajira ya UN na NGO pamoja na maombi yaliyochapishwa. Wadhamini wajumuishe msimamizi anayeweza kuthibitisha kazi yako ya uwandani na ripoti.",
+          "Usiri ni muhimu katika kazi za maendeleo: taja programu na wafadhili tu pale mikataba yako inaporuhusu, na eleza data ya wanufaika kwa jumla. Mistari yenye namba ya kiolezo hufanya kazi vivyo hivyo kwa makadirio na tarakimu za kuzungushwa, jambo linaloweka CV yako kuwa ya kweli, inayofuata sheria za ulinzi wa data na bado kushawishi wasimamizi wa programu."
+        ],
+        "countryNote": [
+          "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+          "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+        ],
+        "suits": [
+          "Maafisa programu, miradi na uwandani katika NGO na CBO",
+          "Nafasi za ufuatiliaji na tathmini na ripoti kwa wafadhili",
+          "Wahamasishaji wa jamii na wezeshaji wa mafunzo"
+        ],
+        "tips": [
+          "Taja wafadhili na mifumo uliyoripoti chini yake, pale usiri unaporuhusu.",
+          "Weka namba za ufikiaji: kaya, vijiji, wanufaika, mafunzo uliyowezesha.",
+          "Orodhesha lugha na viwango vya uaminifu — nafasi za uwandani huzijaribu kwenye mahojiano.",
+          "Jumuisha msamiati wa ufuatiliaji na tathmini (viashiria, misingi, logframes) tu kama umeutumia.",
+          "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+        ],
+        "mistakes": [
+          "Kunakili CV ya kampuni inayoficha kazi za jamii na lugha.",
+          "Mistari isiyo wazi ya “nilifanya kazi na jamii” bila namba au mahali.",
+          "Kuorodhesha lugha ambazo huwezi kuzifanyia kazi kweli."
+        ],
+        "atsNotes": "Maandishi yanayofaa ATS ya safu wima moja; sehemu ya lugha ina vichwa vya kawaida ili mifumo iinasa.",
+        "roles": [
+          "Afisa programu",
+          "Afisa uwandani",
+          "Msaidizi wa ufuatiliaji na tathmini",
+          "Mhamasishaji wa jamii",
+          "Msaidizi wa mradi"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha NGO na Maendeleo",
+          "description": "Tengeneza CV ya sekta ya maendeleo yenye ufikiaji wa namba na lugha, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa NGO."
+            },
+            {
+              "name": "Weka namba za utekelezaji",
+              "text": "Ongeza kaya zilizofikiwa, ripoti zilizowasilishwa na tafiti zilizokamilika."
+            },
+            {
+              "name": "Orodhesha lugha",
+              "text": "Weka lugha na viwango vya uaminifu kwenye tabo ya ujuzi."
+            },
+            {
+              "name": "Pakua",
+              "text": "Ongeza mdhamini msimamizi, kisha pakua PDF kwa mifumo."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "za": {
+      "en": {
+        "name": "NGO & Development",
+        "title": "NGO & Development CV Template — South Africa",
+        "description": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section. Free PDF download for South Africa applications.",
+        "intro": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section.",
+        "overview": [
+          "The NGO template is built for development work: summary, experience, education, skills, languages and referees. Programme officers, field assistants and M&E staff are hired on evidence of delivery — households reached, reports submitted on time, surveys completed — so the experience section is structured for quantified project outcomes rather than job descriptions.",
+          "Languages get their own section because development employers in the region routinely screen for Kiswahili, English, French and local languages before shortlisting. The layout remains single-column, ATS-safe text on A4, suitable for UN and NGO recruitment portals as well as printed applications. Referees should include a supervisor who can confirm your field work and reporting.",
+          "Confidentiality matters in development work: name programmes and donors only where your contracts allow, and describe beneficiary data in aggregate. The template’s quantified bullets work just as well with ranges and rounded figures, which keeps your CV honest, compliant with data-protection rules and still convincing to programme managers."
+        ],
+        "countryNote": [
+          "South African practice, shaped by the Employment Equity Act, discourages photos, date of birth, marital status and ID numbers on CVs — leave them out unless explicitly required. A4 is standard; dates may be DD/MM/YYYY or YYYY-MM-DD, but stay consistent. Referees are often listed as “available on request”.",
+          "Recruiters and ATS portals both expect clean, single-column documents with standard headings. Keep to two pages, quantify achievements, and use the paper size the advert implies. For roles targeting North America, switch the builder to US Letter."
+        ],
+        "suits": [
+          "Programme, project and field officers in NGOs and CBOs",
+          "Monitoring & evaluation and donor-reporting roles",
+          "Community mobilisers and training facilitators"
+        ],
+        "tips": [
+          "Name donors and frameworks you have reported under, where confidentiality allows.",
+          "Quantify reach: households, villages, beneficiaries, trainings facilitated.",
+          "List languages with honest levels — field roles test them in interviews.",
+          "Include M&E vocabulary (indicators, baselines, logframes) only if you have used it.",
+          "Omit personal details that could enable discrimination — use the space for skills and results instead."
+        ],
+        "mistakes": [
+          "Copying a corporate CV that hides community work and languages.",
+          "Vague “worked with communities” bullets with no numbers or places.",
+          "Listing languages you cannot actually work in."
+        ],
+        "atsNotes": "ATS-friendly single-column text; the languages section uses standard headings so portals capture it.",
+        "roles": [
+          "Programme officer",
+          "Field officer",
+          "M&E assistant",
+          "Community mobiliser",
+          "Project assistant"
+        ],
+        "howTo": {
+          "name": "How to use the NGO & Development template",
+          "description": "Build a development-sector CV with quantified reach and languages, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the NGO sample."
+            },
+            {
+              "name": "Quantify delivery",
+              "text": "Add households reached, reports submitted and surveys completed."
+            },
+            {
+              "name": "List languages",
+              "text": "Enter languages with honest levels in the skills tab."
+            },
+            {
+              "name": "Download",
+              "text": "Add a supervisor referee, then download the PDF for portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "za",
+  "locale": "en",
+  "title": "South Africa Reference Letter Generator (Employer, Teacher, Character & Study, Free PDF)",
+  "seoDescription": "Draft a South African reference or confirmation letter in English — employer, teacher, character and study references, POPIA-conscious, free PDF export.",
+  "intro": [
+    "South African selection panels treat a written reference as a verification document, not a courtesy. A useful letter sits on the referee's letterhead, carries the date in ISO format, names the recipient or states 'To Whom It May Concern', gives the candidate's exact job title and period of service, describes performance with evidence, and ends with a signature and contact details the panel can check. In line with the Employment Equity Act, keep photographs, dates of birth and marital status out of both the letter and the CV unless an employer specifically asks.",
+    "This generator prepares four letter types for local conventions: employer confirmation of service (the letter most often requested by departments, municipalities and banks), teacher or school testimonials, character references from community or faith leaders, and academic recommendations for NSFAS, university admission or SETA-linked study support. Name, role, organisation, duration, achievement and referee contact details fill the placeholders automatically.",
+    "Edit any line in the preview, choose a classic, modern or plain letterhead, and export a clean A4 PDF with selectable text for free — sized for departmental upload portals and email limits. DOCX export is Premium. Under POPIA, ask the referee's permission before sharing their personal details and make sure they personally review and sign the final letter; referees are often contacted to confirm both identity and dates of employment."
+  ],
+  "authorities": ["DPSA & national/provincial departments", "DBE & SGB schools", "SETA-accredited employers", "NSFAS & universities"],
+  "addressing": {
+    "salutationLabel": "TO:",
+    "salutationLabels": ["To Whom It May Concern:", "Attention:"],
+    "dateLabel": "Date:",
+    "dateFormat": "YYYY-MM-DD",
+    "greetingDefault": "To Whom It May Concern,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Nomsa E. Dlamini",
+    "refereeTitle": "Senior Operations Manager",
+    "refereeOrg": "Cape Town Logistics (Pty) Ltd",
+    "address": "Private Bag X12, Bellville, 7535",
+    "contact": "021 555 0142 · nomsa.dlamini@example.co.za",
+    "date": "",
+    "recipient": "The Selection Panel",
+    "recipientAddress": "Department of Public Works and Infrastructure\nPrivate Bag X89, Pretoria, 0001",
+    "greetingName": "Ms. Naidoo",
+    "candidateName": "Sipho M. Khumalo",
+    "role": "Warehouse Supervisor",
+    "company": "Cape Town Logistics (Pty) Ltd",
+    "relationship": "as his direct manager",
+    "duration": "five years (2021–2026)",
+    "achievement": "introduced a weekly stock-count routine that reduced variances from 4% to under 1%"
+  },
+  "ui": {
+    "headings": {
+      "type": "Choose the reference letter type",
+      "sender": "Referee details (person writing the letter)",
+      "recipient": "Recipient details",
+      "candidate": "Candidate details",
+      "preview": "Reference letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Referee's full name",
+      "refereeTitle": "Referee's position",
+      "refereeOrg": "Referee's organisation",
+      "address": "Company or institutional address",
+      "contact": "Telephone and email of referee",
+      "date": "Date (YYYY-MM-DD)",
+      "recipient": "To (panel, department or employer)",
+      "recipientAddress": "Department or company address",
+      "greetingName": "Recipient name or title (optional)",
+      "candidateName": "Candidate's full name",
+      "role": "Position held by the candidate",
+      "company": "Where they worked or studied",
+      "relationship": "How the referee knows the candidate",
+      "duration": "Period of service or acquaintance",
+      "achievement": "One specific, verifiable achievement"
+    },
+    "help": {
+      "editNote": "Edit the letter directly — your wording stays.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Name the institution giving or receiving this reference."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is Premium",
+      "upgradeBody": "PDF export is free for everyone. Premium adds watermark-free Word (DOCX) files.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Company letterhead (centred)",
+      "modern": "Modern",
+      "minimal": "Plain ATS"
+    },
+    "links": {
+      "templates": "South Africa CV templates",
+      "checker": "CV checker",
+      "jobs": "SA job listings",
+      "siblingTool": "Application letter tool"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Employer confirmation of service",
+      "subjectLines": [
+        "CONFIRMATION OF SERVICE – {{candidateName}}",
+        "LETTER OF REFERENCE: {{candidateName}}, {{role}} at {{company}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}} of {{refereeOrg}}, confirm that {{candidateName}} was employed by us for {{duration}} in the position of {{role}}.",
+        "This letter is issued at the request of {{candidateName}}, whom I managed {{relationship}} for {{duration}} at {{company}}."
+      ],
+      "bodyParagraphs": [
+        "Over this period, {{candidateName}} performed the duties of the post competently, met agreed performance standards and worked constructively with colleagues, supervisors and internal stakeholders.",
+        "A concrete example is the way {{candidateName}} {{achievement}}. The result was achieved through careful planning and consistent follow-through, and it benefited the wider team.",
+        "I recommend {{candidateName}} for a position of similar scope and responsibility. The employer is welcome to verify employment dates and duties with me at {{contact}}."
+      ],
+      "closings": [
+        "This confirmation is provided in good faith at the candidate's request.",
+        "Please contact me should you require any further information."
+      ],
+      "tips": [
+        "DPSA departments and municipalities check exact job title, dates and reference number — quote the advert reference in the subject if one is given.",
+        "Use the company letterhead, date in YYYY-MM-DD format and a landline or official email that will be answered during verification.",
+        "Be accurate about periods of service and reason for separation; South African panels often cross-check against payslips or the UIF record."
+      ]
+    },
+    "teacher": {
+      "label": "Teacher / school testimonial",
+      "subjectLines": [
+        "SCHOOL TESTIMONIAL – {{candidateName}}",
+        "LETTER OF RECOMMENDATION FOR {{candidateName}}"
+      ],
+      "openings": [
+        "As {{refereeTitle}} at {{refereeOrg}}, I write to recommend {{candidateName}}, who was a learner/member of staff here for {{duration}}.",
+        "I taught and assessed {{candidateName}} for {{duration}} {{relationship}} and can speak to both academic ability and conduct."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} showed discipline, respect for staff and peers and consistent effort in classwork, with particular commitment to {{role}}.",
+        "Outside formal lessons, {{candidateName}} {{achievement}}, demonstrating initiative and the ability to work with others toward a shared goal.",
+        "I endorse {{candidateName}} for further study, a learnership or a teaching post; they would be an asset to any institution. Verification may be directed to {{contact}}."
+      ],
+      "closings": [
+        "I issue this testimonial in good faith at the candidate's request.",
+        "Kindly contact me if the panel needs further detail."
+      ],
+      "tips": [
+        "Sign on official school letterhead and include the school's telephone number and EMIS or institutional reference where available.",
+        "For DBE and SGB teaching posts, mention subject specialisation and level alongside character.",
+        "Keep the letter factual and one page long; attach certified statements of results separately if required."
+      ]
+    },
+    "character": {
+      "label": "Character reference (community or faith leader)",
+      "subjectLines": [
+        "CHARACTER REFERENCE – {{candidateName}}",
+        "TESTIMONIAL OF GOOD CONDUCT: {{candidateName}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}} of {{refereeOrg}}, have known {{candidateName}} for {{duration}} and write this reference for {{company}}.",
+        "In my community role at {{refereeOrg}}, I have observed {{candidateName}}'s conduct over {{duration}} and can vouch for integrity and reliability."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} is honest, respectful and dependable, honours commitments and treats neighbours and colleagues fairly; I know of no conduct that would raise concern.",
+        "Within the community, {{candidateName}} {{achievement}}, showing responsibility and a calm, constructive approach to resolving difficulties.",
+        "I recommend {{candidateName}} for employment, study or a position of trust, and confirm that I can be reached through {{contact}} for verification."
+      ],
+      "closings": [
+        "Given under my hand, with respectful regards.",
+        "Please feel free to contact me to confirm this testimonial."
+      ],
+      "tips": [
+        "Choose someone independent of the family — a pastor, imam, ward councillor, school principal or respected professional.",
+        "State how long you have known the candidate and in what capacity; vague testimonials from acquaintances carry little weight.",
+        "Some employers require character references for roles involving children, vulnerable people or cash handling; keep a signed copy ready."
+      ]
+    },
+    "scholarship": {
+      "label": "Study / NSFAS & bursary recommendation",
+      "subjectLines": [
+        "LETTER OF RECOMMENDATION – {{candidateName}}",
+        "ACADEMIC REFERENCE: {{candidateName}} for {{company}}"
+      ],
+      "openings": [
+        "I confirm that {{candidateName}} studied under my supervision for {{duration}} as {{role}}, and I recommend the candidate for {{company}} funding.",
+        "As {{refereeTitle}} at {{refereeOrg}}, I know {{candidateName}} {{relationship}} and can attest to academic potential and sustained effort."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} works methodically, writes clearly and stays committed to assignments even under pressure — the profile of a student likely to complete a demanding programme.",
+        "The candidate {{achievement}}, demonstrating initiative despite limited resources.",
+        "I support this application wholeheartedly. With financial support, {{candidateName}} is well organised and motivated enough to finish on time and contribute to the field and community afterwards."
+      ],
+      "closings": [
+        "I am happy to expand on this recommendation via {{contact}}.",
+        "Thank you for considering the candidate's funding application."
+      ],
+      "tips": [
+        "Quote the exact NSFAS, university or bursary scheme and the year of study in the subject line.",
+        "For NSFAS and similar need-based funds, address both academic merit and financial circumstances honestly and briefly.",
+        "Include an institutional email and title; funding committees often verify recommendations before awarding a grant."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "What is the standard format for a South African reference letter?",
+      "a": "One page on the referee's letterhead: date (YYYY-MM-DD), 'TO:' or 'To Whom It May Concern', subject naming the candidate, exact role and period of service, a concrete example of performance or conduct, then signature, designation and verifiable contact details."
+    },
+    {
+      "q": "Should I include a photo, ID number or marital status?",
+      "a": "No photos, dates of birth or marital status — these are generally discouraged under Employment Equity practice. A referee may include their own professional details and contact information; only give a candidate's ID number if the specific form explicitly requires it."
+    },
+    {
+      "q": "Who may sign a reference letter in South Africa?",
+      "a": "A former manager, teacher, community or faith leader who knows the candidate directly. The referee must personally review and sign the letter. Under POPIA, get their consent before sharing their contact details with a prospective employer."
+    },
+    {
+      "q": "Do employers call the referee to verify the letter?",
+      "a": "Frequently yes, particularly for public-service posts, banks and roles handling money or sensitive data. Give a working telephone number or official email and warn the referee in advance."
+    },
+    {
+      "q": "Can I export the letter as a PDF or Word document?",
+      "a": "Yes. 'Download PDF (free)' creates a real-text A4 PDF suitable for upload to departmental portals or printing for signature. Editable, watermark-free DOCX export is a Premium feature."
+    }
+  ]
+}

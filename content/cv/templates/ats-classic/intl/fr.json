@@ -1,0 +1,72 @@
+{
+  "name": "ATS Classique",
+  "title": "Modèle de CV ATS Classique — International",
+  "description": "Un CV sobre, en une colonne, conçu pour les systèmes ATS : texte réel, une police, des titres standards et des dates nettes. Téléchargement PDF gratuit pour les candidatures : International.",
+  "intro": "Un CV sobre, en une seule colonne, conçu pour passer les systèmes de suivi des candidatures tout en restant agréable à lire.",
+  "overview": [
+    "Le modèle ATS Classique garde tout sur une colonne avec des titres standards : profil professionnel, expérience, formation, compétences, certifications et références. Ni tableaux, ni zones de texte, ni icônes ou graphismes susceptibles de perturber les logiciels d’analyse : chaque mot est du texte réel et sélectionnable. Quand un portail d’emploi extrait votre CV en champs, cette mise en page survit intacte.",
+    "Le design est volontairement discret : une seule famille de police, des titres sombres avec un filet fin et des dates alignées à droite. Cette sobriété est un atout. Les recruteurs qui parcourent des dizaines de candidatures trouvent votre poste, votre employeur et vos dates en quelques secondes, et le même fichier s’imprime proprement en A4 ou US Letter. Utilisez-le dès que l’annonce mentionne un système de candidature en ligne."
+  ],
+  "countryNote": [
+    "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+    "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+  ],
+  "suits": [
+    "Les candidats qui déposent leur CV sur des portails d’emploi",
+    "Les postes d’administration, de service client et de bureau",
+    "Toute personne à qui l’on demande un CV « compatible ATS »"
+  ],
+  "tips": [
+    "Reprenez les mots-clés exacts de l’offre dans vos compétences et votre profil, uniquement quand ils sont vrais.",
+    "Commencez chaque ligne d’expérience par un verbe et ajoutez un chiffre : élèves enseignés, tickets résolus, montants gérés.",
+    "Gardez un seul format de date (MM/AAAA) partout pour que logiciels et lecteurs voient la même chronologie.",
+    "Exportez en PDF depuis le créateur plutôt qu’une capture d’écran ; le texte doit rester sélectionnable.",
+    "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+  ],
+  "mistakes": [
+    "Ajouter une photo, un logo ou un tableau décoratif qui casse l’ordre de lecture du logiciel.",
+    "Utiliser deux colonnes « pour faire moderne » quand l’annonce demande un CV compatible ATS.",
+    "Écrire seulement des missions (« responsable du classement ») au lieu de résultats (« temps de recherche réduit de moitié »)."
+  ],
+  "atsNotes": "Entièrement compatible ATS : une colonne, texte réel, une police, titres standards, aucun graphisme. Les compétences s’impriment en une seule liste pour que l’ordre d’analyse suive l’ordre de lecture.",
+  "roles": [
+    "Général",
+    "Administration",
+    "Service client",
+    "Support de bureau",
+    "Saisie de données"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle ATS Classique",
+    "description": "Créez un CV compatible ATS en quatre étapes et téléchargez-le en PDF.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour ouvrir le créateur de CV avec un exemple modifiable."
+      },
+      {
+        "name": "Remplacez l’exemple",
+        "text": "Parcourez les onglets et remplacez chaque champ d’exemple par vos propres informations."
+      },
+      {
+        "name": "Adaptez à l’offre",
+        "text": "Ajustez votre profil et vos compétences pour reprendre les mots-clés de l’annonce."
+      },
+      {
+        "name": "Téléchargez et déposez",
+        "text": "Téléchargez le PDF et déposez-le sur le portail avec un nom de fichier simple."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

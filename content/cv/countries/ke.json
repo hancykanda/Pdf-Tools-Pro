@@ -1,0 +1,42 @@
+{
+  "code": "ke",
+  "name": "Kenya",
+  "letterNotes": [
+    "Open with 'RE: APPLICATION FOR THE POST OF …' and quote the job reference number from the advert.",
+    "Teaching applications must quote the TSC number on the letter and on the CV.",
+    "Use 'Dear Sir/Madam,' when the panel is unnamed and 'Yours faithfully,' as the close; use 'Yours sincerely,' when you address a named officer.",
+    "Use DD/MM/YYYY dates and attach copies of KCSE, degree and professional certificates in the order the advert lists them."
+  ],
+  "cvNotes": [
+    "Teachers should show their TSC number, registration status and KCSE grade near the top of the CV.",
+    "Public-service applications often ask for a national ID number and a KRA PIN; include them only when the form asks.",
+    "A photo is optional on most applications; add one only when requested.",
+    "Keep referees to two or three people with current contact details, and ask their permission first."
+  ],
+  "portal": {
+    "name": "TSC and PSC online portals",
+    "urlHint": "Use the TSC or PSC portal named in the advert; do not rely on third-party copies of the form.",
+    "uploadNote": "Many portals accept PDFs up to about 2 MB. Scan certificates in greyscale at moderate resolution to stay under the limit."
+  },
+  "authorities": [
+    "Teachers Service Commission (TSC)",
+    "Public Service Commission (PSC)",
+    "County Public Service Boards"
+  ],
+  "phrases": {
+    "en": [
+      "CV teacher Kenya TSC",
+      "CV sample for teacher Kenya",
+      "reference letter for teacher Kenya",
+      "CV format Kenya",
+      "interview questions teacher Kenya TSC",
+      "passport photo size Kenya"
+    ],
+    "sw": [
+      "barua ya maombi ya kazi Kenya",
+      "wasifu wa mwalimu TSC",
+      "maswali ya mahojiano TSC",
+      "barua ya uthibitisho wa kazi"
+    ]
+  }
+}

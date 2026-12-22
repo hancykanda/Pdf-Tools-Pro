@@ -1,0 +1,72 @@
+{
+  "name": "ATS Classic",
+  "title": "Kiolezo cha CV — ATS Classic (Tanzania)",
+  "description": "CV ya safu wima moja iliyojengwa kwa mifumo ya ATS: maandishi halisi, fonti moja, vichwa vya kawaida na tarehe safi. Pakua PDF bure kwa maombi ya Tanzania.",
+  "intro": "CV safi ya safu wima moja iliyojengwa kupita mifumo ya ufuatiliaji wa maombi (ATS) na bado kusomeka vizuri kwa waajiri.",
+  "overview": [
+    "Kiolezo cha ATS Classic huweka kila kitu katika safu wima moja na vichwa vya kawaida: Muhtasari wa Kitaaluma, Uzoefu wa Kazi, Elimu, Ujuzi Muhimu, Vyeti na Wadhamini. Hakuna jedwali, visanduku vya maandishi, aikoni au picha za mapambo zinazoweza kuchanganya programu za uchanganuzi, na kila neno ni maandishi halisi yanayoweza kuchaguliwa. Mfumo wa ajira unapochukua CV yako kuwa sehemu, muundo huu hubaki sawa.",
+    "Muundo umekusudiwa kuwa mtulivu: familia moja ya fonti, vichwa vyeusi na mstari mwembamba, na tarehe zilizopangwa upande wa kulia. Utulivu huo ni faida. Waajiri wanaopitia maombi mengi wanaweza kupata cheo chako, mwajiri na tarehe kwa sekunde chache, na faili hiyo hiyo huchapishwa vizuri kwenye A4 au US Letter bila kubadilika. Itumie wakati wowote tangazo la kazi linapotaja mfumo wa maombi wa mtandaoni."
+  ],
+  "countryNote": [
+    "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+    "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+  ],
+  "suits": [
+    "Waombaji wanaopakia CV kwenye mifumo ya ajira na tovuti za kampuni",
+    "Nafasi za utawala, huduma kwa wateja na ofisi kwa ujumla",
+    "Mtu yeyote anayeombwa CV “inayofaa ATS” au “inayosomeka na mashine”"
+  ],
+  "tips": [
+    "Tumia maneno kamili ya tangazo la kazi katika ujuzi na muhtasari wako, lakini pale yalipo ya kweli tu.",
+    "Anza kila mstari wa uzoefu kwa kitenzi na ongeza namba uwezapo: wanafunzi uliofundisha, tiketi zilizotatuliwa, fedha ulizoshughulikia.",
+    "Weka tarehe katika muundo mmoja (MM/YYYY) kote ili programu na wasomaji waone ratiba moja.",
+    "Pakua PDF kutoka kwa mtengenezaji badala ya kuchapa picha ya skrini; maandishi lazima yaweze kuchaguliwa.",
+    "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+  ],
+  "mistakes": [
+    "Kuongeza picha, nembo au jedwali la mapambo linalovuruga mpangilio wa usomaji wa programu.",
+    "Kutumia safu wima mbili au upande wa pembeni “kuonekana wa kisasa” wakati tangazo linaomba ATS.",
+    "Kuandika majukumu tu (“nilikuwa na jukumu la faili”) badala ya matokeo (“nilipunguza muda wa kutafuta kwa nusu”)."
+  ],
+  "atsNotes": "Inafaa ATS kikamilifu: safu wima moja, maandishi halisi, familia moja ya fonti, vichwa vya kawaida na hakuna picha za mapambo. Ujuzi huchapishwa kama orodha moja ili mpangilio wa uchanganuzi ufanane na usomaji.",
+  "roles": [
+    "Kwa ujumla",
+    "Utawala",
+    "Huduma kwa wateja",
+    "Msaada wa ofisi",
+    "Uingizaji data"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha ATS Classic",
+    "description": "Tengeneza CV salama kwa ATS kwa hatua nne na uipakue kama PDF.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kufungua mtengenezaji wa CV na mfano unaoweza kuhaririwa."
+      },
+      {
+        "name": "Badilisha mfano",
+        "text": "Pitia tabo zote na ubadilishe kila sehemu ya mfano na taarifa zako mwenyewe."
+      },
+      {
+        "name": "Linganisha na tangazo",
+        "text": "Rekebisha muhtasari na ujuzi wako kuakisi maneno muhimu ya tangazo la kazi."
+      },
+      {
+        "name": "Pakua na upakie",
+        "text": "Pakua PDF na uipakie kwenye mfumo wa ajira kwa jina rahisi la faili."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

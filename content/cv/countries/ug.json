@@ -1,0 +1,41 @@
+{
+  "code": "ug",
+  "name": "Uganda",
+  "letterNotes": [
+    "Open with 'RE: APPLICATION FOR THE POST OF …' and quote the post title and reference number from the advert.",
+    "Government posts are advertised through the Public Service Commission and local-government notices; address the letter to the appointing authority named in the advert.",
+    "Close with 'Yours faithfully,' for an unnamed panel and 'Yours sincerely,' when you know the recipient's name.",
+    "Use DD/MM/YYYY dates. List your phone number and email at the top."
+  ],
+  "cvNotes": [
+    "Put your academic and professional qualifications in reverse chronological order, with the awarding body and year.",
+    "Include nationality. Add a national ID number only when the form asks for it.",
+    "A photo is optional on most applications.",
+    "Give referees' full names, positions and contact details; a reference from a former supervisor carries the most weight."
+  ],
+  "portal": {
+    "name": "PSC and employer portals",
+    "urlHint": "Apply through the portal or email address named in the advert and keep the confirmation.",
+    "uploadNote": "Keep files as text-searchable PDFs under about 2 MB. Confirm the current rules on the portal."
+  },
+  "authorities": [
+    "Public Service Commission (PSC)",
+    "District Service Commission",
+    "Local government district recruitment (district service boards)"
+  ],
+  "phrases": {
+    "en": [
+      "CV format Uganda",
+      "CV sample Uganda",
+      "application letter Uganda",
+      "reference letter Uganda",
+      "interview questions Uganda",
+      "passport photo size Uganda"
+    ],
+    "sw": [
+      "barua ya maombi ya kazi Uganda",
+      "mfano wa CV Uganda",
+      "barua ya uthibitisho Uganda"
+    ]
+  }
+}

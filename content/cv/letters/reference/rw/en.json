@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "rw",
+  "locale": "en",
+  "title": "Reference Letter Generator – Rwanda",
+  "seoDescription": "Write a Rwanda-standard reference or confirmation letter in English: employer attestations, school testimonials, good-conduct and scholarship recommendations, free PDF.",
+  "intro": [
+    "Rwandan applications move on documents. An employer's confirmation of employment, a school testimonial, a letter of good conduct from a local authority or an academic recommendation for a scholarship must each sit on official letterhead, carry the date, name the candidate and position, state the exact period, and leave a phone line the verifier can actually reach. Undated or unsigned letters are routinely rejected at service desks.",
+    "This tool drafts four letter types in formal English: employer/service confirmation (the classic 'TO WHOM IT MAY CONCERN' attestation), teacher or head-teacher testimonial, character/good-conduct reference from a community or faith leader, and academic recommendation supporting a bursary or admission file. Candidate name, role, duration, achievement and contact details are placed automatically.",
+    "Edit anything in the preview, then download a single-page A4 PDF with real selectable text at no cost — print it for the referee's signature and stamp, or upload it to an application portal. DOCX (Word) is Premium. One rule never to break: only the referee signs. Use this tool to prepare the draft, then have your former supervisor, director or priest review, personalise and sign it on their own letterhead."
+  ],
+  "authorities": ["District & sector offices", "Schools & REB", "Churches, mosques & cooperatives", "Universities & sponsors"],
+  "addressing": {
+    "salutationLabel": "TO:",
+    "salutationLabels": ["ATTENTION:", "TO WHOM IT MAY CONCERN"],
+    "dateLabel": "",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "To Whom It May Concern,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Jean Bosco Habimana",
+    "refereeTitle": "Human Resources Director",
+    "refereeOrg": "Ineza Distribution Ltd",
+    "address": "P.O. Box 215, Kimironko, Kigali",
+    "contact": "078 234 5678 · hr@ineza-distribution.rw",
+    "date": "",
+    "recipient": "The Human Resources Manager",
+    "recipientAddress": "Horizon Services Ltd\nP.O. Box 1234, Kigali",
+    "greetingName": "HR Manager",
+    "candidateName": "Alice Mukamana",
+    "role": "Senior Accountant",
+    "company": "Ineza Distribution Ltd",
+    "relationship": "as her direct supervisor",
+    "duration": "five years (2021–2026)",
+    "achievement": "redesigned the monthly close, cutting it from ten days to four"
+  },
+  "ui": {
+    "headings": {
+      "type": "Reference letter type",
+      "sender": "Referee details",
+      "recipient": "Recipient details",
+      "candidate": "Candidate details",
+      "preview": "Reference letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps"
+    },
+    "fields": {
+      "fullName": "Referee's full name",
+      "refereeTitle": "Referee's title/position",
+      "refereeOrg": "Referee's institution",
+      "address": "Institution postal address",
+      "contact": "Referee's phone and email",
+      "date": "Date",
+      "recipient": "To (recipient)",
+      "recipientAddress": "Recipient address",
+      "greetingName": "Recipient name or title (optional)",
+      "candidateName": "Candidate's full name",
+      "role": "Role held by the candidate",
+      "company": "Where they worked/studied",
+      "relationship": "How the referee knows the candidate",
+      "duration": "Length of acquaintance/service",
+      "achievement": "One specific, verifiable achievement"
+    },
+    "help": {
+      "editNote": "Rewrite anything in the preview — your edits stay.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Name the institution issuing or receiving the reference."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX export is Premium",
+      "upgradeBody": "PDF is free for everyone. Premium adds editable Word (DOCX) without watermark.",
+      "upgradeCta": "Upgrade to Premium"
+    },
+    "letterheads": {
+      "classic": "Institution (centred)",
+      "modern": "Modern",
+      "minimal": "Plain"
+    },
+    "links": {
+      "templates": "Rwanda CV templates",
+      "checker": "CV checker",
+      "jobs": "Rwanda job listings",
+      "siblingTool": "Application letter tool"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Employer confirmation / service letter",
+      "subjectLines": [
+        "CONFIRMATION OF EMPLOYMENT – {{candidateName}}",
+        "LETTER OF REFERENCE: {{candidateName}}, {{role}}, {{company}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}} of {{refereeOrg}}, confirm that {{candidateName}} was employed by us for {{duration}} in the position of {{role}}.",
+        "This letter responds to a reference request for {{candidateName}}, whom I supervised {{relationship}} for {{duration}} at {{company}}."
+      ],
+      "bodyParagraphs": [
+        "Throughout the period {{candidateName}} discharged duties with honesty, rigour and teamwork, meeting deadlines and following institutional procedures without prompting.",
+        "In particular, {{achievement}}. Under pressure {{candidateName}} stayed professional, discreet with confidential matters and self-directed in daily work.",
+        "I recommend {{candidateName}} unreservedly for any comparable position; the organisation that hires them gains a dependable colleague. Verification may be directed to {{contact}}."
+      ],
+      "closings": [
+        "This confirmation is issued upon the candidate's request to serve for whatever lawful purpose.",
+        "Please accept my respectful regards."
+      ],
+      "tips": [
+        "State exact start and end months; the HR desk reconciles the letter with RSS/CNSS contributions.",
+        "Rwandan employers keep stamped letters on file — print the final PDF for signature and seal.",
+        "If the company closed, the signatory should identify their former role and contact route."
+      ]
+    },
+    "teacher": {
+      "label": "Teacher / head teacher testimonial",
+      "subjectLines": [
+        "TESTIMONIAL – {{candidateName}}",
+        "LETTER OF RECOMMENDATION: {{candidateName}}"
+      ],
+      "openings": [
+        "As {{refereeTitle}} of {{refereeOrg}}, I write to recommend {{candidateName}}, who was our learner/teacher for {{duration}}.",
+        "I taught {{candidateName}} {{relationship}} for {{duration}} and can attest to exemplary conduct and academic diligence."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} showed discipline, respect for staff and peers, and sustained effort — especially in {{role}}, where the interest ran deepest.",
+        "Outside the classroom, {{candidateName}} delivered {{achievement}}, demonstrating responsibility and initiative.",
+        "I recommend them fully for admission, internship or employment; they will honour any institution that accepts them."
+      ],
+      "closings": [
+        "I give this testimonial in good faith to support the candidate's application.",
+        "Further information is available through {{contact}}."
+      ],
+      "tips": [
+        "The head teacher signs, dates and stamps; unstamped school letters lose value in Rwanda.",
+        "For scholarship files, blend academic performance and character in one letter.",
+        "Note working languages (Kinyarwanda, English, French) — a real hiring filter here."
+      ]
+    },
+    "character": {
+      "label": "Good-conduct / character reference",
+      "subjectLines": [
+        "LETTER OF GOOD CONDUCT – {{candidateName}}",
+        "CHARACTER REFERENCE: {{candidateName}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}}, have known {{candidateName}} for {{duration}} and issue this reference for {{company}}.",
+        "In my capacity at {{refereeOrg}}, I have observed {{candidateName}}'s conduct for {{duration}} and vouch for their integrity."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} is known in the neighbourhood for honesty, courtesy and reliability; I have never heard of dishonest or violent conduct.",
+        "Within the community {{candidateName}} contributed through {{achievement}}, keeping commitments and seeking peaceful solutions to disputes.",
+        "I attest that {{candidateName}} deserves trust for employment, admission or licensing, and recommend them without hesitation."
+      ],
+      "closings": [
+        "Issued to serve and avail for all lawful purposes, with respectful regards.",
+        "For verification contact {{contact}}."
+      ],
+      "tips": [
+        "Have the sector/cell authority or a faith leader sign — family references carry no weight.",
+        "Visa, licence and public-service files pair this letter with the criminal record check from the Ministry of Justice — it supports, never replaces.",
+        "Include the candidate's national ID number where the receiving office requires it."
+      ]
+    },
+    "scholarship": {
+      "label": "Academic recommendation / scholarship",
+      "subjectLines": [
+        "LETTER OF RECOMMENDATION – {{candidateName}}",
+        "ACADEMIC REFERENCE: {{candidateName}} FOR {{company}}"
+      ],
+      "openings": [
+        "I confirm that {{candidateName}} studied under my supervision for {{duration}} in {{role}}, and recommend them for the {{company}} scholarship.",
+        "As {{refereeTitle}} at {{refereeOrg}}, I have known {{candidateName}} {{relationship}} and certify their academic strength."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} pairs intellectual curiosity with persistence, writes precisely and finishes what they start — the mark of a capable postgraduate.",
+        "They accomplished {{achievement}} with limited resources; funding would unlock their full potential.",
+        "I support this application without reservation; their discipline assures timely completion of the programme."
+      ],
+      "closings": [
+        "I am glad to add detail through {{contact}}.",
+        "Please admit this recommendation to the candidate's file."
+      ],
+      "tips": [
+        "Use institutional titles and emails — committees verify them.",
+        "Tie the programme to Rwanda's skills needs or Vision 2050 in one sentence.",
+        "Name the exact scholarship and intake year in the subject line."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "What does a Rwandan reference letter include?",
+      "a": "The referee's letterhead and institution, the date, a 'TO WHOM IT MAY CONCERN' or attention line, a subject naming the candidate, paragraphs confirming role, exact period, conduct and one verifiable achievement, then signature, stamp and contact details. One A4 page."
+    },
+    {
+      "q": "Who signs the letter?",
+      "a": "Only the referee — your former supervisor, head teacher, sector authority or lecturer. Prepare the draft here, but the person recommending must personally review, edit if needed, sign and stamp it. Signing for someone else is forgery."
+    },
+    {
+      "q": "Does a good-conduct letter replace the police certificate?",
+      "a": "No. The criminal record check comes from the Ministry of Justice (Irembo/Omni-Service). The character letter adds human testimony from a known local figure — dossiers often require both."
+    },
+    {
+      "q": "Is a stamp required?",
+      "a": "For employer and school letters it is strongly expected. Without one, insist on official letterhead, a wet signature, the date and a phone line the verifier will reach."
+    },
+    {
+      "q": "Can I download the letter as PDF?",
+      "a": "Yes — 'Download PDF (free)' creates a real-text A4 page ready to print for signing or upload to a portal. Premium removes the watermark and adds DOCX."
+    }
+  ]
+}

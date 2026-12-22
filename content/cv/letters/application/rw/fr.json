@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "rw",
+  "locale": "fr",
+  "title": "Générateur de Lettre de Motivation – Rwanda (PDF gratuit)",
+  "seoDescription": "Rédigez une lettre de motivation rwandaise en français : mention « À l'attention de », références MIFOTRA/REB, formules de politesse adaptées, export PDF gratuit.",
+  "intro": [
+    "Au Rwanda, une candidature se lit comme un document officiel. Les recruteurs de la MIFOTRA, des ministères, des districts et des écoles attendent l'en-tête avec vos coordonnées, la date (« Kigali, le ... »), la mention « À l'attention de », un objet citant la référence de l'avis et une formule de politesse complète en clôture. Un courriel collé dans le corps du message, sans structure, est souvent écarté.",
+    "Cet outil rédige cette lettre en français pour le poste visé : concours et emplois publics (MIFOTRA), enseignement (REB, écoles agréées), banques et microfinance (BNR, SACCO), ONG, conduite et logistique, stages (industrial attachment), bourses et programmes pour jeunes diplômés, ou candidatures spontanées dans le privé. Vos nom, poste, référence, années d'expérience et compétences sont insérés automatiquement.",
+    "L'aperçu reste entièrement modifiable : reformulez chaque phrase, choisissez un en-tête classique, moderne ou sobre, puis téléchargez un PDF A4 au texte réel — gratuit et conforme aux limites des portails de dépôt. L'export Word (DOCX) est réservé aux comptes Premium. Côté CV, les employeurs rwandais apprécient souvent la photo, la langue de travail (français/anglais/kinyarwanda) et trois références ; la lettre accompagne le CV, elle ne le remplace pas."
+  ],
+  "authorities": ["MIFOTRA (Fonction Publique)", "MINUB/REB", "Collectivités Territoriales & Districts", "BNR"],
+  "addressing": {
+    "salutationLabel": "À l'attention de :",
+    "salutationLabels": ["Attention :", "À Monsieur/Madame"],
+    "dateLabel": "Kigali, le",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Madame, Monsieur,",
+    "greetingNamed": "{{greetingName}},",
+    "signatureLabel": ""
+  },
+  "samples": {
+    "fullName": "MUKAMANA Alice",
+    "address": "BP 1234, Nyamirambo, Kigali",
+    "phone": "078 123 4567",
+    "email": "alice.mukamana@example.rw",
+    "recipient": "Monsieur le Ministre de la Fonction Publique et du Travail",
+    "recipientAddress": "MIFOTRA\nBP 404, Kigali",
+    "authority": "MIFOTRA",
+    "greetingName": "Monsieur le Ministre",
+    "jobTitle": "Chargé de l'administration des ressources humaines",
+    "refNumber": "MIFOTRA/2026/045",
+    "experience": "5",
+    "skills": "gestion du personnel, paie, reporting et maîtrise du français et de l'anglais"
+  },
+  "ui": {
+    "headings": {
+      "type": "Type de poste visé",
+      "sender": "Vos coordonnées",
+      "recipient": "Destinataire",
+      "job": "Détails du poste",
+      "preview": "Votre lettre (modifiable)",
+      "letterhead": "Style d'en-tête",
+      "accent": "Couleur d'accent",
+      "tips": "Conseils pour ce type de lettre",
+      "faq": "Questions fréquentes",
+      "related": "Étapes suivantes pour votre candidature"
+    },
+    "fields": {
+      "fullName": "Nom complet (tel que sur le CV et la carte d'identité)",
+      "address": "Adresse postale",
+      "phone": "Téléphone",
+      "email": "E-mail",
+      "date": "Date de la lettre",
+      "recipient": "Titre du destinataire (mention « À l'attention de »)",
+      "recipientAddress": "Institution et adresse postale",
+      "authority": "Autorité ou organisme recruteur",
+      "greetingName": "Nom ou titre du destinataire (facultatif)",
+      "jobTitle": "Poste visé",
+      "refNumber": "Référence de l'avis de recrutement",
+      "experience": "Années d'expérience",
+      "skills": "Compétences clés (séparées par des virgules)"
+    },
+    "help": {
+      "editNote": "Vous pouvez réécrire n'importe quelle phrase dans l'aperçu ; vos modifications sont conservées.",
+      "staleNote": "Vous avez modifié la lettre. Les derniers changements du formulaire ne sont pas appliqués automatiquement.",
+      "regenerate": "Régénérer depuis le modèle",
+      "keepEdits": "Garder mes modifications",
+      "variant": "Autre version",
+      "authorityHint": "Choisissez ou saisissez l'organisme : MIFOTRA, REB, district, entreprise…"
+    },
+    "buttons": {
+      "copy": "Copier le texte",
+      "print": "Imprimer",
+      "pdf": "Télécharger PDF (gratuit)",
+      "docx": "Télécharger DOCX",
+      "copied": "Copié !",
+      "pdfBusy": "Création du PDF…",
+      "docxBusy": "Création du DOCX…",
+      "failed": "Une erreur est survenue. Veuillez réessayer."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "L'export DOCX est réservé aux comptes Premium",
+      "upgradeBody": "Le PDF est gratuit pour tous. Passez à Premium pour télécharger votre lettre en Word (DOCX) modifiable, sans filigrane.",
+      "upgradeCta": "Passer à Premium"
+    },
+    "letterheads": {
+      "classic": "Classique (centré)",
+      "modern": "Moderne",
+      "minimal": "Sobre (ATS)"
+    },
+    "links": {
+      "templates": "Modèles de CV Rwanda",
+      "checker": "Vérificateur de CV",
+      "jobs": "Offres d'emploi au Rwanda",
+      "siblingTool": "Outil de lettre de recommandation"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Fonction publique (MIFOTRA, ministères, districts)",
+      "subjectLines": [
+        "Objet : Candidature au poste de {{jobTitle}} (Réf. {{refNumber}})",
+        "Objet : Candidature à l'emploi de {{jobTitle}} au sein de {{authority}}"
+      ],
+      "openings": [
+        "Suite à l'avis de recrutement n° {{refNumber}} publié par {{authority}}, j'ai l'honneur de soumettre ma candidature au poste de {{jobTitle}}. Je remplis les conditions d'études, d'expérience et d'intégrité prévues par l'avis.",
+        "J'ai l'honneur de candidater à l'emploi de {{jobTitle}}. Fort de {{experience}} années d'expérience dans {{skills}}, je pense pouvoir répondre efficacement aux exigences de ce poste."
+      ],
+      "bodyParagraphs": [
+        "Au cours de ma carrière de {{experience}} années dans l'administration et le secteur privé, j'ai assuré des tâches de {{skills}} avec rigueur, dans le respect du Code de conduite des agents publics et des valeurs du service public.",
+        "Je maîtrise {{skills}}, les outils numériques de gestion et la rédaction administrative en français comme en anglais. Je respecte les délais, protège l'information et collabore loyalement avec mes collègues.",
+        "Vous trouverez ci-joint mon curriculum vitae, les copies certifiées de mes diplômes, ma carte d'identité nationale et les autres pièces exigées par l'avis. Je me tiens à votre disposition pour un entretien."
+      ],
+      "closings": [
+        "Dans l'attente d'une suite favorable, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+        "Je vous prie d'agréer l'expression de ma considération distinguée et ma gratitude pour l'examen de ma candidature."
+      ],
+      "tips": [
+        "Reportez la référence exacte de l'avis MIFOTRA dans l'objet : les dossiers sans référence sont souvent écartés du classement.",
+        "Adressez la lettre au titulaire réel : « Monsieur/Madame le Ministre », « Monsieur le Maire du District » ou « Monsieur le Directeur Général », jamais un titre inventé.",
+        "Joignez les copies certifiées (légalisées) plutôt que les originaux, et dressez la liste des pièces en fin de lettre."
+      ]
+    },
+    "teacher": {
+      "label": "Enseignement (REB, écoles publiques et privées)",
+      "subjectLines": [
+        "Objet : Candidature au poste d'enseignant de {{jobTitle}} (Réf. {{refNumber}})",
+        "Objet : Candidature pour enseigner {{jobTitle}} à {{company}}"
+      ],
+      "openings": [
+        "Suite à l'avis publié par {{authority}} (Réf. {{refNumber}}), je souhaite postuler au poste d'enseignant de {{jobTitle}} dans votre établissement. Je suis diplômé(e) en sciences de l'éducation et compte {{experience}} années d'expérience en classe.",
+        "J'ai l'honneur de candidater à l'emploi d'enseignant de {{jobTitle}} à {{company}}. Ma formation didactique et mes résultats aux examens nationaux constituent de solides garanties."
+      ],
+      "bodyParagraphs": [
+        "J'ai enseigné {{jobTitle}} pendant {{experience}} années conformément aux programmes nationaux (CBC), avec préparation de leçons, évaluation continue et suivi individualisé des apprenants.",
+        "Mes atouts : {{skills}}, gestion de classe fondée sur le respect, animation de clubs et collaboration avec les parents et la direction.",
+        "Je dispose des attestations d'enseignement et de casier judiciaire requises, et peux fournir trois références pouvant attester de mes qualités professionnelles et morales."
+      ],
+      "closings": [
+        "Dans l'attente d'une réponse favorable, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+        "Je me tiens à votre disposition pour une leçon d'essai ou un entretien."
+      ],
+      "tips": [
+        "Indiquez vos matières et niveaux exacts (ex. Mathématiques-Physique, S1–S6) : le recrutement scolaire se fait par combinaison de matières.",
+        "Pour les écoles agréées, montrez que vous connaissez le programme actuel et la langue d'enseignement (anglais/français).",
+        "Mentionnez toute formation REB/CTE suivie : elle fait la différence lors de la présélection."
+      ]
+    },
+    "bank": {
+      "label": "Banque et institutions financières",
+      "subjectLines": [
+        "Objet : Candidature au poste de {{jobTitle}} à {{company}}",
+        "Objet : Poste de {{jobTitle}} (Réf. {{refNumber}})"
+      ],
+      "openings": [
+        "Suite à votre annonce (Réf. {{refNumber}}), je souhaite postuler au poste de {{jobTitle}} à {{company}}. Je justifie de {{experience}} années dans la relation client, le crédit et la conformité aux normes de la BNR.",
+        "{{company}} est reconnue pour la qualité de ses services et le développement de son personnel. Mon parcours en {{skills}} me permet d'y contribuer immédiatement."
+      ],
+      "bodyParagraphs": [
+        "J'ai traité l'ouverture de comptes, la vérification KYC/AML, l'analyse des demandes de crédit et le reporting des exceptions, avec des audits sans observations majeures.",
+        "Je maîtrise les systèmes bancaires core banking et {{skills}}, et j'ai régulièrement atteint mes objectifs commerciaux dans le strict respect des contrôles internes.",
+        "Je joins mon CV, mes diplômes et attestations professionnelles, ainsi que les coordonnées de mes références. Je suis mobile sur tout le territoire."
+      ],
+      "closings": [
+        "Dans l'attente d'un entretien, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+        "Je vous remercie de l'attention portée à ma candidature."
+      ],
+      "tips": [
+        "Le régulateur (BNR) impose la conformité : citez vos formations AML/KYC si vous en avez.",
+        "Mentionnez les certifications CPA, CIS ou équivalent — elles pèsent lors de la présélection.",
+        "Utilisez l'intitulé exact du poste dans l'objet ; les fichiers RH sont triés par intitulé."
+      ]
+    },
+    "ngo": {
+      "label": "ONG et organisations de développement",
+      "subjectLines": [
+        "Objet : Candidature au poste de {{jobTitle}} – {{company}}",
+        "Objet : Manifestation d'intérêt : {{jobTitle}} chez {{company}}"
+      ],
+      "openings": [
+        "Je souhaite soumettre ma candidature au poste de {{jobTitle}} au sein de {{company}}. Mon parcours de {{experience}} années en gestion de projets, suivi-évaluation et coordination avec les autorités locales correspond aux tâches décrites dans l'avis.",
+        "Vos programmes dans ma zone d'expérience m'ont motivé(e) à candidater : je connais les attentes des bailleurs et le travail de terrain avec les secteurs et les districts."
+      ],
+      "bodyParagraphs": [
+        "J'ai accompagné des projets de la conception au reporting bailleurs (USAID, UE, Fonds mondial), dans le respect des budgets et des cadres de résultats.",
+        "J'apporte des compétences en {{skills}}, une rédaction fiable en français et en anglais, et une pratique du travail communautaire respectueuse des bénéficiaires.",
+        "Je connais les exigences de sauvegarde et de protection des données ; trois références professionnelles sont disponibles sur demande."
+      ],
+      "closings": [
+        "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+        "Disponible pour un entretien à votre convenance, je vous remercie pour votre considération."
+      ],
+      "tips": [
+        "Nommez un secteur ou district précis où {{company}} intervient — la connaissance du terrain rwandais est décisive.",
+        "Chiffrez un résultat de projet (ménages touchés, budget géré) : les ONG présélectionnent sur les indicateurs.",
+        "L'avis mentionne-t-il la sauvegarde de l'enfant ou la prévention de l'exploitation ? Mentionnez vos attestations."
+      ]
+    },
+    "driver": {
+      "label": "Conduite et logistique",
+      "subjectLines": [
+        "Objet : Candidature au poste de chauffeur {{jobTitle}} – {{company}}",
+        "Objet : Emploi de chauffeur (Réf. {{refNumber}})"
+      ],
+      "openings": [
+        "Je postule au poste de chauffeur {{jobTitle}} à {{company}}. Je possède un permis rwandais en cours de validité et {{experience}} années de conduite sans accident sur les réseaux urbains et interdistricts.",
+        "Votre annonce pour un chauffeur rigoureux correspond à mon profil : casier vierge, permis vérifié auprès de la RTDA et entretien soigné des véhicules."
+      ],
+      "bodyParagraphs": [
+        "J'ai conduit camions de fret, minibus de transport public et véhicules de service sur Kigali et les axes Ruhengeri, Gitarama et Rwamagana, dans le strict respect du code de la route.",
+        "Je réalise les vérifications quotidiennes, signale les pannes rapidement et tiens les carnets de bord et de carburant à jour.",
+        "Disponible pour des missions hors de Kigali, je joins copie du permis, extrait de casier et références."
+      ],
+      "closings": [
+        "Je reste à votre disposition pour une évaluation pratique de conduite.",
+        "Veuillez agréer, Madame, Monsieur, mes salutations distinguées."
+      ],
+      "tips": [
+        "Indiquez la catégorie du permis (A–F) et sa date d'expiration : les employeurs vérifient via la RTDA.",
+        "Précisez les types de véhicules conduits et les trajets longs connus (Kigali–Gisenyi, poste frontière de Gatuna).",
+        "Pour les ONG et chantiers, ajoutez tout certificat de premiers secours ou de conduite préventive."
+      ]
+    },
+    "internship": {
+      "label": "Stage professionnel (attachment)",
+      "subjectLines": [
+        "Objet : Demande de stage en {{jobTitle}} – {{company}}",
+        "Objet : Candidature pour un stage de {{jobTitle}}"
+      ],
+      "openings": [
+        "Étudiant(e)/diplômé(e) en {{jobTitle}}, je sollicite un stage auprès de {{company}} pour mettre mes connaissances en pratique et apprendre auprès de vos équipes.",
+        "J'ai l'honneur de demander un stage de trois à six mois dans votre département {{jobTitle}}, dans le cadre du programme national de stages des lauréats des universités."
+      ],
+      "bodyParagraphs": [
+        "Ma formation a porté sur {{skills}} ; un projet de fin de cycle et du bénévolat m'ont initié(e) au travail en équipe et au respect des délais.",
+        "Si ma candidature est retenue, je m'engage à exécuter les tâches confiées avec sérieux, ponctualité et discrétion, conformément au règlement du stage.",
+        "Je peux fournir une attestation de mon institution et une assurance valable pour la période demandée ; je suis disponible immédiatement."
+      ],
+      "closings": [
+        "Dans l'attente d'une suite favorable, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+        "Je vous remercie sincèrement pour cette chance de bâtir mon avenir professionnel."
+      ],
+      "tips": [
+        "Le programme de stages des lauréats passe par l'université et les districts — joignez l'attestation dès le dépôt.",
+        "Précisez la période exacte souhaitée (mois et dates) pour faciliter le calendrier d'accueil.",
+        "Un stage est une référence en puissance : demandez une attestation de fin de stage à la fin."
+      ]
+    },
+    "scholarship": {
+      "label": "Bourses et financement d'études",
+      "subjectLines": [
+        "Objet : Candidature à la bourse {{jobTitle}} – {{authority}}",
+        "Objet : Demande de financement pour des études en {{jobTitle}} ({{refNumber}})"
+      ],
+      "openings": [
+        "Je souhaite bénéficier du programme de bourses de {{authority}} pour poursuivre des études en {{jobTitle}} à la prochaine rentrée. Mes résultats sont solides et mes besoins financiers, réels.",
+        "Pour construire une carrière en {{jobTitle}}, je candidate à l'appui de {{authority}} dans un établissement reconnu, avec un plan clair de retour et de contribution au pays."
+      ],
+      "bodyParagraphs": [
+        "J'ai terminé mes études secondaires/universitaires avec d'excellentes notes en {{skills}} et, si je suis retenu(e), je maintiendrai ce niveau tout en participant à la vie du campus.",
+        "Ma famille ne peut assumer les frais de scolarité ; j'ai étudié grâce à des aides partielles. Cette bourse lèverait cet obstacle et me permettrait de me consacrer entièrement aux études.",
+        "Après l'obtention du diplôme, je compte travailler dans le secteur {{company}} et contribuer au développement du Rwanda, notamment dans le domaine {{skills}}."
+      ],
+      "closings": [
+        "Je vous remercie pour votre investissement dans la jeunesse rwandaise et j'attends une décision favorable avec gratitude.",
+        "Veuillez agréer, Madame, Monsieur, l'expression de ma haute considération."
+      ],
+      "tips": [
+        "Les bourses gouvernementales exigent souvent le diplôme, les relevés de notes et la carte d'identité — dressez la liste des pièces jointes.",
+        "Expliquez comment votre formation sert les priorités nationales (Vision 2050, secteurs prioritaires) : c'est un critère de sélection.",
+        "Vérifiez que l'établissement et le programme choisis figurent sur la liste agréée du bailleur."
+      ]
+    },
+    "private": {
+      "label": "Entreprise privée (candidature générale)",
+      "subjectLines": [
+        "Objet : Candidature au poste de {{jobTitle}} – {{company}}",
+        "Objet : Intérêt pour le poste de {{jobTitle}} chez {{company}}"
+      ],
+      "openings": [
+        "Je postule au poste de {{jobTitle}} au sein de {{company}} (annonce Réf. {{refNumber}}). Avec {{experience}} années d'expérience pratique et des compétences alignées sur l'avis, je serai opérationnel(le) dès la prise de poste.",
+        "{{company}} connaît une croissance rapide sur le marché rwandais. Mon parcours en {{skills}} correspond au profil que vous recherchez pour ce poste."
+      ],
+      "bodyParagraphs": [
+        "Dans mes fonctions précédentes, j'ai géré {{skills}}, réduit les coûts inutiles et amélioré la satisfaction client — des résultats que mes références peuvent confirmer.",
+        "Je m'adapte vite aux nouveaux outils, communique clairement et travaille efficacement sous pression.",
+        "Disponible pour commencer rapidement, je joins mon CV et mes références."
+      ],
+      "closings": [
+        "Je serais heureux(se) de vous exposer ma motivation lors d'un entretien. Cordialement.",
+        "Je vous remercie pour l'attention portée à ma candidature."
+      ],
+      "tips": [
+        "Ajoutez au moins un résultat chiffré (ventes, délais, économies) — les recruteurs de Kigali trient sur les preuves.",
+        "Sans référence d'avis, indiquez la date et la source de l'annonce dans l'objet.",
+        "Une page A4 maximum, enregistrée en PDF avec un nom de fichier professionnel."
+      ]
+    },
+    "graduate": {
+      "label": "Jeunes diplômés (graduate trainee)",
+      "subjectLines": [
+        "Objet : Candidature au programme {{jobTitle}} pour jeunes diplômés – {{company}}",
+        "Objet : Recrutement des diplômés (Réf. {{refNumber}})"
+      ],
+      "openings": [
+        "Diplômé(e) en {{jobTitle}}, je souhaite rejoindre le programme pour jeunes diplômés de {{company}} afin d'appliquer mes connaissances, apprendre votre métier et servir avec engagement.",
+        "Je soumets ma candidature au recrutement des lauréats (Réf. {{refNumber}}). Mon cursus et mon parcours d'encadrement étudiant correspondent au profil recherché."
+      ],
+      "bodyParagraphs": [
+        "À l'université, je me suis concentré(e) sur {{skills}}, j'ai réalisé un mémoire en lien avec votre secteur et occupé des responsabilités estudiantines aux résultats mesurables.",
+        "J'apprends vite, je collabore au-delà des services et j'ai mené des activités bénévoles de bout en bout.",
+        "J'ai choisi {{company}} pour son investissement dans les jeunes talents et la qualité de ses rotations. Je suis prêt(e) à servir dans n'importe quelle province."
+      ],
+      "closings": [
+        "Je vous saurais gré de bien vouloir m'accorder un entretien.",
+        "Merci de l'attention portée à ma candidature."
+      ],
+      "tips": [
+        "Les programmes (banques, utilities, régulateurs) posent des critères de mention et d'âge — indiquez votre mention clairement.",
+        "Faites référence à une initiative récente de {{company}} : la culture d'entreprise compte.",
+        "Prévoyez au moins une référence issue d'un stage, pas uniquement des professeurs."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Comment structurer une lettre de motivation au Rwanda ?",
+      "a": "Vos coordonnées en haut, « Kigali, le JJ/MM/AAAA », la mention « À l'attention de » suivie du titre complet du destinataire et de l'adresse, un objet citant le poste et la référence de l'avis, la salutation, trois paragraphes courts, puis une formule de politesse complète et votre nom. Une page A4 suffit."
+    },
+    {
+      "q": "Faut-il écrire en français ou en anglais ?",
+      "a": "Le Rwanda est officiellement francophone, anglophone, swahiliphone ; les avis précisent souvent la langue de candidature. Pour un avis francophone ou bilingue, une lettre en français reste appréciée ; pour les postes régionaux et les bailleurs internationaux, l'anglais peut être exigé — suivez l'annonce et changez de langue dans l'outil si besoin."
+    },
+    {
+      "q": "Dois-je inclure la référence de l'avis MIFOTRA ?",
+      "a": "Oui pour les concours et recrutements publics : la référence (ex. MIFOTRA/2026/045) figure dans l'objet et permet de rapprocher votre dossier de la bonne liste. Pour le privé sans référence, indiquez la date et la source de l'annonce."
+    },
+    {
+      "q": "Puis-je télécharger la lettre en PDF pour un portail de dépôt ?",
+      "a": "Oui : « Télécharger PDF (gratuit) » produit un fichier A4 avec du vrai texte, léger pour les limites d'upload. Le PDF gratuit porte un discret filigrane ; le DOCX sans filigrane fait partie de Premium."
+    },
+    {
+      "q": "Quelle formule de politesse utiliser à la fin ?",
+      "a": "« Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées. » reste la référence. Évitez les formules trop longues ou traduites mot à mot de l'anglais (« Salutations cordiales » affaiblit une candidature officielle)."
+    }
+  ]
+}

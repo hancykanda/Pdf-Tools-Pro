@@ -1,0 +1,47 @@
+{
+  "country": "intl",
+  "locale": "en",
+  "title": "CV, Cover Letter & Interview Guide — International",
+  "seoTitle": "CV Guide for International: Format, Photo, Letters & Interviews",
+  "seoDescription": "How to write a CV and application letter for International: local format, photo and referee rules, Employer or international job board upload limits, templates and interview preparation.",
+  "intro": "This guide explains how to prepare a CV, application letter and interview for jobs in International. Use it together with our CV templates, letter generator and interview question bank. Employers in International usually expect a A4 document with dates written as DD Month YYYY (for example 22 December 2026) and a CV of about 1 to 2 pages. A photo is generally discouraged; leave it out unless the employer specifically requests one. Date of birth is usually unnecessary and should be left out unless requested. Marital status should generally be omitted because it is not relevant to most roles. Referees are optional; you may write that references are available on request or list them only when asked. Typical sections include Summary, Core skills, Experience, Education, Certifications, Projects, References available on request. Do not add a photo, date of birth or marital status unless the employer explicitly asks. Every claim should be truthful and easy to verify. Public-sector applications use The hiring employer (no national portal), and the upload portal is Employer or international job board, with a guideline limit of about 5 MB per file. Use the employer’s name and the exact job title from the listing. Keep the CV to one or two pages. Before you apply, read the vacancy notice carefully: note the exact job title, reference number, required qualifications, closing date and documents to attach. Tailor your summary and work experience to the duties in the advert, and keep your referees informed so they can respond promptly. A clear, honest application that follows local conventions will always stand out more than a decorative template.",
+  "sections": [
+    {
+      "heading": "CV format and local conventions in International",
+      "body": "Use a clean layout that is easy for both people and software to read: contact details, a short professional summary, education, work experience and skills. The sections expected here include Summary, Core skills, Experience, Education, Certifications, Projects, References available on request. Write dates as DD Month YYYY, for example 22 December 2026, and list experience from most recent to oldest. For each role, describe your responsibility, what you achieved and one measurable result rather than generic statements. Keep the CV to 1 to 2 pages, proofread it carefully and make sure qualifications are verifiable. Where the advert requires supporting documents, attach certified copies and quote the vacancy reference."
+    },
+    {
+      "heading": "Writing the application letter",
+      "body": "Keep the letter to one page and address the specific post. Use the local subject format \"RE: APPLICATION FOR JOB TITLE\", open with \"Dear Hiring Manager,\" and close with \"Yours sincerely,\". Use the employer’s name and the exact job title from the listing. Keep the CV to one or two pages. Explain in two paragraphs why you fit the role: your relevant skills, one example of a result and how you match the duties in the advert. Check that your name, address, email, phone and date are clear, and attach your CV and certificates as instructed."
+    },
+    {
+      "heading": "Uploading documents to Employer or international job board",
+      "body": "Many applications use Employer or international job board. Prepare PDF files with text that can be read by the system, each under about 5 MB. Guideline only: most international boards accept PDF files up to about 5 MB. Check the listing. Name files clearly, such as CV_YourName.pdf and Certificates_YourName.pdf, and read the advert again before submitting. If the portal rejects a file, reduce its size without making the text unreadable and keep a copy of everything you sent. Do not wait until the last day, because the network or portal may be busy."
+    },
+    {
+      "heading": "Preparing for the interview and next steps",
+      "body": "Re-read the advert, the institution’s profile and the duties of the post, then prepare three or four real examples using the situation, action and result structure. Practise the interview questions for your job and prepare two questions to ask the panel about the team, training or priorities. Use our country guide, CV templates, application letter generator and jobs listings to take the next step in your application."
+    }
+  ],
+  "tips": [
+    "Fill your CV with real examples and write dates as DD Month YYYY.",
+    "Leave out photo, date of birth and marital status unless asked.",
+    "Keep PDF files under about 5 MB for Employer or international job board.",
+    "Adapt the letter to each vacancy and quote the exact job title and reference.",
+    "Prepare examples that show results, challenges and what you learned."
+  ],
+  "faqs": [
+    {
+      "q": "Should a CV in International include a photo and date of birth?",
+      "a": "A photo is generally discouraged; leave it out unless the employer specifically requests one. Date of birth is usually unnecessary and should be left out unless requested. Check the advert or application form for specific requirements before sending."
+    },
+    {
+      "q": "What file size can I upload?",
+      "a": "As a guideline, use a PDF under about 5 MB per file on Employer or international job board. Limits can change, so verify the instructions on the site before submitting."
+    },
+    {
+      "q": "What should I do after submitting my application?",
+      "a": "Keep a copy of your application, note the submission date and watch your email and phone. Prepare for interviews by practising job-specific questions and checking your certificates."
+    }
+  ]
+}

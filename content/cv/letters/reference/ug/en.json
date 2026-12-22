@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "ug",
+  "locale": "en",
+  "title": "Reference Letter Generator – Uganda",
+  "seoDescription": "Draft employer, teacher, character and scholarship reference letters in Uganda — testimonials on letterhead with dates, contacts and signature, free PDF export.",
+  "intro": [
+    "Ugandan institutions treat a reference letter as a verifiable statement. Whether it is a TESTIMONIAL from a school, a confirmation of service from an employer, a character reference for a licence or an academic recommendation for a Makerere, government or sponsor application, the format is consistent: the referee's letterhead, the date, 'To Whom It May Concern' or a named office, the candidate's role and exact period, and contact details that a verifier can use.",
+    "This tool drafts four letter types in formal English: employer/service confirmation, teacher or head teacher testimonial, character reference from a religious or local leader, and scholarship recommendation. Fill in the candidate, role, duration and achievement once and every paragraph uses them consistently.",
+    "The preview stays editable; when it reads right, export a one-page PDF with selectable text for free — print it for signature and stamp or attach it to an online submission. DOCX is Premium. The referee must personally review, sign and (ideally) stamp the letter, so prepare a clean draft here and hand it to your former head teacher, supervisor or pastor for finalising."
+  ],
+  "authorities": ["Ministries & district service commissions", "Schools / head teachers", "LC1 chairpersons & faith leaders", "Makerere & other universities"],
+  "addressing": {
+    "salutationLabel": "ATTENTION:",
+    "salutationLabels": ["To:", "To Whom It May Concern"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "To Whom It May Concern,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Godfrey S. Okello",
+    "refereeTitle": "Human Resource Manager",
+    "refereeOrg": "Lake Victoria Hardware Ltd",
+    "address": "P.O. Box 21555, Kampala",
+    "contact": "0772 654 321 · hr@lvhardware.co.ug",
+    "date": "",
+    "recipient": "The Human Resource Manager",
+    "recipientAddress": "Nile Fabrics Limited\nPlot 12, Ntinda Road, Kampala",
+    "greetingName": "HR Manager",
+    "candidateName": "Sarah Nakato Bbosa",
+    "role": "Stores Supervisor",
+    "company": "Lake Victoria Hardware Ltd",
+    "relationship": "as her direct supervisor",
+    "duration": "five years (2021–2026)",
+    "achievement": "cut stock losses by 30% through a new stock-taking routine"
+  },
+  "ui": {
+    "headings": {
+      "type": "Choose the reference letter type",
+      "sender": "Referee details",
+      "recipient": "Recipient details",
+      "candidate": "Candidate details",
+      "preview": "Reference letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Referee's full name",
+      "refereeTitle": "Referee's title/position",
+      "refereeOrg": "Referee's organisation",
+      "address": "Organisation postal address",
+      "contact": "Referee's phone and email",
+      "date": "Date",
+      "recipient": "Attention / recipient",
+      "recipientAddress": "Recipient address",
+      "greetingName": "Recipient name or title (optional)",
+      "candidateName": "Candidate's full name",
+      "role": "Role held by the candidate",
+      "company": "Where they worked/studied",
+      "relationship": "How the referee knows the candidate",
+      "duration": "Length of acquaintance/service",
+      "achievement": "One specific, verifiable achievement"
+    },
+    "help": {
+      "editNote": "Edit any sentence — your wording is kept.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Name the institution issuing or receiving the reference."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is Premium",
+      "upgradeBody": "PDF is free for all. Premium adds watermark-free Word (DOCX) files.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Institution (centred)",
+      "modern": "Modern",
+      "minimal": "Plain"
+    },
+    "links": {
+      "templates": "Uganda CV templates",
+      "checker": "CV checker",
+      "jobs": "Uganda job listings",
+      "siblingTool": "Application letter tool"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Employer / confirmation of service",
+      "subjectLines": [
+        "CONFIRMATION OF SERVICE – {{candidateName}}",
+        "LETTER OF REFERENCE: {{candidateName}}, {{role}}, {{company}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}} of {{refereeOrg}}, confirm that {{candidateName}} worked with us for {{duration}} as {{role}}.",
+        "I write this reference for {{candidateName}}, whom I supervised {{relationship}} for {{duration}} at {{company}}."
+      ],
+      "bodyParagraphs": [
+        "Throughout {{duration}}, {{candidateName}} carried out duties with honesty and dedication, submitted returns on time and maintained professional relations with colleagues and customers.",
+        "Her notable contribution includes {{achievement}}. She handled pressure calmly, kept confidential matters private and required little supervision.",
+        "I recommend {{candidateName}} for any role of comparable responsibility; her new employer will gain a trustworthy performer. Verification is welcome via {{contact}}."
+      ],
+      "closings": [
+        "This letter is issued at the request of the candidate for whatever lawful purpose.",
+        "Please accept my respectful regards."
+      ],
+      "tips": [
+        "Give the exact title, salary grade (if the advert references one) and dates — Ugandan verifiers check them.",
+        "Company letterhead plus signature and stamp is the accepted standard for banks and statutory bodies.",
+        "If the employer has closed, the signatory should state their former role to keep the letter verifiable."
+      ]
+    },
+    "teacher": {
+      "label": "Teacher / head teacher testimonial",
+      "subjectLines": [
+        "TESTIMONIAL – {{candidateName}}",
+        "LETTER OF RECOMMENDATION: {{candidateName}}"
+      ],
+      "openings": [
+        "As {{refereeTitle}} of {{refereeOrg}}, I issue this testimonial for {{candidateName}}, who was our learner/teacher for {{duration}}.",
+        "I taught and supervised {{candidateName}} for {{duration}} {{relationship}}, and can testify to their sound character and diligence."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} was orderly, respectful to staff and colleagues, and committed in academics, especially in {{role}}.",
+        "Beyond lessons, {{candidateName}} led {{achievement}}, showing initiative and dependability in school duties.",
+        "I recommend {{candidateName}} for admission, teaching or attachment without reservation; they will be an asset to any institution."
+      ],
+      "closings": [
+        "I give this testimonial in good faith at the candidate's request.",
+        "Enquiries are welcome through {{contact}}."
+      ],
+      "tips": [
+        "Head teachers should sign and stamp; universities treat unstamped testimonials with caution.",
+        "Mention the candidate's key subjects or teaching strengths alongside conduct.",
+        "Print with the school's official contacts, not only a personal phone."
+      ]
+    },
+    "character": {
+      "label": "Character reference (community/faith leader)",
+      "subjectLines": [
+        "CHARACTER REFERENCE – {{candidateName}}",
+        "TESTIMONY OF CONDUCT: {{candidateName}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}}, have known {{candidateName}} for {{duration}} and write this reference for {{company}}.",
+        "Serving at {{refereeOrg}}, I have observed {{candidateName}}'s conduct for {{duration}} and vouch for their integrity."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} is honest, courteous and dependable; I have no knowledge of any criminal record or fraudulent conduct.",
+        "In the community they have contributed through {{achievement}}, keeping promises and settling disputes peacefully.",
+        "I recommend {{candidateName}} for employment, admission or licensing — they honour every trust given to them."
+      ],
+      "closings": [
+        "Given under my hand and signature.",
+        "Reachable through {{contact}} for confirmation."
+      ],
+      "tips": [
+        "Use the LC1 chairperson, a faith leader or a professional — relatives weaken the reference.",
+        "Include the referee's position and area; licensing boards (URB, police, banks) verify addresses.",
+        "Some applications require the candidate's national ID number in the letter; check the instructions."
+      ]
+    },
+    "scholarship": {
+      "label": "Scholarship / academic recommendation",
+      "subjectLines": [
+        "LETTER OF RECOMMENDATION – {{candidateName}}",
+        "ACADEMIC REFERENCE: {{candidateName}} FOR {{company}}"
+      ],
+      "openings": [
+        "I confirm that {{candidateName}} studied under my supervision for {{duration}} in {{role}} and recommend them for the {{company}} award.",
+        "As {{refereeTitle}} at {{refereeOrg}}, I know {{candidateName}} {{relationship}} and attest to their academic strength."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} thinks critically, writes with accuracy and persists under strain — the profile of a successful postgraduate student.",
+        "They achieved {{achievement}} with limited resources; formal funding will be invested wisely.",
+        "I fully support this application; their discipline assures on-time completion of the programme."
+      ],
+      "closings": [
+        "Further details are available through {{contact}}.",
+        "Please include this recommendation in the candidate's file."
+      ],
+      "tips": [
+        "Use an institutional email and title; Makerere and sponsor panels verify them.",
+        "Connect the course to a service or national development need in one sentence.",
+        "State the exact award and year of entry in the subject line."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "What structure do reference letters use in Uganda?",
+      "a": "Referee letterhead, date, 'ATTENTION:' or 'To Whom It May Concern', a subject naming the candidate, paragraphs that confirm role, exact period, conduct and one verifiable achievement, then signature, name, title and contacts. One page."
+    },
+    {
+      "q": "Who should sign?",
+      "a": "Only the referee — the former supervisor, head teacher, LC1 chairperson or lecturer who actually knows you. Draft here, but they must review, sign and stamp; signing for another person is forgery."
+    },
+    {
+      "q": "Are reference letters checked?",
+      "a": "Regularly. Banks, universities and government departments phone the numbers supplied. Brief your referee before submitting and keep the contact line active."
+    },
+    {
+      "q": "Is a stamp necessary?",
+      "a": "Strongly expected for employer confirmations and school testimonials. If impossible, print on official letterhead with verifiable contacts and a wet signature."
+    },
+    {
+      "q": "Can I get the letter as a PDF?",
+      "a": "Yes — 'Download PDF (free)' exports a one-page A4 with real text, ready for signature, stamping or portal upload. Premium unlocks watermark-free DOCX."
+    }
+  ]
+}

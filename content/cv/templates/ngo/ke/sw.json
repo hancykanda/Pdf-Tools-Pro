@@ -1,0 +1,73 @@
+{
+  "name": "NGO na Maendeleo",
+  "title": "Kiolezo cha CV — NGO na Maendeleo (Kenya)",
+  "description": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha. Pakua PDF bure kwa maombi ya Kenya.",
+  "intro": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha.",
+  "overview": [
+    "Kiolezo cha NGO kimejengwa kwa kazi za maendeleo: muhtasari, uzoefu, elimu, ujuzi, lugha na wadhamini. Maafisa programu, wasaidizi wa uwandani na wafanyakazi wa ufuatiliaji na tathmini huajiriwa kwa ushahidi wa utekelezaji — kaya zilizofikiwa, ripoti zilizowasilishwa kwa wakati, tafiti zilizokamilika — hivyo sehemu ya uzoefu imepangwa kwa matokeo ya miradi yenye namba badala ya maelezo ya kazi.",
+    "Lugha zina sehemu yake kwa sababu waajiri wa maendeleo katika ukanda huwa wanachuja Kiswahili, Kiingereza, Kifaransa na lugha za kienyeji kabla ya kuorodhesha. Muundo unabaki maandishi salama kwa ATS ya safu wima moja kwenye A4, inayofaa kwa mifumo ya ajira ya UN na NGO pamoja na maombi yaliyochapishwa. Wadhamini wajumuishe msimamizi anayeweza kuthibitisha kazi yako ya uwandani na ripoti.",
+    "Usiri ni muhimu katika kazi za maendeleo: taja programu na wafadhili tu pale mikataba yako inaporuhusu, na eleza data ya wanufaika kwa jumla. Mistari yenye namba ya kiolezo hufanya kazi vivyo hivyo kwa makadirio na tarakimu za kuzungushwa, jambo linaloweka CV yako kuwa ya kweli, inayofuata sheria za ulinzi wa data na bado kushawishi wasimamizi wa programu."
+  ],
+  "countryNote": [
+    "Maombi ya Kenya hupitia Tume ya Utumishi wa Umma na, kwa walimu, Tume ya Huduma kwa Walimu (TSC) — taja namba yako ya TSC pale inapohusika. Wadhamini wanatarajiwa (watatu ni kawaida), tarehe hufuata DD/MM/YYYY, na A4 ndiyo karatasi ya kawaida. Picha ni hiari kwa nafasi nyingi za sekta binafsi.",
+    "Soko la sekta binafsi Nairobi linakwenda kasi: waajiri mara nyingi huangalia vyeo, waajiri na tarehe kwanza. Weka CV kuwa kurasa mbili, weka namba kwenye mafanikio, na bebe nakala zilizochapishwa kwenye mahojiano — kamati mara nyingi huomba nakala ngumu hata baada ya upakiaji wa mtandaoni."
+  ],
+  "suits": [
+    "Maafisa programu, miradi na uwandani katika NGO na CBO",
+    "Nafasi za ufuatiliaji na tathmini na ripoti kwa wafadhili",
+    "Wahamasishaji wa jamii na wezeshaji wa mafunzo"
+  ],
+  "tips": [
+    "Taja wafadhili na mifumo uliyoripoti chini yake, pale usiri unaporuhusu.",
+    "Weka namba za ufikiaji: kaya, vijiji, wanufaika, mafunzo uliyowezesha.",
+    "Orodhesha lugha na viwango vya uaminifu — nafasi za uwandani huzijaribu kwenye mahojiano.",
+    "Jumuisha msamiati wa ufuatiliaji na tathmini (viashiria, misingi, logframes) tu kama umeutumia.",
+    "Kwa maombi ya TSC, hakikisha namba ya usajili kwenye CV inafanana kabisa na cheti chako cha TSC."
+  ],
+  "mistakes": [
+    "Kunakili CV ya kampuni inayoficha kazi za jamii na lugha.",
+    "Mistari isiyo wazi ya “nilifanya kazi na jamii” bila namba au mahali.",
+    "Kuorodhesha lugha ambazo huwezi kuzifanyia kazi kweli."
+  ],
+  "atsNotes": "Maandishi yanayofaa ATS ya safu wima moja; sehemu ya lugha ina vichwa vya kawaida ili mifumo iinasa.",
+  "roles": [
+    "Afisa programu",
+    "Afisa uwandani",
+    "Msaidizi wa ufuatiliaji na tathmini",
+    "Mhamasishaji wa jamii",
+    "Msaidizi wa mradi"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha NGO na Maendeleo",
+    "description": "Tengeneza CV ya sekta ya maendeleo yenye ufikiaji wa namba na lugha, kisha uipakue.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa NGO."
+      },
+      {
+        "name": "Weka namba za utekelezaji",
+        "text": "Ongeza kaya zilizofikiwa, ripoti zilizowasilishwa na tafiti zilizokamilika."
+      },
+      {
+        "name": "Orodhesha lugha",
+        "text": "Weka lugha na viwango vya uaminifu kwenye tabo ya ujuzi."
+      },
+      {
+        "name": "Pakua",
+        "text": "Ongeza mdhamini msimamizi, kisha pakua PDF kwa mifumo."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Secteur public tanzanien",
+  "title": "Modèle de CV Secteur public tanzanien — Rwanda",
+  "description": "Un CV du secteur public avec photo, date de naissance, état civil, nationalité et références — les détails attendus par de nombreux formulaires tanzaniens. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+  "intro": "Un format de CV du secteur public avec photo, date de naissance, état civil, nationalité et références — les détails attendus par de nombreux formulaires tanzaniens.",
+  "overview": [
+    "Le modèle Secteur public tanzanien suit les conventions des candidatures publiques de Tanzanie : une photo type passeport, un bloc Informations personnelles (date de naissance, état civil, nationalité), puis profil, expérience, formation, compétences et références. De nombreux formulaires de type Ajira et TSC et les dossiers imprimés attendent exactement ces champs ; les omettre peut faire paraître incomplète une candidature pourtant solide.",
+    "Le modèle ne se limite pas à la Tanzanie — le bloc d’informations personnelles n’imprime que les champs remplis, il s’adapte donc aux autres marchés demandant des informations similaires. Il n’est volontairement pas optimisé ATS : une photo et un tableau personnel peuvent perturber les logiciels. Utilisez-le pour les formulaires publics et les dossiers imprimés, et passez à ATS Classique pour les portails privés. Trois références sont d’usage ; l’exemple inclut un superviseur, un universitaire et un agent de l’administration locale."
+  ],
+  "countryNote": [
+    "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+    "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+  ],
+  "suits": [
+    "Les candidatures Ajira / TSC et autres services publics en Tanzanie",
+    "Les dossiers imprimés pour les postes publics et parapublics",
+    "Les candidats à qui l’on demande explicitement photo, date de naissance et état civil"
+  ],
+  "tips": [
+    "Utilisez une photo récente type passeport sur fond uni ; le créateur la garde uniquement dans votre navigateur.",
+    "Renseignez la date de naissance en JJ/MM/AAAA, cohérente avec vos diplômes.",
+    "Listez trois références avec des numéros fonctionnels — les jurys publics les appellent vraiment.",
+    "Vérifiez la limite de dépôt indiquée sur le portail avant de joindre les diplômes au même PDF.",
+    "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+  ],
+  "mistakes": [
+    "Utiliser ce format avec photo pour un portail ATS strict qui analyse le texte.",
+    "Laisser l’état civil ou la nationalité vides quand le formulaire les demande.",
+    "Lister des références injoignables ou qui ne connaissent pas votre travail."
+  ],
+  "atsNotes": "Non compatible ATS par conception : photo et tableau personnel conviennent aux formulaires publics, pas aux logiciels. Utilisez ATS Classique pour les portails.",
+  "roles": [
+    "Secteur public",
+    "Gouvernement",
+    "Enseignement (TSC)",
+    "Administration locale",
+    "Parapublic"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle Secteur public tanzanien",
+    "description": "Créez un CV du secteur public avec photo et informations personnelles, puis téléchargez-le.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple secteur public."
+      },
+      {
+        "name": "Ajoutez les informations",
+        "text": "Renseignez date de naissance, état civil et nationalité selon le formulaire."
+      },
+      {
+        "name": "Téléversez une photo",
+        "text": "Ajoutez une photo récente type passeport ; elle reste dans votre navigateur."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Listez trois références joignables, puis téléchargez le PDF pour votre candidature."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

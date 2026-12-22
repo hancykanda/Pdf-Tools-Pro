@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "za",
+  "locale": "en",
+  "title": "South Africa Application Letter Generator (Free PDF)",
+  "seoDescription": "Draft a South African application letter in English — advert reference numbers, DPSA/SETA/NSFAS conventions, referees-on-request style, free PDF download.",
+  "intro": [
+    "South African shortlisting panels expect a crisp, one-page business letter: your details, the date, the employer's reference number quoted exactly (e.g. Ref No: SNG 15/2026), the position title as advertised, and evidence mapped to the minimum requirements. In line with Employment Equity practice, letters and CVs generally omit photographs, dates of birth and marital status — the letter carries your fit, not your personal data.",
+    "Choose your target and the generator adapts the wording: public service posts (DPSA and departments), teaching (DBE and SGB schools), banking and retail finance, NGO and development roles, driver and logistics jobs, learnerships and internships, NSFAS-linked and university funding applications, graduate trainee programmes and general private applications. Placeholders take your name, position, experience and skills automatically.",
+    "Everything in the preview is editable, and you can export a print-quality PDF with selectable text for free — sized for departmental submission portals and email caps. DOCX (Word) export is Premium. Keep referees on the CV as 'available on request' unless the advert demands contacts, and match your letter's job title to the advertised one word for word: panels score against the checklist, not your interpretation."
+  ],
+  "authorities": ["DPSA & national departments", "DBE / provincial education departments", "SETA-accredited employers", "NSFAS"],
+  "addressing": {
+    "salutationLabel": "ATTENTION:",
+    "salutationLabels": ["To:", "For the attention of"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Dear Sir/Madam,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours sincerely,"
+  },
+  "samples": {
+    "fullName": "Thandiwe N. Mokoena",
+    "address": "12 Vilakazi Street, Orlando West, Soweto, 1804",
+    "phone": "072 123 4567",
+    "email": "thandiwe.mokoena@example.co.za",
+    "recipient": "The Deputy Director: Human Capital",
+    "recipientAddress": "Department of Public Works and Infrastructure\nPrivate Bag X89, Pretoria, 0001",
+    "authority": "Department of Public Works and Infrastructure",
+    "greetingName": "Ms. Dlamini",
+    "jobTitle": "Administrative Officer",
+    "refNumber": "SNG 15/2026",
+    "experience": "6",
+    "skills": "records management, PERSAL-adjacent admin, report writing and client service"
+  },
+  "ui": {
+    "headings": {
+      "type": "What are you applying for?",
+      "sender": "Your details",
+      "recipient": "Recipient details",
+      "job": "Job details",
+      "preview": "Your letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Full name (as on your ID and CV)",
+      "address": "Postal or street address",
+      "phone": "Phone number",
+      "email": "Email address",
+      "date": "Letter date",
+      "recipient": "Recipient designation (attention block)",
+      "recipientAddress": "Department / company and address",
+      "authority": "Employer or recruiting body",
+      "greetingName": "Recipient name or title (optional)",
+      "jobTitle": "Position title exactly as advertised",
+      "refNumber": "Advert / salary scale reference",
+      "experience": "Years of working experience",
+      "skills": "Key skills (comma-separated)"
+    },
+    "help": {
+      "editNote": "Edit any sentence in the preview — your wording is preserved.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Pick or type the department, school, bank or company."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is Premium",
+      "upgradeBody": "PDF export is free for everyone. Premium unlocks watermark-free Word (DOCX) files.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Classic (centred)",
+      "modern": "Modern",
+      "minimal": "Plain ATS"
+    },
+    "links": {
+      "templates": "South Africa CV templates",
+      "checker": "CV checker",
+      "jobs": "SA job listings",
+      "siblingTool": "Reference letter tool"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Public service (departments, municipalities, SOEs)",
+      "subjectLines": [
+        "APPLICATION FOR THE POST OF {{jobTitle}} – REFERENCE NO: {{refNumber}}",
+        "APPLICATION: {{jobTitle}} (ADVERT REF. {{refNumber}}) AT {{authority}}"
+      ],
+      "openings": [
+        "I hereby submit my application for the position of {{jobTitle}} (Ref. No. {{refNumber}}) as advertised by {{authority}}. I meet the minimum requirements stated in the advert and attach completed Z83 form.",
+        "Please accept my application for the post of {{jobTitle}}. With {{experience}} years of relevant experience, I offer a strong record in the key performance areas listed in the vacancy."
+      ],
+      "bodyParagraphs": [
+        "In {{experience}} years of service I have delivered on {{skills}}, working within public finance management frameworks and the Batho Pele principles, with audit-clean outcomes.",
+        "I hold the qualifications and short course certificates required at the advertised level and am proficient in {{skills}}. I am committed to transformation, ethics and accountable service delivery.",
+        "I attach my CV, certified qualifications, identity document and the Z83 form as requested. I have no criminal record and am available to commence on the advertised date."
+      ],
+      "closings": [
+        "Thank you for considering my application; I am available for interview at your convenience.",
+        "I trust that my profile meets your requirements and look forward to your positive response."
+      ],
+      "tips": [
+        "Government vacancies require the Z83 form and certified documents — mention them; non-compliant files are filtered before reading.",
+        "Quote the reference number exactly; departments advertise dozens of posts at once.",
+        "No photo, no ID number in the letter body — the Z83 carries that data, the letter argues fit."
+      ]
+    },
+    "teacher": {
+      "label": "Teaching (public & SGB schools, FET colleges)",
+      "subjectLines": [
+        "APPLICATION FOR THE POST OF EDUCATOR: {{jobTitle}} – REF. {{refNumber}}",
+        "APPLICATION: {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I apply for the post of {{jobTitle}} educator at your school as advertised by {{authority}} (Ref. {{refNumber}}). I hold SPCET/SACS-recognised qualifications and {{experience}} years' classroom experience.",
+        "I wish to be considered for the {{jobTitle}} vacancy at {{company}}. My subject specialisations, CAPS familiarity and results record align with your needs."
+      ],
+      "bodyParagraphs": [
+        "I have taught {{jobTitle}} for {{experience}} years under CAPS, preparing lesson plans, moderating assessments and supporting grade-transition targets.",
+        "My strengths include {{skills}}, classroom management rooted in respect, parent engagement and extracurricular coaching.",
+        "I attach certified qualifications, police clearance and three referees who can speak to my professionalism."
+      ],
+      "closings": [
+        "I would welcome a demonstration lesson or interview.",
+        "Thank you for your kind consideration."
+      ],
+      "tips": [
+        "Mention your SACS registration or its equivalent where relevant, plus your grade and phase specialisation (GET/FET).",
+        "Circular-based posts (e.g. DBE adverts) demand the exact subject list — copy the phrasing.",
+        "Public school applications run via provincial education departments — confirm the province in the address block."
+      ]
+    },
+    "bank": {
+      "label": "Banking, insurance & fintech",
+      "subjectLines": [
+        "APPLICATION FOR {{jobTitle}} – {{company}} (REF. {{refNumber}})",
+        "APPLICATION: {{jobTitle}}, {{company}}"
+      ],
+      "openings": [
+        "I am applying for the {{jobTitle}} position at {{company}} (Ref. {{refNumber}}). I bring {{experience}} years in customer service, risk and compliance within SARB-regulated environments.",
+        "{{company}} sets the standard for client service and transformation. My background in {{skills}} positions me to contribute meaningfully from day one."
+      ],
+      "bodyParagraphs": [
+        "I have processed account openings, conducted FICA/KYC checks, assessed credit applications and reported exceptions with clean audit results.",
+        "I am fluent in core banking suites and {{skills}}, consistently meeting service and sales targets within control requirements.",
+        "My detailed CV and certifications (e.g. RE5, CIC) are attached; references are available on request per your policy."
+      ],
+      "closings": [
+        "I look forward to the opportunity to interview.",
+        "Thank you for your consideration."
+      ],
+      "tips": [
+        "Name RE5/CIC progress if you have it — FSCA-licensed roles screen on it.",
+        "Retail banks shortlist by branch region; state your location and mobility clearly.",
+        "BEE/EE considerations are handled by recruiters — don't insert race numbers into the letter."
+      ]
+    },
+    "ngo": {
+      "label": "NGO & development sector",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} – {{company}} (REF. {{refNumber}})",
+        "EXPRESSION OF INTEREST: {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I wish to apply for the {{jobTitle}} role at {{company}}. With {{experience}} years in programme management, M&E and donor reporting, I can strengthen your implementation from the start.",
+        "Your advertised {{jobTitle}} position speaks to my experience in community development and partnership work in South Africa's provinces."
+      ],
+      "bodyParagraphs": [
+        "I have managed programmes from design to reporting for institutional donors, working with district municipalities, ward councillors and community-based partners within logframe targets.",
+        "I bring {{skills}}, strong English writing, and fluency that builds trust in isiZulu/isiXhosa/Sesotho contexts.",
+        "I understand POPIA, safeguarding and financial due diligence expectations and can provide referees from partner organisations."
+      ],
+      "closings": [
+        "Thank you for your consideration; I am available at short notice.",
+        "I would be glad to discuss my contribution to {{company}}'s mission."
+      ],
+      "tips": [
+        "Name a province or programme the funder runs — sector literacy wins interviews.",
+        "Cite one measurable outcome with a number.",
+        "South African NGOs list compliance documents (NPO registration, PPOA) in adverts; confirm you meet them."
+      ]
+    },
+    "driver": {
+      "label": "Driving & logistics",
+      "subjectLines": [
+        "APPLICATION: DRIVER ({{jobTitle}}) – {{company}} (REF. {{refNumber}})",
+        "APPLICATION FOR DRIVER POST – {{company}}"
+      ],
+      "openings": [
+        "I apply for the {{jobTitle}} driver position at {{company}}. I hold a valid Code (EC/EB/C1) licence with a clean demerit record and {{experience}} years' accident-free driving.",
+        "Your advert for a dependable driver matches my profile: professional driving record, load-shift discipline and accurate vehicle logs."
+      ],
+      "bodyParagraphs": [
+        "I have operated light delivery vehicles, trucks and staff transport on N1/N3 corridors and in Cape Town, Johannesburg and Durban metro traffic.",
+        "I complete daily defect lists, record fuel and mileage per policy, and have maintained zero avoidable incidents over {{experience}} years.",
+        "I am available for shifts, out-of-town runs and weekend work; certified licence copy and referees on request."
+      ],
+      "closings": [
+        "I would appreciate a practical assessment at your convenience.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "State the licence code (B, EB, EC, C1…) and PrDP if you carry passengers — that is the first filter.",
+        "Mention route knowledge (N3 freight, Gauteng depots) and pallet/scan-gun systems used.",
+        "Logistics employers check demerit history; a 'clean record' line carries weight."
+      ]
+    },
+    "internship": {
+      "label": "Learnerships, internships & YES placements",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} LEARNERSHIP/INTERNSHIP – {{company}}",
+        "APPLICATION FOR YOUTH EMPLOYMENT SERVICE PLACEMENT (REF. {{refNumber}})"
+      ],
+      "openings": [
+        "I am a recent {{jobTitle}} graduate applying for your learnership/internship intake. I am eager to convert my academic foundation into workplace competence under your mentorship.",
+        "I respectfully request placement in the {{jobTitle}} programme at {{company}} as advertised (Ref. {{refNumber}})."
+      ],
+      "bodyParagraphs": [
+        "My studies covered {{skills}}; I completed a work-integrated learning project and volunteered where I learned punctuality and reporting.",
+        "I am ready to commit for the full programme duration, follow instructions and meet the attendance standards learnerships require.",
+        "I attach my CV, certified matric and qualification, and confirm I meet the NOC/SETA eligibility criteria where applicable."
+      ],
+      "closings": [
+        "I would be grateful for this opportunity to build a career.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "Learnerships chase SETA eligibility — mention your NQF level and district.",
+        "Many YES programmes require matric with maths; state it up front.",
+        "Apply to the host employer and the training provider (if named) — both track registrations."
+      ]
+    },
+    "scholarship": {
+      "label": "Funding & bursary applications (NSFAS, university, corporate)",
+      "subjectLines": [
+        "APPLICATION FOR {{jobTitle}} STUDY FUNDING – {{authority}}",
+        "BURSARY APPLICATION: {{jobTitle}} (REF. {{refNumber}})"
+      ],
+      "openings": [
+        "I wish to be considered for {{authority}} funding to study {{jobTitle}} in the coming academic year. My academic record is strong and my household income qualifies me for support.",
+        "To build a career in {{jobTitle}}, I am applying for this bursary with a clear plan of how the qualification will serve the economy and my community."
+      ],
+      "bodyParagraphs": [
+        "I completed Grade 12/university with strong results in {{skills}} subjects, and if funded I will maintain the required academic standard.",
+        "My family's income falls within the qualifying band; this support is what stands between me and completing my degree.",
+        "After graduation I intend to work in the {{company}} sector, with a service-back intention in areas where skills are scarce."
+      ],
+      "closings": [
+        "Thank you for enabling access to education; I look forward to a favourable response.",
+        "Kindly treat this as my formal bursary application."
+      ],
+      "tips": [
+        "NSFAS checks SARS-linked household income — align your figures with your parents' tax records.",
+        "Corporate bursaries (banks, Eskom-linked schemes) ask for service-back agreements; state your willingness honestly.",
+        "Attach certified ID, results and income proof; incomplete files are the top rejection reason."
+      ]
+    },
+    "private": {
+      "label": "Private sector (general applications)",
+      "subjectLines": [
+        "APPLICATION: {{jobTitle}} – {{company}} (REF. {{refNumber}})",
+        "{{jobTitle}} AT {{company}} – MY APPLICATION"
+      ],
+      "openings": [
+        "I apply for the {{jobTitle}} role at {{company}} (Ref. {{refNumber}}). With {{experience}} years' experience mapped to the requirements, I can deliver from day one.",
+        "{{company}} operates in a competitive market; my record in {{skills}} fits the profile of the advertised position."
+      ],
+      "bodyParagraphs": [
+        "In prior roles I owned {{skills}}, improved turnaround times and reduced costs — outcomes verifiable with my references.",
+        "I adapt quickly to new systems, communicate clearly and work well in diverse teams.",
+        "Available to commence at short notice; detailed CV attached, references on request."
+      ],
+      "closings": [
+        "I would welcome an interview to discuss my fit.",
+        "Thank you for your time and consideration."
+      ],
+      "tips": [
+        "Match the advertised key performance areas one by one — SA panels shortlist on ticklists.",
+        "Keep it to one page; no photo, no ID number, no marital status (EE-compliant practice).",
+        "Use 'References available on request' unless the advert asks for contacts."
+      ]
+    },
+    "graduate": {
+      "label": "Graduate programmes & GDPs",
+      "subjectLines": [
+        "APPLICATION: {{company}} GRADUATE DEVELOPMENT PROGRAMME ({{jobTitle}})",
+        "GRADUATE PROGRAMME APPLICATION – REF. {{refNumber}}"
+      ],
+      "openings": [
+        "I hold a {{jobTitle}} qualification and wish to join {{company}}'s graduate development programme to apply current learning and build a career with your group.",
+        "I submit my application for the 2026 graduate intake (Ref. {{refNumber}}). My academics, projects and leadership align with your criteria."
+      ],
+      "bodyParagraphs": [
+        "At university I focused on {{skills}}, delivered a final-year project relevant to your industry and held student leadership positions.",
+        "I learn fast, collaborate across differences and have volunteered on projects from brief to reporting.",
+        "I applied to {{company}} for its structured rotations and development investment. I am mobile across provinces."
+      ],
+      "closings": [
+        "I would value the chance to be interviewed.",
+        "Thank you for your consideration."
+      ],
+      "tips": [
+        "GDP filters: NQF level, average mark (often 65%+), and sometimes degree field — state yours plainly.",
+        "Psychometric-heavy processes reward evidence: quantify one university project outcome.",
+        "Cite one current {{company}} strategy item (annual report theme) to show research."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Should my South African application letter include a photo or ID number?",
+      "a": "No. Under Employment Equity norms, letters and CVs omit photographs, ID numbers, marital status and race — except where a statutory form like the Z83 demands it. Focus the letter on the advertised minimum requirements."
+    },
+    {
+      "q": "How do I reference the advert?",
+      "a": "Copy the reference exactly into the subject line, e.g. 'REF NO: SNG 15/2026'. Departments and municipalities receive hundreds of applications; files are matched by reference and post title before any reading."
+    },
+    {
+      "q": "What closing should I use?",
+      "a": "'Yours sincerely' when you addressed a named person, otherwise 'Yours faithfully' remains acceptable. Skip 'Kind regards' in government letters; it reads under-formal for panels."
+    },
+    {
+      "q": "Can I download the letter as PDF for free?",
+      "a": "Yes — 'Download PDF (free)' produces a real-text A4 PDF suitable for email and portal caps, with a light watermark. Premium removes it and unlocks editable DOCX export."
+    },
+    {
+      "q": "Do I list referees in the letter?",
+      "a": "No — the letter never lists referees. Keep 'References available on request' on your CV unless the vacancy specifically requires contactable referees up front."
+    }
+  ]
+}

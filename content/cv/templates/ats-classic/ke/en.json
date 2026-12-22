@@ -1,0 +1,72 @@
+{
+  "name": "ATS Classic",
+  "title": "ATS Classic CV Template — Kenya",
+  "description": "A plain single-column CV built for applicant tracking systems: real text, one font, standard headings and clean dates. Free PDF download for Kenya applications.",
+  "intro": "A plain, single-column CV built to pass applicant tracking systems and still read well for human recruiters.",
+  "overview": [
+    "The ATS Classic template keeps everything in one column with standard headings: Professional Summary, Work Experience, Education, Key Skills, Certifications and Referees. There are no tables, text boxes, icons or graphics that can confuse parsing software, and every word is real, selectable text. When a job portal or company career site extracts your CV into fields, this layout survives intact.",
+    "The design is deliberately quiet: one font family, dark headings with a thin rule, and consistent date alignment on the right. That restraint is a feature. Recruiters scanning dozens of applications can find your role, employer and dates in seconds, and the same file prints cleanly on A4 or US Letter without reflowing. Use it whenever the job advert mentions an online application system."
+  ],
+  "countryNote": [
+    "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+    "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+  ],
+  "suits": [
+    "Applicants uploading CVs to job portals and career sites",
+    "Administration, customer service and general office roles",
+    "Anyone asked for an “ATS-friendly” or “machine-readable” CV"
+  ],
+  "tips": [
+    "Mirror the exact keywords from the job advert in your skills and summary, but only where they are true.",
+    "Start every experience bullet with a verb and add a number where you can: pupils taught, tickets resolved, cash handled.",
+    "Keep dates in one format (MM/YYYY) throughout so parsers and readers see the same timeline.",
+    "Export to PDF from the builder rather than printing a screenshot; the text layer must stay selectable.",
+    "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+  ],
+  "mistakes": [
+    "Adding a photo, logo or decorative table that breaks the parser’s reading order.",
+    "Using two columns or a sidebar “to look modern” when the advert asks for ATS-friendly.",
+    "Writing duties only (“responsible for filing”) instead of results (“cut retrieval time by half”)."
+  ],
+  "atsNotes": "Fully ATS-friendly: single column, real text, one font family, standard section headings and no graphics. Skills print as a single list so parsing order matches reading order.",
+  "roles": [
+    "General",
+    "Administration",
+    "Customer service",
+    "Office support",
+    "Data entry"
+  ],
+  "howTo": {
+    "name": "How to use the ATS Classic template",
+    "description": "Build an ATS-safe CV in four steps and download it as a PDF.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to open the CV builder with an editable sample."
+      },
+      {
+        "name": "Replace the sample",
+        "text": "Work through the tabs and replace every sample field with your own details."
+      },
+      {
+        "name": "Match the advert",
+        "text": "Adjust your summary and skills to echo the keywords in the job advert."
+      },
+      {
+        "name": "Download and upload",
+        "text": "Download the PDF and upload it to the portal with a simple file name."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

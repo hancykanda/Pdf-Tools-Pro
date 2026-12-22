@@ -1,0 +1,72 @@
+{
+  "name": "Informatique",
+  "title": "Modèle de CV Informatique — International",
+  "description": "Un CV informatique axé sur les compétences pour le support, les réseaux et le développement — mots-clés en texte brut lisibles par ATS et humains. Téléchargement PDF gratuit pour les candidatures : International.",
+  "intro": "Un CV informatique axé sur les compétences pour le support, les réseaux et le développement — des mots-clés en texte brut lus de la même façon par les ATS et les humains.",
+  "overview": [
+    "Le modèle Informatique place les Compétences clés juste sous le profil, avant l’expérience. Les présélections techniques commencent souvent par une vérification de la stack : mettre Windows/Linux, TCP/IP, HTML/CSS/JavaScript et les systèmes de tickets en tête répond immédiatement à la première question. Tout reste en texte réel — pas de barres de compétences, logos ou graphiques de notation que les logiciels ne lisent pas et que les recruteurs ne peuvent pas vérifier.",
+    "Les lignes d’expérience sont écrites dans la langue du travail IT : tickets résolus par semaine, temps d’intégration réduit, sauvegardes automatisées, formulaires et pages de paiement corrigés. La formation et les certifications (CompTIA, cours éditeurs) suivent, et tout le document reste en une colonne, compatible ATS. N’utilisez le champ site web pour un portfolio ou GitHub que s’il est à jour et professionnel."
+  ],
+  "countryNote": [
+    "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+    "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+  ],
+  "suits": [
+    "Le support IT, le helpdesk et l’administration systèmes",
+    "Les développeurs juniors et mainteneurs de sites web",
+    "Les techniciens documentant certifications et correctifs concrets"
+  ],
+  "tips": [
+    "Listez les technologies exactement comme l’annonce les orthographie ; « React » et « ReactJS » peuvent matcher différemment.",
+    "Chiffrez le support : tickets par semaine, utilisateurs assistés, temps gagné.",
+    "Ne liez un portfolio que s’il est en ligne et pertinent ; un lien mort nuit plus que pas de lien.",
+    "Gardez les certifications avec dates — les certs éditeurs expirées doivent être signalées ou retirées.",
+    "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+  ],
+  "mistakes": [
+    "Barres de compétences et étoiles qui ne disent rien de mesurable et cassent l’analyse ATS.",
+    "Un objectif générique au lieu d’un profil nommant votre vraie stack.",
+    "Lister chaque langage touché une fois au lieu de ceux que vous pouvez défendre en entretien."
+  ],
+  "atsNotes": "Compatible ATS : compétences en liste simple, une colonne, titres standards. Évitez icônes et graphismes.",
+  "roles": [
+    "Support IT",
+    "Helpdesk",
+    "Développeur web",
+    "Administrateur systèmes",
+    "Technicien réseau"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle Informatique",
+    "description": "Créez un CV IT axé sur les compétences avec mots-clés en texte brut, puis téléchargez-le.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple IT."
+      },
+      {
+        "name": "Listez votre stack",
+        "text": "Saisissez les technologies telles qu’orthographiées dans l’annonce, onglet compétences."
+      },
+      {
+        "name": "Chiffrez le support",
+        "text": "Ajoutez tickets par semaine, utilisateurs assistés et temps gagné aux lignes d’expérience."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Vérifiez que tout lien portfolio est actif, puis téléchargez le PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

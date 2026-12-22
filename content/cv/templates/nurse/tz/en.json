@@ -1,0 +1,72 @@
+{
+  "name": "Nurse",
+  "title": "Nurse CV Template — Tanzania",
+  "description": "A nursing CV with registration number, licences and clinical certifications up front, followed by ward experience. Free PDF download for Tanzania applications.",
+  "intro": "A nursing CV that puts registration, licences and clinical certifications up front, followed by ward experience.",
+  "overview": [
+    "The Nurse template places Certifications & Licences immediately after the summary, so a recruiter sees your registration status and life-support training before any work history. For clinical roles that ordering is decisive: hospitals shortlist on current registration and mandatory training first, then on ward experience and patient ratios.",
+    "Experience entries are built for clinical evidence — patients per shift, departments rotated, protocols followed. The layout stays single-column with one font family and real text, which means it uploads cleanly to hospital career portals and prints legibly for the interview panel. The registration number field in the header suits nursing-council numbers in any of the supported countries.",
+    "Keep the clinical record verifiable: registration numbers, training dates and ward names should match your certificates and employment letters exactly. Panels in both public and private hospitals check these details before the interview, and a CV that agrees with your documents saves everyone time and builds trust from the first page."
+  ],
+  "countryNote": [
+    "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+    "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+  ],
+  "suits": [
+    "Registered nurses applying to hospitals and health centres",
+    "Nursing interns and students building their first professional CV",
+    "Clinical officers and caregivers documenting licences and training"
+  ],
+  "tips": [
+    "State your nursing-council registration number and its status in the header field.",
+    "List mandatory training with dates: BLS, infection prevention, first aid.",
+    "Quantify care: patients per shift, bed capacity, departments rotated.",
+    "Mention shift flexibility and specific wards — recruiters match rosters to experience.",
+    "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+  ],
+  "mistakes": [
+    "Leaving registration status ambiguous when the advert requires current registration.",
+    "Listing soft skills (“caring”) without clinical competencies to back them.",
+    "Forgetting expiry dates on licences that must be current."
+  ],
+  "atsNotes": "ATS-friendly single-column text; certification names print exactly as typed, so use the standard abbreviations (BLS, ACLS).",
+  "roles": [
+    "Nurse",
+    "Clinical officer",
+    "Caregiver",
+    "Health assistant"
+  ],
+  "howTo": {
+    "name": "How to use the Nurse template",
+    "description": "Build a nursing CV with registration and certifications first, then download it.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the nursing sample."
+      },
+      {
+        "name": "Add registration",
+        "text": "Enter your nursing-council number and current status in the header field."
+      },
+      {
+        "name": "Show clinical evidence",
+        "text": "Replace sample bullets with patients per shift, wards and protocols."
+      },
+      {
+        "name": "Download",
+        "text": "Check training dates, then download the PDF for hospital portals."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

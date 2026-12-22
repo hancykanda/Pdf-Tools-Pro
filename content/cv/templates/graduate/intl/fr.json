@@ -1,0 +1,71 @@
+{
+  "name": "Jeune diplômé",
+  "title": "Modèle de CV Jeune diplômé — International",
+  "description": "Un CV axé sur la formation pour jeunes diplômés et stagiaires — stages, attachments et bénévolat comptent comme expérience. Téléchargement PDF gratuit pour les candidatures : International.",
+  "intro": "Un CV axé sur la formation pour jeunes diplômés et stagiaires — stages, attachments et bénévolat comptent comme de l’expérience réelle.",
+  "overview": [
+    "Le modèle Jeune diplômé ouvre sur la Formation, puis traite les stages, les attachments industriels et le bénévolat comme des entrées d’expérience complètes avec lignes et dates. Pour un premier emploi, cet ordre est honnête et stratégique : le diplôme est votre meilleur atout, et des stages structurés montrent que vous savez déjà travailler en équipe, tenir des délais et gérer de vraies tâches.",
+    "Le profil est rédigé comme une offre, pas comme une excuse — il dit ce que vous avez étudié, ce que vous savez faire et ce que vous cherchez. Les compétences restent concrètes (logiciels, recherche, reporting) plutôt que des adjectifs de personnalité. La mise en page est du texte compatible ATS en une colonne sur A4 ou Letter : elle convient aux portails graduate, aux formulaires de recrutement bancaire et aux candidatures par e-mail."
+  ],
+  "countryNote": [
+    "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+    "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+  ],
+  "suits": [
+    "Les jeunes diplômés postulant à des postes de stagiaire ou d’entrée",
+    "Les étudiants cherchant des stages et des attachments industriels",
+    "Les personnes en reconversion avec des diplômes récents et peu d’expérience formelle"
+  ],
+  "tips": [
+    "Incluez l’année d’obtention et la mention quand elles aident ; omettez-les si elles affaiblissent la candidature.",
+    "Donnez aux stages de vraies lignes avec tâches et résultats, pas seulement « aidé l’équipe ».",
+    "Ajoutez projets, bénévolat et rôles de leadership — ils comptent quand l’historique est court.",
+    "Adaptez le profil à chaque annonce ; les présélections graduate filtrent sur l’intention et les mots-clés.",
+    "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+  ],
+  "mistakes": [
+    "Écrire « pas d’expérience » au lieu de présenter attachments et bénévolat comme expérience.",
+    "Un CV de quatre pages pour un premier emploi — une page est généralement la bonne longueur.",
+    "Lister chaque module de cours au lieu des compétences demandées par l’annonce."
+  ],
+  "atsNotes": "Mise en page compatible ATS en une colonne ; l’ordre formation-d’abord s’analyse correctement car les titres sont standards.",
+  "roles": [
+    "Jeune diplômé",
+    "Stagiaire",
+    "Niveau entrée",
+    "Étudiant en attachment"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle Jeune diplômé",
+    "description": "Créez un CV de jeune diplômé axé sur la formation en quatre étapes et téléchargez-le en PDF.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple jeune diplômé."
+      },
+      {
+        "name": "Ouvrez sur la formation",
+        "text": "Saisissez diplôme, établissement, dates et mention quand elle aide."
+      },
+      {
+        "name": "Comptez les stages",
+        "text": "Ajoutez attachments et bénévolat comme expériences avec tâches et résultats."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Gardez une page, adaptez le profil, puis téléchargez le PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

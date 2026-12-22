@@ -1,0 +1,72 @@
+{
+  "name": "Dereva",
+  "title": "Kiolezo cha CV — Dereva (Tanzania)",
+  "description": "CV ya dereva inayoonyesha daraja la leseni, kozi za udereva wa kujilinda na rekodi safi kabla ya historia ya kazi. Pakua PDF bure kwa maombi ya Tanzania.",
+  "intro": "CV ya dereva inayoleta daraja la leseni na mafunzo ya usalama mbele mara moja, kisha uzoefu wa njia na uwasilishaji.",
+  "overview": [
+    "Kiolezo cha Dereva ni kifupi na cha vitendo: muhtasari, leseni na vyeti, uzoefu, elimu, ujuzi na wadhamini. Waajiri wanaoajiri madereva huchuja vitu vitatu kwanza — daraja la leseni, rekodi ya udereva na ujuzi wa gari — hivyo kiolezo huweka ukweli huo juu badala ya kuuzika chini ya historia ya shule.",
+    "Mfano unaonyesha aina ya ushahidi ambao waajiri wa usafirishaji huamini: miaka bila ajali, vifurushi kwa siku, orodha za ukaguzi wa gari za kila siku, kumbukumbu za mafuta. Kila kitu ni maandishi safi kwenye A4, rahisi kuchapisha kwa ofisi ya usafirishaji au kupakia kwenye mfumo wa ajira. Weka ukurasa mmoja uwezavyo; orodha fupi za madereva huwa za haraka, na CV fupi inaheshimu muda wa msomaji.",
+    "Waajiri wa usafirishaji pia huthamini nidhamu ya karatasi: kumbukumbu za safari, rekodi za mafuta na ushahidi wa uwasilishaji huonyesha unaweza kuaminika kwa magari na fedha. Kama umeshughulikia malipo ya fedha wakati wa uwasilishaji au kutunza orodha za ukaguzi, sema hivyo kwa namba. Maelezo hayo hutenganisha madereva wa kitaaluma na waombaji wa kawaida haraka kuliko kivumishi chochote cha bidii."
+  ],
+  "countryNote": [
+    "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+    "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+  ],
+  "suits": [
+    "Madereva wa kampuni, uwasilishaji na safari ndefu",
+    "Waendesha boda-boda na wajumbe wanaoingia ajira rasmi",
+    "Madereva wenye rekodi safi na vyeti vya usalama vya kuonyesha"
+  ],
+  "tips": [
+    "Taja daraja la leseni yako na tarehe ya mwisho kwenye sehemu ya vyeti, si kwenye muhtasari tu.",
+    "Anza na rekodi yako ya usalama: miaka bila ajali, kozi za udereva wa kujilinda.",
+    "Weka namba za kazi: vifurushi kwa siku, kilomita kwa wiki, aina za magari uliyoendesha.",
+    "Ongeza mdhamini kutoka kwa mwajiri wa zamani wa usafirishaji anayeweza kuthibitisha rekodi yako.",
+    "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+  ],
+  "mistakes": [
+    "Kuacha daraja la leseni — kitu cha kwanza afisa usafirishaji huangalia.",
+    "Kuorodhesha kila kazi fupi badala ya kuunganisha kazi za udereva zinazofanana.",
+    "Kudai “leseni safi” bila namba ya leseni au daraja la kuithibitisha."
+  ],
+  "atsNotes": "Inafaa ATS: safu wima moja, vichwa vya kawaida, maelezo ya leseni katika maandishi safi ambayo mifumo inaweza kutoa.",
+  "roles": [
+    "Dereva",
+    "Mwendesha uwasilishaji",
+    "Msaidizi wa usafirishaji",
+    "Afisa usafirishaji"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha Dereva",
+    "description": "Tengeneza CV ya dereva inayoanza na leseni na rekodi ya usalama, kisha uipakue.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa dereva."
+      },
+      {
+        "name": "Ongeza maelezo ya leseni",
+        "text": "Weka daraja, namba na tarehe ya mwisho ya leseni kwenye sehemu ya vyeti."
+      },
+      {
+        "name": "Onyesha rekodi",
+        "text": "Badilisha mistari ya mfano na miaka bila ajali, uwasilishaji na ukaguzi wa gari."
+      },
+      {
+        "name": "Pakua",
+        "text": "Weka ukurasa mmoja uwezavyo, kisha pakua PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

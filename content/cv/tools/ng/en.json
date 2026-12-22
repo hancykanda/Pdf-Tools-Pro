@@ -1,0 +1,96 @@
+{
+  "locale": "en",
+  "country": "ng",
+  "photo": {
+    "title": "Passport Photo Size for Nigeria — Free CV Photo Resizer",
+    "description": "Resize a photo to Nigeria's passport and CV standard — 35 × 45 mm, 413 × 531 px at 300 DPI on a plain background. Handy for Nigerian CVs, NYSC and visa files. Free, nothing stored.",
+    "heading": "Passport & CV photo resizer for Nigeria",
+    "intro": "Nigerian CVs leave the photo out more often now, but NYSC cards, visa files and some corporate forms still demand a clean passport crop. Get one in seconds without visiting a studio.",
+    "guide": "Modern private-sector CVs in Nigeria rarely need a photo — keep one ready instead for the places that truly ask: NYSC, immigration and passport services, banks with form-based applications, and visa dossiers. The all-purpose size is the international passport format, 35 × 45 mm (413 × 531 pixels at 300 DPI), face centred on a plain white background with a neutral expression. A phone photo works if you sit facing a window, stand a metre from a bare wall and remove caps and tinted glasses. The resizer crops to the exact ratio without stretching, saves the result on a plain background and exports a JPEG light enough for online forms yet sharp enough to print. When a job advert does request a headshot for the CV, this same file fits neatly at the top-right corner.",
+    "howTo": [
+      "Use the passport 35 × 45 mm preset — it covers NYSC, visa and CV needs.",
+      "Upload a JPG, PNG or WEBP photo up to 10 MB.",
+      "Check that the crop centres your head and shoulders.",
+      "Download the 300 DPI JPEG.",
+      "Print for physical forms or attach to the online portal."
+    ],
+    "faqs": [
+      {
+        "question": "Should my Nigerian CV have a photo?",
+        "answer": "Only when the advert asks. Most private employers now omit photos and dates of birth; keep this passport crop ready for NYSC, government forms and applications that specifically request one."
+      },
+      {
+        "question": "What size is a Nigerian passport photo?",
+        "answer": "Nigeria's e-passport uses 37 × 37 mm, but job applications, NYSC and most corporate forms accept the international 35 × 45 mm standard this tool produces. Check the specific form when it states a size."
+      },
+      {
+        "question": "Do you store the photo I upload?",
+        "answer": "Never. The image is resized in memory and streamed back as a JPEG; nothing is saved and no account is needed."
+      },
+      {
+        "question": "Why is my head slightly cropped?",
+        "answer": "The tool crops to the fixed 35 × 45 mm ratio instead of distorting your face. Re-shoot standing a little further from the wall so your head and shoulders fit inside the frame."
+      }
+    ]
+  },
+  "organizer": {
+    "title": "Merge CV, Cover Letter & Certificates into One PDF — Nigeria",
+    "description": "Combine your Nigerian CV, cover letter, NYSC certificate and degrees into one PDF, reorder files and compress to fit recruiter and portal size limits (about 2 MB). In-memory only — nothing is stored.",
+    "heading": "Application document organizer for Nigeria",
+    "intro": "Recruiters and employer portals in Nigeria want one tidy attachment, not five. Merge your CV, cover letter, NYSC status and certificates into a single PDF that survives the size check.",
+    "guide": "Order the pack the way a Nigerian recruiter reads it: CV first — NYSC discharge, exemption or waiver stated clearly near the top — then the cover letter with the RE: subject line quoting the exact job title, then certificates in descending order: degree, professional body membership (ICAN, COREN, NMCN and friends), WAEC/NECO if required. The organizer accepts PDFs and images only, so convert a Word letter with the free Word to PDF tool before merging. Enable compression for phone-camera scans of certificates: images are downsampled to roughly 1400 px wide, still readable on any screen, and the merged file is measured against the ~2 MB sweet spot for recruiter inboxes and portals. Runs are capped at 15 files and 50 MB, and every byte is assembled in memory then discarded.",
+    "howTo": [
+      "Upload your CV, cover letter and certificates as PDF, JPG or PNG.",
+      "Rearrange with the arrows: CV, letter, then certificates.",
+      "Turn on “Compress to fit the portal limit” if you included scans.",
+      "Hit “Merge into one PDF” — the combined file downloads automatically.",
+      "Confirm the reported size suits the portal or email limit."
+    ],
+    "faqs": [
+      {
+        "question": "Can I merge a DOCX cover letter?",
+        "answer": "Only PDF and image files merge here. Convert the letter first with the free Word to PDF tool, then combine it with your CV and certificates in one run."
+      },
+      {
+        "question": "How small should an application file be?",
+        "answer": "Aim under about 2 MB so it passes both portals and recruiter email inboxes. Limits vary by employer — the organizer shows your exact final size before you send it."
+      },
+      {
+        "question": "Is it safe to upload my certificates?",
+        "answer": "Files are merged in memory and returned immediately; nothing is stored on the server and nothing is shared with anyone."
+      },
+      {
+        "question": "Should NYSC documents go in the pack?",
+        "answer": "Include the NYSC discharge, exemption or attestation letter when the advert lists it as a requirement; otherwise state your status on the CV and leave the scan out to save size."
+      }
+    ]
+  },
+  "cvToPdf": {
+    "title": "CV to PDF — Build a Complete Nigerian Application Pack",
+    "description": "Convert your CV, cover letter, photo and certificates into clean, portal-ready PDFs for Nigerian job applications — ATS-safe, right size, free tools from ZevPdf.",
+    "heading": "CV to PDF and application-ready files",
+    "intro": "Nigerian applications live or die by the attachment. Turn your CV, letter, photo and certificates into small, clean PDFs with these free browser tools — nothing to install.",
+    "guide": "The workflow that clears Nigerian HR screens: (1) build the CV in the CV builder and export a text-searchable PDF — state NYSC status near the top; (2) write the cover letter with an RE: line quoting the exact vacancy title and export it to PDF; (3) prepare a passport crop only if the advert requests a photo; (4) convert certificate scans — degree, professional membership, WAEC — into PDFs and merge the whole pack with the document organizer; (5) compress until the file sits comfortably under the portal limit, and rename it professionally before sending: Surname-Firstname-CV.pdf beats scanned_doc(2).pdf. Everything processes in the browser or in memory and is discarded afterwards, so your certificates never sit on someone's server. Keep the exact submitted pack — assessment centres ask you to walk through what you sent.",
+    "howTo": [
+      "Export your CV as a searchable PDF with NYSC status visible.",
+      "Write the cover letter (RE: + exact job title) and export to PDF.",
+      "Resize a passport photo only when the advert requests one.",
+      "Convert certificate scans to PDF and merge the pack.",
+      "Compress, rename professionally and verify the size."
+    ],
+    "faqs": [
+      {
+        "question": "PDF or Word for Nigerian CVs?",
+        "answer": "PDF is the default — it preserves layout on every device and passes ATS parsers when the text is selectable. Switch to Word only if the advert demands it."
+      },
+      {
+        "question": "What is the fastest free CV-to-PDF route?",
+        "answer": "Export from ZevPdf's CV builder, use the Word to PDF tool for an existing file, or choose Print → Save as PDF. All are free, all run in the browser."
+      },
+      {
+        "question": "The portal keeps rejecting my upload — why?",
+        "answer": "It is almost always file size or format: compress the merged PDF, take out oversized scans, verify it is a PDF, and recheck the live limit on the portal before the deadline."
+      }
+    ]
+  }
+}

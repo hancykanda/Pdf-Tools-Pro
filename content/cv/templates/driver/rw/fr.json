@@ -1,0 +1,72 @@
+{
+  "name": "Chauffeur",
+  "title": "Modèle de CV Chauffeur — Rwanda",
+  "description": "Un CV de chauffeur qui montre la catégorie de permis, les stages de conduite préventive et un dossier vierge avant l’expérience. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+  "intro": "Un CV de chauffeur qui met immédiatement en avant la catégorie de permis et les formations sécurité, puis l’expérience de route et de livraison.",
+  "overview": [
+    "Le modèle Chauffeur est compact et pratique : profil, permis et certifications, expérience, formation, compétences et références. Les employeurs qui recrutent des chauffeurs vérifient d’abord trois choses — catégorie de permis, dossier de conduite et connaissance des véhicules — le modèle place donc ces faits en tête au lieu de les enterrer sous la scolarité.",
+    "L’exemple montre le type de preuves auxquelles les employeurs logistique font confiance : années sans accident, colis par jour, check-lists quotidiennes du véhicule, journaux de carburant. Tout est en texte brut sur A4, facile à imprimer pour un bureau de transport ou à déposer sur un portail. Tenez une page si possible ; les présélections de chauffeurs sont rapides, et un CV serré respecte le temps du lecteur.",
+    "Les employeurs transport valorisent aussi la rigueur administrative : journaux de trajet, registres de carburant et preuves de livraison montrent qu’on peut vous confier véhicules et espèces. Si vous avez géré des paiements à la livraison ou tenu des check-lists, dites-le avec des chiffres. Ces détails distinguent les chauffeurs professionnels des candidats occasionnels plus vite que n’importe quel adjectif sur le sérieux."
+  ],
+  "countryNote": [
+    "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+    "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+  ],
+  "suits": [
+    "Les chauffeurs d’entreprise, de livraison et longue distance",
+    "Les conducteurs de boda-boda et coursiers passant à l’emploi formel",
+    "Les chauffeurs avec un dossier vierge et des certificats sécurité à montrer"
+  ],
+  "tips": [
+    "Indiquez la catégorie et l’expiration du permis dans le bloc certifications, pas seulement dans le profil.",
+    "Ouvrez sur votre dossier sécurité : années sans accident, stages de conduite préventive.",
+    "Chiffrez le travail : colis par jour, kilomètres par semaine, types de véhicules conduits.",
+    "Ajoutez une référence d’un ancien employeur transport pouvant confirmer votre dossier.",
+    "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+  ],
+  "mistakes": [
+    "Omettre la catégorie de permis — la première chose que vérifie un responsable transport.",
+    "Lister chaque petit job au lieu de regrouper les missions de conduite similaires.",
+    "Affirmer « permis vierge » sans numéro ni catégorie pour le vérifier."
+  ],
+  "atsNotes": "Compatible ATS : une colonne, titres standards, détails de permis en texte brut extractibles par les portails.",
+  "roles": [
+    "Chauffeur",
+    "Livreur",
+    "Assistant logistique",
+    "Agent de transport"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle Chauffeur",
+    "description": "Créez un CV de chauffeur axé sur le permis et le dossier sécurité, puis téléchargez-le.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple chauffeur."
+      },
+      {
+        "name": "Ajoutez le permis",
+        "text": "Saisissez catégorie, numéro et expiration du permis dans le bloc certifications."
+      },
+      {
+        "name": "Montrez le dossier",
+        "text": "Remplacez les lignes d’exemple par années sans accident, livraisons et vérifications."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Gardez une page si possible, puis téléchargez le PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

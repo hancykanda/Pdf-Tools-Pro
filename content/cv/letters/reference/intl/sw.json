@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "intl",
+  "locale": "sw",
+  "title": "Kizalishaji cha Barua ya Uthibitisho ya Kimataifa (PDF Bure)",
+  "seoDescription": "Andika barua ya marejeo ya kimataifa kwa Kiswahili: mtumiaji-kazi, mwalimu, tabia au udhamini, kwa ajili ya kazi za mbali, vyuo na viza — pakua PDF bure.",
+  "intro": [
+    "Barua ya uthibitisho inayotumwa nje ya nchi inapaswa kusema wazi zaidi ya sifa: inatakiwa kumtambulisha mtunza, kueleza uhusiano wake na mgombea pamoja na tarehe kamili, kutoa mfano mmoja au miwili halisi wa kazi au tabia, na kuacha nambari au barua pepe ambayo mpokeaji katika saa tofauti ya dunia anaweza kufikia. Barua fupi zisizo na anwani ya taasisi au mawasiliano yanayoweza kuthibitishwa mara nyingi hupuuzwa na waajiri na vyuo vya nje.",
+    "Zana hii huandaa aina nne za barua kwa Kiswahili sanifu: uthibitisho wa kazi kutoka kwa msimamizi, shuhuda ya mwalimu au profesa, barua ya tabia kutoka kwa kiongozi wa jamii au taasisi, na pendekezo la kitaaluma kwa udhamini au masomo ya juu. Jina la mgombea, cheo, taasisi, muda, mafanikio na mawasiliano ya mtunza hujazwa kiotomatiki katika kila aya.",
+    "Unaweza kuhariri kila sentensi kisha kupakua PDF safi ya ukurasa mmoja bila malipo, inayofaa kupakiwa kwenye lango la maombi au kuchapishwa kwenye kichwa cha barua cha mtunza ili asaini. DOCX ni ya Premium. Kabla ya kutuma, mtunza mwenyewe anapaswa kusoma na kusaini rasimu hiyo, na akubali kufikiwa na mpokeaji wa nje; katika nchi nyingi ruhusa ya kushiriki taarifa binafsi inahitajika."
+  ],
+  "authorities": ["Waajiri na idara za HR nje ya nchi", "Vyuo vikuu na vyuo vya kimataifa", "Viongozi wa jamii, dini na taasisi", "Bodi za udhamini na viza"],
+  "addressing": {
+    "salutationLabel": "YAH:",
+    "salutationLabels": ["Kwa:", "Kwa Anayehusika"],
+    "dateLabel": "Tarehe:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Kwa Anayehusika,",
+    "greetingNamed": "Mheshimiwa {{greetingName}},",
+    "signatureLabel": "Kwa heshima,"
+  },
+  "samples": {
+    "fullName": "Amina Salim",
+    "refereeTitle": "Mkurugenzi wa Miradi",
+    "refereeOrg": "East Health Alliance",
+    "address": "S.L. 4100, Nairobi, Kenya / Kazi ya mbali",
+    "contact": "+254 712 345 678 · a.salim@example.org",
+    "date": "",
+    "recipient": "Kamati ya Uajiri",
+    "recipientAddress": "Global Health Partners\nWashington, DC, Marekani",
+    "greetingName": "Bi Alvarez",
+    "candidateName": "Baraka M. Omondi",
+    "role": "Afisa Uratibu wa Miradi",
+    "company": "East Health Alliance",
+    "relationship": "kama msimamizi wake wa moja kwa moja",
+    "duration": "miaka mitatu (2023–2026)",
+    "achievement": "aliratibu ushirikiano wa wafadhili wawili na kupunguza ucheleweshaji wa ripoti kwa nusu"
+  },
+  "ui": {
+    "headings": {
+      "type": "Chagua aina ya barua ya uthibitisho",
+      "sender": "Maelezo ya mtunza (anayetoa uthibitisho)",
+      "recipient": "Maelezo ya mpokeaji",
+      "candidate": "Maelezo ya mgombea",
+      "preview": "Barua ya uthibitisho (hariri hapa)",
+      "letterhead": "Muundo wa kichwa cha barua",
+      "accent": "Rangi ya mwonekano",
+      "tips": "Vidokezo kwa aina hii",
+      "faq": "Maswali Yanayoulizwa Mara kwa Mara",
+      "related": "Zana zinazofaa kwa maombi"
+    },
+    "fields": {
+      "fullName": "Jina kamili la mtunza",
+      "refereeTitle": "Cheo cha mtunza",
+      "refereeOrg": "Taasisi ya mtunza",
+      "address": "Anwani ya taasisi au mji na nchi",
+      "contact": "Simu (na namba ya nchi) na barua pepe",
+      "date": "Tarehe",
+      "recipient": "Yah kwa (mpokeaji au kamati)",
+      "recipientAddress": "Taasisi na anwani ya mpokeaji",
+      "greetingName": "Jina/cheo kwa heshima (hiari)",
+      "candidateName": "Jina kamili la mgombea",
+      "role": "Cheo ambacho mgombea alishikilia",
+      "company": "Taasisi aliyofanyia kazi au kusoma",
+      "relationship": "Uhusiano wa mtunza na mgombea",
+      "duration": "Muda wa kufahamiana au wa huduma",
+      "achievement": "Mafanikio moja maalum yanayothibitishwa"
+    },
+    "help": {
+      "editNote": "Hariri barua hapa moja kwa moja; mabadiliko yako yanabaki.",
+      "staleNote": "Umeihariri barua. Mabadiliko mapya ya fomu hayajaongezwa kiotomatiki.",
+      "regenerate": "Tengeneza upya kutoka kwenye kiolezo",
+      "keepEdits": "Weka mabadiliko yangu",
+      "variant": "Onyesha toleo jingine",
+      "authorityHint": "Andika taasisi inayotoa au inayopokea uthibitisho."
+    },
+    "buttons": {
+      "copy": "Nakili maandishi",
+      "print": "Chapisha",
+      "pdf": "Pakua PDF (bure)",
+      "docx": "Pakua DOCX",
+      "copied": "Imenakiliwa!",
+      "pdfBusy": "Inatengeneza PDF…",
+      "docxBusy": "Inatengeneza DOCX…",
+      "failed": "Samahani, hitilafu imetokea. Jaribu tena."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "Upakuaji wa DOCX ni wa Premium",
+      "upgradeBody": "PDF ni bure kwa wote. Premium huongeza DOCX bila watermark.",
+      "upgradeCta": "Fungua Premium"
+    },
+    "letterheads": {
+      "classic": "Ya taasisi (katikati)",
+      "modern": "Ya kisasa",
+      "minimal": "Bila mapambo (ATS)"
+    },
+    "links": {
+      "templates": "Kiolezo za CV",
+      "checker": "Kikaguzi cha CV",
+      "jobs": "Ajira za kimataifa",
+      "siblingTool": "Kiolezo cha Barua ya Maombi"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Uthibitisho wa kazi kutoka kwa mtumiaji-kazi",
+      "subjectLines": [
+        "UTHIBITISHO WA AJIRA: {{candidateName}}",
+        "BARUA YA MAREJEO – {{candidateName}}, {{role}} katika {{company}}"
+      ],
+      "openings": [
+        "Mimi, {{refereeName}}, {{refereeTitle}} wa {{refereeOrg}}, ninathibitisha kuwa {{candidateName}} aliajiriwa nasi kwa {{duration}} katika cheo cha {{role}}.",
+        "Barua hii imeandikwa kwa ombi la {{candidateName}}, ambaye nilimsimamia {{relationship}} kwa {{duration}} katika {{company}}."
+      ],
+      "bodyParagraphs": [
+        "Katika kipindi hicho, {{candidateName}} alitekeleza majukumu kwa uaminifu, aliwasiliana vizuri na wenzake katika maeneo mbalimbali na alikamilisha kazi kwa wakati bila kusubiri kusukumwa mara kwa mara.",
+        "Mfano mashuhuri ni jinsi {{candidateName}} {{achievement}}; kazi hiyo ilihitaji mpango makini na uamuzi thabiti wakati majukumu mengi yalishindana, na ikaacha matokeo yanayopimika kwa timu.",
+        "Ninampendekeza {{candidateName}} bila kusita kwa cheo cha kiwango sawa. Mtu anayetaka kuthibitisha taarifa hizi anaweza kuwasiliana nami kupitia {{contact}}."
+      ],
+      "closings": [
+        "Barua hii imetolewa kwa nia njema kwa ombi la mgombea.",
+        "Niko tayari kujibu maswali zaidi ikiwa kamati itahitaji maelezo."
+      ],
+      "tips": [
+        "Andika tarehe za kuanza na kumaliza, cheo halisi na nani alimsimamia; haya ndiyo mambo ya kwanza yanayokaguliwa na HR ya nje.",
+        "Tumia barua pepe ya taasisi au namba ya ofisi iliyo na namba ya nchi; barua pepe ya kibinafsi isiyo na utambulisho inaweza kutiliwa shaka.",
+        "Mwambie mtunza mapema kwamba anaweza kupigwa simu au kupokea barua pepe kutoka nchi nyingine katika saa tofauti."
+      ]
+    },
+    "teacher": {
+      "label": "Shuhuda ya mwalimu au profesa",
+      "subjectLines": [
+        "SHUHUDA YA KITAALUMA: {{candidateName}}",
+        "PENDEKEZO LA {{candidateName}} KWA MASOMO AU KAZI"
+      ],
+      "openings": [
+        "Kama {{refereeTitle}} katika {{refereeOrg}}, ninapendekeza {{candidateName}}, ambaye alisoma chini yetu kwa {{duration}}.",
+        "Nimemfundisha na kumshauri {{candidateName}} kwa {{duration}} {{relationship}}, na ninaweza kushuhudia uwezo wake wa masomo na nidhamu yake."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} alikaribia masomo kwa udadisi na utaratibu, aliuliza maswali yenye maana na aliwasilisha kazi zilizopangwa vizuri kwa wakati.",
+        "Miongoni mwa kazi zake bora, {{candidateName}} {{achievement}}; mradi huo ulionyesha uwezo wa kufanya utafiti kwa kujitegemea na kuwasilishia wengine matokeo kwa uwazi.",
+        "Ninampendekeza kwa masomo ya juu, kazi ya ufundishaji au fungo la kimataifa; ataleta heshima kwa taasisi itakayompokea. Uthibitisho unaweza kufanywa kupitia {{contact}}."
+      ],
+      "closings": [
+        "Ninatoa shuhuda hii kwa ombi la mgombea, kwa imani kuwa ni sahihi na ya haki.",
+        "Nitafurahi kutoa maelezo zaidi ikiwa kamati itaiomba."
+      ],
+      "tips": [
+        "Mwalimu asaini kwenye kichwa cha idara au chuo na aandike cheo, kitivo na barua pepe rasmi.",
+        "Kwa maombi ya vyuo vya Marekani au Kanada, pendekezo kutoka kwa mwalimu aliyemjua vyema ni bora kuliko sahini nyingi za jumla.",
+        "Ikiwa chuo kinahitaji nakala za matokeo au utambulisho, viambatanishe kando; barua yenyewe iwe ukurasa mmoja."
+      ]
+    },
+    "character": {
+      "label": "Barua ya tabia (uaminifu na mwenendo)",
+      "subjectLines": [
+        "UTHIBITISHO WA TABIA: {{candidateName}}",
+        "SHUHUDA YA MWENENDO WA {{candidateName}}"
+      ],
+      "openings": [
+        "Mimi, {{refereeName}}, {{refereeTitle}} katika {{refereeOrg}}, nimemjua {{candidateName}} kwa {{duration}} na ninaandika barua hii ya tabia kwa ajili ya {{company}}.",
+        "Katika nafasi yangu ya {{refereeOrg}}, nimefuatilia mwenendo wa {{candidateName}} kwa {{duration}} na ninaweza kuthibitisha uaminifu na kutegemewa kwake."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} ni mkweli, mwenye heshima na huzingatia ahadi zake bila kukumbushwa; sina taarifa yoyote inayotia shaka uaminifu au mwenendo wake.",
+        "Katika jamii, {{candidateName}} {{achievement}}, akionyesha uwajibikaji na uwezo wa kutatua tofauti kwa utulivu na heshima.",
+        "Kwa kazi inayohusisha fedha, taarifa siri au huduma kwa watu, ninamwona {{candidateName}} kuwa mtu salama na wa kutegemewa. Nitafikika kupitia {{contact}} kwa uthibitisho."
+      ],
+      "closings": [
+        "Imetolewa chini ya jina na saini yangu, pamoja na salamu za heshima.",
+        "Tafadhali wasiliana nami ikiwa muhitaji ufafanuzi zaidi."
+      ],
+      "tips": [
+        "Chagua mtu asiyekuwa ndugu: kiongozi wa dini, mwenyekiti wa jamii au mtaalamu anayemjua mgombea kwa muda mrefu.",
+        "Eleza jinsi unavyomjua na kwa muda gani; shuhuda ya 'rafiki wa karibu' isiyo na maelezo haina uzito mbele ya kamati za viza au benki.",
+        "Ikiwa nchi inayopokea inadai barua iliyothibitishwa na notari au kutafsiriwa, uliza mtunza kabla ya kuchapisha."
+      ]
+    },
+    "scholarship": {
+      "label": "Pendekezo la udhamini au masomo ya juu",
+      "subjectLines": [
+        "PENDEKEZO LA UDHAMINI: {{candidateName}}",
+        "BARUA YA KITAALUMA KWA {{candidateName}} – {{company}}"
+      ],
+      "openings": [
+        "Ninathibitisha kuwa {{candidateName}} alisoma chini ya uongozi wangu kwa {{duration}} katika nafasi ya {{role}}, na ninampendekeza kwa udhamini wa {{company}}.",
+        "Kama {{refereeTitle}} wa {{refereeOrg}}, nimemjua {{candidateName}} {{relationship}} na ninaweza kushuhudia uwezo wake wa kitaaluma na bidii."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} huchambua maswali kwa kina, huandika kwa uwazi na huvumilia kazi ngumu — sifa zinazohitajika katika masomo ya juu yenye viwango vikali.",
+        "Mgombea {{achievement}}, huku akikabili rasilimali chache na malengo wazi; ufadhili utamwezesha kukamilisha programu kwa ubora.",
+        "Ninaunga mkono ombi hili bila kusita. {{candidateName}} anajipanga vizuri, hupokea maoni kwa unyenyekevu na ataweza kuchangia sekta yake na jamii baada ya kuhitimu."
+      ],
+      "closings": [
+        "Nitafurahi kutoa maelezo zaidi kupitia {{contact}}.",
+        "Asanteni kwa kuzingatia ombi la mgombea."
+      ],
+      "tips": [
+        "Linganisha barua na vigezo vya tuzo husika — uongozi, uwezo wa utafiti au haja ya kifedha — badala ya kutoa sifa za jumla tu.",
+        "Tumia barua pepe na cheo cha taasisi; kamati za udhamini mara nyingi huthibitisha moja kwa moja na mwalimu anayependekeza.",
+        "Barua iwe ukurasa mmoja na iwe na mfano mmoja maalum unaomtofautisha mgombea kati ya walioomba wengi."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Barua ya uthibitisho ya kimataifa inahitaji nini?",
+      "a": "Tarehe, kichwa cha taasisi ya mtunza, jina na cheo chake, uhusiano na mgombea pamoja na muda kamili, mfano mmoja wa kazi au tabia, na simu au barua pepe inayoweza kuthibitishwa. Iwe ukurasa mmoja kwa lugha inayotumiwa na mpokeaji."
+    },
+    {
+      "q": "Nani anapaswa kusaini barua hii?",
+      "a": "Mtunza mwenyewe: msimamizi wa zamani, mwalimu, kiongozi wa jamii au mshauri aliyemjua mgombea moja kwa moja. Usisaini badala yake; tumia zana hii kuandaa rasimu, kisha mtunza aikague, aihariri na aisaini."
+    },
+    {
+      "q": "Je, waajiri wa nje ya nchi hupiga simu kuthibitisha?",
+      "a": "Wengi hufanya hivyo, hasa kwa kazi za fedha, leseni au viza. Mara nyingi hutuma barua pepe badala ya simu kutokana na tofauti ya saa, hivyo weka barua pepe ambayo mtunza huangalia na umjulishe mapema."
+    },
+    {
+      "q": "Ninahitaji tafsiri au uthibitisho wa notari?",
+      "a": "Si kila wakati. Baadhi ya balozi na bodi za leseni huhitaji tafsiri iliyothibitishwa au saini ya notari; angalia maagizo ya maombi kabla ya kulipia huduma hiyo. Kwa waajiri wengi barua ya Kiingereza au Kiswahili iliyosainiwa inatosha."
+    },
+    {
+      "q": "Ninaweza kupakua barua hii kama PDF?",
+      "a": "Ndiyo. Bonyeza 'Pakua PDF (bure)' kupata faili ya A4 yenye maandishi halisi, tayari kuchapishwa kwa saini au kupakiwa kwenye lango la maombi. DOCX inayoharirika ni ya Premium."
+    }
+  ]
+}

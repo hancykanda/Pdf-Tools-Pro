@@ -1,0 +1,47 @@
+{
+  "country": "intl",
+  "locale": "fr",
+  "title": "Guide CV, lettre de motivation et entretien — International",
+  "seoTitle": "Guide CV International : format, photo, lettres et entretiens",
+  "seoDescription": "Comment rédiger un CV et une lettre pour International : format local, photo et références, limites de Employer or international job board, modèles et préparation d’entretien.",
+  "intro": "Ce guide explique comment préparer un CV, une lettre de motivation et un entretien pour un emploi au International. Utilisez-le avec nos modèles de CV, notre générateur de lettres et notre banque de questions d’entretien. Les employeurs attendent généralement un document A4 avec des dates au format DD Month YYYY (par exemple 22 December 2026) et un CV de 1 à 2 pages environ. La photo est généralement déconseillée ; omettez-la sauf demande expresse de l’employeur. La date de naissance est généralement inutile et doit être omise sauf demande. La situation familiale doit généralement être omise car elle est sans rapport avec la plupart des postes. Les références sont facultatives ; vous pouvez indiquer qu’elles sont disponibles sur demande ou les citer uniquement si on vous le demande. Les rubriques habituelles comprennent : Summary, Compétences clés, Expérience, Formation, Certifications, Projets, Références disponibles sur demande. N’ajoutez ni photo, ni date de naissance, ni situation familiale sauf demande expresse de l’employeur. Chaque information doit être vraie et facile à vérifier. Les candidatures au secteur public passent par The hiring employer (no national portal), et la plateforme de dépôt est Employer or international job board, avec une limite indicative d’environ 5 Mo par fichier. Use the employer’s name and the exact job title from the listing. Keep the CV to one or two pages. Avant de postuler, lisez attentivement l’annonce : intitulé exact du poste, référence, diplômes requis, date limite et pièces à joindre. Adaptez votre profil et vos expériences aux missions annoncées et prévenez vos références pour qu’elles répondent rapidement. Une candidature claire, honnête et conforme aux usages locaux vaut mieux qu’un modèle décoratif.",
+  "sections": [
+    {
+      "heading": "Format du CV et usages locaux au International",
+      "body": "Adoptez une mise en page simple et lisible par un recruteur comme par un logiciel : coordonnées, profil court, formation, expérience et compétences. Les rubriques attendues ici sont : Summary, Compétences clés, Expérience, Formation, Certifications, Projets, Références disponibles sur demande. Écrivez les dates au format DD Month YYYY, par exemple 22 December 2026, et présentez les expériences de la plus récente à la plus ancienne. Pour chaque poste, indiquez vos responsabilités, un résultat concret et une preuve mesurable plutôt que des formules générales. Limitez le CV à 1 à 2 pages, sans fautes, avec des diplômes vérifiables. Si l’annonce demande des pièces supplémentaires, joignez des copies certifiées et citez la référence du poste."
+    },
+    {
+      "heading": "Rédiger la lettre de motivation",
+      "body": "La lettre doit tenir sur une page et viser précisément le poste. Reprenez l’objet type « OBJET : CANDIDATURE AU POSTE DE INTITULÉ DU POSTE », saluez par « Madame, Monsieur, » et terminez par « Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées. ». Use the employer’s name and the exact job title from the listing. Keep the CV to one or two pages. Expliquez en deux paragraphes pourquoi vous correspondez au poste : compétences, un exemple de résultat et adéquation avec les missions de l’annonce. Vérifiez que votre nom, adresse, e-mail, téléphone et la date sont clairs, et joignez CV et diplômes selon les consignes."
+    },
+    {
+      "heading": "Déposer le dossier sur Employer or international job board",
+      "body": "De nombreuses candidatures passent par Employer or international job board. Préparez des PDF dont le texte est lisible par la machine, sous environ 5 Mo par fichier. Guideline only: most international boards accept PDF files up to about 5 MB. Check the listing. Nommez les fichiers clairement, par exemple CV_Nom.pdf et Diplomes_Nom.pdf, et relisez l’annonce avant l’envoi. Si la plateforme refuse un fichier, réduisez sa taille sans dégrader le texte et gardez une copie de ce que vous avez envoyé. N’attendez pas le dernier jour : le réseau ou la plateforme peuvent être saturés."
+    },
+    {
+      "heading": "Préparer l’entretien et la suite",
+      "body": "Relisez l’annonce, la présentation de l’institution et les missions du poste, puis préparez trois ou quatre exemples vécus selon la méthode situation, action, résultat. Entraînez-vous aux questions d’entretien propres au métier et préparez deux questions à poser au jury sur l’équipe, la formation ou les priorités. Consultez aussi notre guide pays, les modèles de CV, le générateur de lettre et les offres d’emploi sur notre site pour poursuivre votre candidature."
+    }
+  ],
+  "tips": [
+    "Rédigez votre CV avec des exemples concrets et des dates au format DD Month YYYY.",
+    "N’ajoutez ni photo, ni date de naissance, ni situation familiale sans demande.",
+    "Gardez des PDF sous environ 5 Mo pour Employer or international job board.",
+    "Adaptez la lettre à chaque poste avec l’intitulé exact et la référence.",
+    "Préparez des exemples de résultats, de difficultés et de leçons apprises."
+  ],
+  "faqs": [
+    {
+      "q": "Faut-il mettre une photo et une date de naissance sur un CV au International ?",
+      "a": "La photo est généralement déconseillée ; omettez-la sauf demande expresse de l’employeur. La date de naissance est généralement inutile et doit être omise sauf demande. Vérifiez l’annonce ou le formulaire de candidature avant d’envoyer."
+    },
+    {
+      "q": "Quelle taille de fichier puis-je déposer ?",
+      "a": "À titre indicatif, utilisez un PDF sous environ 5 Mo par fichier sur Employer or international job board. Les limites pouvant changer, vérifiez les consignes sur le site avant de soumettre."
+    },
+    {
+      "q": "Que faire après l’envoi de la candidature ?",
+      "a": "Conservez une copie de votre dossier, notez la date d’envoi et surveillez vos e-mails et appels. Préparez l’entretien en vous entraînant aux questions du métier et en vérifiant vos diplômes."
+    }
+  ]
+}

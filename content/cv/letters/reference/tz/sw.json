@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "tz",
+  "locale": "sw",
+  "title": "Kizalishaji cha Barua za Uthibitisho na Wasshuhuda – Tanzania",
+  "seoDescription": "Andika barua ya uthibitisho wa kazi, barua ya mwalimu, uthibitisho wa tabia au udhamini Tanzania kwa Kiswahili au Kiingereza, na upakue PDF bure.",
+  "intro": [
+    "Nchini Tanzania, barua ya uthibitisho (reference/confirmation letter) ni hati muhimu kama CV yenyewe. Waajiri wa umma, TSC, mabenki na taasisi zinapowagua mgombea hutaka uthibitisho wa rasmi kutoka kwa msimamizi wa zamani — yenye kichwa cha taasisi, tarehe, anwani ya mpokeaji, na taarifa za mawasiliano ya mtunza.",
+    "Zana hii hutengeneza aina nne za barua: uthibitisho wa mtumiaji-kazi (kazi iliyofanywa, cheo, muda), barua ya mwalimu au mkuu wa shule, barua ya tabia kutoka kwa kiongozi wa dini au mtaa, na barua ya udhamini/maombi ya elimu. Kila moja inaandika majina ya mgombea, cheo, muda wa huduma, mafanikio na nambari za mawasiliano kiotomatiki — kwa Kiswahili sanifu.",
+    "Barua ikimalizika, uhaririwie huru kisha upakue PDF yenye maandishi halisi (bure) kwa ajili ya kupakia kwenye Ajira, kuichapisha au kuipeleka barua. DOCX ni ya Premium. Kumbuka: barua ya uthibitisho husainiwa na mtunza wenyewe — tumia kiolezo kama mwongozo, kisha mtunze asimie na asaini kwenye kichwa cha taasisi yake."
+  ],
+  "authorities": ["Taasisi uliyofanyia kazi", "Shule na Afisa Elimu", "Viongozi wa Dini na Mtaa", "Chuo au Mkoa (udhamini)"],
+  "addressing": {
+    "salutationLabel": "YAH:",
+    "salutationLabels": ["Kwa:", "Barua hii inatolewa kwa"],
+    "dateLabel": "Tarehe:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Mheshimiwa,",
+    "greetingNamed": "Mheshimiwa {{greetingName}},",
+    "signatureLabel": "Kwa dhati,"
+  },
+  "samples": {
+    "fullName": "Juma M. Bakari",
+    "refereeTitle": "Mkuu wa Shule",
+    "refereeOrg": "Sekondari ya Kigamboni",
+    "address": "S.L. 2210, Kigamboni, Dar es Salaam",
+    "contact": "0712 456 789 · j.bakari@mfano.or.tz",
+    "date": "",
+    "recipient": "Kamishina wa Jiji",
+    "recipientAddress": "Halmashauri ya Manispaa ya Ilala\nS.L. 9002, Dodoma",
+    "greetingName": "Kamishina",
+    "candidateName": "Nina Hassan Juma",
+    "role": "Mwalimu wa Hisabati",
+    "company": "Sekondari ya Kigamboni",
+    "relationship": "nilimfanyia kama msimamizi wa moja kwa moja",
+    "duration": "miaka minne (2022–2026)",
+    "achievement": "alioboresha matokeo ya darasa la nne kutoka asilimia 48 hadi 76"
+  },
+  "ui": {
+    "headings": {
+      "type": "Chagua aina ya barua ya uthibitisho",
+      "sender": "Maelezo ya mtunza (anayetoa uthibitisho)",
+      "recipient": "Maelezo ya mpokeaji",
+      "candidate": "Maelezo ya mgombea",
+      "preview": "Barua ya uthibitisho (hariri hapa)",
+      "letterhead": "Muundo wa kichwa cha barua",
+      "accent": "Rangi ya mwonekano",
+      "tips": "Vidokezo kwa aina hii",
+      "faq": "Maswali Yanayoulizwa Mara kwa Mara",
+      "related": "Zana zinazofaa kwa maombi"
+    },
+    "fields": {
+      "fullName": "Jina kamili la mtunza",
+      "refereeTitle": "Cheo cha mtunza",
+      "refereeOrg": "Taasisi ya mtunza",
+      "address": "Anwani ya taasisi/mtunza",
+      "contact": "Simu na barua pepe ya mtunza",
+      "date": "Tarehe",
+      "recipient": "Yah kwa (mpokeaji)",
+      "recipientAddress": "Anwani ya mpokeaji",
+      "greetingName": "Jina/cheo kwa heshima (hiari)",
+      "candidateName": "Jina kamili la mgombea",
+      "role": "Cheo ambacho mgombea alishikilia",
+      "company": "Taasisi ambapo alifanya kazi",
+      "relationship": "Uhusiano wa mtunza na mgombea",
+      "duration": "Muda uliowajua/aliyefanya kazi",
+      "achievement": "Mafanikio maalum ya mgombea"
+    },
+    "help": {
+      "editNote": "Hariri barua hapa moja kwa moja; mabadiliko yako yanabaki.",
+      "staleNote": "Umeihariri barua. Mabadiliko mapya ya fomu hayajaongezwa kiotomatiki.",
+      "regenerate": "Tengeneza upya kutoka kwenye kiolezo",
+      "keepEdits": "Weka mabadiliko yangu",
+      "variant": "Onyesha toleo jingine",
+      "authorityHint": "Andika taasisi inayotoa uthibitisho au inayoupokea."
+    },
+    "buttons": {
+      "copy": "Nakili maandishi",
+      "print": "Chapisha",
+      "pdf": "Pakua PDF (bure)",
+      "docx": "Pakua DOCX",
+      "copied": "Imenakiliwa!",
+      "pdfBusy": "Inatengeneza PDF…",
+      "docxBusy": "Inatengeneza DOCX…",
+      "failed": "Samahani, hitilafu imetokea. Jaribu tena."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "Upakuaji wa DOCX ni wa Premium",
+      "upgradeBody": "PDF ni bure. Fungua Premium kupata faili ya Word (DOCX) bila watermark.",
+      "upgradeCta": "Fungua Premium"
+    },
+    "letterheads": {
+      "classic": "Ya taasisi (katikati)",
+      "modern": "Ya kisasa",
+      "minimal": "Bila mapambo"
+    },
+    "links": {
+      "templates": "Kiolezo za CV za Tanzania",
+      "checker": "Kikaguzi cha CV",
+      "jobs": "Ajira nchini",
+      "siblingTool": "Tazama kiolezo cha Barua ya Maombi"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Uthibitisho wa Mtumiaji-Kazi (Employer)",
+      "subjectLines": [
+        "UTHIBITISHO WA KAZI WA {{candidateName}}",
+        "BARUA YA MAREJEO: {{candidateName}}, {{role}} – {{company}}"
+      ],
+      "openings": [
+        "Mimi, {{refereeName}}, {{refereeTitle}} wa {{refereeOrg}}, ninathibitisha kuwa {{candidateName}} alifanya kazi yetu kwa {{duration}} kama {{role}}.",
+        "Ninapokea ombi la kutoa marejeo kwa {{candidateName}} ambaye nilimjua kwa {{duration}} ambapo {{relationship}}, na anafanya kazi kama {{role}} katika {{company}}."
+      ],
+      "bodyParagraphs": [
+        "Katika kipindi chote hicho, {{candidateName}} alijituma katika majukumu yake kwa uaminifu na bidii, akitimiza maelekezo bila kusubiri kusukumwa na kushirikiana vizuri na wenzake.",
+        "Kati ya mafanikio yake, {{achievement}}. Ana sifa za {{relationship}} — huvumilia shinikizo, heshimu wakati na huhifadhi siri za kazi.",
+        "Mtumiaji yeyote atakayeajiri {{candidateName}} atafaidika naye. Ninamthibitisha kwa dhati, na nipo tayari kutoa maelezo zaidi kupitia {{contact}}."
+      ],
+      "closings": [
+        "Ninawasilisha barua hii kwa ajili ya {{candidateName}} bila madhara yoyote.",
+        "Naomba ukubali salamu hizi za dhati."
+      ],
+      "tips": [
+        "Iweke kwenye kichwa rasmi cha barua cha taasisi (mf. shule, kampuni) na uweke muhuri ikiwa tayari.",
+        "Taja cheo, muda kamili (miaka) na maelezo ya mawasiliano ya mtunza — watu wa HR huhakisha haya.",
+        "Kupitia Ajira, mara nyingi huhitaji barua ya uthibitisho wa kazi zamani — hii hufanya kazi hivyo."
+      ]
+    },
+    "teacher": {
+      "label": "Barua ya Mwalimu/Mkuu wa Shule",
+      "subjectLines": [
+        "SHUHUDA WA {{candidateName}} – MWALIMI {{role}}",
+        "UTHIBITISHO WA MWANAFUNZI/MWALIMI {{candidateName}}"
+      ],
+      "openings": [
+        "Kama {{refereeTitle}} wa {{refereeOrg}}, ninaandika kumshuhudia {{candidateName}} ambaye alikuwa mwanafunzi/mwalimu wetu kwa {{duration}}.",
+        "Nimewahi kumfundisha na kumsimamia {{candidateName}} kwa {{duration}} {{relationship}}, na ninaweza kumtaja kama mwanafunzi mwenye tabia nzuri na bidii kubwa ya masomo."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} alionyesha nidhamu, heshima kwa walimu na wenzake, na uvumilivu katika masomo, hasa {{role}} ambapo alijishughulisha zaidi.",
+        "Alishiriki katika {{achievement}}, akionyesha uongozi na kujitolea kwenye shughuli za shule pamoja na darasani.",
+        "Ninamshauri bila kusita kwa masomo, ufungo, au ajira anazozilenga; atabeba heshima shule yoyote au taasisi itakayompokea."
+      ],
+      "closings": [
+        "Natoa shuhuda hii kwa ukweli ili imsaidie {{candidateName}} katika safari yake.",
+        "Miongozo mingine inapatikana kwa {{contact}}."
+      ],
+      "tips": [
+        "Mwalimu hutia jina, cheo, shule na namba ya simu ya shule — ili wahakiki waweze kupigia.",
+        "Kwa maombi ya omaha, shirisha shuhuda wa kitaaluma na ule wa tabia katika barua moja.",
+        "Andika tarehe halisi; shuhuda zisizo na tarehe hazichukuliwi katika ajira za umma."
+      ]
+    },
+    "character": {
+      "label": "Uthibitisho wa Tabia (Character)",
+      "subjectLines": [
+        "UTHIBITISHO WA TABIA WA {{candidateName}}",
+        "SHUHUDA WA MWANAJAMII: {{candidateName}}"
+      ],
+      "openings": [
+        "Mimi, {{refereeName}} {{refereeTitle}}, nikimjua {{candidateName}} kwa {{duration}}, ninatoa shuhuda hii ya tabia yake kwa maombi ya {{company}}.",
+        "Kama kiongozi wa {{refereeOrg}}, nimemsikia {{candidateName}} tangu {{duration}}; ninaweza kushuhudia uaminifu na tabia nzuri yake."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} ni mtu wa kweli, mwenye heshima na wema kwa jirani yake; hajawahi kushindwa na mambo ya uongo au ufisadi.",
+        "Katika jamii ameshiriki {{achievement}}; husaidia wasiojiweza, hushika maneno, na huvumilia migogoro kwa hekima.",
+        "Ninamthibitisha bila kivuli cha shaka na kumpendekeza kwa kazi, elimu au majukumu yoyote ambayo atayalenga."
+      ],
+      "closings": [
+        "Natoa uthibitisho hii kwa jina na saini yangu, mna salamu za heshima.",
+        "Maelezo zaidi yanapatikana kwa {{contact}}."
+      ],
+      "tips": [
+        "Mtu wa tabia ni viongozi wa dini, mkuu wa mtaa (ten cell), mwenyekiti wa chama — sio ndugu.",
+        "Weka jina kamili, cheo, na anwani ya mtu anayeshuhudia; upuu wake hupunguza thamani.",
+        "Baadhi ya maombi ya pasipoti au vibali huhitaji shuhuda ya tabia — pakia PDF mara moja."
+      ]
+    },
+    "scholarship": {
+      "label": "Uthibitisho wa Udhamini/Elimu",
+      "subjectLines": [
+        "BARUA YA UTHIBITISHO WA KIWANGO – {{candidateName}}",
+        "PENDEKEZO YA {{candidateName}} KWA AJILI YA UDHAMINI WA {{company}}"
+      ],
+      "openings": [
+        "Ninathibitisha kuwa {{candidateName}} alisoma/kufanya kazi chini ya uangalizi wangu kwa {{duration}}, kama {{role}}, na ninampendekeza kwa udhamini wa {{company}}.",
+        "Kama {{refereeTitle}} wa {{refereeOrg}}, niliyowiana na {{candidateName}} {{relationship}}, ninaandika kuthibitisha uwezo wake wa kitaaluma."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} ana akili ya maswali, huvumilia kazi ngumu, na huandika ripoti kwa usahihi — sifa muhimu kwa masomo ya juu.",
+        "Alifanikisha {{achievement}} huku akiwa hali ngumu; akipewa udhamini ataushika kwa uzalishaji.",
+        "Ninamteupelelekea bila kivuli cha shaka; nidhamu yake na uwezo wake wa kujisimamia ninaamini atakamilisha programu hiyo."
+      ],
+      "closings": [
+        "Nitafurahi kurudia maelezo kupitia {{contact}} kwa faida ya msingi.",
+        "Naomba mkaribie shuhuda hii kama sehemu ya maombi yake."
+      ],
+      "tips": [
+        "Waadhimini (HESLB, taasisi) huhakiki barua kutoka chama cha mtoto — iwe rasmi na yenye kichwa.",
+        "Onyesha haja pamoja na uwezo — watungaamuzi husoma pande zote mbili.",
+        "Taja hasa programu na mwaka wa kuingia ili barua isionekane jumla."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Barua ya uthibitisho Tanzania inaandikwaje?",
+      "a": "Ianzishe na kichwa cha mtunza (jina, cheo, taasisi, anwani, simu), tarehe, 'YAH:' na mpokeaji (au 'Kwa anayehusika' ikiwa mpokeaji hajulikani), mada kama UTHIBITISHO WA KAZI, aya za kuthibitisha cheo, muda na tabia, kisha mwisho wa heshima na saini ya mtunza."
+    },
+    {
+      "q": "Nani anayetiwa saini barua ya uthibitisho?",
+      "a": "Mtunza wako binafsi: msimamizi wa zamani, mkuu wa shule, kiongozi wa dini au mwenyekiti wa mtaa. Tumia kiolezo hiki kuandaa rasimu, kisha mtunze asimie, ahariri na asaini — usisaini badala yake."
+    },
+    {
+      "q": "Je, barua ya uthibitisho inahitaji muhuri?",
+      "a": "Iwezekanapo ndiyo — hasa kwa ajira za umma (Ajira/PSC) na shule. Bila muhuri, angalaa mtunza asimie kwenye kichwa cha barua rasmi na aache simu ya ofisi ya kuthibitisha."
+    },
+    {
+      "q": "Ningefunguacha nambari za simu kwenye barua?",
+      "a": "Ndiyo, weka simu na barua pepe ya mtunza kwenye sehemu ya mawasiliano; wahariri wawapelelezea. Hakikisha mtunza anakubaliana hapo kabla."
+    },
+    {
+      "q": "Ninawezaje kuipakua barua hii kama PDF?",
+      "a": "Bonyeza 'Pakua PDF (bure)' — utapata faili yenye maandishi halisi, ukurasa mmoja wa A4, rahisi kuichapisha, kuipeleka kwa email au kuiambatanisha kwenye maombi ya Ajira. DOCX inapatikana kwa Premium."
+    }
+  ]
+}

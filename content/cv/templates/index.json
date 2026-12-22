@@ -1,0 +1,268 @@
+{
+  "templates": [
+    {
+      "slug": "ats-classic",
+      "premium": false,
+      "atsFriendly": true,
+      "photo": false,
+      "twoColumn": false,
+      "roles": [
+        "general",
+        "administration",
+        "customer-service"
+      ],
+      "name": {
+        "en": "ATS Classic",
+        "sw": "ATS Classic",
+        "fr": "ATS Classique"
+      },
+      "description": {
+        "en": "A plain single-column CV built for applicant tracking systems: real text, one font, standard headings and clean dates.",
+        "sw": "CV ya safu wima moja iliyojengwa kwa mifumo ya ATS: maandishi halisi, fonti moja, vichwa vya kawaida na tarehe safi.",
+        "fr": "Un CV sobre, en une colonne, conçu pour les systèmes ATS : texte réel, une police, des titres standards et des dates nettes."
+      }
+    },
+    {
+      "slug": "onyx",
+      "premium": false,
+      "atsFriendly": true,
+      "photo": false,
+      "twoColumn": false,
+      "roles": [
+        "general",
+        "professional",
+        "minimal"
+      ],
+      "name": {
+        "en": "Onyx Minimal",
+        "sw": "Onyx Minimal",
+        "fr": "Onyx Minimal"
+      },
+      "description": {
+        "en": "A minimal modern single-column CV with clean typography and thin rules — quiet design that keeps focus on your achievements.",
+        "sw": "CV ya kisasa ya safu wima moja yenye maandishi safi na mistari miembamba — muundo mtulivu unaoweka mafanikio yako mbele.",
+        "fr": "Un CV moderne et minimaliste en une colonne, typographie épurée et filets fins — un design discret qui met vos résultats en avant."
+      }
+    },
+    {
+      "slug": "azurill",
+      "premium": true,
+      "atsFriendly": false,
+      "photo": true,
+      "twoColumn": true,
+      "roles": [
+        "design",
+        "marketing",
+        "general"
+      ],
+      "name": {
+        "en": "Azurill Sidebar",
+        "sw": "Azurill (Upande)",
+        "fr": "Azurill (colonne latérale)"
+      },
+      "description": {
+        "en": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume.",
+        "sw": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume.",
+        "fr": "Un CV en deux colonnes avec une barre latérale colorée pour les coordonnées, compétences et langues — une mise en page inspirée de Reactive Resume."
+      }
+    },
+    {
+      "slug": "teacher",
+      "premium": false,
+      "atsFriendly": true,
+      "photo": false,
+      "twoColumn": false,
+      "roles": [
+        "teacher",
+        "education",
+        "tutor"
+      ],
+      "name": {
+        "en": "Teacher",
+        "sw": "Mwalimu",
+        "fr": "Enseignant"
+      },
+      "description": {
+        "en": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect.",
+        "sw": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma.",
+        "fr": "Un CV d’enseignant qui met en avant les diplômes et l’enregistrement — l’ordre attendu par les recruteurs scolaires et publics."
+      }
+    },
+    {
+      "slug": "accountant",
+      "premium": false,
+      "atsFriendly": true,
+      "photo": false,
+      "twoColumn": false,
+      "roles": [
+        "accountant",
+        "finance",
+        "audit"
+      ],
+      "name": {
+        "en": "Accountant",
+        "sw": "Mhasibu",
+        "fr": "Comptable"
+      },
+      "description": {
+        "en": "An experience-led accountant CV with a certifications block for CPA/ACCA progress and quantified, scannable achievements.",
+        "sw": "CV ya mhasibu inayoongozwa na uzoefu, na sehemu ya vyeti kwa maendeleo ya CPA/ACCA na mafanikio yenye namba.",
+        "fr": "Un CV de comptable axé sur l’expérience, avec un bloc certifications pour l’avancement CPA/ACCA et des résultats chiffrés."
+      }
+    },
+    {
+      "slug": "nurse",
+      "premium": false,
+      "atsFriendly": true,
+      "photo": false,
+      "twoColumn": false,
+      "roles": [
+        "nurse",
+        "healthcare",
+        "clinical"
+      ],
+      "name": {
+        "en": "Nurse",
+        "sw": "Muuguzi",
+        "fr": "Infirmier"
+      },
+      "description": {
+        "en": "A nursing CV with registration number, licences and clinical certifications up front, followed by ward experience.",
+        "sw": "CV ya uuguzi yenye namba ya usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi.",
+        "fr": "Un CV infirmier avec numéro d’enregistrement, licences et certifications cliniques en tête, suivis de l’expérience en service."
+      }
+    },
+    {
+      "slug": "driver",
+      "premium": false,
+      "atsFriendly": true,
+      "photo": false,
+      "twoColumn": false,
+      "roles": [
+        "driver",
+        "logistics",
+        "delivery"
+      ],
+      "name": {
+        "en": "Driver",
+        "sw": "Dereva",
+        "fr": "Chauffeur"
+      },
+      "description": {
+        "en": "A driver CV that shows licence class, defensive-driving courses and a clean record before work history.",
+        "sw": "CV ya dereva inayoonyesha daraja la leseni, kozi za udereva wa kujilinda na rekodi safi kabla ya historia ya kazi.",
+        "fr": "Un CV de chauffeur qui montre la catégorie de permis, les stages de conduite préventive et un dossier vierge avant l’expérience."
+      }
+    },
+    {
+      "slug": "graduate",
+      "premium": false,
+      "atsFriendly": true,
+      "photo": false,
+      "twoColumn": false,
+      "roles": [
+        "graduate",
+        "intern",
+        "entry-level"
+      ],
+      "name": {
+        "en": "Graduate",
+        "sw": "Mhitimu",
+        "fr": "Jeune diplômé"
+      },
+      "description": {
+        "en": "An education-first CV for graduates and interns — internships, attachments and volunteering count as real experience.",
+        "sw": "CV inayoanza na elimu kwa wahitimu na wanafunzi wa kazi — mafunzo, attachments na kujitolea huhesabiwa kama uzoefu halisi.",
+        "fr": "Un CV axé sur la formation pour jeunes diplômés et stagiaires — stages, attachments et bénévolat comptent comme expérience."
+      }
+    },
+    {
+      "slug": "it",
+      "premium": false,
+      "atsFriendly": true,
+      "photo": false,
+      "twoColumn": false,
+      "roles": [
+        "it",
+        "software",
+        "support"
+      ],
+      "name": {
+        "en": "IT & Software",
+        "sw": "TEHAMA na Programu",
+        "fr": "Informatique"
+      },
+      "description": {
+        "en": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read alike.",
+        "sw": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu.",
+        "fr": "Un CV informatique axé sur les compétences pour le support, les réseaux et le développement — mots-clés en texte brut lisibles par ATS et humains."
+      }
+    },
+    {
+      "slug": "ngo",
+      "premium": false,
+      "atsFriendly": true,
+      "photo": false,
+      "twoColumn": false,
+      "roles": [
+        "ngo",
+        "development",
+        "community"
+      ],
+      "name": {
+        "en": "NGO & Development",
+        "sw": "NGO na Maendeleo",
+        "fr": "ONG et développement"
+      },
+      "description": {
+        "en": "A programme and field-work CV for NGO roles, with donor-reporting achievements and a languages section.",
+        "sw": "CV ya programu na kazi za uwandani kwa nafasi za NGO, yenye mafanikio ya ripoti kwa wafadhili na sehemu ya lugha.",
+        "fr": "Un CV de programme et de terrain pour les ONG, avec résultats de reporting bailleurs et une section langues."
+      }
+    },
+    {
+      "slug": "tz-public",
+      "premium": false,
+      "atsFriendly": false,
+      "photo": true,
+      "twoColumn": false,
+      "roles": [
+        "public-sector",
+        "government",
+        "tanzania"
+      ],
+      "name": {
+        "en": "Tanzania Public Sector",
+        "sw": "Sekta ya Umma Tanzania",
+        "fr": "Secteur public tanzanien"
+      },
+      "description": {
+        "en": "A public-sector CV with photo, date of birth, marital status, nationality and referees — the details many Tanzanian forms expect.",
+        "sw": "CV ya sekta ya umma yenye picha, tarehe ya kuzaliwa, hali ya ndoa, utaifa na wadhamini — taarifa ambazo fomu nyingi za Tanzania zinatarajia.",
+        "fr": "Un CV du secteur public avec photo, date de naissance, état civil, nationalité et références — les détails attendus par de nombreux formulaires tanzaniens."
+      }
+    },
+    {
+      "slug": "en-ats",
+      "premium": false,
+      "atsFriendly": true,
+      "photo": false,
+      "twoColumn": false,
+      "roles": [
+        "ats",
+        "international",
+        "english"
+      ],
+      "name": {
+        "en": "English ATS",
+        "sw": "ATS ya Kiingereza",
+        "fr": "ATS anglais"
+      },
+      "description": {
+        "en": "A strict English ATS CV for international applications: standard headings, single column, no photo or personal details.",
+        "sw": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa: vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi.",
+        "fr": "Un CV ATS strict en anglais pour les candidatures internationales : titres standards, une colonne, sans photo ni informations personnelles."
+      }
+    }
+  ]
+}

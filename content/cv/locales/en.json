@@ -1,0 +1,129 @@
+{
+  "locale": "en",
+  "ui": {
+    "sectionTitle": "CV Tools",
+    "breadcrumbHome": "Home",
+    "switcher": {
+      "label": "Country and language",
+      "country": "Country",
+      "language": "Language",
+      "auto": "Auto-detect"
+    },
+    "toolNav": {
+      "label": "CV tools"
+    },
+    "hub": {
+      "title": "Free CV and job application tools for Africa",
+      "intro": "Write application letters, check your CV against local hiring rules, resize passport photos and combine your documents into one PDF. Pick your country to get the photo, date, referee and letter conventions that employers and public-service portals there actually use. English, Kiswahili and French are supported.",
+      "detected": "We think you are in {country}, so we selected {country} conventions and {language}. You can change this at any time above.",
+      "defaultNote": "Choose your country and language above, or keep automatic selection.",
+      "countriesHeading": "Choose a country",
+      "toolsHeading": "Tools",
+      "resourcesHeading": "More from ZevPdf",
+      "jobsLink": "Daily jobs",
+      "toolsLink": "All free PDF tools",
+      "creditsLink": "Credits and licences"
+    },
+    "tools": {
+      "application-letter": {
+        "name": "Application letter",
+        "description": "Write a job application letter with the right salutation, subject line and closing for your country, then download it as PDF."
+      },
+      "reference-letter": {
+        "name": "Reference letter",
+        "description": "Create employer, teacher, character and scholarship reference letters that are ready to sign."
+      },
+      "cv-checker": {
+        "name": "CV checker",
+        "description": "Paste your CV text and get a rule-based score with fixes for length, contact details, photo, dates and spelling. Nothing is stored."
+      },
+      "cv-builder": {
+        "name": "CV builder",
+        "description": "Build an ATS-friendly CV in a clean layout, with the sections that your country's employers expect."
+      },
+      "cv-to-pdf": {
+        "name": "CV to PDF",
+        "description": "Turn your finished CV into a clean, print-ready PDF on A4 or Letter paper."
+      },
+      "passport-photo": {
+        "name": "Passport photo",
+        "description": "Crop and resize a photo to your country's passport or CV photo size on a plain background."
+      },
+      "document-organizer": {
+        "name": "Application document organizer",
+        "description": "Merge your CV, certificates and letters into one PDF in the order you choose, with a size check against the portal limit."
+      },
+      "interview-questions": {
+        "name": "Interview questions",
+        "description": "Common interview questions and model answers for teaching, public-service, bank, NGO, driving and graduate jobs."
+      }
+    },
+    "premium": {
+      "badge": "Premium",
+      "note": "Premium adds extra templates, DOCX export, no watermark and saved documents.",
+      "cta": "See Premium plans"
+    },
+    "buttons": {
+      "openTool": "Open tool",
+      "useTemplate": "Use this template",
+      "readGuide": "Read the guide"
+    }
+  },
+  "commonWords": [
+    "a", "an", "the", "and", "or", "of", "to", "in", "for", "with", "on", "at", "by", "from", "as",
+    "is", "was", "be", "has", "have", "had", "been", "will", "can", "that", "this", "my", "i", "he", "she",
+    "experience", "experienced", "education", "skills", "skill", "work", "worked", "working", "responsible",
+    "responsibilities", "responsibility", "achievements", "achieved", "references", "reference", "profile",
+    "summary", "objective", "career", "qualifications", "qualification", "certificate", "certificates",
+    "diploma", "degree", "bachelor", "master", "languages", "language", "computer", "software", "communication",
+    "teamwork", "leadership", "management", "project", "projects", "team", "client", "clients", "customer",
+    "customers", "reports", "report", "training", "internship", "volunteer", "professional", "personal",
+    "phone", "email", "address", "date", "birth", "nationality", "marital", "status", "available",
+    "immediately", "sincerely", "faithfully", "dear", "regards", "applicant", "position", "role", "company",
+    "organisation", "organization", "excel", "word", "powerpoint", "english", "swahili", "french", "kiswahili",
+    "kinyarwanda", "nigeria", "kenya", "tanzania", "uganda", "rwanda", "south", "africa", "teacher", "teaching",
+    "nursing", "accounting", "finance", "sales", "marketing", "driver", "security", "manager", "officer",
+    "assistant", "coordinator", "supervisor", "analysis", "research", "budget", "records",
+    "problem", "time", "planning", "attention", "detail", "reliable", "hardworking", "honest"
+  ],
+  "misspellings": {
+    "recieve": "receive",
+    "experiance": "experience",
+    "experince": "experience",
+    "responsibilty": "responsibility",
+    "responsiblity": "responsibility",
+    "accomplishement": "accomplishment",
+    "achievment": "achievement",
+    "managment": "management",
+    "adress": "address",
+    "refrences": "references",
+    "referenes": "references",
+    "seperate": "separate",
+    "occured": "occurred",
+    "carreer": "career",
+    "profesional": "professional",
+    "commitee": "committee",
+    "tecnical": "technical",
+    "knowlegde": "knowledge",
+    "excelent": "excellent",
+    "communcation": "communication",
+    "successfull": "successful",
+    "beleive": "believe",
+    "definately": "definitely",
+    "neccessary": "necessary",
+    "developement": "development",
+    "objetive": "objective",
+    "qualifcation": "qualification",
+    "appplication": "application",
+    "teh": "the",
+    "adn": "and",
+    "wich": "which",
+    "langauge": "language",
+    "certficate": "certificate",
+    "sucessful": "successful",
+    "enviroment": "environment",
+    "acheive": "achieve",
+    "salery": "salary",
+    "intervew": "interview"
+  }
+}

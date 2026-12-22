@@ -1,0 +1,72 @@
+{
+  "name": "Nurse",
+  "title": "Nurse CV Template — Kenya",
+  "description": "A nursing CV with registration number, licences and clinical certifications up front, followed by ward experience. Free PDF download for Kenya applications.",
+  "intro": "A nursing CV that puts registration, licences and clinical certifications up front, followed by ward experience.",
+  "overview": [
+    "The Nurse template places Certifications & Licences immediately after the summary, so a recruiter sees your registration status and life-support training before any work history. For clinical roles that ordering is decisive: hospitals shortlist on current registration and mandatory training first, then on ward experience and patient ratios.",
+    "Experience entries are built for clinical evidence — patients per shift, departments rotated, protocols followed. The layout stays single-column with one font family and real text, which means it uploads cleanly to hospital career portals and prints legibly for the interview panel. The registration number field in the header suits nursing-council numbers in any of the supported countries.",
+    "Keep the clinical record verifiable: registration numbers, training dates and ward names should match your certificates and employment letters exactly. Panels in both public and private hospitals check these details before the interview, and a CV that agrees with your documents saves everyone time and builds trust from the first page."
+  ],
+  "countryNote": [
+    "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+    "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+  ],
+  "suits": [
+    "Registered nurses applying to hospitals and health centres",
+    "Nursing interns and students building their first professional CV",
+    "Clinical officers and caregivers documenting licences and training"
+  ],
+  "tips": [
+    "State your nursing-council registration number and its status in the header field.",
+    "List mandatory training with dates: BLS, infection prevention, first aid.",
+    "Quantify care: patients per shift, bed capacity, departments rotated.",
+    "Mention shift flexibility and specific wards — recruiters match rosters to experience.",
+    "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+  ],
+  "mistakes": [
+    "Leaving registration status ambiguous when the advert requires current registration.",
+    "Listing soft skills (“caring”) without clinical competencies to back them.",
+    "Forgetting expiry dates on licences that must be current."
+  ],
+  "atsNotes": "ATS-friendly single-column text; certification names print exactly as typed, so use the standard abbreviations (BLS, ACLS).",
+  "roles": [
+    "Nurse",
+    "Clinical officer",
+    "Caregiver",
+    "Health assistant"
+  ],
+  "howTo": {
+    "name": "How to use the Nurse template",
+    "description": "Build a nursing CV with registration and certifications first, then download it.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the nursing sample."
+      },
+      {
+        "name": "Add registration",
+        "text": "Enter your nursing-council number and current status in the header field."
+      },
+      {
+        "name": "Show clinical evidence",
+        "text": "Replace sample bullets with patients per shift, wards and protocols."
+      },
+      {
+        "name": "Download",
+        "text": "Check training dates, then download the PDF for hospital portals."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

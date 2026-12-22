@@ -1,0 +1,72 @@
+{
+  "name": "Azurill Sidebar",
+  "title": "Azurill Sidebar CV Template — International",
+  "description": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume. Free PDF download for International applications.",
+  "intro": "A two-column CV with a coloured sidebar for contact details, skills and languages — a designer-friendly layout inspired by Reactive Resume.",
+  "overview": [
+    "Azurill Sidebar puts your name, photo, contact details, skills, languages and certifications in a coloured left column, leaving the wide right column for your summary, experience and education. The layout is adapted from the Azurill template concept in Reactive Resume, an MIT-licensed open-source project by Amruth Pillai; this implementation is original HTML/CSS written for ZevPdf.",
+    "The sidebar makes short work of dense information: a recruiter sees your skills and languages before reading a single bullet. That strength is also its trade-off — some older applicant tracking systems read columns in the wrong order, so Azurill is best for direct applications, email submissions and creative or client-facing roles rather than strict ATS portals. It is a premium template; free users can preview it and upgrade to download."
+  ],
+  "countryNote": [
+    "For international applications, default to an ATS-safe document: one column, standard English headings, no photo, date of birth or marital status. A4 suits most of the world; switch to US Letter for the United States and Canada. Keep dates consistent and the file name professional.",
+    "Multinational portals parse your PDF into fields before a human sees it, so avoid tables, graphics and creative headings. Tailor the summary and skills to each advert, and keep a master CV from which you cut a focused two-page version per application."
+  ],
+  "suits": [
+    "Design, marketing and client-facing roles where presentation matters",
+    "Direct applications emailed to a hiring manager",
+    "Candidates with strong skill and language lists worth showcasing"
+  ],
+  "tips": [
+    "Keep sidebar entries short — one or two words per skill so the column stays narrow.",
+    "Use the photo slot only when the market expects it; public-sector East African applications often do.",
+    "Pick a deep accent colour; white sidebar text needs contrast to stay readable in print.",
+    "For portal uploads, switch to ATS Classic or English ATS and keep Azurill for the interview copy.",
+    "Match the paper size and spelling conventions to the destination country before downloading."
+  ],
+  "mistakes": [
+    "Uploading a two-column CV to a strict ATS portal that reads across columns.",
+    "Overfilling the sidebar until it runs longer than the main column.",
+    "Using a pale accent colour that makes white sidebar text unreadable."
+  ],
+  "atsNotes": "Not ATS-safe: two-column layouts can be parsed out of order. Use it for human readers and direct applications; choose a single-column template for portals.",
+  "roles": [
+    "Design",
+    "Marketing",
+    "Creative",
+    "Client-facing",
+    "General"
+  ],
+  "howTo": {
+    "name": "How to use the Azurill Sidebar template",
+    "description": "Create a two-column CV with a coloured sidebar and download it as a PDF.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the Azurill sample (premium template)."
+      },
+      {
+        "name": "Fill the sidebar",
+        "text": "Add short skills, languages and certifications; keep each entry to a few words."
+      },
+      {
+        "name": "Choose colour and photo",
+        "text": "Pick a deep accent colour and add a photo only if the application expects one."
+      },
+      {
+        "name": "Download",
+        "text": "Preview both columns, then download the PDF for direct applications."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

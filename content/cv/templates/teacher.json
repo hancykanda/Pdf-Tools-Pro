@@ -1,0 +1,942 @@
+{
+  "slug": "teacher",
+  "localized": {
+    "intl": {
+      "en": {
+        "name": "Teacher",
+        "title": "Teacher CV Template — International",
+        "description": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect. Free PDF download for International applications.",
+        "intro": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect.",
+        "overview": [
+          "The Teacher template puts Education directly after your summary, followed by classroom experience, certifications, skills and referees. That order matches how school recruiters and education commissions read: they check your qualification and registration status first, then look at subjects, class sizes and results. The registration number field in the header is designed for TSC and teaching-council numbers.",
+          "Every section is plain, single-column text on A4 (Letter optional), so the same file works for a portal upload, a printed application pack or an email to a school board. The sample shows quantified classroom achievements — reading scores, class sizes, assessment routines — because education recruiters respond to evidence of learning outcomes, not just lists of duties."
+        ],
+        "countryNote": [
+          "For international applications, default to an ATS-safe document: one column, standard English headings, no photo, date of birth or marital status. A4 suits most of the world; switch to US Letter for the United States and Canada. Keep dates consistent and the file name professional.",
+          "Multinational portals parse your PDF into fields before a human sees it, so avoid tables, graphics and creative headings. Tailor the summary and skills to each advert, and keep a master CV from which you cut a focused two-page version per application."
+        ],
+        "suits": [
+          "Primary and secondary teachers applying to schools or education commissions",
+          "TSC / public-service teaching applications in East Africa",
+          "Tutors and teaching assistants moving into permanent roles"
+        ],
+        "tips": [
+          "Put your teaching registration number in the header field — many shortlists filter on it.",
+          "Name subjects and grade levels explicitly; “taught Class 5 Kiswahili and English” beats “taught various subjects”.",
+          "Quantify outcomes: pass rates, reading improvements, class sizes, clubs run.",
+          "List referees who can speak to your teaching — a head teacher and a mentor carry more weight than a family friend.",
+          "Match the paper size and spelling conventions to the destination country before downloading."
+        ],
+        "mistakes": [
+          "Hiding your qualification on page two below unrelated work history.",
+          "Omitting the registration number when the advert asks for it.",
+          "Listing duties without a single measurable classroom result."
+        ],
+        "atsNotes": "ATS-friendly single-column layout with standard headings; the registration line is plain text so portals capture it.",
+        "roles": [
+          "Teacher",
+          "Tutor",
+          "Teaching assistant",
+          "Education officer"
+        ],
+        "howTo": {
+          "name": "How to use the Teacher template",
+          "description": "Build a teacher CV that leads with qualifications and registration, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the teacher sample into the builder."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your TSC or teaching-council number in the registration field."
+            },
+            {
+              "name": "Quantify teaching",
+              "text": "Replace sample bullets with your subjects, class sizes and measurable results."
+            },
+            {
+              "name": "Download",
+              "text": "Check referees and dates, then download the PDF for your application."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Mwalimu",
+        "title": "Kiolezo cha CV — Mwalimu (Kimataifa)",
+        "description": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma. Pakua PDF bure kwa maombi ya Kimataifa.",
+        "intro": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma.",
+        "overview": [
+          "Kiolezo cha Mwalimu huweka Elimu mara tu baada ya muhtasari wako, ikifuatiwa na uzoefu wa darasani, vyeti, ujuzi na wadhamini. Mpangilio huo unalingana na jinsi waajiri wa shule na tume za elimu wasomavyo: huangalia sifa yako na hali ya usajili kwanza, kisha masomo, ukubwa wa madarasa na matokeo. Sehemu ya namba ya usajili kwenye kichwa imeundwa kwa namba za TSC na mabaraza ya ualimu.",
+          "Kila sehemu ni maandishi safi ya safu wima moja kwenye A4 (Letter ni hiari), hivyo faili hiyo hiyo inafaa kwa upakiaji wa mfumo, kifurushi cha maombi kilichochapishwa au barua pepe kwa bodi ya shule. Mfano unaonyesha mafanikio ya darasani yenye namba — alama za kusoma, ukubwa wa madarasa, utaratibu wa tathmini — kwa sababu waajiri wa elimu hujibu ushahidi wa matokeo ya ujifunzaji, si orodha za majukumu tu."
+        ],
+        "countryNote": [
+          "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+          "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+        ],
+        "suits": [
+          "Walimu wa msingi na sekondari wanaoomba shule au tume za elimu",
+          "Maombi ya ualimu ya TSC / sekta ya umma Afrika Mashariki",
+          "Walimu wa nyongeza na wasaidizi wa ualimu wanaoingia nafasi za kudumu"
+        ],
+        "tips": [
+          "Weka namba yako ya usajili wa ualimu kwenye sehemu ya kichwa — orodha nyingi fupi huichuja.",
+          "Taja masomo na madarasa waziwazi; “nilifundisha Kiswahili na Kiingereza Darasa la 5” ni bora kuliko “nilifundisha masomo mbalimbali”.",
+          "Weka namba kwenye matokeo: viwango vya kufaulu, uboreshaji wa kusoma, ukubwa wa madarasa, vilivyoanzishwa.",
+          "Orodhesha wadhamini wanaoweza kuzungumzia ualimu wako — mwalimu mkuu na mshauri wana uzito zaidi ya rafiki wa familia.",
+          "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+        ],
+        "mistakes": [
+          "Kuficha sifa yako ukurasa wa pili chini ya historia ya kazi isiyohusika.",
+          "Kuacha namba ya usajili wakati tangazo linaiomba.",
+          "Kuorodhesha majukumu bila hata tokeo moja la darasani linalopimika."
+        ],
+        "atsNotes": "Muundo unaofaa ATS wa safu wima moja na vichwa vya kawaida; mstari wa usajili ni maandishi safi ili mifumo iunasa.",
+        "roles": [
+          "Mwalimu",
+          "Mwalimu wa nyongeza",
+          "Msaidizi wa ualimu",
+          "Afisa elimu"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Mwalimu",
+          "description": "Tengeneza CV ya mwalimu inayoanza na sifa na usajili, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa mwalimu kwenye mtengenezaji."
+            },
+            {
+              "name": "Ongeza usajili",
+              "text": "Weka namba yako ya TSC au baraza la ualimu kwenye sehemu ya usajili."
+            },
+            {
+              "name": "Weka namba za ualimu",
+              "text": "Badilisha mistari ya mfano na masomo yako, ukubwa wa madarasa na matokeo yanayopimika."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua wadhamini na tarehe, kisha pakua PDF kwa ombi lako."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      },
+      "fr": {
+        "name": "Enseignant",
+        "title": "Modèle de CV Enseignant — International",
+        "description": "Un CV d’enseignant qui met en avant les diplômes et l’enregistrement — l’ordre attendu par les recruteurs scolaires et publics. Téléchargement PDF gratuit pour les candidatures : International.",
+        "intro": "Un CV d’enseignant qui met en avant les diplômes et l’enregistrement — l’ordre attendu par les recruteurs scolaires et publics.",
+        "overview": [
+          "Le modèle Enseignant place la Formation juste après le profil, suivie de l’expérience en classe, des certifications, des compétences et des références. Cet ordre correspond à la lecture des recruteurs scolaires et des commissions d’éducation : ils vérifient d’abord le diplôme et le statut d’enregistrement, puis les matières, les effectifs et les résultats. Le champ du numéro d’enregistrement dans l’en-tête est prévu pour les numéros TSC et d’ordres enseignants.",
+          "Chaque section est du texte simple en une colonne sur A4 (Letter en option) : le même fichier convient à un dépôt sur portail, à un dossier imprimé ou à un e-mail à un conseil d’école. L’exemple montre des résultats de classe chiffrés — scores de lecture, effectifs, routines d’évaluation — car les recruteurs de l’éducation réagissent aux preuves d’apprentissage, pas aux listes de tâches."
+        ],
+        "countryNote": [
+          "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+          "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+        ],
+        "suits": [
+          "Les enseignants du primaire et du secondaire postulant auprès d’écoles ou de commissions",
+          "Les candidatures TSC / service public en Afrique de l’Est",
+          "Les tuteurs et assistants pédagogiques visant un poste permanent"
+        ],
+        "tips": [
+          "Placez votre numéro d’enregistrement enseignant dans l’en-tête — beaucoup de présélections filtrent dessus.",
+          "Nommez matières et niveaux explicitement ; « enseigné le kiswahili et l’anglais en CM2 » vaut mieux que « diverses matières ».",
+          "Chiffrez les résultats : taux de réussite, progrès en lecture, effectifs, clubs animés.",
+          "Choisissez des références qui peuvent parler de votre enseignement — un directeur et un mentor pèsent plus qu’un ami de la famille.",
+          "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+        ],
+        "mistakes": [
+          "Cacher votre diplôme en page deux sous une expérience sans rapport.",
+          "Omettre le numéro d’enregistrement quand l’annonce le demande.",
+          "Lister des tâches sans un seul résultat de classe mesurable."
+        ],
+        "atsNotes": "Mise en page compatible ATS en une colonne avec titres standards ; la ligne d’enregistrement est du texte brut, donc capturée par les portails.",
+        "roles": [
+          "Enseignant",
+          "Tuteur",
+          "Assistant pédagogique",
+          "Agent d’éducation"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle Enseignant",
+          "description": "Créez un CV d’enseignant axé sur les diplômes et l’enregistrement, puis téléchargez-le.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple enseignant."
+            },
+            {
+              "name": "Ajoutez l’enregistrement",
+              "text": "Saisissez votre numéro TSC ou d’ordre enseignant dans le champ prévu."
+            },
+            {
+              "name": "Chiffrez l’enseignement",
+              "text": "Remplacez les lignes d’exemple par vos matières, effectifs et résultats mesurables."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Vérifiez références et dates, puis téléchargez le PDF pour votre candidature."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "ke": {
+      "en": {
+        "name": "Teacher",
+        "title": "Teacher CV Template — Kenya",
+        "description": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect. Free PDF download for Kenya applications.",
+        "intro": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect.",
+        "overview": [
+          "The Teacher template puts Education directly after your summary, followed by classroom experience, certifications, skills and referees. That order matches how school recruiters and education commissions read: they check your qualification and registration status first, then look at subjects, class sizes and results. The registration number field in the header is designed for TSC and teaching-council numbers.",
+          "Every section is plain, single-column text on A4 (Letter optional), so the same file works for a portal upload, a printed application pack or an email to a school board. The sample shows quantified classroom achievements — reading scores, class sizes, assessment routines — because education recruiters respond to evidence of learning outcomes, not just lists of duties."
+        ],
+        "countryNote": [
+          "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+          "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+        ],
+        "suits": [
+          "Primary and secondary teachers applying to schools or education commissions",
+          "TSC / public-service teaching applications in East Africa",
+          "Tutors and teaching assistants moving into permanent roles"
+        ],
+        "tips": [
+          "Put your teaching registration number in the header field — many shortlists filter on it.",
+          "Name subjects and grade levels explicitly; “taught Class 5 Kiswahili and English” beats “taught various subjects”.",
+          "Quantify outcomes: pass rates, reading improvements, class sizes, clubs run.",
+          "List referees who can speak to your teaching — a head teacher and a mentor carry more weight than a family friend.",
+          "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+        ],
+        "mistakes": [
+          "Hiding your qualification on page two below unrelated work history.",
+          "Omitting the registration number when the advert asks for it.",
+          "Listing duties without a single measurable classroom result."
+        ],
+        "atsNotes": "ATS-friendly single-column layout with standard headings; the registration line is plain text so portals capture it.",
+        "roles": [
+          "Teacher",
+          "Tutor",
+          "Teaching assistant",
+          "Education officer"
+        ],
+        "howTo": {
+          "name": "How to use the Teacher template",
+          "description": "Build a teacher CV that leads with qualifications and registration, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the teacher sample into the builder."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your TSC or teaching-council number in the registration field."
+            },
+            {
+              "name": "Quantify teaching",
+              "text": "Replace sample bullets with your subjects, class sizes and measurable results."
+            },
+            {
+              "name": "Download",
+              "text": "Check referees and dates, then download the PDF for your application."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Mwalimu",
+        "title": "Kiolezo cha CV — Mwalimu (Kenya)",
+        "description": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma. Pakua PDF bure kwa maombi ya Kenya.",
+        "intro": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma.",
+        "overview": [
+          "Kiolezo cha Mwalimu huweka Elimu mara tu baada ya muhtasari wako, ikifuatiwa na uzoefu wa darasani, vyeti, ujuzi na wadhamini. Mpangilio huo unalingana na jinsi waajiri wa shule na tume za elimu wasomavyo: huangalia sifa yako na hali ya usajili kwanza, kisha masomo, ukubwa wa madarasa na matokeo. Sehemu ya namba ya usajili kwenye kichwa imeundwa kwa namba za TSC na mabaraza ya ualimu.",
+          "Kila sehemu ni maandishi safi ya safu wima moja kwenye A4 (Letter ni hiari), hivyo faili hiyo hiyo inafaa kwa upakiaji wa mfumo, kifurushi cha maombi kilichochapishwa au barua pepe kwa bodi ya shule. Mfano unaonyesha mafanikio ya darasani yenye namba — alama za kusoma, ukubwa wa madarasa, utaratibu wa tathmini — kwa sababu waajiri wa elimu hujibu ushahidi wa matokeo ya ujifunzaji, si orodha za majukumu tu."
+        ],
+        "countryNote": [
+          "Maombi ya Kenya hupitia Tume ya Utumishi wa Umma na, kwa walimu, Tume ya Huduma kwa Walimu (TSC) — taja namba yako ya TSC pale inapohusika. Wadhamini wanatarajiwa (watatu ni kawaida), tarehe hufuata DD/MM/YYYY, na A4 ndiyo karatasi ya kawaida. Picha ni hiari kwa nafasi nyingi za sekta binafsi.",
+          "Soko la sekta binafsi Nairobi linakwenda kasi: waajiri mara nyingi huangalia vyeo, waajiri na tarehe kwanza. Weka CV kuwa kurasa mbili, weka namba kwenye mafanikio, na bebe nakala zilizochapishwa kwenye mahojiano — kamati mara nyingi huomba nakala ngumu hata baada ya upakiaji wa mtandaoni."
+        ],
+        "suits": [
+          "Walimu wa msingi na sekondari wanaoomba shule au tume za elimu",
+          "Maombi ya ualimu ya TSC / sekta ya umma Afrika Mashariki",
+          "Walimu wa nyongeza na wasaidizi wa ualimu wanaoingia nafasi za kudumu"
+        ],
+        "tips": [
+          "Weka namba yako ya usajili wa ualimu kwenye sehemu ya kichwa — orodha nyingi fupi huichuja.",
+          "Taja masomo na madarasa waziwazi; “nilifundisha Kiswahili na Kiingereza Darasa la 5” ni bora kuliko “nilifundisha masomo mbalimbali”.",
+          "Weka namba kwenye matokeo: viwango vya kufaulu, uboreshaji wa kusoma, ukubwa wa madarasa, vilivyoanzishwa.",
+          "Orodhesha wadhamini wanaoweza kuzungumzia ualimu wako — mwalimu mkuu na mshauri wana uzito zaidi ya rafiki wa familia.",
+          "Kwa maombi ya TSC, hakikisha namba ya usajili kwenye CV inafanana kabisa na cheti chako cha TSC."
+        ],
+        "mistakes": [
+          "Kuficha sifa yako ukurasa wa pili chini ya historia ya kazi isiyohusika.",
+          "Kuacha namba ya usajili wakati tangazo linaiomba.",
+          "Kuorodhesha majukumu bila hata tokeo moja la darasani linalopimika."
+        ],
+        "atsNotes": "Muundo unaofaa ATS wa safu wima moja na vichwa vya kawaida; mstari wa usajili ni maandishi safi ili mifumo iunasa.",
+        "roles": [
+          "Mwalimu",
+          "Mwalimu wa nyongeza",
+          "Msaidizi wa ualimu",
+          "Afisa elimu"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Mwalimu",
+          "description": "Tengeneza CV ya mwalimu inayoanza na sifa na usajili, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa mwalimu kwenye mtengenezaji."
+            },
+            {
+              "name": "Ongeza usajili",
+              "text": "Weka namba yako ya TSC au baraza la ualimu kwenye sehemu ya usajili."
+            },
+            {
+              "name": "Weka namba za ualimu",
+              "text": "Badilisha mistari ya mfano na masomo yako, ukubwa wa madarasa na matokeo yanayopimika."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua wadhamini na tarehe, kisha pakua PDF kwa ombi lako."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ng": {
+      "en": {
+        "name": "Teacher",
+        "title": "Teacher CV Template — Nigeria",
+        "description": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect. Free PDF download for Nigeria applications.",
+        "intro": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect.",
+        "overview": [
+          "The Teacher template puts Education directly after your summary, followed by classroom experience, certifications, skills and referees. That order matches how school recruiters and education commissions read: they check your qualification and registration status first, then look at subjects, class sizes and results. The registration number field in the header is designed for TSC and teaching-council numbers.",
+          "Every section is plain, single-column text on A4 (Letter optional), so the same file works for a portal upload, a printed application pack or an email to a school board. The sample shows quantified classroom achievements — reading scores, class sizes, assessment routines — because education recruiters respond to evidence of learning outcomes, not just lists of duties."
+        ],
+        "countryNote": [
+          "Nigerian applications commonly include NYSC discharge or exemption details — state your service year and status where relevant. Private-sector employers in Lagos and Abuja generally prefer CVs without photo, date of birth or marital status; A4 and DD/MM/YYYY are standard.",
+          "Recruiters skim for role titles, employers and measurable results, and many portals parse the PDF into fields. Keep one column, standard headings and a professional file name. Referees are usually “available on request” unless the advert asks for them upfront."
+        ],
+        "suits": [
+          "Primary and secondary teachers applying to schools or education commissions",
+          "TSC / public-service teaching applications in East Africa",
+          "Tutors and teaching assistants moving into permanent roles"
+        ],
+        "tips": [
+          "Put your teaching registration number in the header field — many shortlists filter on it.",
+          "Name subjects and grade levels explicitly; “taught Class 5 Kiswahili and English” beats “taught various subjects”.",
+          "Quantify outcomes: pass rates, reading improvements, class sizes, clubs run.",
+          "List referees who can speak to your teaching — a head teacher and a mentor carry more weight than a family friend.",
+          "Quote your NYSC status clearly — many graduate schemes filter on it before reading anything else."
+        ],
+        "mistakes": [
+          "Hiding your qualification on page two below unrelated work history.",
+          "Omitting the registration number when the advert asks for it.",
+          "Listing duties without a single measurable classroom result."
+        ],
+        "atsNotes": "ATS-friendly single-column layout with standard headings; the registration line is plain text so portals capture it.",
+        "roles": [
+          "Teacher",
+          "Tutor",
+          "Teaching assistant",
+          "Education officer"
+        ],
+        "howTo": {
+          "name": "How to use the Teacher template",
+          "description": "Build a teacher CV that leads with qualifications and registration, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the teacher sample into the builder."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your TSC or teaching-council number in the registration field."
+            },
+            {
+              "name": "Quantify teaching",
+              "text": "Replace sample bullets with your subjects, class sizes and measurable results."
+            },
+            {
+              "name": "Download",
+              "text": "Check referees and dates, then download the PDF for your application."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    },
+    "rw": {
+      "en": {
+        "name": "Teacher",
+        "title": "Teacher CV Template — Rwanda",
+        "description": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect. Free PDF download for Rwanda applications.",
+        "intro": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect.",
+        "overview": [
+          "The Teacher template puts Education directly after your summary, followed by classroom experience, certifications, skills and referees. That order matches how school recruiters and education commissions read: they check your qualification and registration status first, then look at subjects, class sizes and results. The registration number field in the header is designed for TSC and teaching-council numbers.",
+          "Every section is plain, single-column text on A4 (Letter optional), so the same file works for a portal upload, a printed application pack or an email to a school board. The sample shows quantified classroom achievements — reading scores, class sizes, assessment routines — because education recruiters respond to evidence of learning outcomes, not just lists of duties."
+        ],
+        "countryNote": [
+          "Rwandan public applications go through MIFOTRA and service commissions, and French is often the working language of the file — but many Kigali employers accept English. Match the CV language to the advert, keep A4 and DD/MM/YYYY, and include reachable referees. A photo is frequently requested.",
+          "The NGO and private sectors in Kigali skim quickly: lead with the most relevant role, quantify results and keep to two pages. Check the portal’s stated upload limit before attaching diplomas and certificates to the same PDF."
+        ],
+        "suits": [
+          "Primary and secondary teachers applying to schools or education commissions",
+          "TSC / public-service teaching applications in East Africa",
+          "Tutors and teaching assistants moving into permanent roles"
+        ],
+        "tips": [
+          "Put your teaching registration number in the header field — many shortlists filter on it.",
+          "Name subjects and grade levels explicitly; “taught Class 5 Kiswahili and English” beats “taught various subjects”.",
+          "Quantify outcomes: pass rates, reading improvements, class sizes, clubs run.",
+          "List referees who can speak to your teaching — a head teacher and a mentor carry more weight than a family friend.",
+          "For MIFOTRA files, repeat the exact job title and recruitment reference from the advert."
+        ],
+        "mistakes": [
+          "Hiding your qualification on page two below unrelated work history.",
+          "Omitting the registration number when the advert asks for it.",
+          "Listing duties without a single measurable classroom result."
+        ],
+        "atsNotes": "ATS-friendly single-column layout with standard headings; the registration line is plain text so portals capture it.",
+        "roles": [
+          "Teacher",
+          "Tutor",
+          "Teaching assistant",
+          "Education officer"
+        ],
+        "howTo": {
+          "name": "How to use the Teacher template",
+          "description": "Build a teacher CV that leads with qualifications and registration, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the teacher sample into the builder."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your TSC or teaching-council number in the registration field."
+            },
+            {
+              "name": "Quantify teaching",
+              "text": "Replace sample bullets with your subjects, class sizes and measurable results."
+            },
+            {
+              "name": "Download",
+              "text": "Check referees and dates, then download the PDF for your application."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "fr": {
+        "name": "Enseignant",
+        "title": "Modèle de CV Enseignant — Rwanda",
+        "description": "Un CV d’enseignant qui met en avant les diplômes et l’enregistrement — l’ordre attendu par les recruteurs scolaires et publics. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+        "intro": "Un CV d’enseignant qui met en avant les diplômes et l’enregistrement — l’ordre attendu par les recruteurs scolaires et publics.",
+        "overview": [
+          "Le modèle Enseignant place la Formation juste après le profil, suivie de l’expérience en classe, des certifications, des compétences et des références. Cet ordre correspond à la lecture des recruteurs scolaires et des commissions d’éducation : ils vérifient d’abord le diplôme et le statut d’enregistrement, puis les matières, les effectifs et les résultats. Le champ du numéro d’enregistrement dans l’en-tête est prévu pour les numéros TSC et d’ordres enseignants.",
+          "Chaque section est du texte simple en une colonne sur A4 (Letter en option) : le même fichier convient à un dépôt sur portail, à un dossier imprimé ou à un e-mail à un conseil d’école. L’exemple montre des résultats de classe chiffrés — scores de lecture, effectifs, routines d’évaluation — car les recruteurs de l’éducation réagissent aux preuves d’apprentissage, pas aux listes de tâches."
+        ],
+        "countryNote": [
+          "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+          "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+        ],
+        "suits": [
+          "Les enseignants du primaire et du secondaire postulant auprès d’écoles ou de commissions",
+          "Les candidatures TSC / service public en Afrique de l’Est",
+          "Les tuteurs et assistants pédagogiques visant un poste permanent"
+        ],
+        "tips": [
+          "Placez votre numéro d’enregistrement enseignant dans l’en-tête — beaucoup de présélections filtrent dessus.",
+          "Nommez matières et niveaux explicitement ; « enseigné le kiswahili et l’anglais en CM2 » vaut mieux que « diverses matières ».",
+          "Chiffrez les résultats : taux de réussite, progrès en lecture, effectifs, clubs animés.",
+          "Choisissez des références qui peuvent parler de votre enseignement — un directeur et un mentor pèsent plus qu’un ami de la famille.",
+          "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+        ],
+        "mistakes": [
+          "Cacher votre diplôme en page deux sous une expérience sans rapport.",
+          "Omettre le numéro d’enregistrement quand l’annonce le demande.",
+          "Lister des tâches sans un seul résultat de classe mesurable."
+        ],
+        "atsNotes": "Mise en page compatible ATS en une colonne avec titres standards ; la ligne d’enregistrement est du texte brut, donc capturée par les portails.",
+        "roles": [
+          "Enseignant",
+          "Tuteur",
+          "Assistant pédagogique",
+          "Agent d’éducation"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle Enseignant",
+          "description": "Créez un CV d’enseignant axé sur les diplômes et l’enregistrement, puis téléchargez-le.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple enseignant."
+            },
+            {
+              "name": "Ajoutez l’enregistrement",
+              "text": "Saisissez votre numéro TSC ou d’ordre enseignant dans le champ prévu."
+            },
+            {
+              "name": "Chiffrez l’enseignement",
+              "text": "Remplacez les lignes d’exemple par vos matières, effectifs et résultats mesurables."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Vérifiez références et dates, puis téléchargez le PDF pour votre candidature."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "tz": {
+      "en": {
+        "name": "Teacher",
+        "title": "Teacher CV Template — Tanzania",
+        "description": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect. Free PDF download for Tanzania applications.",
+        "intro": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect.",
+        "overview": [
+          "The Teacher template puts Education directly after your summary, followed by classroom experience, certifications, skills and referees. That order matches how school recruiters and education commissions read: they check your qualification and registration status first, then look at subjects, class sizes and results. The registration number field in the header is designed for TSC and teaching-council numbers.",
+          "Every section is plain, single-column text on A4 (Letter optional), so the same file works for a portal upload, a printed application pack or an email to a school board. The sample shows quantified classroom achievements — reading scores, class sizes, assessment routines — because education recruiters respond to evidence of learning outcomes, not just lists of duties."
+        ],
+        "countryNote": [
+          "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+          "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+        ],
+        "suits": [
+          "Primary and secondary teachers applying to schools or education commissions",
+          "TSC / public-service teaching applications in East Africa",
+          "Tutors and teaching assistants moving into permanent roles"
+        ],
+        "tips": [
+          "Put your teaching registration number in the header field — many shortlists filter on it.",
+          "Name subjects and grade levels explicitly; “taught Class 5 Kiswahili and English” beats “taught various subjects”.",
+          "Quantify outcomes: pass rates, reading improvements, class sizes, clubs run.",
+          "List referees who can speak to your teaching — a head teacher and a mentor carry more weight than a family friend.",
+          "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+        ],
+        "mistakes": [
+          "Hiding your qualification on page two below unrelated work history.",
+          "Omitting the registration number when the advert asks for it.",
+          "Listing duties without a single measurable classroom result."
+        ],
+        "atsNotes": "ATS-friendly single-column layout with standard headings; the registration line is plain text so portals capture it.",
+        "roles": [
+          "Teacher",
+          "Tutor",
+          "Teaching assistant",
+          "Education officer"
+        ],
+        "howTo": {
+          "name": "How to use the Teacher template",
+          "description": "Build a teacher CV that leads with qualifications and registration, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the teacher sample into the builder."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your TSC or teaching-council number in the registration field."
+            },
+            {
+              "name": "Quantify teaching",
+              "text": "Replace sample bullets with your subjects, class sizes and measurable results."
+            },
+            {
+              "name": "Download",
+              "text": "Check referees and dates, then download the PDF for your application."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Mwalimu",
+        "title": "Kiolezo cha CV — Mwalimu (Tanzania)",
+        "description": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma. Pakua PDF bure kwa maombi ya Tanzania.",
+        "intro": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma.",
+        "overview": [
+          "Kiolezo cha Mwalimu huweka Elimu mara tu baada ya muhtasari wako, ikifuatiwa na uzoefu wa darasani, vyeti, ujuzi na wadhamini. Mpangilio huo unalingana na jinsi waajiri wa shule na tume za elimu wasomavyo: huangalia sifa yako na hali ya usajili kwanza, kisha masomo, ukubwa wa madarasa na matokeo. Sehemu ya namba ya usajili kwenye kichwa imeundwa kwa namba za TSC na mabaraza ya ualimu.",
+          "Kila sehemu ni maandishi safi ya safu wima moja kwenye A4 (Letter ni hiari), hivyo faili hiyo hiyo inafaa kwa upakiaji wa mfumo, kifurushi cha maombi kilichochapishwa au barua pepe kwa bodi ya shule. Mfano unaonyesha mafanikio ya darasani yenye namba — alama za kusoma, ukubwa wa madarasa, utaratibu wa tathmini — kwa sababu waajiri wa elimu hujibu ushahidi wa matokeo ya ujifunzaji, si orodha za majukumu tu."
+        ],
+        "countryNote": [
+          "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+          "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+        ],
+        "suits": [
+          "Walimu wa msingi na sekondari wanaoomba shule au tume za elimu",
+          "Maombi ya ualimu ya TSC / sekta ya umma Afrika Mashariki",
+          "Walimu wa nyongeza na wasaidizi wa ualimu wanaoingia nafasi za kudumu"
+        ],
+        "tips": [
+          "Weka namba yako ya usajili wa ualimu kwenye sehemu ya kichwa — orodha nyingi fupi huichuja.",
+          "Taja masomo na madarasa waziwazi; “nilifundisha Kiswahili na Kiingereza Darasa la 5” ni bora kuliko “nilifundisha masomo mbalimbali”.",
+          "Weka namba kwenye matokeo: viwango vya kufaulu, uboreshaji wa kusoma, ukubwa wa madarasa, vilivyoanzishwa.",
+          "Orodhesha wadhamini wanaoweza kuzungumzia ualimu wako — mwalimu mkuu na mshauri wana uzito zaidi ya rafiki wa familia.",
+          "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+        ],
+        "mistakes": [
+          "Kuficha sifa yako ukurasa wa pili chini ya historia ya kazi isiyohusika.",
+          "Kuacha namba ya usajili wakati tangazo linaiomba.",
+          "Kuorodhesha majukumu bila hata tokeo moja la darasani linalopimika."
+        ],
+        "atsNotes": "Muundo unaofaa ATS wa safu wima moja na vichwa vya kawaida; mstari wa usajili ni maandishi safi ili mifumo iunasa.",
+        "roles": [
+          "Mwalimu",
+          "Mwalimu wa nyongeza",
+          "Msaidizi wa ualimu",
+          "Afisa elimu"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Mwalimu",
+          "description": "Tengeneza CV ya mwalimu inayoanza na sifa na usajili, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa mwalimu kwenye mtengenezaji."
+            },
+            {
+              "name": "Ongeza usajili",
+              "text": "Weka namba yako ya TSC au baraza la ualimu kwenye sehemu ya usajili."
+            },
+            {
+              "name": "Weka namba za ualimu",
+              "text": "Badilisha mistari ya mfano na masomo yako, ukubwa wa madarasa na matokeo yanayopimika."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua wadhamini na tarehe, kisha pakua PDF kwa ombi lako."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ug": {
+      "en": {
+        "name": "Teacher",
+        "title": "Teacher CV Template — Uganda",
+        "description": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect. Free PDF download for Uganda applications.",
+        "intro": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect.",
+        "overview": [
+          "The Teacher template puts Education directly after your summary, followed by classroom experience, certifications, skills and referees. That order matches how school recruiters and education commissions read: they check your qualification and registration status first, then look at subjects, class sizes and results. The registration number field in the header is designed for TSC and teaching-council numbers.",
+          "Every section is plain, single-column text on A4 (Letter optional), so the same file works for a portal upload, a printed application pack or an email to a school board. The sample shows quantified classroom achievements — reading scores, class sizes, assessment routines — because education recruiters respond to evidence of learning outcomes, not just lists of duties."
+        ],
+        "countryNote": [
+          "Ugandan public-service applications go through the Public Service Commission and district service boards; referees with reachable phone numbers carry real weight. A4 and DD/MM/YYYY are standard, and a photo is optional unless the advert asks for one.",
+          "Kampala’s NGO and private sectors both skim quickly, so lead with the most relevant role and keep the CV to two pages. Attachments and internships count as experience for graduate schemes — list them with dates and tasks, not as a footnote."
+        ],
+        "suits": [
+          "Primary and secondary teachers applying to schools or education commissions",
+          "TSC / public-service teaching applications in East Africa",
+          "Tutors and teaching assistants moving into permanent roles"
+        ],
+        "tips": [
+          "Put your teaching registration number in the header field — many shortlists filter on it.",
+          "Name subjects and grade levels explicitly; “taught Class 5 Kiswahili and English” beats “taught various subjects”.",
+          "Quantify outcomes: pass rates, reading improvements, class sizes, clubs run.",
+          "List referees who can speak to your teaching — a head teacher and a mentor carry more weight than a family friend.",
+          "For PSC forms, mirror the exact job title and reference number from the advert on your CV header."
+        ],
+        "mistakes": [
+          "Hiding your qualification on page two below unrelated work history.",
+          "Omitting the registration number when the advert asks for it.",
+          "Listing duties without a single measurable classroom result."
+        ],
+        "atsNotes": "ATS-friendly single-column layout with standard headings; the registration line is plain text so portals capture it.",
+        "roles": [
+          "Teacher",
+          "Tutor",
+          "Teaching assistant",
+          "Education officer"
+        ],
+        "howTo": {
+          "name": "How to use the Teacher template",
+          "description": "Build a teacher CV that leads with qualifications and registration, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the teacher sample into the builder."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your TSC or teaching-council number in the registration field."
+            },
+            {
+              "name": "Quantify teaching",
+              "text": "Replace sample bullets with your subjects, class sizes and measurable results."
+            },
+            {
+              "name": "Download",
+              "text": "Check referees and dates, then download the PDF for your application."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Mwalimu",
+        "title": "Kiolezo cha CV — Mwalimu (Uganda)",
+        "description": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma. Pakua PDF bure kwa maombi ya Uganda.",
+        "intro": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma.",
+        "overview": [
+          "Kiolezo cha Mwalimu huweka Elimu mara tu baada ya muhtasari wako, ikifuatiwa na uzoefu wa darasani, vyeti, ujuzi na wadhamini. Mpangilio huo unalingana na jinsi waajiri wa shule na tume za elimu wasomavyo: huangalia sifa yako na hali ya usajili kwanza, kisha masomo, ukubwa wa madarasa na matokeo. Sehemu ya namba ya usajili kwenye kichwa imeundwa kwa namba za TSC na mabaraza ya ualimu.",
+          "Kila sehemu ni maandishi safi ya safu wima moja kwenye A4 (Letter ni hiari), hivyo faili hiyo hiyo inafaa kwa upakiaji wa mfumo, kifurushi cha maombi kilichochapishwa au barua pepe kwa bodi ya shule. Mfano unaonyesha mafanikio ya darasani yenye namba — alama za kusoma, ukubwa wa madarasa, utaratibu wa tathmini — kwa sababu waajiri wa elimu hujibu ushahidi wa matokeo ya ujifunzaji, si orodha za majukumu tu."
+        ],
+        "countryNote": [
+          "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+          "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+        ],
+        "suits": [
+          "Walimu wa msingi na sekondari wanaoomba shule au tume za elimu",
+          "Maombi ya ualimu ya TSC / sekta ya umma Afrika Mashariki",
+          "Walimu wa nyongeza na wasaidizi wa ualimu wanaoingia nafasi za kudumu"
+        ],
+        "tips": [
+          "Weka namba yako ya usajili wa ualimu kwenye sehemu ya kichwa — orodha nyingi fupi huichuja.",
+          "Taja masomo na madarasa waziwazi; “nilifundisha Kiswahili na Kiingereza Darasa la 5” ni bora kuliko “nilifundisha masomo mbalimbali”.",
+          "Weka namba kwenye matokeo: viwango vya kufaulu, uboreshaji wa kusoma, ukubwa wa madarasa, vilivyoanzishwa.",
+          "Orodhesha wadhamini wanaoweza kuzungumzia ualimu wako — mwalimu mkuu na mshauri wana uzito zaidi ya rafiki wa familia.",
+          "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+        ],
+        "mistakes": [
+          "Kuficha sifa yako ukurasa wa pili chini ya historia ya kazi isiyohusika.",
+          "Kuacha namba ya usajili wakati tangazo linaiomba.",
+          "Kuorodhesha majukumu bila hata tokeo moja la darasani linalopimika."
+        ],
+        "atsNotes": "Muundo unaofaa ATS wa safu wima moja na vichwa vya kawaida; mstari wa usajili ni maandishi safi ili mifumo iunasa.",
+        "roles": [
+          "Mwalimu",
+          "Mwalimu wa nyongeza",
+          "Msaidizi wa ualimu",
+          "Afisa elimu"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Mwalimu",
+          "description": "Tengeneza CV ya mwalimu inayoanza na sifa na usajili, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa mwalimu kwenye mtengenezaji."
+            },
+            {
+              "name": "Ongeza usajili",
+              "text": "Weka namba yako ya TSC au baraza la ualimu kwenye sehemu ya usajili."
+            },
+            {
+              "name": "Weka namba za ualimu",
+              "text": "Badilisha mistari ya mfano na masomo yako, ukubwa wa madarasa na matokeo yanayopimika."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua wadhamini na tarehe, kisha pakua PDF kwa ombi lako."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "za": {
+      "en": {
+        "name": "Teacher",
+        "title": "Teacher CV Template — South Africa",
+        "description": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect. Free PDF download for South Africa applications.",
+        "intro": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect.",
+        "overview": [
+          "The Teacher template puts Education directly after your summary, followed by classroom experience, certifications, skills and referees. That order matches how school recruiters and education commissions read: they check your qualification and registration status first, then look at subjects, class sizes and results. The registration number field in the header is designed for TSC and teaching-council numbers.",
+          "Every section is plain, single-column text on A4 (Letter optional), so the same file works for a portal upload, a printed application pack or an email to a school board. The sample shows quantified classroom achievements — reading scores, class sizes, assessment routines — because education recruiters respond to evidence of learning outcomes, not just lists of duties."
+        ],
+        "countryNote": [
+          "South African practice, shaped by the Employment Equity Act, discourages photos, date of birth, marital status and ID numbers on CVs — leave them out unless explicitly required. A4 is standard; dates may be DD/MM/YYYY or YYYY-MM-DD, but stay consistent. Referees are often listed as “available on request”.",
+          "Recruiters and ATS portals both expect clean, single-column documents with standard headings. Keep to two pages, quantify achievements, and use the paper size the advert implies. For roles targeting North America, switch the builder to US Letter."
+        ],
+        "suits": [
+          "Primary and secondary teachers applying to schools or education commissions",
+          "TSC / public-service teaching applications in East Africa",
+          "Tutors and teaching assistants moving into permanent roles"
+        ],
+        "tips": [
+          "Put your teaching registration number in the header field — many shortlists filter on it.",
+          "Name subjects and grade levels explicitly; “taught Class 5 Kiswahili and English” beats “taught various subjects”.",
+          "Quantify outcomes: pass rates, reading improvements, class sizes, clubs run.",
+          "List referees who can speak to your teaching — a head teacher and a mentor carry more weight than a family friend.",
+          "Omit personal details that could enable discrimination — use the space for skills and results instead."
+        ],
+        "mistakes": [
+          "Hiding your qualification on page two below unrelated work history.",
+          "Omitting the registration number when the advert asks for it.",
+          "Listing duties without a single measurable classroom result."
+        ],
+        "atsNotes": "ATS-friendly single-column layout with standard headings; the registration line is plain text so portals capture it.",
+        "roles": [
+          "Teacher",
+          "Tutor",
+          "Teaching assistant",
+          "Education officer"
+        ],
+        "howTo": {
+          "name": "How to use the Teacher template",
+          "description": "Build a teacher CV that leads with qualifications and registration, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the teacher sample into the builder."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your TSC or teaching-council number in the registration field."
+            },
+            {
+              "name": "Quantify teaching",
+              "text": "Replace sample bullets with your subjects, class sizes and measurable results."
+            },
+            {
+              "name": "Download",
+              "text": "Check referees and dates, then download the PDF for your application."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Sekta ya Umma Tanzania",
+  "title": "Kiolezo cha CV — Sekta ya Umma Tanzania (Kimataifa)",
+  "description": "CV ya sekta ya umma yenye picha, tarehe ya kuzaliwa, hali ya ndoa, utaifa na wadhamini — taarifa ambazo fomu nyingi za Tanzania zinatarajia. Pakua PDF bure kwa maombi ya Kimataifa.",
+  "intro": "Muundo wa CV ya sekta ya umma wenye picha, tarehe ya kuzaliwa, hali ya ndoa, utaifa na wadhamini — taarifa ambazo fomu nyingi za Tanzania zinatarajia.",
+  "overview": [
+    "Kiolezo cha Sekta ya Umma Tanzania hufuata desturi za maombi ya sekta ya umma Tanzania: picha ya aina ya pasipoti, sehemu ya Taarifa Binafsi (tarehe ya kuzaliwa, hali ya ndoa, utaifa), kisha muhtasari, uzoefu, elimu, ujuzi na wadhamini. Fomu nyingi za mtindo wa Ajira na TSC na vifurushi vya maombi vilivyochapishwa zinatarajia sehemu hizi hasa, na kuziacha kunaweza kufanya ombi lenye nguvu lionekane halijakamilika.",
+    "Kiolezo hakijazuiliwa kwa Tanzania — sehemu ya taarifa binafsi huchapisha sehemu unazojaza tu, hivyo hujirekebisha kwa masoko mengine yanayoomba taarifa kama hizo. Kwa makusudi hakijaboreshwa kwa ATS: picha na jedwali la taarifa binafsi vinaweza kuchanganya programu, hivyo kitumie kwa fomu za sekta ya umma na vifurushi vilivyochapishwa, na ubadilishe hadi ATS Classic kwa mifumo ya sekta binafsi. Wadhamini watatu ni desturi; mfano unajumuisha msimamizi, mwanataaluma na afisa wa serikali ya mtaa."
+  ],
+  "countryNote": [
+    "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+    "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+  ],
+  "suits": [
+    "Maombi ya Ajira / TSC na mengine ya utumishi wa umma Tanzania",
+    "Vifurushi vya maombi vilivyochapishwa kwa nafasi za serikali na mashirika ya umma",
+    "Waombaji wanaoombwa wazi picha, tarehe ya kuzaliwa na hali ya ndoa"
+  ],
+  "tips": [
+    "Tumia picha ya hivi karibuni ya aina ya pasipoti yenye mandharinyuma safi; mtengenezaji huiweka kwenye kivinjari chako tu.",
+    "Jaza tarehe ya kuzaliwa kwa DD/MM/YYYY na uiweke sawa na vyeti vyako.",
+    "Orodhesha wadhamini watatu wenye namba za simu zinazofanya kazi — kamati za sekta ya umma hupiga simu.",
+    "Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti kwenye PDF moja.",
+    "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+  ],
+  "mistakes": [
+    "Kutumia muundo huu wenye picha kwa mfumo mkali wa ATS unauchanganua maandishi.",
+    "Kuiacha hali ya ndoa au utaifa wazi wakati fomu inaviomba.",
+    "Kuorodhesha wadhamini wasiopatikana au wasiojua kazi yako."
+  ],
+  "atsNotes": "Si salama kwa ATS kwa makusudi: picha na jedwali la taarifa binafsi vinafaa fomu za sekta ya umma, si programu. Tumia ATS Classic kwa upakiaji wa mifumo.",
+  "roles": [
+    "Sekta ya umma",
+    "Serikali",
+    "Ualimu (TSC)",
+    "Serikali za mitaa",
+    "Mashirika ya umma"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha Sekta ya Umma Tanzania",
+    "description": "Tengeneza CV ya sekta ya umma yenye picha na taarifa binafsi, kisha uipakue.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa sekta ya umma."
+      },
+      {
+        "name": "Ongeza taarifa binafsi",
+        "text": "Jaza tarehe ya kuzaliwa, hali ya ndoa na utaifa kama fomu inavyohitaji."
+      },
+      {
+        "name": "Pakia picha",
+        "text": "Ongeza picha ya hivi karibuni ya aina ya pasipoti; inabaki kwenye kivinjari chako."
+      },
+      {
+        "name": "Pakua",
+        "text": "Orodhesha wadhamini watatu wanaopatikana, kisha pakua PDF kwa ombi lako."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

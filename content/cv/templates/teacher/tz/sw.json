@@ -1,0 +1,71 @@
+{
+  "name": "Mwalimu",
+  "title": "Kiolezo cha CV — Mwalimu (Tanzania)",
+  "description": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma. Pakua PDF bure kwa maombi ya Tanzania.",
+  "intro": "CV ya mwalimu inayoanza na sifa na maelezo ya usajili — mpangilio unaotarajiwa na waajiri wa shule na sekta ya umma.",
+  "overview": [
+    "Kiolezo cha Mwalimu huweka Elimu mara tu baada ya muhtasari wako, ikifuatiwa na uzoefu wa darasani, vyeti, ujuzi na wadhamini. Mpangilio huo unalingana na jinsi waajiri wa shule na tume za elimu wasomavyo: huangalia sifa yako na hali ya usajili kwanza, kisha masomo, ukubwa wa madarasa na matokeo. Sehemu ya namba ya usajili kwenye kichwa imeundwa kwa namba za TSC na mabaraza ya ualimu.",
+    "Kila sehemu ni maandishi safi ya safu wima moja kwenye A4 (Letter ni hiari), hivyo faili hiyo hiyo inafaa kwa upakiaji wa mfumo, kifurushi cha maombi kilichochapishwa au barua pepe kwa bodi ya shule. Mfano unaonyesha mafanikio ya darasani yenye namba — alama za kusoma, ukubwa wa madarasa, utaratibu wa tathmini — kwa sababu waajiri wa elimu hujibu ushahidi wa matokeo ya ujifunzaji, si orodha za majukumu tu."
+  ],
+  "countryNote": [
+    "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+    "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+  ],
+  "suits": [
+    "Walimu wa msingi na sekondari wanaoomba shule au tume za elimu",
+    "Maombi ya ualimu ya TSC / sekta ya umma Afrika Mashariki",
+    "Walimu wa nyongeza na wasaidizi wa ualimu wanaoingia nafasi za kudumu"
+  ],
+  "tips": [
+    "Weka namba yako ya usajili wa ualimu kwenye sehemu ya kichwa — orodha nyingi fupi huichuja.",
+    "Taja masomo na madarasa waziwazi; “nilifundisha Kiswahili na Kiingereza Darasa la 5” ni bora kuliko “nilifundisha masomo mbalimbali”.",
+    "Weka namba kwenye matokeo: viwango vya kufaulu, uboreshaji wa kusoma, ukubwa wa madarasa, vilivyoanzishwa.",
+    "Orodhesha wadhamini wanaoweza kuzungumzia ualimu wako — mwalimu mkuu na mshauri wana uzito zaidi ya rafiki wa familia.",
+    "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+  ],
+  "mistakes": [
+    "Kuficha sifa yako ukurasa wa pili chini ya historia ya kazi isiyohusika.",
+    "Kuacha namba ya usajili wakati tangazo linaiomba.",
+    "Kuorodhesha majukumu bila hata tokeo moja la darasani linalopimika."
+  ],
+  "atsNotes": "Muundo unaofaa ATS wa safu wima moja na vichwa vya kawaida; mstari wa usajili ni maandishi safi ili mifumo iunasa.",
+  "roles": [
+    "Mwalimu",
+    "Mwalimu wa nyongeza",
+    "Msaidizi wa ualimu",
+    "Afisa elimu"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha Mwalimu",
+    "description": "Tengeneza CV ya mwalimu inayoanza na sifa na usajili, kisha uipakue.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa mwalimu kwenye mtengenezaji."
+      },
+      {
+        "name": "Ongeza usajili",
+        "text": "Weka namba yako ya TSC au baraza la ualimu kwenye sehemu ya usajili."
+      },
+      {
+        "name": "Weka namba za ualimu",
+        "text": "Badilisha mistari ya mfano na masomo yako, ukubwa wa madarasa na matokeo yanayopimika."
+      },
+      {
+        "name": "Pakua",
+        "text": "Kagua wadhamini na tarehe, kisha pakua PDF kwa ombi lako."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

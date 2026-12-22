@@ -1,0 +1,241 @@
+{
+  "country": "ke",
+  "locale": "en",
+  "title": "CV Checker for Kenya — Free TSC & PSC CV Review",
+  "seoDescription": "Free CV checker for Kenya: check TSC registration number for teachers, referees, DD/MM/YYYY dates, contacts, sections, spelling and length. Instant 0–100 score with fix tips.",
+  "intro": "This free CV checker reviews your CV against transparent rules built for Kenya job applications — no AI, no account and no stored files. It looks for the sections recruiters expect, working contact details, consistent dates, long unexplained gaps and common spelling mistakes before you send your CV to TSC and PSC online portals. For CVs used in Kenya, the usual conventions are: a photo is optional; a date of birth is optional; marital status is optional; referees are commonly expected. Aim for 2–3 pages and write dates as 22/12/2026 (DD/MM/YYYY). Typical sections include personal details, profile, education, work experience, skills and referees. Paste the text of your CV or upload a PDF, DOCX or TXT file up to 3 MB. You will get a score from 0 to 100, a pass, warning and fix list with practical tips, and links to repair the CV in our builder or add an application letter. Everything runs in memory on our server and your document is discarded immediately after the check. Teachers should add their TSC number near their personal details, and public-service applicants should quote any reference number from the PSC advert.",
+  "instructions": "Upload a PDF, DOCX or TXT file (max 3 MB) or paste your CV text, then choose “Check my CV”. The checker returns a score with pass, warning and fix items and never stores your document.",
+  "howToSteps": [
+    "Upload a PDF, DOCX or TXT file (max 3 MB) or paste your CV text.",
+    "Run the rule-based check against your selected country’s conventions.",
+    "Read the score and review each passed, warning and must-fix item.",
+    "Fix the issues in the CV builder or add a matching application letter."
+  ],
+  "checks": {
+    "length": {
+      "label": "CV length",
+      "pass": "Your CV length fits the expected range.",
+      "warn": "Your CV may be too short or too long for this market.",
+      "fail": "Your CV is far too short or far too long to be read comfortably.",
+      "tip": "Keep it to 2–3 pages (roughly 400–900 words) and focus on relevant experience."
+    },
+    "contact_email": {
+      "label": "Email address",
+      "pass": "A valid email address was found.",
+      "warn": "An @ symbol appears, but no complete email address was found.",
+      "fail": "No email address was found.",
+      "tip": "Add a professional email address such as firstname.lastname@example.com near your name."
+    },
+    "contact_phone": {
+      "label": "Phone number",
+      "pass": "A phone number was found.",
+      "warn": "A phone label was found, but the number format looks incomplete.",
+      "fail": "No phone number was found.",
+      "tip": "Add a reachable phone number in international format, for example +255 712 345 678."
+    },
+    "contact_location": {
+      "label": "Location",
+      "pass": "Your city or country is visible near the top of the CV.",
+      "warn": "No clear location was found.",
+      "fail": "No clear location was found.",
+      "tip": "Add your city and country (for example Nairobi, Kenya) in the header."
+    },
+    "section_summary": {
+      "label": "Summary or profile",
+      "pass": "A summary, profile or objective section was found.",
+      "warn": "No summary or profile section was found.",
+      "fail": "No summary or profile section was found.",
+      "tip": "Add a 2–4 line profile that names the role you want and your strongest relevant experience."
+    },
+    "section_experience": {
+      "label": "Work experience",
+      "pass": "A work experience section was found.",
+      "warn": "No work experience heading was found.",
+      "fail": "No work experience heading was found.",
+      "tip": "Add an Experience section with job title, employer, location and dates for each role."
+    },
+    "section_education": {
+      "label": "Education",
+      "pass": "An education section was found.",
+      "warn": "No education section was found.",
+      "fail": "No education section was found.",
+      "tip": "List your qualifications newest first, with institution, award and year."
+    },
+    "section_skills": {
+      "label": "Skills",
+      "pass": "A skills section was found.",
+      "warn": "No skills section was found.",
+      "fail": "No skills section was found.",
+      "tip": "Add a short skills section with tools, software and role-specific abilities."
+    },
+    "dates_format": {
+      "label": "Date format",
+      "pass": "Your dates follow the expected local format.",
+      "warn": "Your dates are missing or do not consistently match the local format.",
+      "fail": "Your dates are missing or do not match the local format.",
+      "tip": "Write dates consistently as 22/12/2026 (DD/MM/YYYY) throughout the CV."
+    },
+    "dates_future": {
+      "label": "Future dates",
+      "pass": "No future dates were found.",
+      "warn": "At least one date is in the future. Check for a typo.",
+      "fail": "At least one date is in the future. Check for a typo.",
+      "tip": "Verify every date; only an expected graduation date should be in the future."
+    },
+    "work_gaps": {
+      "label": "Work gaps",
+      "pass": "No gap longer than 12 months was found between date ranges.",
+      "warn": "A gap longer than 12 months was found between two date ranges.",
+      "fail": "A long gap was found between two date ranges.",
+      "tip": "Explain long gaps briefly (study, training, family duties, job search) in one line."
+    },
+    "spelling": {
+      "label": "Spelling",
+      "pass": "No common misspellings were found.",
+      "warn": "Common spelling mistakes were found.",
+      "fail": "Common spelling mistakes were found.",
+      "tip": "Correct the flagged words and read the CV once more before sending it."
+    },
+    "action_verbs": {
+      "label": "Action verbs",
+      "pass": "Most bullet points begin with strong action verbs.",
+      "warn": "Bullet points are missing or do not begin with action verbs.",
+      "fail": "Bullet points are missing or do not begin with action verbs.",
+      "tip": "Start each bullet with a verb such as managed, taught, built, analysed or delivered."
+    },
+    "photo": {
+      "label": "Photo",
+      "pass": "A photo is optional here — include one only if the advert or application form asks for it.",
+      "warn": "A photo is optional here — include one only if the advert or application form asks for it.",
+      "fail": "A photo is optional here — include one only if the advert or application form asks for it.",
+      "tip": "If you add a photo, use a recent passport-size portrait (35 × 45 mm) on a plain background."
+    },
+    "dob": {
+      "label": "Date of birth",
+      "pass": "A date of birth is optional here; include it only if the advert or form asks for it.",
+      "warn": "A date of birth is optional here; include it only if the advert or form asks for it.",
+      "fail": "A date of birth is optional here; include it only if the advert or form asks for it.",
+      "tip": "If you include it, use the local format DD/MM/YYYY, for example 22/12/2026."
+    },
+    "marital_status": {
+      "label": "Marital status",
+      "pass": "Marital status is optional here; include it only if the advert or form asks.",
+      "warn": "Marital status is optional here; include it only if the advert or form asks.",
+      "fail": "Marital status is optional here; include it only if the advert or form asks.",
+      "tip": "Leave it out unless the application form specifically requests it."
+    },
+    "referees": {
+      "label": "Referees",
+      "pass": "A referees or references section was found.",
+      "warn": "Employers in Kenya commonly expect a referees section with contact details.",
+      "fail": "No referees section was found.",
+      "tip": "Add 2–3 referees with job title, organisation, phone and email — and ask their permission first."
+    },
+    "registration": {
+      "label": "TSC number / professional registration",
+      "pass": "Your TSC or professional registration number was found.",
+      "warn": "Teaching roles in Kenya require a TSC number on the CV.",
+      "fail": "Teaching roles in Kenya require a TSC number on the CV.",
+      "tip": "Add your TSC number (and any other professional licence) near your personal details."
+    }
+  },
+  "sectionKeywords": {
+    "summary": [
+      "professional summary",
+      "career summary",
+      "summary",
+      "profile",
+      "personal profile",
+      "career objective",
+      "objective",
+      "about me",
+      "personal statement"
+    ],
+    "experience": [
+      "work experience",
+      "professional experience",
+      "employment history",
+      "employment",
+      "experience",
+      "work history",
+      "career history"
+    ],
+    "education": [
+      "education",
+      "academic background",
+      "academic qualifications",
+      "qualifications",
+      "educational background",
+      "education and training"
+    ],
+    "skills": [
+      "skills",
+      "core skills",
+      "key skills",
+      "technical skills",
+      "competencies",
+      "competences",
+      "areas of expertise"
+    ],
+    "referees": [
+      "referees",
+      "references",
+      "referees and references"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Does this CV checker use AI?",
+      "answer": "No. The check is a fixed set of transparent rules: contact details, sections, dates, gaps, spelling and country conventions. That makes the result predictable and keeps your personal data on our server only for the few seconds needed to analyse the text."
+    },
+    {
+      "question": "What does a Kenya CV usually require?",
+      "answer": "For Kenya, a photo is optional; a date of birth is optional; marital status is optional; and referees are commonly expected. Keep the CV to 2–3 pages and use the date format 22/12/2026 (DD/MM/YYYY). Applications are commonly sent through TSC and PSC online portals. Teachers should add their TSC number near their personal details, and public-service applicants should quote any reference number from the PSC advert."
+    },
+    {
+      "question": "Which files can I upload and is my CV stored?",
+      "answer": "You can upload a PDF, DOCX or TXT file up to 3 MB, or paste the text directly. Files are processed in memory, never saved to disk or a database, and never shared with third parties. Scanned PDFs need to be converted to text or pasted for checking."
+    },
+    {
+      "question": "Why is my CV score lower than I expected?",
+      "answer": "The score is a weighted average of all checks. Missing contact details, absent sections, inconsistent dates, unexplained gaps, spelling slips or a mismatch with local photo, birth-date or referees conventions all reduce the score. Open the CV builder to correct the flagged items and run the check again."
+    }
+  ],
+  "ui": {
+    "uploadTitle": "Upload your CV file",
+    "uploadHint": "Drag and drop a PDF, DOCX or TXT file here, or click to choose one (max 3 MB).",
+    "chooseFile": "Choose file",
+    "removeFile": "Remove file",
+    "pasteLabel": "Or paste your CV text",
+    "pastePlaceholder": "Paste the full text of your CV here...",
+    "checkButton": "Check my CV",
+    "checkingButton": "Checking your CV...",
+    "resetButton": "Check another CV",
+    "scoreLabel": "CV score",
+    "wordsLabel": "words",
+    "pagesLabel": "pages (est.)",
+    "passBadge": "Passed",
+    "warnBadge": "Needs attention",
+    "failBadge": "Fix now",
+    "passedTitle": "What looks good",
+    "warningTitle": "Worth improving",
+    "failedTitle": "Must fix",
+    "fixBuilder": "Fix this in the builder",
+    "addLetter": "Add an application letter",
+    "privacyNote": "Your file is processed in memory only and is never stored. The checker uses rules, not AI.",
+    "emptyInput": "Upload a file or paste your CV text first.",
+    "errorGeneric": "Could not check your CV. Please try again.",
+    "emptyFileError": "We could not read any text from this file. If it is a scanned PDF, paste the text instead.",
+    "fileTooLarge": "The file is larger than 3 MB. Upload a smaller file or paste the text.",
+    "unsupportedFile": "Please upload a PDF, DOCX or TXT file.",
+    "extractedFrom": "Text extracted from",
+    "faqHeading": "Frequently asked questions",
+    "howToHeading": "How the checker works",
+    "introHeading": "Why check your CV here",
+    "templatesLink": "Browse CV templates",
+    "jobsLink": "Find jobs",
+    "builderLink": "Open the CV builder",
+    "letterLink": "Write an application letter",
+    "relatedHeading": "Next steps"
+  }
+}

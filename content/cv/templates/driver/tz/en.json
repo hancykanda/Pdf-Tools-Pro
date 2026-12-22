@@ -1,0 +1,72 @@
+{
+  "name": "Driver",
+  "title": "Driver CV Template — Tanzania",
+  "description": "A driver CV that shows licence class, defensive-driving courses and a clean record before work history. Free PDF download for Tanzania applications.",
+  "intro": "A driver CV that surfaces licence class and safety training immediately, then route and delivery experience.",
+  "overview": [
+    "The Driver template is compact and practical: summary, licences and certifications, experience, education, skills and referees. Employers hiring drivers screen on three things first — licence class, driving record and vehicle familiarity — so the template puts those facts at the top instead of burying them under school history.",
+    "The sample shows the kind of evidence logistics employers trust: accident-free years, parcels per day, daily vehicle checklists, fuel logs. Everything is plain text on A4, easy to print for a transport office or upload to a job portal. Keep it to one page if you can; driver shortlists are fast, and a tight CV respects the reader’s time.",
+    "Transport employers also value paperwork discipline: trip logs, fuel records and delivery proofs show you can be trusted with vehicles and cash. If you have handled cash-on-delivery or maintained checklists, say so with numbers. Those details separate professional drivers from casual applicants faster than any adjective about being hardworking."
+  ],
+  "countryNote": [
+    "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+    "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+  ],
+  "suits": [
+    "Company, delivery and long-haul drivers",
+    "Boda-boda and courier riders moving into formal employment",
+    "Drivers with clean records and safety certificates to show"
+  ],
+  "tips": [
+    "State your licence class and expiry in the certifications block, not only in the summary.",
+    "Lead with your safety record: years accident-free, defensive-driving courses.",
+    "Quantify the work: parcels per day, kilometres per week, vehicle types driven.",
+    "Add a referee from a previous transport employer who can confirm your record.",
+    "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+  ],
+  "mistakes": [
+    "Omitting the licence class — the first thing a transport officer checks.",
+    "Listing every short job instead of consolidating similar driving work.",
+    "Claiming “clean licence” without the licence number or class to verify it."
+  ],
+  "atsNotes": "ATS-friendly: single column, standard headings, plain-text licence details that portals can extract.",
+  "roles": [
+    "Driver",
+    "Delivery rider",
+    "Logistics assistant",
+    "Transport officer"
+  ],
+  "howTo": {
+    "name": "How to use the Driver template",
+    "description": "Build a driver CV that leads with licence and safety record, then download it.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the driver sample."
+      },
+      {
+        "name": "Add licence details",
+        "text": "Enter your licence class, number and expiry in the certifications block."
+      },
+      {
+        "name": "Show the record",
+        "text": "Replace sample bullets with accident-free years, deliveries and vehicle checks."
+      },
+      {
+        "name": "Download",
+        "text": "Keep it to one page where possible, then download the PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

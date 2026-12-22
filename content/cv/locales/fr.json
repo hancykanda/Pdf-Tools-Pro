@@ -1,0 +1,116 @@
+{
+  "locale": "fr",
+  "ui": {
+    "sectionTitle": "Outils CV",
+    "breadcrumbHome": "Accueil",
+    "switcher": {
+      "label": "Pays et langue",
+      "country": "Pays",
+      "language": "Langue",
+      "auto": "Détection automatique"
+    },
+    "toolNav": {
+      "label": "Outils CV"
+    },
+    "hub": {
+      "title": "Outils gratuits de CV et de candidature pour l’Afrique",
+      "intro": "Rédigez une lettre de motivation, vérifiez votre CV selon les règles de recrutement locales, redimensionnez votre photo d’identité et regroupez vos documents en un seul PDF. Choisissez votre pays pour obtenir les conventions de photo, de date, de références et de lettre réellement utilisées par les employeurs et les administrations de recrutement. L’anglais, le kiswahili et le français sont disponibles.",
+      "detected": "Nous pensons que vous êtes au {country}. Nous avons donc sélectionné les conventions du {country} et le {language}. Vous pouvez modifier ce choix à tout moment ci-dessus.",
+      "defaultNote": "Choisissez votre pays et votre langue ci-dessus, ou gardez la sélection automatique.",
+      "countriesHeading": "Choisissez un pays",
+      "toolsHeading": "Outils",
+      "resourcesHeading": "Plus de ressources ZevPdf",
+      "jobsLink": "Offres d’emploi du jour",
+      "toolsLink": "Tous les outils PDF gratuits",
+      "creditsLink": "Crédits et licences"
+    },
+    "tools": {
+      "application-letter": {
+        "name": "Lettre de motivation",
+        "description": "Rédigez une lettre de candidature avec la formule d’appel, l’objet et la formule de politesse adaptés à votre pays, puis téléchargez-la en PDF."
+      },
+      "reference-letter": {
+        "name": "Lettre de recommandation",
+        "description": "Créez des lettres de référence d’employeur, d’enseignant, de caractère ou de bourse, prêtes à être signées."
+      },
+      "cv-checker": {
+        "name": "Contrôle du CV",
+        "description": "Collez le texte de votre CV pour obtenir un score selon des règles précises, avec des corrections sur la longueur, les coordonnées, la photo, les dates et l’orthographe. Rien n’est conservé."
+      },
+      "cv-builder": {
+        "name": "Créateur de CV",
+        "description": "Créez un CV lisible par les logiciels de tri des candidatures, avec les rubriques attendues par les employeurs de votre pays."
+      },
+      "cv-to-pdf": {
+        "name": "CV en PDF",
+        "description": "Transformez votre CV finalisé en PDF propre, prêt à imprimer au format A4 ou Letter."
+      },
+      "passport-photo": {
+        "name": "Photo d’identité",
+        "description": "Recadrez et redimensionnez une photo au format passeport ou CV de votre pays, sur fond uni."
+      },
+      "document-organizer": {
+        "name": "Organisateur de dossier de candidature",
+        "description": "Fusionnez votre CV, vos diplômes et vos lettres en un seul PDF, dans l’ordre de votre choix, avec un contrôle de taille par rapport à la limite du portail."
+      },
+      "interview-questions": {
+        "name": "Questions d’entretien",
+        "description": "Questions d’entretien courantes et exemples de réponses pour l’enseignement, la fonction publique, la banque, les ONG, la conduite et les jeunes diplômés."
+      }
+    },
+    "premium": {
+      "badge": "Premium",
+      "note": "Premium ajoute des modèles supplémentaires, l’export DOCX, l’absence de filigrane et l’enregistrement de vos documents.",
+      "cta": "Voir les offres Premium"
+    },
+    "buttons": {
+      "openTool": "Ouvrir l’outil",
+      "useTemplate": "Utiliser ce modèle",
+      "readGuide": "Lire le guide"
+    }
+  },
+  "commonWords": [
+    "le", "la", "les", "un", "une", "des", "du", "de", "et", "ou", "en", "au", "aux", "pour", "avec", "dans",
+    "sur", "par", "est", "sont", "qui", "que", "je", "mon", "ma", "mes", "suis", "ai", "ayant", "depuis",
+    "expérience", "expériences", "compétence", "compétences", "formation", "formations", "diplôme", "diplômes",
+    "langue", "langues", "références", "référence", "profil", "objectif", "poste", "emploi", "entreprise",
+    "responsabilités", "responsabilité", "réalisations", "projets", "projet", "stage", "stagiaire",
+    "candidature", "lettre", "motivation", "monsieur", "madame", "veuillez", "agréer", "salutations",
+    "distinguées", "disponible", "cordialement", "téléphone", "courriel", "adresse", "né", "née", "nationalité",
+    "permis", "informatique", "bureautique", "anglais", "français", "kinyarwanda", "certifications",
+    "certificat", "résumé", "mobilité", "gestion", "équipe", "client", "clients", "rapport", "rapports",
+    "enseignant", "enseignement", "comptable", "infirmier", "chauffeur", "assistant", "responsable",
+    "coordinateur", "superviseur", "analyse", "recherche", "budget", "bénévole", "bénévolat", "dossier",
+    "salaire", "ministère", "fonction", "publique", "concours", "candidat", "candidate", "date", "lieu",
+    "naissance", "civil", "marié", "mariée", "célibataire"
+  ],
+  "misspellings": {
+    "exerience": "expérience",
+    "experiance": "expérience",
+    "compétance": "compétence",
+    "competance": "compétence",
+    "responsabilite": "responsabilité",
+    "motivaion": "motivation",
+    "cordialment": "cordialement",
+    "disponnible": "disponible",
+    "referances": "références",
+    "refrences": "références",
+    "formtion": "formation",
+    "logitiel": "logiciel",
+    "anglaix": "anglais",
+    "francais": "français",
+    "telephone": "téléphone",
+    "informatic": "informatique",
+    "diplome": "diplôme",
+    "dilôme": "diplôme",
+    "agreer": "agréer",
+    "distinguees": "distinguées",
+    "stagiare": "stagiaire",
+    "ocupation": "occupation",
+    "nationalite": "nationalité",
+    "resumé": "résumé",
+    "bureatique": "bureautique",
+    "entreprize": "entreprise",
+    "candidatue": "candidature"
+  }
+}

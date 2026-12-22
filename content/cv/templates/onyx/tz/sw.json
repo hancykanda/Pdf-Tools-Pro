@@ -1,0 +1,71 @@
+{
+  "name": "Onyx Minimal",
+  "title": "Kiolezo cha CV — Onyx Minimal (Tanzania)",
+  "description": "CV ya kisasa ya safu wima moja yenye maandishi safi na mistari miembamba — muundo mtulivu unaoweka mafanikio yako mbele. Pakua PDF bure kwa maombi ya Tanzania.",
+  "intro": "CV ndogo ya kisasa ya safu wima moja yenye maandishi safi — muundo mtulivu unaoweka mafanikio yako mbele.",
+  "overview": [
+    "Onyx Minimal hurudisha CV kwenye msingi: jina lako katika kichwa chepesi, mstari mwembamba, na sehemu zilizotenganishwa wazi. Imechochewa na muundo wa Onyx kutoka mradi wa chanzo huria wa Reactive Resume (leseni ya MIT), na imejengwa hapa upya kama HTML na CSS ya asili ili ionekane sawa katika onyesho la kivinjari na katika PDF unayopakua.",
+    "Kwa sababu inabaki safu wima moja na maandishi halisi na familia moja ya fonti, Onyx pia ni salama kwa mifumo ya ATS. Nafasi ya kutosha hufanya kurasa mbili zionekeane mtulivu badala ya kubanana, jambo linalowafaa wataalamu wenye uzoefu wa miaka mitano hadi kumi na mitano wanaohitaji nafasi ya matokeo, si mapambo. Chagua rangi kuu nyeusi kama unataka utu kidogo bila kuvunja usalama wa ATS."
+  ],
+  "countryNote": [
+    "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+    "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+  ],
+  "suits": [
+    "Wataalamu wenye uzoefu wanaotaka muundo wa kisasa na mtulivu",
+    "Maombi ambapo muundo mzuri unahusika lakini usalama wa ATS bado ni muhimu",
+    "Washauri, wasimamizi na wataalamu wenye historia thabiti ya kazi"
+  ],
+  "tips": [
+    "Acha nafasi wazi ifanye kazi — epuka kujaza kila mstari ili kufika kurasa mbili tu.",
+    "Weka muhtasari kuwa sentensi tatu; muundo wa nafasi hufanya aya ndefu zionekane nzito zaidi.",
+    "Tumia kichagua fonti kulingana na sekta: serif kwa sheria na elimu, sans kwa nyinginezo.",
+    "Kagua onyesho mwishoni mwa ukurasa wa kwanza; rekebisha maudhui kama kichwa kinabaki peke yake.",
+    "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+  ],
+  "mistakes": [
+    "Kuchagua rangi kuu angavu isiyochapishwa vizuri katika nyeusi-na-nyeupe.",
+    "Kuongeza picha — Onyx imeundwa bila picha, na masoko mengi hayaipendekezi.",
+    "Kubanisha miaka kumi ya majukumu madogo badala ya kuchagua nafasi muhimu zaidi."
+  ],
+  "atsNotes": "Inafaa ATS licha ya muundo wake wa kisasa: safu wima moja, maandishi yanayochaguliwa, vichwa vya kawaida. Epuka kuongeza picha au aikoni nje ya mtengenezaji.",
+  "roles": [
+    "Kitaaluma",
+    "Usimamizi",
+    "Ushauri",
+    "Kwa ujumla"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha Onyx Minimal",
+    "description": "Tengeneza CV safi ya kisasa kwa hatua nne na uipakue kama PDF.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa Onyx kwenye mtengenezaji wa CV."
+      },
+      {
+        "name": "Hariri hadithi yako",
+        "text": "Badilisha mfano na taarifa zako, ukiweka sentensi tatu za muhtasari."
+      },
+      {
+        "name": "Weka muundo",
+        "text": "Chagua rangi kuu nyeusi na fonti inayolingana na sekta yako."
+      },
+      {
+        "name": "Pakua",
+        "text": "Kagua mgawanyo wa kurasa kwenye onyesho, kisha pakua PDF tayari kwa kuchapishwa."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

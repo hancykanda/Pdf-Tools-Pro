@@ -1,0 +1,40 @@
+{
+  "code": "rw",
+  "name": "Rwanda",
+  "letterNotes": [
+    "Write the letter in French by default for public-sector posts; follow the language of the advert.",
+    "Open with 'OBJET : Candidature au poste de …' and quote the reference number from the advert.",
+    "Use 'Madame, Monsieur,' as the greeting and 'Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.' as the close.",
+    "Use DD/MM/YYYY dates. Mention your current city and a phone number in the header."
+  ],
+  "cvNotes": [
+    "Public-sector and some private applications ask for a recent passport photo; include one when the advert or form asks.",
+    "List languages in the order of fluency. Kinyarwanda, French and English are the usual combinations for Rwandan employers.",
+    "Keep the CV to two or three A4 pages; put the highest qualification first.",
+    "Provide copies of diplomas and attestations as one PDF, in the order listed in the advert."
+  ],
+  "portal": {
+    "name": "MIFOTRA and institution job adverts",
+    "urlHint": "Apply through the link or address in the official advert published by MIFOTRA or the hiring institution.",
+    "uploadNote": "Confirm the upload size in the advert. Scan documents at moderate resolution to keep the file small."
+  },
+  "authorities": [
+    "MIFOTRA (Ministry of Public Service and Labour)",
+    "Hiring institution (ministry, agency or public company)"
+  ],
+  "phrases": {
+    "fr": [
+      "lettre de motivation Rwanda emploi",
+      "modèle de CV Rwanda",
+      "lettre de recommandation Rwanda",
+      "questions d’entretien Rwanda",
+      "CV ATS Rwanda",
+      "photo d’identité Rwanda"
+    ],
+    "en": [
+      "CV format Rwanda",
+      "application letter Rwanda",
+      "MIFOTRA job application"
+    ]
+  }
+}

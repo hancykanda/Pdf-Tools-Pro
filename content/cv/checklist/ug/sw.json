@@ -1,0 +1,238 @@
+{
+  "country": "ug",
+  "locale": "sw",
+  "title": "Kikaguzi cha CV Uganda — Kagua CV ya PSC Bure",
+  "seoDescription": "Kikaguzi cha CV cha Uganda bure: kagua mawasiliano, sehemu, marejeleo, tarehe DD/MM/YYYY, tahajia na urefu kulingana na matarajio ya PSC na waajiri wa Uganda. Pata alama 0–100 na ushauri.",
+  "intro": "Kikaguzi hiki cha CV bila malipo hukagua wasifu wako kwa kanuni zilizo wazi zilizoandaliwa kwa maombi ya kazi nchini Uganda — bila AI, bila akaunti na bila kuhifadhi faili. Kinaangalia sehemu ambazo waajiri wanatarajia, mawasiliano yanayofanya kazi, tarehe zinazolingana, mapengo marefu yasiyoelezwa na makosa ya kawaida ya tahajia kabla ya kutuma CV yako kupitia PSC and employer portals. Kwa CV zinazotumika nchini Uganda, mambo ya kawaida ni: picha si lazima; tarehe ya kuzaliwa si lazima; hali ya ndoa si lazima; marejeleo mara nyingi hutarajiwa. Lenga kurasa 2–3 na uandike tarehe kama 22/12/2026 (DD/MM/YYYY). Sehemu muhimu mara nyingi ni taarifa binafsi, wasifu, elimu, uzoefu wa kazi, ujuzi na marejeleo. Bandika maandishi ya CV yako au pakia faili la PDF, DOCX au TXT hadi MB 3. Utapata alama kutoka 0 hadi 100, orodha ya yaliyopita, tahadhari na marekebisho pamoja na ushauri wa vitendo, na viungo vya kurekebisha CV kwenye kijenzi chetu au kuongeza barua ya maombi. Kila kitu huchakatwa kwenye kumbukumbu ya seva yetu na faili lako hutupwa mara baada ya ukaguzi. Matangazo ya sekta ya umma Uganda kwa kawaida huomba sehemu ya marejeleo, utaifa na namba ya simu iliyo wazi; ziweke kwenye ukurasa wa kwanza.",
+  "instructions": "Pakia faili la PDF, DOCX au TXT (kiwango cha juu MB 3) au bandika maandishi ya CV yako, kisha bonyeza “Kagua CV yangu”. Kikaguzi hukurudisha alama pamoja na mambo yaliyopita, tahadhari na marekebisho, na hakihifadhi faili lako kamwe.",
+  "howToSteps": [
+    "Pakia faili la PDF, DOCX au TXT (hadi MB 3) au bandika maandishi ya CV yako.",
+    "Endesha ukaguzi wa kanuni kulingana na mazoea ya nchi uliyochagua.",
+    "Soma alama na pitia kila jambo lililopita, tahadhari na linalohitaji kurekebishwa.",
+    "Rekebisha matatizo kwenye kijenzi cha CV au ongeza barua ya maombi inayolingana."
+  ],
+  "checks": {
+    "length": {
+      "label": "Urefu wa CV",
+      "pass": "Urefu wa CV yako uko katika kiwango kinachotarajiwa.",
+      "warn": "CV yako inaweza kuwa fupi mno au ndefu mno kwa soko hili.",
+      "fail": "CV yako ni fupi mno au ndefu mno kusomwa kwa urahisi.",
+      "tip": "Shikilia kurasa 2–3 (takriban maneno 400–900) na uweke mbele uzoefu unaohusika."
+    },
+    "contact_email": {
+      "label": "Barua pepe",
+      "pass": "Barua pepe halali imepatikana.",
+      "warn": "Alama ya @ imeonekana, lakini barua pepe kamili haijapatikana.",
+      "fail": "Barua pepe haijapatikana.",
+      "tip": "Ongeza barua pepe ya kitaaluma kama jina.ufamili@mfano.com karibu na jina lako."
+    },
+    "contact_phone": {
+      "label": "Namba ya simu",
+      "pass": "Namba ya simu imepatikana.",
+      "warn": "Neno la simu limeonekana, lakini muundo wa namba haujakamilika.",
+      "fail": "Namba ya simu haijapatikana.",
+      "tip": "Ongeza namba ya simu inayopatikana kwa muundo wa kimataifa, mfano +255 712 345 678."
+    },
+    "contact_location": {
+      "label": "Mahali ulipo",
+      "pass": "Mji au nchi yako inaonekana karibu na sehemu ya juu ya CV.",
+      "warn": "Mahali ulipo hakuna wazi.",
+      "fail": "Mahali ulipo hakuna wazi.",
+      "tip": "Ongeza mji na nchi yako (mfano Dar es Salaam, Tanzania) kwenye kichwa cha CV."
+    },
+    "section_summary": {
+      "label": "Muhtasari au wasifu",
+      "pass": "Sehemu ya muhtasari, wasifu au malengo ya kazi imepatikana.",
+      "warn": "Sehemu ya muhtasari au wasifu haijapatikana.",
+      "fail": "Sehemu ya muhtasari au wasifu haijapatikana.",
+      "tip": "Ongeza muhtasari wa mistari 2–4 unaotaja nafasi unayoiomba na uzoefu wako mkuu."
+    },
+    "section_experience": {
+      "label": "Uzoefu wa kazi",
+      "pass": "Sehemu ya uzoefu wa kazi imepatikana.",
+      "warn": "Kichwa cha uzoefu wa kazi hakijapatikana.",
+      "fail": "Kichwa cha uzoefu wa kazi hakijapatikana.",
+      "tip": "Ongeza sehemu ya Uzoefu yenye cheo, mwajiri, mahali na tarehe kwa kila kazi."
+    },
+    "section_education": {
+      "label": "Elimu",
+      "pass": "Sehemu ya elimu imepatikana.",
+      "warn": "Sehemu ya elimu haijapatikana.",
+      "fail": "Sehemu ya elimu haijapatikana.",
+      "tip": "Orodhesha sifa zako kuanzia mpya zaidi, pamoja na taasisi, shahada na mwaka."
+    },
+    "section_skills": {
+      "label": "Ujuzi",
+      "pass": "Sehemu ya ujuzi imepatikana.",
+      "warn": "Sehemu ya ujuzi haijapatikana.",
+      "fail": "Sehemu ya ujuzi haijapatikana.",
+      "tip": "Ongeza sehemu fupi ya ujuzi yenye zana, programu na uwezo wa kazi husika."
+    },
+    "dates_format": {
+      "label": "Muundo wa tarehe",
+      "pass": "Tarehe zako zinafuata muundo unaotarajiwa wa ndani.",
+      "warn": "Tarehe hazipo au hazifuati muundo wa ndani kwa uthabiti.",
+      "fail": "Tarehe hazipo au hazifuati muundo wa ndani kwa uthabiti.",
+      "tip": "Andika tarehe kwa uthabiti kama 22/12/2026 (DD/MM/YYYY) katika CV yote."
+    },
+    "dates_future": {
+      "label": "Tarehe zilizo mbeleni",
+      "pass": "Hakuna tarehe za baadaye zilizopatikana.",
+      "warn": "Kuna tarehe ambayo iko mbeleni. Angalia kama kuna makosa ya kuandika.",
+      "fail": "Kuna tarehe ambayo iko mbeleni. Angalia kama kuna makosa ya kuandika.",
+      "tip": "Hakiki kila tarehe; ni tarehe ya kuhitimu inayotarajiwa tu inayoweza kuwa mbeleni."
+    },
+    "work_gaps": {
+      "label": "Mapengo ya kazi",
+      "pass": "Hakuna pengo la zaidi ya miezi 12 kati ya tarehe zilizopatikana.",
+      "warn": "Kuna pengo la zaidi ya miezi 12 kati ya tarehe mbili.",
+      "fail": "Kuna pengo refu kati ya tarehe mbili.",
+      "tip": "Eleza mapengo marefu kwa ufupi (masomo, mafunzo, wajibu wa familia, kutafuta kazi) kwa mstari mmoja."
+    },
+    "spelling": {
+      "label": "Tahajia",
+      "pass": "Hakuna makosa ya kawaida ya tahajia yaliyopatikana.",
+      "warn": "Makosa ya kawaida ya tahajia yamepatikana.",
+      "fail": "Makosa ya kawaida ya tahajia yamepatikana.",
+      "tip": "Rekebisha maneno yaliyoonyeshwa na usome CV mara moja zaidi kabla ya kutuma."
+    },
+    "action_verbs": {
+      "label": "Vitenzi vya vitendo",
+      "pass": "Vitufe vingi vya orodha vinaanza na vitenzi vya vitendo.",
+      "warn": "Vitufe vya orodha havipo au havianzi na vitenzi vya vitendo.",
+      "fail": "Vitufe vya orodha havipo au havianzi na vitenzi vya vitendo.",
+      "tip": "Anza kila kitufe kwa kitenzi kama kusimamia, kufundisha, kujenga, kuchambua au kuwasilisha."
+    },
+    "photo": {
+      "label": "Picha",
+      "pass": "Picha si lazima hapa — iweke tu ikiwa tangazo au fomu ya maombi inaiomba.",
+      "warn": "Picha si lazima hapa — iweke tu ikiwa tangazo au fomu ya maombi inaiomba.",
+      "fail": "Picha si lazima hapa — iweke tu ikiwa tangazo au fomu ya maombi inaiomba.",
+      "tip": "Ukiongeza picha, tumia picha mpya ya pasipoti (35 × 45 mm) kwenye mandhari laini."
+    },
+    "dob": {
+      "label": "Tarehe ya kuzaliwa",
+      "pass": "Tarehe ya kuzaliwa si lazima hapa; iweke tu ikiwa tangazo au fomu inaiomba.",
+      "warn": "Tarehe ya kuzaliwa si lazima hapa; iweke tu ikiwa tangazo au fomu inaiomba.",
+      "fail": "Tarehe ya kuzaliwa si lazima hapa; iweke tu ikiwa tangazo au fomu inaiomba.",
+      "tip": "Ukiweka, tumia muundo wa ndani DD/MM/YYYY, mfano 22/12/2026."
+    },
+    "marital_status": {
+      "label": "Hali ya ndoa",
+      "pass": "Hali ya ndoa si lazima hapa; iweke tu ikiwa tangazo au fomu inaiuliza.",
+      "warn": "Hali ya ndoa si lazima hapa; iweke tu ikiwa tangazo au fomu inaiuliza.",
+      "fail": "Hali ya ndoa si lazima hapa; iweke tu ikiwa tangazo au fomu inaiuliza.",
+      "tip": "Iache isipokuwa fomu ya maombi iombe wazi."
+    },
+    "referees": {
+      "label": "Marejeleo",
+      "pass": "Sehemu ya marejeleo imepatikana.",
+      "warn": "Waajiri nchini Uganda mara nyingi hutarajia sehemu ya marejeleo yenye anwani za mawasiliano.",
+      "fail": "Sehemu ya marejeleo haijapatikana.",
+      "tip": "Ongeza marejeleo 2–3 wenye cheo, taasisi, simu na barua pepe — na pata ridhaa yao kwanza."
+    },
+    "registration": {
+      "label": "Usajili wa kitaaluma",
+      "pass": "Taarifa za usajili wa kitaaluma zimepatikana.",
+      "warn": "Taarifa za usajili wa kitaaluma hazikupatikana.",
+      "fail": "Taarifa za usajili wa kitaaluma hazikupatikana.",
+      "tip": "Ongeza leseni au namba yako ya usajili ikiwa nafasi au nchi inaitaka."
+    }
+  },
+  "sectionKeywords": {
+    "summary": [
+      "muhtasari",
+      "wasifu",
+      "wasifu binafsi",
+      "malengo ya kazi",
+      "lengo la kazi",
+      "kuhusu mimi",
+      "utambulisho"
+    ],
+    "experience": [
+      "uzoefu wa kazi",
+      "uzoefu",
+      "historia ya kazi",
+      "ajira",
+      "uzoefu wa ajira",
+      "kazi niliyofanya"
+    ],
+    "education": [
+      "elimu",
+      "elimu na mafunzo",
+      "taaluma",
+      "masomo",
+      "sifa za kitaaluma",
+      "elimu ya juu"
+    ],
+    "skills": [
+      "ujuzi",
+      "stadi",
+      "ujuzi wa kiufundi",
+      "ujuzi binafsi",
+      "kompetensi",
+      "uwezo"
+    ],
+    "referees": [
+      "marejeleo",
+      "watu wa marejeleo",
+      "waombaji wa marejeleo",
+      "marejeo"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Je, kikaguzi hiki cha CV kinatumia AI?",
+      "answer": "Hapana. Ukaguzi ni seti maalum ya kanuni zilizo wazi: mawasiliano, sehemu, tarehe, mapengo, tahajia na mazoea ya nchi. Hii hufanya matokeo yaeleweke na huweka taarifa zako binafsi kwenye seva yetu kwa sekunde chache tu za uchambuzi."
+    },
+    {
+      "question": "CV ya Uganda kwa kawaida inahitaji nini?",
+      "answer": "Kwa Uganda, picha si lazima; tarehe ya kuzaliwa si lazima; hali ya ndoa si lazima; na marejeleo mara nyingi hutarajiwa. Shikilia CV kati ya kurasa 2–3 na tumia muundo wa tarehe 22/12/2026 (DD/MM/YYYY). Maombi mara nyingi hutumwa kupitia PSC and employer portals. Matangazo ya sekta ya umma Uganda kwa kawaida huomba sehemu ya marejeleo, utaifa na namba ya simu iliyo wazi; ziweke kwenye ukurasa wa kwanza."
+    },
+    {
+      "question": "Ni faili gani ninaweza kupakia na je, CV yangu huhifadhiwa?",
+      "answer": "Unaweza kupakia faili la PDF, DOCX au TXT hadi MB 3, au kubandika maandishi moja kwa moja. Faili huchakatwa kwenye kumbukumbu tu, hazihifadhiwi kwenye diski au hifadhidata, na hazishirikiwi na wahusika wengine. PDF zilizopigwa picha zinahitaji kubadilishwa kuwa maandishi au kubandikwa ili kukaguliwa."
+    },
+    {
+      "question": "Kwa nini alama za CV yangu ni chini ya nilivyotarajia?",
+      "answer": "Alama ni wastani wa uzito wa ukaguzi wote. Mawasiliano yasiyokamilika, sehemu zilizokosekana, tarehe zisizolingana, mapengo yasiyoelezwa, makosa ya tahajia au kutokulingana na mazoea ya picha, tarehe ya kuzaliwa au marejeleo hupunguza alama. Fungua kijenzi cha CV kurekebisha mambo yaliyoonyeshwa na ukague tena."
+    }
+  ],
+  "ui": {
+    "uploadTitle": "Pakia faili la CV yako",
+    "uploadHint": "Buruta na uweke faili la PDF, DOCX au TXT hapa, au bofya kuchagua (kiwango cha juu MB 3).",
+    "chooseFile": "Chagua faili",
+    "removeFile": "Ondoa faili",
+    "pasteLabel": "Au bandika maandishi ya CV yako",
+    "pastePlaceholder": "Bandika maandishi yote ya CV yako hapa...",
+    "checkButton": "Kagua CV yangu",
+    "checkingButton": "Inakagua CV yako...",
+    "resetButton": "Kagua CV nyingine",
+    "scoreLabel": "Alama za CV",
+    "wordsLabel": "maneno",
+    "pagesLabel": "kurasa (makadirio)",
+    "passBadge": "Imepita",
+    "warnBadge": "Inahitaji marekebisho",
+    "failBadge": "Rekebisha sasa",
+    "passedTitle": "Mambo mazuri",
+    "warningTitle": "Yanayoweza kuboreshwa",
+    "failedTitle": "Lazima kurekebishwa",
+    "fixBuilder": "Rekebisha kwa kijenzi cha CV",
+    "addLetter": "Ongeza barua ya maombi",
+    "privacyNote": "Faili lako linachakatwa kwenye kumbukumbu tu na halihifadhiwi. Kikaguzi kinatumia kanuni, si AI.",
+    "emptyInput": "Pakia faili au bandika maandishi ya CV yako kwanza.",
+    "errorGeneric": "Imeshindikana kukagua CV yako. Tafadhali jaribu tena.",
+    "emptyFileError": "Hatukuweza kusoma maandishi yoyote kutoka faili hili. Kama ni PDF iliyopigwa picha, bandika maandishi badala yake.",
+    "fileTooLarge": "Faili ni kubwa zaidi ya MB 3. Pakia faili ndogo au bandika maandishi.",
+    "unsupportedFile": "Tafadhali pakia faili la PDF, DOCX au TXT.",
+    "extractedFrom": "Maandishi yametolewa kutoka",
+    "faqHeading": "Maswali yanayoulizwa mara kwa mara",
+    "howToHeading": "Jinsi kikaguzi kinavyofanya kazi",
+    "introHeading": "Kwa nini ukague CV yako hapa",
+    "templatesLink": "Angalia violezo vya CV",
+    "jobsLink": "Tafuta kazi",
+    "builderLink": "Fungua kijenzi cha CV",
+    "letterLink": "Andika barua ya maombi",
+    "relatedHeading": "Hatua zinazofuata"
+  }
+}

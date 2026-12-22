@@ -1,0 +1,72 @@
+{
+  "name": "TEHAMA na Programu",
+  "title": "Kiolezo cha CV — TEHAMA na Programu (Uganda)",
+  "description": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu. Pakua PDF bure kwa maombi ya Uganda.",
+  "intro": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu.",
+  "overview": [
+    "Kiolezo cha TEHAMA huhamisha Ujuzi Muhimu moja kwa moja chini ya muhtasari, kabla ya uzoefu. Orodha fupi za kiufundi mara nyingi huanza na ukaguzi wa teknolojia, hivyo kuweka Windows/Linux, TCP/IP, HTML/CSS/JavaScript na mifumo ya tiketi mbele hujibu swali la kwanza mara moja. Kila kitu kinabaki maandishi halisi — hakuna baa za ujuzi, nembo au picha za ukadiriaji ambazo programu haziwezi kusoma na waajiri hawawezi kuamini.",
+    "Mistari ya uzoefu imeandikwa kwa lugha ya kazi ya TEHAMA: tiketi zilizotatuliwa kwa wiki, muda wa kuanzisha wafanyakazi uliopunguzwa, nakala rudufu za kiotomatiki, fomu na kurasa za malipo zilizorekebishwa. Elimu na vyeti (CompTIA, kozi za wauzaji) hufuata, na hati nzima inabaki safu wima moja na salama kwa ATS. Tumia sehemu ya tovuti kwa kiungo cha kazi zako au GitHub tu kama ni cha sasa na cha kitaaluma."
+  ],
+  "countryNote": [
+    "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+    "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+  ],
+  "suits": [
+    "Msaada wa TEHAMA, helpdesk na wasimamizi wa mifumo",
+    "Wasanidi programu wadogo na watunzaji wa wavuti",
+    "Mafundi wanaorekodi vyeti na marekebisho ya vitendo"
+  ],
+  "tips": [
+    "Orodhesha teknolojia kama tangazo linavyoziandika; “React” na “ReactJS” vinaweza kulingana tofauti.",
+    "Weka namba za kazi ya msaada: tiketi kwa wiki, watumiaji waliosaidiwa, muda uliookolewa.",
+    "Weka kiungo cha kazi zako tu kama ni hai na kinahusika; kiungo kilichokufa kinadhuru zaidi ya kutokuwa nacho.",
+    "Weka vyeti na tarehe — vyeti vya wauzaji vilivyoisha muda viwekewe alama au kuondolewa.",
+    "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+  ],
+  "mistakes": [
+    "Baa za ujuzi na ukadiriaji wa nyota ambavyo havisemi chochote kinachopimika na kuvunja uchanganuzi wa ATS.",
+    "Taarifa ya lengo ya jumla badala ya muhtasari unaotaja teknolojia zako halisi.",
+    "Kuorodhesha kila lugha uliyoigusa mara moja badala ya zile unazoweza kuzitetea kwenye mahojiano."
+  ],
+  "atsNotes": "Inafaa ATS: ujuzi huchapishwa kama orodha moja safi, safu wima moja, vichwa vya kawaida. Epuka aikoni na picha za mapambo.",
+  "roles": [
+    "Msaada wa TEHAMA",
+    "Helpdesk",
+    "Msanidi wavuti",
+    "Msimamizi wa mifumo",
+    "Fundi wa mitandao"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha TEHAMA na Programu",
+    "description": "Tengeneza CV ya TEHAMA inayoanza na ujuzi na maneno muhimu ya maandishi safi, kisha uipakue.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa TEHAMA."
+      },
+      {
+        "name": "Orodhesha teknolojia zako",
+        "text": "Weka teknolojia kama tangazo linavyoziandika kwenye tabo ya ujuzi."
+      },
+      {
+        "name": "Weka namba za msaada",
+        "text": "Ongeza tiketi kwa wiki, watumiaji waliosaidiwa na muda uliookolewa kwenye mistari ya uzoefu."
+      },
+      {
+        "name": "Pakua",
+        "text": "Hakikisha kiungo chochote cha kazi zako ni hai, kisha pakua PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

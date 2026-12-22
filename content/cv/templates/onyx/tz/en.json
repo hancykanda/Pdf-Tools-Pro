@@ -1,0 +1,71 @@
+{
+  "name": "Onyx Minimal",
+  "title": "Onyx Minimal CV Template — Tanzania",
+  "description": "A minimal modern single-column CV with clean typography and thin rules — quiet design that keeps focus on your achievements. Free PDF download for Tanzania applications.",
+  "intro": "A minimal, modern single-column CV with clean typography — quiet design that keeps the focus on your achievements.",
+  "overview": [
+    "Onyx Minimal strips the CV back to essentials: your name in a light-weight heading, a thin rule, and clearly separated sections. It is inspired by the Onyx layout from the open-source Reactive Resume project (MIT licensed), rebuilt here as original HTML and CSS so it renders identically in the browser preview and in the PDF you download.",
+    "Because it stays single-column with real text and one font family, Onyx is also safe for applicant tracking systems. The generous spacing makes two pages feel calm rather than crowded, which suits professionals with five to fifteen years of experience who need room for results, not decoration. Choose a dark accent colour if you want a little personality without breaking ATS safety."
+  ],
+  "countryNote": [
+    "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+    "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+  ],
+  "suits": [
+    "Experienced professionals who want a modern, understated look",
+    "Applications where design taste matters but ATS safety still counts",
+    "Consultants, managers and specialists with a steady career history"
+  ],
+  "tips": [
+    "Let whitespace do the work — avoid filling every line just to reach two pages.",
+    "Keep the summary to three sentences; the airy layout makes long paragraphs look heavier.",
+    "Use the font selector to match the industry: serif for law and academia, sans for everything else.",
+    "Check the preview at the bottom of page one; adjust content if a heading lands alone.",
+    "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+  ],
+  "mistakes": [
+    "Choosing a bright accent colour that prints poorly in greyscale.",
+    "Adding a photo — Onyx is designed without one, and many markets discourage it.",
+    "Cramming ten years of junior tasks instead of editing to the most relevant roles."
+  ],
+  "atsNotes": "ATS-friendly despite its modern look: one column, selectable text, standard headings. Avoid adding images or icons outside the builder.",
+  "roles": [
+    "Professional",
+    "Management",
+    "Consulting",
+    "General"
+  ],
+  "howTo": {
+    "name": "How to use the Onyx Minimal template",
+    "description": "Create a clean, modern CV in four steps and download it as a PDF.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the Onyx sample into the CV builder."
+      },
+      {
+        "name": "Edit your story",
+        "text": "Replace the sample with your details, keeping three sentences of summary."
+      },
+      {
+        "name": "Set the style",
+        "text": "Pick a dark accent colour and a font that matches your industry."
+      },
+      {
+        "name": "Download",
+        "text": "Check the preview pagination, then download the print-ready PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

@@ -1,0 +1,942 @@
+{
+  "slug": "en-ats",
+  "localized": {
+    "intl": {
+      "en": {
+        "name": "English ATS",
+        "title": "English ATS CV Template — International",
+        "description": "A strict English ATS CV for international applications: standard headings, single column, no photo or personal details. Free PDF download for International applications.",
+        "intro": "A strict English ATS CV for international applications — standard headings, single column, no photo or personal details.",
+        "overview": [
+          "The English ATS template always renders English section headings, regardless of the language you are browsing in. It is built for international applications where the parsing software, the recruiter and the working language are all English: Professional Summary, Work Experience, Education, Key Skills, Referees. No photo, no date of birth, no marital status — details that international ATS pipelines ignore or that anti-discrimination practice discourages.",
+          "The layout is the strictest in the suite: one column, one font family, dark headings, single-list skills and right-aligned dates in a consistent format. It prints on A4 by default and switches to US Letter for North American applications. Use it when applying abroad, to multinational portals, or whenever an advert says “ATS-compatible CV” without further detail."
+        ],
+        "countryNote": [
+          "For international applications, default to an ATS-safe document: one column, standard English headings, no photo, date of birth or marital status. A4 suits most of the world; switch to US Letter for the United States and Canada. Keep dates consistent and the file name professional.",
+          "Multinational portals parse your PDF into fields before a human sees it, so avoid tables, graphics and creative headings. Tailor the summary and skills to each advert, and keep a master CV from which you cut a focused two-page version per application."
+        ],
+        "suits": [
+          "International and multinational applications in English",
+          "Portals that explicitly request an ATS-compatible CV",
+          "Applicants targeting markets where photos and personal details are discouraged"
+        ],
+        "tips": [
+          "Write achievements in English even if your working language is different; keep verbs in past tense for past roles.",
+          "Use standard job titles the market recognises, not internal company ranks.",
+          "Switch paper size to US Letter for US and Canadian applications.",
+          "Keep the file name professional: firstname-lastname-cv.pdf.",
+          "Match the paper size and spelling conventions to the destination country before downloading."
+        ],
+        "mistakes": [
+          "Adding a photo or personal details “to be safe” — they can hurt in these markets.",
+          "Mixing languages in headings, which confuses keyword matching.",
+          "Using creative headings (“My journey”) instead of the standard ones parsers expect."
+        ],
+        "atsNotes": "The strictest ATS layout in the suite: English headings, one column, one font, no graphics, no personal details.",
+        "roles": [
+          "International",
+          "ATS applications",
+          "Multinational",
+          "Remote roles"
+        ],
+        "howTo": {
+          "name": "How to use the English ATS template",
+          "description": "Build a strict English ATS CV for international applications in four steps.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template”; headings will render in English automatically."
+            },
+            {
+              "name": "Write in English",
+              "text": "Enter your details in English with standard job titles and past-tense verbs."
+            },
+            {
+              "name": "Set the paper",
+              "text": "Choose A4 or US Letter to match the destination country."
+            },
+            {
+              "name": "Download",
+              "text": "Download the PDF with a professional file name and upload it to the portal."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "ATS ya Kiingereza",
+        "title": "Kiolezo cha CV — ATS ya Kiingereza (Kimataifa)",
+        "description": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa: vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi. Pakua PDF bure kwa maombi ya Kimataifa.",
+        "intro": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa — vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi.",
+        "overview": [
+          "Kiolezo cha ATS ya Kiingereza huonyesha vichwa vya sehemu kwa Kiingereza daima, bila kujali lugha unayotumia kuvinjari. Kimejengwa kwa maombi ya kimataifa ambapo programu ya uchanganuzi, mwajiri na lugha ya kazi zote ni Kiingereza: Professional Summary, Work Experience, Education, Key Skills, Referees. Hakuna picha, tarehe ya kuzaliwa au hali ya ndoa — taarifa ambazo mifumo ya kimataifa ya ATS hupuuza au ambazo mazoea ya kupinga ubaguzi hayapendekezi.",
+          "Muundo huu ndio mkali zaidi katika mkusanyiko: safu wima moja, familia moja ya fonti, vichwa vyeusi, ujuzi katika orodha moja na tarehe za kulia katika muundo thabiti. Huchapishwa kwa A4 kwa chaguo-msingi na hubadilika hadi US Letter kwa maombi ya Amerika Kaskazini. Itumie unapoomba kazi nje ya nchi, kwenye mifumo ya kimataifa, au tangazo linaposema “CV inayofaa ATS” bila maelezo zaidi."
+        ],
+        "countryNote": [
+          "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+          "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+        ],
+        "suits": [
+          "Maombi ya kimataifa na ya kampuni za kimataifa kwa Kiingereza",
+          "Mifumo inayoomba wazi CV inayofaa ATS",
+          "Waombi wanaolenga masoko ambapo picha na taarifa binafsi hazipendekezwi"
+        ],
+        "tips": [
+          "Andika mafanikio kwa Kiingereza hata kama lugha yako ya kazi ni tofauti; weka vitenzi katika wakati uliopita kwa nafasi za zamani.",
+          "Tumia vyeo vya kawaida ambavyo soko linavitambua, si vyeo vya ndani vya kampuni.",
+          "Badilisha ukubwa wa karatasi hadi US Letter kwa maombi ya Marekani na Kanada.",
+          "Weka jina la faili la kitaaluma: jina-la-kwanza-jina-la-ukoo-cv.pdf.",
+          "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+        ],
+        "mistakes": [
+          "Kuongeza picha au taarifa binafsi “kwa tahadhari” — zinaweza kudhuru katika masoko haya.",
+          "Kuchanganya lugha kwenye vichwa, jambo linalochanganya ulinganishaji wa maneno muhimu.",
+          "Kutumia vichwa vya ubunifu (“Safari yangu”) badala ya vya kawaida ambavyo programu inatarajia."
+        ],
+        "atsNotes": "Muundo mkali zaidi wa ATS katika mkusanyiko: vichwa vya Kiingereza, safu wima moja, fonti moja, hakuna picha za mapambo, hakuna taarifa binafsi.",
+        "roles": [
+          "Kimataifa",
+          "Maombi ya ATS",
+          "Kampuni za kimataifa",
+          "Kazi za mbali"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha ATS ya Kiingereza",
+          "description": "Tengeneza CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa kwa hatua nne.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki”; vichwa vitaonyeshwa kwa Kiingereza kiotomatiki."
+            },
+            {
+              "name": "Andika kwa Kiingereza",
+              "text": "Jaza taarifa zako kwa Kiingereza kwa vyeo vya kawaida na vitenzi vya wakati uliopita."
+            },
+            {
+              "name": "Weka karatasi",
+              "text": "Chagua A4 au US Letter kulingana na nchi unayotuma."
+            },
+            {
+              "name": "Pakua",
+              "text": "Pakua PDF kwa jina la kitaaluma la faili na uipakie kwenye mfumo."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      },
+      "fr": {
+        "name": "ATS anglais",
+        "title": "Modèle de CV ATS anglais — International",
+        "description": "Un CV ATS strict en anglais pour les candidatures internationales : titres standards, une colonne, sans photo ni informations personnelles. Téléchargement PDF gratuit pour les candidatures : International.",
+        "intro": "Un CV ATS strict en anglais pour les candidatures internationales — titres standards, une colonne, sans photo ni informations personnelles.",
+        "overview": [
+          "Le modèle ATS anglais affiche toujours les titres de sections en anglais, quelle que soit la langue de navigation. Il est conçu pour les candidatures internationales où le logiciel d’analyse, le recruteur et la langue de travail sont tous en anglais : Professional Summary, Work Experience, Education, Key Skills, Referees. Pas de photo, pas de date de naissance, pas d’état civil — des détails que les pipelines ATS internationaux ignorent ou que les pratiques antidiscrimination déconseillent.",
+          "La mise en page est la plus stricte de la suite : une colonne, une famille de police, des titres sombres, des compétences en liste simple et des dates alignées à droite dans un format constant. Il s’imprime en A4 par défaut et passe en US Letter pour l’Amérique du Nord. Utilisez-le pour postuler à l’étranger, sur les portails multinationaux, ou dès qu’une annonce demande un « CV compatible ATS » sans plus de détails."
+        ],
+        "countryNote": [
+          "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+          "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+        ],
+        "suits": [
+          "Les candidatures internationales et multinationales en anglais",
+          "Les portails qui demandent explicitement un CV compatible ATS",
+          "Les candidats visant des marchés où photo et informations personnelles sont déconseillées"
+        ],
+        "tips": [
+          "Rédigez vos résultats en anglais même si votre langue de travail diffère ; verbes au passé pour les postes passés.",
+          "Utilisez des intitulés de poste standards reconnus par le marché, pas des grades internes.",
+          "Passez au format US Letter pour les candidatures aux États-Unis et au Canada.",
+          "Gardez un nom de fichier professionnel : prenom-nom-cv.pdf.",
+          "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+        ],
+        "mistakes": [
+          "Ajouter une photo ou des informations personnelles « par sécurité » — cela peut nuire sur ces marchés.",
+          "Mélanger les langues dans les titres, ce qui perturbe la correspondance des mots-clés.",
+          "Utiliser des titres créatifs (« Mon parcours ») au lieu des titres standards attendus."
+        ],
+        "atsNotes": "La mise en page ATS la plus stricte de la suite : titres anglais, une colonne, une police, aucun graphisme, aucune information personnelle.",
+        "roles": [
+          "International",
+          "Candidatures ATS",
+          "Multinational",
+          "Postes à distance"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle ATS anglais",
+          "description": "Créez un CV ATS strict en anglais pour les candidatures internationales en quatre étapes.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » ; les titres s’affichent automatiquement en anglais."
+            },
+            {
+              "name": "Rédigez en anglais",
+              "text": "Saisissez vos informations en anglais avec des intitulés standards et des verbes au passé."
+            },
+            {
+              "name": "Réglez le papier",
+              "text": "Choisissez A4 ou US Letter selon le pays de destination."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Téléchargez le PDF avec un nom de fichier professionnel et déposez-le sur le portail."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "ke": {
+      "en": {
+        "name": "English ATS",
+        "title": "English ATS CV Template — Kenya",
+        "description": "A strict English ATS CV for international applications: standard headings, single column, no photo or personal details. Free PDF download for Kenya applications.",
+        "intro": "A strict English ATS CV for international applications — standard headings, single column, no photo or personal details.",
+        "overview": [
+          "The English ATS template always renders English section headings, regardless of the language you are browsing in. It is built for international applications where the parsing software, the recruiter and the working language are all English: Professional Summary, Work Experience, Education, Key Skills, Referees. No photo, no date of birth, no marital status — details that international ATS pipelines ignore or that anti-discrimination practice discourages.",
+          "The layout is the strictest in the suite: one column, one font family, dark headings, single-list skills and right-aligned dates in a consistent format. It prints on A4 by default and switches to US Letter for North American applications. Use it when applying abroad, to multinational portals, or whenever an advert says “ATS-compatible CV” without further detail."
+        ],
+        "countryNote": [
+          "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+          "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+        ],
+        "suits": [
+          "International and multinational applications in English",
+          "Portals that explicitly request an ATS-compatible CV",
+          "Applicants targeting markets where photos and personal details are discouraged"
+        ],
+        "tips": [
+          "Write achievements in English even if your working language is different; keep verbs in past tense for past roles.",
+          "Use standard job titles the market recognises, not internal company ranks.",
+          "Switch paper size to US Letter for US and Canadian applications.",
+          "Keep the file name professional: firstname-lastname-cv.pdf.",
+          "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+        ],
+        "mistakes": [
+          "Adding a photo or personal details “to be safe” — they can hurt in these markets.",
+          "Mixing languages in headings, which confuses keyword matching.",
+          "Using creative headings (“My journey”) instead of the standard ones parsers expect."
+        ],
+        "atsNotes": "The strictest ATS layout in the suite: English headings, one column, one font, no graphics, no personal details.",
+        "roles": [
+          "International",
+          "ATS applications",
+          "Multinational",
+          "Remote roles"
+        ],
+        "howTo": {
+          "name": "How to use the English ATS template",
+          "description": "Build a strict English ATS CV for international applications in four steps.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template”; headings will render in English automatically."
+            },
+            {
+              "name": "Write in English",
+              "text": "Enter your details in English with standard job titles and past-tense verbs."
+            },
+            {
+              "name": "Set the paper",
+              "text": "Choose A4 or US Letter to match the destination country."
+            },
+            {
+              "name": "Download",
+              "text": "Download the PDF with a professional file name and upload it to the portal."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "ATS ya Kiingereza",
+        "title": "Kiolezo cha CV — ATS ya Kiingereza (Kenya)",
+        "description": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa: vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi. Pakua PDF bure kwa maombi ya Kenya.",
+        "intro": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa — vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi.",
+        "overview": [
+          "Kiolezo cha ATS ya Kiingereza huonyesha vichwa vya sehemu kwa Kiingereza daima, bila kujali lugha unayotumia kuvinjari. Kimejengwa kwa maombi ya kimataifa ambapo programu ya uchanganuzi, mwajiri na lugha ya kazi zote ni Kiingereza: Professional Summary, Work Experience, Education, Key Skills, Referees. Hakuna picha, tarehe ya kuzaliwa au hali ya ndoa — taarifa ambazo mifumo ya kimataifa ya ATS hupuuza au ambazo mazoea ya kupinga ubaguzi hayapendekezi.",
+          "Muundo huu ndio mkali zaidi katika mkusanyiko: safu wima moja, familia moja ya fonti, vichwa vyeusi, ujuzi katika orodha moja na tarehe za kulia katika muundo thabiti. Huchapishwa kwa A4 kwa chaguo-msingi na hubadilika hadi US Letter kwa maombi ya Amerika Kaskazini. Itumie unapoomba kazi nje ya nchi, kwenye mifumo ya kimataifa, au tangazo linaposema “CV inayofaa ATS” bila maelezo zaidi."
+        ],
+        "countryNote": [
+          "Maombi ya Kenya hupitia Tume ya Utumishi wa Umma na, kwa walimu, Tume ya Huduma kwa Walimu (TSC) — taja namba yako ya TSC pale inapohusika. Wadhamini wanatarajiwa (watatu ni kawaida), tarehe hufuata DD/MM/YYYY, na A4 ndiyo karatasi ya kawaida. Picha ni hiari kwa nafasi nyingi za sekta binafsi.",
+          "Soko la sekta binafsi Nairobi linakwenda kasi: waajiri mara nyingi huangalia vyeo, waajiri na tarehe kwanza. Weka CV kuwa kurasa mbili, weka namba kwenye mafanikio, na bebe nakala zilizochapishwa kwenye mahojiano — kamati mara nyingi huomba nakala ngumu hata baada ya upakiaji wa mtandaoni."
+        ],
+        "suits": [
+          "Maombi ya kimataifa na ya kampuni za kimataifa kwa Kiingereza",
+          "Mifumo inayoomba wazi CV inayofaa ATS",
+          "Waombi wanaolenga masoko ambapo picha na taarifa binafsi hazipendekezwi"
+        ],
+        "tips": [
+          "Andika mafanikio kwa Kiingereza hata kama lugha yako ya kazi ni tofauti; weka vitenzi katika wakati uliopita kwa nafasi za zamani.",
+          "Tumia vyeo vya kawaida ambavyo soko linavitambua, si vyeo vya ndani vya kampuni.",
+          "Badilisha ukubwa wa karatasi hadi US Letter kwa maombi ya Marekani na Kanada.",
+          "Weka jina la faili la kitaaluma: jina-la-kwanza-jina-la-ukoo-cv.pdf.",
+          "Kwa maombi ya TSC, hakikisha namba ya usajili kwenye CV inafanana kabisa na cheti chako cha TSC."
+        ],
+        "mistakes": [
+          "Kuongeza picha au taarifa binafsi “kwa tahadhari” — zinaweza kudhuru katika masoko haya.",
+          "Kuchanganya lugha kwenye vichwa, jambo linalochanganya ulinganishaji wa maneno muhimu.",
+          "Kutumia vichwa vya ubunifu (“Safari yangu”) badala ya vya kawaida ambavyo programu inatarajia."
+        ],
+        "atsNotes": "Muundo mkali zaidi wa ATS katika mkusanyiko: vichwa vya Kiingereza, safu wima moja, fonti moja, hakuna picha za mapambo, hakuna taarifa binafsi.",
+        "roles": [
+          "Kimataifa",
+          "Maombi ya ATS",
+          "Kampuni za kimataifa",
+          "Kazi za mbali"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha ATS ya Kiingereza",
+          "description": "Tengeneza CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa kwa hatua nne.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki”; vichwa vitaonyeshwa kwa Kiingereza kiotomatiki."
+            },
+            {
+              "name": "Andika kwa Kiingereza",
+              "text": "Jaza taarifa zako kwa Kiingereza kwa vyeo vya kawaida na vitenzi vya wakati uliopita."
+            },
+            {
+              "name": "Weka karatasi",
+              "text": "Chagua A4 au US Letter kulingana na nchi unayotuma."
+            },
+            {
+              "name": "Pakua",
+              "text": "Pakua PDF kwa jina la kitaaluma la faili na uipakie kwenye mfumo."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ng": {
+      "en": {
+        "name": "English ATS",
+        "title": "English ATS CV Template — Nigeria",
+        "description": "A strict English ATS CV for international applications: standard headings, single column, no photo or personal details. Free PDF download for Nigeria applications.",
+        "intro": "A strict English ATS CV for international applications — standard headings, single column, no photo or personal details.",
+        "overview": [
+          "The English ATS template always renders English section headings, regardless of the language you are browsing in. It is built for international applications where the parsing software, the recruiter and the working language are all English: Professional Summary, Work Experience, Education, Key Skills, Referees. No photo, no date of birth, no marital status — details that international ATS pipelines ignore or that anti-discrimination practice discourages.",
+          "The layout is the strictest in the suite: one column, one font family, dark headings, single-list skills and right-aligned dates in a consistent format. It prints on A4 by default and switches to US Letter for North American applications. Use it when applying abroad, to multinational portals, or whenever an advert says “ATS-compatible CV” without further detail."
+        ],
+        "countryNote": [
+          "Nigerian applications commonly include NYSC discharge or exemption details — state your service year and status where relevant. Private-sector employers in Lagos and Abuja generally prefer CVs without photo, date of birth or marital status; A4 and DD/MM/YYYY are standard.",
+          "Recruiters skim for role titles, employers and measurable results, and many portals parse the PDF into fields. Keep one column, standard headings and a professional file name. Referees are usually “available on request” unless the advert asks for them upfront."
+        ],
+        "suits": [
+          "International and multinational applications in English",
+          "Portals that explicitly request an ATS-compatible CV",
+          "Applicants targeting markets where photos and personal details are discouraged"
+        ],
+        "tips": [
+          "Write achievements in English even if your working language is different; keep verbs in past tense for past roles.",
+          "Use standard job titles the market recognises, not internal company ranks.",
+          "Switch paper size to US Letter for US and Canadian applications.",
+          "Keep the file name professional: firstname-lastname-cv.pdf.",
+          "Quote your NYSC status clearly — many graduate schemes filter on it before reading anything else."
+        ],
+        "mistakes": [
+          "Adding a photo or personal details “to be safe” — they can hurt in these markets.",
+          "Mixing languages in headings, which confuses keyword matching.",
+          "Using creative headings (“My journey”) instead of the standard ones parsers expect."
+        ],
+        "atsNotes": "The strictest ATS layout in the suite: English headings, one column, one font, no graphics, no personal details.",
+        "roles": [
+          "International",
+          "ATS applications",
+          "Multinational",
+          "Remote roles"
+        ],
+        "howTo": {
+          "name": "How to use the English ATS template",
+          "description": "Build a strict English ATS CV for international applications in four steps.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template”; headings will render in English automatically."
+            },
+            {
+              "name": "Write in English",
+              "text": "Enter your details in English with standard job titles and past-tense verbs."
+            },
+            {
+              "name": "Set the paper",
+              "text": "Choose A4 or US Letter to match the destination country."
+            },
+            {
+              "name": "Download",
+              "text": "Download the PDF with a professional file name and upload it to the portal."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    },
+    "rw": {
+      "en": {
+        "name": "English ATS",
+        "title": "English ATS CV Template — Rwanda",
+        "description": "A strict English ATS CV for international applications: standard headings, single column, no photo or personal details. Free PDF download for Rwanda applications.",
+        "intro": "A strict English ATS CV for international applications — standard headings, single column, no photo or personal details.",
+        "overview": [
+          "The English ATS template always renders English section headings, regardless of the language you are browsing in. It is built for international applications where the parsing software, the recruiter and the working language are all English: Professional Summary, Work Experience, Education, Key Skills, Referees. No photo, no date of birth, no marital status — details that international ATS pipelines ignore or that anti-discrimination practice discourages.",
+          "The layout is the strictest in the suite: one column, one font family, dark headings, single-list skills and right-aligned dates in a consistent format. It prints on A4 by default and switches to US Letter for North American applications. Use it when applying abroad, to multinational portals, or whenever an advert says “ATS-compatible CV” without further detail."
+        ],
+        "countryNote": [
+          "Rwandan public applications go through MIFOTRA and service commissions, and French is often the working language of the file — but many Kigali employers accept English. Match the CV language to the advert, keep A4 and DD/MM/YYYY, and include reachable referees. A photo is frequently requested.",
+          "The NGO and private sectors in Kigali skim quickly: lead with the most relevant role, quantify results and keep to two pages. Check the portal’s stated upload limit before attaching diplomas and certificates to the same PDF."
+        ],
+        "suits": [
+          "International and multinational applications in English",
+          "Portals that explicitly request an ATS-compatible CV",
+          "Applicants targeting markets where photos and personal details are discouraged"
+        ],
+        "tips": [
+          "Write achievements in English even if your working language is different; keep verbs in past tense for past roles.",
+          "Use standard job titles the market recognises, not internal company ranks.",
+          "Switch paper size to US Letter for US and Canadian applications.",
+          "Keep the file name professional: firstname-lastname-cv.pdf.",
+          "For MIFOTRA files, repeat the exact job title and recruitment reference from the advert."
+        ],
+        "mistakes": [
+          "Adding a photo or personal details “to be safe” — they can hurt in these markets.",
+          "Mixing languages in headings, which confuses keyword matching.",
+          "Using creative headings (“My journey”) instead of the standard ones parsers expect."
+        ],
+        "atsNotes": "The strictest ATS layout in the suite: English headings, one column, one font, no graphics, no personal details.",
+        "roles": [
+          "International",
+          "ATS applications",
+          "Multinational",
+          "Remote roles"
+        ],
+        "howTo": {
+          "name": "How to use the English ATS template",
+          "description": "Build a strict English ATS CV for international applications in four steps.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template”; headings will render in English automatically."
+            },
+            {
+              "name": "Write in English",
+              "text": "Enter your details in English with standard job titles and past-tense verbs."
+            },
+            {
+              "name": "Set the paper",
+              "text": "Choose A4 or US Letter to match the destination country."
+            },
+            {
+              "name": "Download",
+              "text": "Download the PDF with a professional file name and upload it to the portal."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "fr": {
+        "name": "ATS anglais",
+        "title": "Modèle de CV ATS anglais — Rwanda",
+        "description": "Un CV ATS strict en anglais pour les candidatures internationales : titres standards, une colonne, sans photo ni informations personnelles. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+        "intro": "Un CV ATS strict en anglais pour les candidatures internationales — titres standards, une colonne, sans photo ni informations personnelles.",
+        "overview": [
+          "Le modèle ATS anglais affiche toujours les titres de sections en anglais, quelle que soit la langue de navigation. Il est conçu pour les candidatures internationales où le logiciel d’analyse, le recruteur et la langue de travail sont tous en anglais : Professional Summary, Work Experience, Education, Key Skills, Referees. Pas de photo, pas de date de naissance, pas d’état civil — des détails que les pipelines ATS internationaux ignorent ou que les pratiques antidiscrimination déconseillent.",
+          "La mise en page est la plus stricte de la suite : une colonne, une famille de police, des titres sombres, des compétences en liste simple et des dates alignées à droite dans un format constant. Il s’imprime en A4 par défaut et passe en US Letter pour l’Amérique du Nord. Utilisez-le pour postuler à l’étranger, sur les portails multinationaux, ou dès qu’une annonce demande un « CV compatible ATS » sans plus de détails."
+        ],
+        "countryNote": [
+          "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+          "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+        ],
+        "suits": [
+          "Les candidatures internationales et multinationales en anglais",
+          "Les portails qui demandent explicitement un CV compatible ATS",
+          "Les candidats visant des marchés où photo et informations personnelles sont déconseillées"
+        ],
+        "tips": [
+          "Rédigez vos résultats en anglais même si votre langue de travail diffère ; verbes au passé pour les postes passés.",
+          "Utilisez des intitulés de poste standards reconnus par le marché, pas des grades internes.",
+          "Passez au format US Letter pour les candidatures aux États-Unis et au Canada.",
+          "Gardez un nom de fichier professionnel : prenom-nom-cv.pdf.",
+          "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+        ],
+        "mistakes": [
+          "Ajouter une photo ou des informations personnelles « par sécurité » — cela peut nuire sur ces marchés.",
+          "Mélanger les langues dans les titres, ce qui perturbe la correspondance des mots-clés.",
+          "Utiliser des titres créatifs (« Mon parcours ») au lieu des titres standards attendus."
+        ],
+        "atsNotes": "La mise en page ATS la plus stricte de la suite : titres anglais, une colonne, une police, aucun graphisme, aucune information personnelle.",
+        "roles": [
+          "International",
+          "Candidatures ATS",
+          "Multinational",
+          "Postes à distance"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle ATS anglais",
+          "description": "Créez un CV ATS strict en anglais pour les candidatures internationales en quatre étapes.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » ; les titres s’affichent automatiquement en anglais."
+            },
+            {
+              "name": "Rédigez en anglais",
+              "text": "Saisissez vos informations en anglais avec des intitulés standards et des verbes au passé."
+            },
+            {
+              "name": "Réglez le papier",
+              "text": "Choisissez A4 ou US Letter selon le pays de destination."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Téléchargez le PDF avec un nom de fichier professionnel et déposez-le sur le portail."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "tz": {
+      "en": {
+        "name": "English ATS",
+        "title": "English ATS CV Template — Tanzania",
+        "description": "A strict English ATS CV for international applications: standard headings, single column, no photo or personal details. Free PDF download for Tanzania applications.",
+        "intro": "A strict English ATS CV for international applications — standard headings, single column, no photo or personal details.",
+        "overview": [
+          "The English ATS template always renders English section headings, regardless of the language you are browsing in. It is built for international applications where the parsing software, the recruiter and the working language are all English: Professional Summary, Work Experience, Education, Key Skills, Referees. No photo, no date of birth, no marital status — details that international ATS pipelines ignore or that anti-discrimination practice discourages.",
+          "The layout is the strictest in the suite: one column, one font family, dark headings, single-list skills and right-aligned dates in a consistent format. It prints on A4 by default and switches to US Letter for North American applications. Use it when applying abroad, to multinational portals, or whenever an advert says “ATS-compatible CV” without further detail."
+        ],
+        "countryNote": [
+          "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+          "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+        ],
+        "suits": [
+          "International and multinational applications in English",
+          "Portals that explicitly request an ATS-compatible CV",
+          "Applicants targeting markets where photos and personal details are discouraged"
+        ],
+        "tips": [
+          "Write achievements in English even if your working language is different; keep verbs in past tense for past roles.",
+          "Use standard job titles the market recognises, not internal company ranks.",
+          "Switch paper size to US Letter for US and Canadian applications.",
+          "Keep the file name professional: firstname-lastname-cv.pdf.",
+          "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+        ],
+        "mistakes": [
+          "Adding a photo or personal details “to be safe” — they can hurt in these markets.",
+          "Mixing languages in headings, which confuses keyword matching.",
+          "Using creative headings (“My journey”) instead of the standard ones parsers expect."
+        ],
+        "atsNotes": "The strictest ATS layout in the suite: English headings, one column, one font, no graphics, no personal details.",
+        "roles": [
+          "International",
+          "ATS applications",
+          "Multinational",
+          "Remote roles"
+        ],
+        "howTo": {
+          "name": "How to use the English ATS template",
+          "description": "Build a strict English ATS CV for international applications in four steps.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template”; headings will render in English automatically."
+            },
+            {
+              "name": "Write in English",
+              "text": "Enter your details in English with standard job titles and past-tense verbs."
+            },
+            {
+              "name": "Set the paper",
+              "text": "Choose A4 or US Letter to match the destination country."
+            },
+            {
+              "name": "Download",
+              "text": "Download the PDF with a professional file name and upload it to the portal."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "ATS ya Kiingereza",
+        "title": "Kiolezo cha CV — ATS ya Kiingereza (Tanzania)",
+        "description": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa: vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi. Pakua PDF bure kwa maombi ya Tanzania.",
+        "intro": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa — vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi.",
+        "overview": [
+          "Kiolezo cha ATS ya Kiingereza huonyesha vichwa vya sehemu kwa Kiingereza daima, bila kujali lugha unayotumia kuvinjari. Kimejengwa kwa maombi ya kimataifa ambapo programu ya uchanganuzi, mwajiri na lugha ya kazi zote ni Kiingereza: Professional Summary, Work Experience, Education, Key Skills, Referees. Hakuna picha, tarehe ya kuzaliwa au hali ya ndoa — taarifa ambazo mifumo ya kimataifa ya ATS hupuuza au ambazo mazoea ya kupinga ubaguzi hayapendekezi.",
+          "Muundo huu ndio mkali zaidi katika mkusanyiko: safu wima moja, familia moja ya fonti, vichwa vyeusi, ujuzi katika orodha moja na tarehe za kulia katika muundo thabiti. Huchapishwa kwa A4 kwa chaguo-msingi na hubadilika hadi US Letter kwa maombi ya Amerika Kaskazini. Itumie unapoomba kazi nje ya nchi, kwenye mifumo ya kimataifa, au tangazo linaposema “CV inayofaa ATS” bila maelezo zaidi."
+        ],
+        "countryNote": [
+          "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+          "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+        ],
+        "suits": [
+          "Maombi ya kimataifa na ya kampuni za kimataifa kwa Kiingereza",
+          "Mifumo inayoomba wazi CV inayofaa ATS",
+          "Waombi wanaolenga masoko ambapo picha na taarifa binafsi hazipendekezwi"
+        ],
+        "tips": [
+          "Andika mafanikio kwa Kiingereza hata kama lugha yako ya kazi ni tofauti; weka vitenzi katika wakati uliopita kwa nafasi za zamani.",
+          "Tumia vyeo vya kawaida ambavyo soko linavitambua, si vyeo vya ndani vya kampuni.",
+          "Badilisha ukubwa wa karatasi hadi US Letter kwa maombi ya Marekani na Kanada.",
+          "Weka jina la faili la kitaaluma: jina-la-kwanza-jina-la-ukoo-cv.pdf.",
+          "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+        ],
+        "mistakes": [
+          "Kuongeza picha au taarifa binafsi “kwa tahadhari” — zinaweza kudhuru katika masoko haya.",
+          "Kuchanganya lugha kwenye vichwa, jambo linalochanganya ulinganishaji wa maneno muhimu.",
+          "Kutumia vichwa vya ubunifu (“Safari yangu”) badala ya vya kawaida ambavyo programu inatarajia."
+        ],
+        "atsNotes": "Muundo mkali zaidi wa ATS katika mkusanyiko: vichwa vya Kiingereza, safu wima moja, fonti moja, hakuna picha za mapambo, hakuna taarifa binafsi.",
+        "roles": [
+          "Kimataifa",
+          "Maombi ya ATS",
+          "Kampuni za kimataifa",
+          "Kazi za mbali"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha ATS ya Kiingereza",
+          "description": "Tengeneza CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa kwa hatua nne.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki”; vichwa vitaonyeshwa kwa Kiingereza kiotomatiki."
+            },
+            {
+              "name": "Andika kwa Kiingereza",
+              "text": "Jaza taarifa zako kwa Kiingereza kwa vyeo vya kawaida na vitenzi vya wakati uliopita."
+            },
+            {
+              "name": "Weka karatasi",
+              "text": "Chagua A4 au US Letter kulingana na nchi unayotuma."
+            },
+            {
+              "name": "Pakua",
+              "text": "Pakua PDF kwa jina la kitaaluma la faili na uipakie kwenye mfumo."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ug": {
+      "en": {
+        "name": "English ATS",
+        "title": "English ATS CV Template — Uganda",
+        "description": "A strict English ATS CV for international applications: standard headings, single column, no photo or personal details. Free PDF download for Uganda applications.",
+        "intro": "A strict English ATS CV for international applications — standard headings, single column, no photo or personal details.",
+        "overview": [
+          "The English ATS template always renders English section headings, regardless of the language you are browsing in. It is built for international applications where the parsing software, the recruiter and the working language are all English: Professional Summary, Work Experience, Education, Key Skills, Referees. No photo, no date of birth, no marital status — details that international ATS pipelines ignore or that anti-discrimination practice discourages.",
+          "The layout is the strictest in the suite: one column, one font family, dark headings, single-list skills and right-aligned dates in a consistent format. It prints on A4 by default and switches to US Letter for North American applications. Use it when applying abroad, to multinational portals, or whenever an advert says “ATS-compatible CV” without further detail."
+        ],
+        "countryNote": [
+          "Ugandan public-service applications go through the Public Service Commission and district service boards; referees with reachable phone numbers carry real weight. A4 and DD/MM/YYYY are standard, and a photo is optional unless the advert asks for one.",
+          "Kampala’s NGO and private sectors both skim quickly, so lead with the most relevant role and keep the CV to two pages. Attachments and internships count as experience for graduate schemes — list them with dates and tasks, not as a footnote."
+        ],
+        "suits": [
+          "International and multinational applications in English",
+          "Portals that explicitly request an ATS-compatible CV",
+          "Applicants targeting markets where photos and personal details are discouraged"
+        ],
+        "tips": [
+          "Write achievements in English even if your working language is different; keep verbs in past tense for past roles.",
+          "Use standard job titles the market recognises, not internal company ranks.",
+          "Switch paper size to US Letter for US and Canadian applications.",
+          "Keep the file name professional: firstname-lastname-cv.pdf.",
+          "For PSC forms, mirror the exact job title and reference number from the advert on your CV header."
+        ],
+        "mistakes": [
+          "Adding a photo or personal details “to be safe” — they can hurt in these markets.",
+          "Mixing languages in headings, which confuses keyword matching.",
+          "Using creative headings (“My journey”) instead of the standard ones parsers expect."
+        ],
+        "atsNotes": "The strictest ATS layout in the suite: English headings, one column, one font, no graphics, no personal details.",
+        "roles": [
+          "International",
+          "ATS applications",
+          "Multinational",
+          "Remote roles"
+        ],
+        "howTo": {
+          "name": "How to use the English ATS template",
+          "description": "Build a strict English ATS CV for international applications in four steps.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template”; headings will render in English automatically."
+            },
+            {
+              "name": "Write in English",
+              "text": "Enter your details in English with standard job titles and past-tense verbs."
+            },
+            {
+              "name": "Set the paper",
+              "text": "Choose A4 or US Letter to match the destination country."
+            },
+            {
+              "name": "Download",
+              "text": "Download the PDF with a professional file name and upload it to the portal."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "ATS ya Kiingereza",
+        "title": "Kiolezo cha CV — ATS ya Kiingereza (Uganda)",
+        "description": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa: vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi. Pakua PDF bure kwa maombi ya Uganda.",
+        "intro": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa — vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi.",
+        "overview": [
+          "Kiolezo cha ATS ya Kiingereza huonyesha vichwa vya sehemu kwa Kiingereza daima, bila kujali lugha unayotumia kuvinjari. Kimejengwa kwa maombi ya kimataifa ambapo programu ya uchanganuzi, mwajiri na lugha ya kazi zote ni Kiingereza: Professional Summary, Work Experience, Education, Key Skills, Referees. Hakuna picha, tarehe ya kuzaliwa au hali ya ndoa — taarifa ambazo mifumo ya kimataifa ya ATS hupuuza au ambazo mazoea ya kupinga ubaguzi hayapendekezi.",
+          "Muundo huu ndio mkali zaidi katika mkusanyiko: safu wima moja, familia moja ya fonti, vichwa vyeusi, ujuzi katika orodha moja na tarehe za kulia katika muundo thabiti. Huchapishwa kwa A4 kwa chaguo-msingi na hubadilika hadi US Letter kwa maombi ya Amerika Kaskazini. Itumie unapoomba kazi nje ya nchi, kwenye mifumo ya kimataifa, au tangazo linaposema “CV inayofaa ATS” bila maelezo zaidi."
+        ],
+        "countryNote": [
+          "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+          "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+        ],
+        "suits": [
+          "Maombi ya kimataifa na ya kampuni za kimataifa kwa Kiingereza",
+          "Mifumo inayoomba wazi CV inayofaa ATS",
+          "Waombi wanaolenga masoko ambapo picha na taarifa binafsi hazipendekezwi"
+        ],
+        "tips": [
+          "Andika mafanikio kwa Kiingereza hata kama lugha yako ya kazi ni tofauti; weka vitenzi katika wakati uliopita kwa nafasi za zamani.",
+          "Tumia vyeo vya kawaida ambavyo soko linavitambua, si vyeo vya ndani vya kampuni.",
+          "Badilisha ukubwa wa karatasi hadi US Letter kwa maombi ya Marekani na Kanada.",
+          "Weka jina la faili la kitaaluma: jina-la-kwanza-jina-la-ukoo-cv.pdf.",
+          "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+        ],
+        "mistakes": [
+          "Kuongeza picha au taarifa binafsi “kwa tahadhari” — zinaweza kudhuru katika masoko haya.",
+          "Kuchanganya lugha kwenye vichwa, jambo linalochanganya ulinganishaji wa maneno muhimu.",
+          "Kutumia vichwa vya ubunifu (“Safari yangu”) badala ya vya kawaida ambavyo programu inatarajia."
+        ],
+        "atsNotes": "Muundo mkali zaidi wa ATS katika mkusanyiko: vichwa vya Kiingereza, safu wima moja, fonti moja, hakuna picha za mapambo, hakuna taarifa binafsi.",
+        "roles": [
+          "Kimataifa",
+          "Maombi ya ATS",
+          "Kampuni za kimataifa",
+          "Kazi za mbali"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha ATS ya Kiingereza",
+          "description": "Tengeneza CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa kwa hatua nne.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki”; vichwa vitaonyeshwa kwa Kiingereza kiotomatiki."
+            },
+            {
+              "name": "Andika kwa Kiingereza",
+              "text": "Jaza taarifa zako kwa Kiingereza kwa vyeo vya kawaida na vitenzi vya wakati uliopita."
+            },
+            {
+              "name": "Weka karatasi",
+              "text": "Chagua A4 au US Letter kulingana na nchi unayotuma."
+            },
+            {
+              "name": "Pakua",
+              "text": "Pakua PDF kwa jina la kitaaluma la faili na uipakie kwenye mfumo."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "za": {
+      "en": {
+        "name": "English ATS",
+        "title": "English ATS CV Template — South Africa",
+        "description": "A strict English ATS CV for international applications: standard headings, single column, no photo or personal details. Free PDF download for South Africa applications.",
+        "intro": "A strict English ATS CV for international applications — standard headings, single column, no photo or personal details.",
+        "overview": [
+          "The English ATS template always renders English section headings, regardless of the language you are browsing in. It is built for international applications where the parsing software, the recruiter and the working language are all English: Professional Summary, Work Experience, Education, Key Skills, Referees. No photo, no date of birth, no marital status — details that international ATS pipelines ignore or that anti-discrimination practice discourages.",
+          "The layout is the strictest in the suite: one column, one font family, dark headings, single-list skills and right-aligned dates in a consistent format. It prints on A4 by default and switches to US Letter for North American applications. Use it when applying abroad, to multinational portals, or whenever an advert says “ATS-compatible CV” without further detail."
+        ],
+        "countryNote": [
+          "South African practice, shaped by the Employment Equity Act, discourages photos, date of birth, marital status and ID numbers on CVs — leave them out unless explicitly required. A4 is standard; dates may be DD/MM/YYYY or YYYY-MM-DD, but stay consistent. Referees are often listed as “available on request”.",
+          "Recruiters and ATS portals both expect clean, single-column documents with standard headings. Keep to two pages, quantify achievements, and use the paper size the advert implies. For roles targeting North America, switch the builder to US Letter."
+        ],
+        "suits": [
+          "International and multinational applications in English",
+          "Portals that explicitly request an ATS-compatible CV",
+          "Applicants targeting markets where photos and personal details are discouraged"
+        ],
+        "tips": [
+          "Write achievements in English even if your working language is different; keep verbs in past tense for past roles.",
+          "Use standard job titles the market recognises, not internal company ranks.",
+          "Switch paper size to US Letter for US and Canadian applications.",
+          "Keep the file name professional: firstname-lastname-cv.pdf.",
+          "Omit personal details that could enable discrimination — use the space for skills and results instead."
+        ],
+        "mistakes": [
+          "Adding a photo or personal details “to be safe” — they can hurt in these markets.",
+          "Mixing languages in headings, which confuses keyword matching.",
+          "Using creative headings (“My journey”) instead of the standard ones parsers expect."
+        ],
+        "atsNotes": "The strictest ATS layout in the suite: English headings, one column, one font, no graphics, no personal details.",
+        "roles": [
+          "International",
+          "ATS applications",
+          "Multinational",
+          "Remote roles"
+        ],
+        "howTo": {
+          "name": "How to use the English ATS template",
+          "description": "Build a strict English ATS CV for international applications in four steps.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template”; headings will render in English automatically."
+            },
+            {
+              "name": "Write in English",
+              "text": "Enter your details in English with standard job titles and past-tense verbs."
+            },
+            {
+              "name": "Set the paper",
+              "text": "Choose A4 or US Letter to match the destination country."
+            },
+            {
+              "name": "Download",
+              "text": "Download the PDF with a professional file name and upload it to the portal."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    }
+  }
+}

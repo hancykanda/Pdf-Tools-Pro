@@ -1,0 +1,71 @@
+{
+  "name": "Graduate",
+  "title": "Graduate CV Template — Rwanda",
+  "description": "An education-first CV for graduates and interns — internships, attachments and volunteering count as real experience. Free PDF download for Rwanda applications.",
+  "intro": "An education-first CV for graduates and interns — internships, attachments and volunteering count as real experience.",
+  "overview": [
+    "The Graduate template leads with Education, then treats internships, industrial attachments and volunteering as full experience entries with bullets and dates. For a first job, that ordering is honest and strategic: your degree is your strongest asset, and structured internships show you can already work in a team, meet deadlines and handle real tasks.",
+    "The summary is written as a pitch, not an apology — it states what you studied, what you can do and what you are looking for. Skills stay concrete (software, research, reporting) rather than personality adjectives. The layout is single-column ATS-safe text on A4 or Letter, so it works for graduate-trainee portals, bank recruitment forms and email applications alike."
+  ],
+  "countryNote": [
+    "Rwandan public applications go through MIFOTRA and service commissions, and French is often the working language of the file — but many Kigali employers accept English. Match the CV language to the advert, keep A4 and DD/MM/YYYY, and include reachable referees. A photo is frequently requested.",
+    "The NGO and private sectors in Kigali skim quickly: lead with the most relevant role, quantify results and keep to two pages. Check the portal’s stated upload limit before attaching diplomas and certificates to the same PDF."
+  ],
+  "suits": [
+    "Fresh graduates applying for trainee and entry-level roles",
+    "Students seeking internships and industrial attachments",
+    "Career changers with recent qualifications and little formal experience"
+  ],
+  "tips": [
+    "Include your graduation year and classification where it helps; omit it if it weakens the application.",
+    "Give internships real bullets with tasks and results, not just “assisted the team”.",
+    "Add projects, volunteering and leadership roles — they count when work history is short.",
+    "Tailor the summary to each advert; graduate shortlists filter on stated intent and keywords.",
+    "For MIFOTRA files, repeat the exact job title and recruitment reference from the advert."
+  ],
+  "mistakes": [
+    "Writing “no experience” instead of presenting attachments and volunteering as experience.",
+    "A four-page CV for a first job — one page is usually right.",
+    "Listing every course module instead of the skills the advert asks for."
+  ],
+  "atsNotes": "ATS-friendly single-column layout; education-first ordering still parses correctly because headings are standard.",
+  "roles": [
+    "Graduate trainee",
+    "Intern",
+    "Entry-level",
+    "Attachment student"
+  ],
+  "howTo": {
+    "name": "How to use the Graduate template",
+    "description": "Build an education-first graduate CV in four steps and download it as PDF.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the graduate sample."
+      },
+      {
+        "name": "Lead with education",
+        "text": "Enter your degree, institution, dates and classification where helpful."
+      },
+      {
+        "name": "Count internships",
+        "text": "Add attachments and volunteering as experience entries with tasks and results."
+      },
+      {
+        "name": "Download",
+        "text": "Keep it to one page, tailor the summary, then download the PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

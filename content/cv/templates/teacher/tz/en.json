@@ -1,0 +1,71 @@
+{
+  "name": "Teacher",
+  "title": "Teacher CV Template — Tanzania",
+  "description": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect. Free PDF download for Tanzania applications.",
+  "intro": "A teacher CV that leads with qualifications and registration details — the order school and public-service recruiters expect.",
+  "overview": [
+    "The Teacher template puts Education directly after your summary, followed by classroom experience, certifications, skills and referees. That order matches how school recruiters and education commissions read: they check your qualification and registration status first, then look at subjects, class sizes and results. The registration number field in the header is designed for TSC and teaching-council numbers.",
+    "Every section is plain, single-column text on A4 (Letter optional), so the same file works for a portal upload, a printed application pack or an email to a school board. The sample shows quantified classroom achievements — reading scores, class sizes, assessment routines — because education recruiters respond to evidence of learning outcomes, not just lists of duties."
+  ],
+  "countryNote": [
+    "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+    "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+  ],
+  "suits": [
+    "Primary and secondary teachers applying to schools or education commissions",
+    "TSC / public-service teaching applications in East Africa",
+    "Tutors and teaching assistants moving into permanent roles"
+  ],
+  "tips": [
+    "Put your teaching registration number in the header field — many shortlists filter on it.",
+    "Name subjects and grade levels explicitly; “taught Class 5 Kiswahili and English” beats “taught various subjects”.",
+    "Quantify outcomes: pass rates, reading improvements, class sizes, clubs run.",
+    "List referees who can speak to your teaching — a head teacher and a mentor carry more weight than a family friend.",
+    "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+  ],
+  "mistakes": [
+    "Hiding your qualification on page two below unrelated work history.",
+    "Omitting the registration number when the advert asks for it.",
+    "Listing duties without a single measurable classroom result."
+  ],
+  "atsNotes": "ATS-friendly single-column layout with standard headings; the registration line is plain text so portals capture it.",
+  "roles": [
+    "Teacher",
+    "Tutor",
+    "Teaching assistant",
+    "Education officer"
+  ],
+  "howTo": {
+    "name": "How to use the Teacher template",
+    "description": "Build a teacher CV that leads with qualifications and registration, then download it.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the teacher sample into the builder."
+      },
+      {
+        "name": "Add registration",
+        "text": "Enter your TSC or teaching-council number in the registration field."
+      },
+      {
+        "name": "Quantify teaching",
+        "text": "Replace sample bullets with your subjects, class sizes and measurable results."
+      },
+      {
+        "name": "Download",
+        "text": "Check referees and dates, then download the PDF for your application."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

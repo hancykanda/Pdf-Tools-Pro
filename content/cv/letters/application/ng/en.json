@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "ng",
+  "locale": "en",
+  "title": "Nigeria Application Letter Generator (Free PDF)",
+  "seoDescription": "Write a Nigerian application letter in English: P.M.B. address block, NYSC status, ministry and bank advert references, free PDF and DOCX export for any job type.",
+  "intro": [
+    "Nigerian recruiters — federal and state ministries, banks in Lagos, NGOs in Abuja, manufacturing in the South-West — screen application letters as formal business documents. The expected anatomy is a sender block with your P.M.B. or street address, the date, the recipient's full designation and address, an ALL-CAPS subject quoting the vacancy reference, 'Dear Sir/Madam,' and 'Yours faithfully.' Job titles without the reference number often fail the first sort.",
+    "Pick your scenario and the letter writes itself: civil service posts (federal or state ministries), teaching, banking and fintech, NGOs, driving and fleet roles, industrial traineeships (IT), NYSC-related placements and scholarships (Federal Ministry of Education, state bursaries, PTDF, NNPC), graduate trainee schemes and general private applications. Your name, position, experience and skills fill the placeholders automatically.",
+    "The preview stays fully editable — adjust any sentence, choose a classic, modern or plain letterhead, then download a print-ready PDF with real text for free (ideal for Jobstreet, LinkedIn Easy Apply exports and printed submissions). DOCX (Word) export is a Premium feature. Private-sector Nigerian CVs usually omit photographs; public-sector and NYSC forms often require them — match your letter and CV to the same convention."
+  ],
+  "authorities": ["Federal & State Ministries", "NYSC", "CBN-regulated banks", "Federal Ministry of Education"],
+  "addressing": {
+    "salutationLabel": "ATTENTION:",
+    "salutationLabels": ["The", "To:"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Dear Sir/Madam,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Chiamaka O. Nwosu",
+    "address": "14 Adeola Odeku Street, Victoria Island, Lagos",
+    "phone": "0803 123 4567",
+    "email": "chiamaka.nwosu@example.com.ng",
+    "recipient": "The Director, Human Resources",
+    "recipientAddress": "Federal Ministry of Finance\nP.M.B. 10967, Lagos",
+    "authority": "Federal Ministry of Finance",
+    "greetingName": "The Director",
+    "jobTitle": "Account Officer",
+    "refNumber": "FMOF/HR/2026/012",
+    "experience": "4",
+    "skills": "financial records, payroll, Sage and Excel data analysis"
+  },
+  "ui": {
+    "headings": {
+      "type": "What are you applying for?",
+      "sender": "Your details",
+      "recipient": "Recipient details",
+      "job": "Job details",
+      "preview": "Your letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Full name (as on your CV and ID)",
+      "address": "Postal or street address",
+      "phone": "Phone number",
+      "email": "Email address",
+      "date": "Letter date",
+      "recipient": "Recipient designation (Attention block)",
+      "recipientAddress": "Ministry / company and address",
+      "authority": "Recruiting body",
+      "greetingName": "Recipient name or title (optional)",
+      "jobTitle": "Position applied for",
+      "refNumber": "Vacancy / advert reference",
+      "experience": "Years of working experience",
+      "skills": "Key skills (comma-separated)"
+    },
+    "help": {
+      "editNote": "Edit any sentence in the preview — your changes are preserved.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Pick or type the employer: a ministry, agency, bank, school or company."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is Premium",
+      "upgradeBody": "PDF is always free. Premium unlocks editable Word (DOCX) export without a watermark.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Classic (centred)",
+      "modern": "Modern",
+      "minimal": "Plain ATS"
+    },
+    "links": {
+      "templates": "Nigeria CV templates",
+      "checker": "CV checker",
+      "jobs": "Nigeria job listings",
+      "siblingTool": "Reference & testimonial letter tool"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Civil service (federal & state ministries, agencies)",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF {{jobTitle}} (REF. NO: {{refNumber}})",
+        "APPLICATION FOR THE POST OF {{jobTitle}} IN {{authority}}"
+      ],
+      "openings": [
+        "Pursuant to the vacancy announcement {{refNumber}} from {{authority}}, I write to formally apply for the position of {{jobTitle}}. I satisfy the educational, experience and NYSC requirements stipulated in the announcement.",
+        "I wish to submit my application for the post of {{jobTitle}}. I bring {{experience}} years of dependable service, integrity and demonstrable competence in the duties stated in the vacancy."
+      ],
+      "bodyParagraphs": [
+        "Over {{experience}} years I have performed {{skills}} duties in line with public service rules, maintaining secrecy of official information and serving citizens without bias.",
+        "I am proficient in {{skills}} and government digital systems, deliver reports punctually and manage public resources prudently. I relate well with colleagues, supervisors and members of the public.",
+        "Enclosed are my CV, certified credentials, NYSC discharge/exemption certificate, means of identification and the other documents requested. I am available for interview as scheduled."
+      ],
+      "closings": [
+        "Thank you for your kind consideration; I remain at your service.",
+        "Kindly accept this letter as my formal application for the advertised post."
+      ],
+      "tips": [
+        "Quote the vacancy reference exactly (e.g. FMOF/HR/2026/012) — ministries track files by it.",
+        "NYSC status is mandatory on federal and state applications; attach discharge, exemption or waiver.",
+        "Some adverts ask for a local government of origin or LGA chairmen's endorsement — check the advert and state it plainly."
+      ]
+    },
+    "teacher": {
+      "label": "Teaching (public, private & international schools)",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF {{jobTitle}} TEACHER – REF. {{refNumber}}",
+        "APPLICATION TO TEACH {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I apply for the {{jobTitle}} teaching position at your school as advertised by {{authority}} (Ref. {{refNumber}}). I hold a teaching qualification (B.Sc. Ed./NCE) and {{experience}} years of classroom experience.",
+        "I wish to be considered for the {{jobTitle}} vacancy at {{company}}. My subject mastery, classroom control and results history make me a strong fit."
+      ],
+      "bodyParagraphs": [
+        "I have taught {{jobTitle}} for {{experience}} years across WAEC/NECO and Cambridge tracks, preparing lesson plans, running continuous assessment and preparing students for external exams.",
+        "My strengths include {{skills}}, punctuality, pastoral care and involvement in clubs, inter-house activities and PTA engagements.",
+        "I attach certified copies of my degrees, NCE/PGDE where applicable, and referees who can confirm my conduct and classroom performance."
+      ],
+      "closings": [
+        "I would welcome the chance to demonstrate my teaching in a mock lesson.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "State your TRCN registration status — schools verify it, especially for senior positions.",
+        "Name the curriculum you can teach (NERDC, Cambridge, IGSCE) and your key subjects.",
+        "Private schools in Lagos and Abuja respond quickly when the letter's subject matches the vacancy title word-for-word."
+      ]
+    },
+    "bank": {
+      "label": "Banking, fintech & financial services",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF {{jobTitle}} – {{company}}",
+        "APPLICATION FOR {{jobTitle}} (REF. NO: {{refNumber}})"
+      ],
+      "openings": [
+        "I write to apply for the role of {{jobTitle}} at {{company}} as advertised (Ref. {{refNumber}}). I offer {{experience}} years in branch operations, customer service and CBN compliance.",
+        "{{company}} has an exceptional record of service and staff growth. My experience in {{skills}} makes me well-positioned to add value to your team."
+      ],
+      "bodyParagraphs": [
+        "I have handled account opening, KYC/AML screening, cash management and credit assessments with zero audit infractions across {{experience}} years.",
+        "I am fluent in core banking platforms and {{skills}}, meeting deposit and recovery targets while protecting institutional controls and customer confidentiality.",
+        "My CV, credentials and professional progress (ICAN/ACCA where applicable) are attached, together with referee contacts. I am open to relocation within Nigeria."
+      ],
+      "closings": [
+        "I look forward to the opportunity of an interview. Thank you.",
+        "Please accept this as my formal application for the stated role."
+      ],
+      "tips": [
+        "Banks screen for integrity signals — account for every gap and attach your last employer's testimonial.",
+        "State ICAN, ACCA, CIS or CIBCM progress; it matters from Analyst grade upward.",
+        "Apply through the bank's portal even when emailing — most shortlists are generated from portal data."
+      ]
+    },
+    "ngo": {
+      "label": "NGO & development sector",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF {{jobTitle}} – {{company}}",
+        "EXPRESSION OF INTEREST: {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I wish to apply for the position of {{jobTitle}} with {{company}}. I bring {{experience}} years in programme delivery, M&E and coordination with state ministries and community structures.",
+        "Your current portfolio, including the programme referenced as {{refNumber}}, aligns closely with my field experience and I seek to be considered."
+      ],
+      "bodyParagraphs": [
+        "I have supported the full project cycle — needs assessment, proposals, implementation and donor reporting for USAID, FCDO, EU and Global Fund programmes — within logframe and financial targets.",
+        "I offer competence in {{skills}}, strong writing in English, working knowledge of major local languages, and respectful engagement with community and traditional institutions.",
+        "I understand safeguarding, PSEA and data-protection duties, and can supply references from partners I have served with."
+      ],
+      "closings": [
+        "Thank you for your consideration; I am available for interview at short notice.",
+        "I would be glad to discuss how I can support {{company}}'s objectives."
+      ],
+      "tips": [
+        "Name the donor project and state (e.g. health programmes in Borno or Kano) — local context is decisive.",
+        "NGO applications run on portals like BambooHR/Workday; upload letter and CV as separate named PDFs.",
+        "Quantify one result: households reached, trainings delivered, budget managed."
+      ]
+    },
+    "driver": {
+      "label": "Driving & fleet roles",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF DRIVER ({{jobTitle}}) – {{company}}",
+        "APPLICATION FOR DRIVER VACANCY – REF. {{refNumber}}"
+      ],
+      "openings": [
+        "I write to apply for the position of driver at {{company}}. I hold a valid Nigerian driving licence of the required class and have {{experience}} years of accident-free driving.",
+        "I saw your advert for a dependable driver. I have a clean FRSC record, sound vehicle-maintenance knowledge and disciplined trip-logging habits."
+      ],
+      "bodyParagraphs": [
+        "I have driven trucks, staff buses, personnel vehicles and delivery vans across Lagos, the South-West corridor and Abuja–Kaduna routes, obeying traffic regulations.",
+        "I conduct daily checks, report defects early and keep fuel and mileage records that reconcile — my previous employer can confirm zero avoidable losses.",
+        "I am ready for duty travel, early starts and weekend assignments. Copies of my licence, guarantor details and referees are attached."
+      ],
+      "closings": [
+        "I would be glad to demonstrate my driving in a practical test.",
+        "Kindly consider my application; I can resume immediately."
+      ],
+      "tips": [
+        "State licence class and expiry — corporate fleets verify against FRSC records.",
+        "Mention cargo or passenger experience and routes known (Lagos–Ibadan express, Apapa port runs).",
+        "For NGO/UN assignments, add defensive driving or HGV certificates if held."
+      ]
+    },
+    "internship": {
+      "label": "Internship / industrial training",
+      "subjectLines": [
+        "APPLICATION FOR INDUSTRIAL TRAINING ({{jobTitle}}) – {{company}}",
+        "REQUEST FOR {{jobTitle}} INTERNSHIP PLACEMENT"
+      ],
+      "openings": [
+        "I am a student/recent graduate of {{jobTitle}} seeking an internship with {{company}} to apply my academic knowledge in a professional setting.",
+        "I respectfully request a placement of three to six months in your {{jobTitle}} team. I am disciplined, teachable and ready to respect your workplace and confidentiality rules."
+      ],
+      "bodyParagraphs": [
+        "My coursework covered {{skills}}, and a class project plus volunteering taught me structure, teamwork and reporting.",
+        "If accepted, I will execute assigned tasks with care, keep time and file weekly reports to my supervisor.",
+        "I can present an introduction letter from my institution and am ready to begin on the date stated above."
+      ],
+      "closings": [
+        "I would be grateful for this opportunity to build my foundation.",
+        "Thank you for considering my request."
+      ],
+      "tips": [
+        "Many firms hire from the IT window (ITF) — state the exact months your school schedules.",
+        "Attach your student ID page and introduction letter together.",
+        "A confirmation letter at the end of the internship is worth keeping; attach it to your first job applications."
+      ]
+    },
+    "scholarship": {
+      "label": "Scholarship & sponsorship applications",
+      "subjectLines": [
+        "APPLICATION FOR THE {{authority}} SCHOLARSHIP TO STUDY {{jobTitle}}",
+        "REQUEST FOR SPONSORSHIP – {{jobTitle}} PROGRAMME ({{refNumber}})"
+      ],
+      "openings": [
+        "I wish to be considered for the {{authority}} scholarship to pursue {{jobTitle}} in the coming academic session. My results are strong and my need is genuine.",
+        "To build a career in {{jobTitle}}, I am applying for {{authority}} sponsorship at an accredited institution, with a clear plan to return and give back to Nigeria."
+      ],
+      "bodyParagraphs": [
+        "I completed my studies with distinctions in {{skills}} areas and intend to sustain this standard if awarded.",
+        "My family cannot fully fund tuition; I have studied on part-support and loans. This award would clear the remaining barrier.",
+        "On graduation I plan to work in the {{company}} sector and contribute through mentorship and community service."
+      ],
+      "closings": [
+        "Thank you for investing in Nigerian students; I look forward to a favourable decision.",
+        "Kindly treat this letter as my formal scholarship application."
+      ],
+      "tips": [
+        "PTDF, NNPC, state bursaries and federal schemes each need specific documents (JAMB/WAEC, NYSC, indigene letter) — list yours.",
+        "Write a concrete service-to-Nigeria plan after graduation; schemes score it.",
+        "Confirm your course and school are on the sponsor's approved list before submitting."
+      ]
+    },
+    "private": {
+      "label": "Private sector (general applications)",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF {{jobTitle}} – {{company}}",
+        "INTERESTED IN THE {{jobTitle}} ROLE AT {{company}}"
+      ],
+      "openings": [
+        "I apply for the {{jobTitle}} position at {{company}} as advertised (Ref. {{refNumber}}). With {{experience}} years of practical experience matched to the role, I can contribute immediately.",
+        "{{company}} operates in a fast-moving market; my proven record in {{skills}} makes me a practical fit for this role."
+      ],
+      "bodyParagraphs": [
+        "Previously I handled {{skills}}, improved turnaround times and reduced losses — my referees can confirm these outcomes.",
+        "I adapt quickly to new systems, communicate clearly and work reliably under pressure.",
+        "I am available to resume promptly and open on location. My CV and referees are attached."
+      ],
+      "closings": [
+        "I would welcome an interview to detail my fit for the role.",
+        "Thank you for your time and consideration."
+      ],
+      "tips": [
+        "Use numbers: 'grew revenue 20%', 'cut dispatch errors by half'. Lagos HR scans for impact.",
+        "If the advert has no reference, put the role title and advert date/source in the subject.",
+        "Email applications: paste the letter in the body and attach the PDF — some ATS parse both."
+      ]
+    },
+    "graduate": {
+      "label": "Graduate trainee schemes",
+      "subjectLines": [
+        "APPLICATION FOR {{company}} GRADUATE TRAINEE PROGRAMME ({{jobTitle}})",
+        "GRADUATE RECRUITMENT APPLICATION – REF. {{refNumber}}"
+      ],
+      "openings": [
+        "Having graduated in {{jobTitle}}, I wish to join {{company}}'s graduate trainee programme to apply fresh knowledge, learn the business and grow with your teams.",
+        "I submit my application for the advertised graduate intake (Ref. {{refNumber}}). My academics and leadership record fit the profile you seek."
+      ],
+      "bodyParagraphs": [
+        "At university I focused on {{skills}}, completed an industry-relevant final-year project and held leadership roles in student associations.",
+        "I learn quickly, work across teams and volunteered on projects that demanded ownership and follow-through.",
+        "I chose {{company}} for its investment in young talent and the reach of its operations. I am open to posting anywhere in Nigeria."
+      ],
+      "closings": [
+        "I would value the opportunity to be interviewed.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "Bank and corporate schemes filter on degree class (2:1 and above) and age — state yours honestly.",
+        "Cite a recent {{company}} initiative — commercial awareness is tested at assessment centres.",
+        "One referee should be a workplace supervisor (IT or NYSC employer), not only a lecturer."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "What does a Nigerian application letter look like?",
+      "a": "Your address block, the date, the recipient's designation and address, an ALL-CAPS subject with the vacancy reference, 'Dear Sir/Madam,', three concise body paragraphs and 'Yours faithfully,' followed by your name and signature. One A4 page is standard."
+    },
+    {
+      "q": "Must I mention NYSC?",
+      "a": "For federal and state government roles and many graduate programmes, yes — state your NYSC status (discharged, exempted or serving) and attach the certificate. Private start-ups may not require it, but the advert usually says."
+    },
+    {
+      "q": "Should my CV have a photograph?",
+      "a": "For corporate and tech roles, no — keep it text-first and ATS-friendly. For some public-sector, hospitality and diplomatic submissions photos may be requested. Your letter never needs a photograph; match the CV convention to the advert."
+    },
+    {
+      "q": "Can I download the letter as a PDF?",
+      "a": "Yes — 'Download PDF (free)' produces a real-text A4 PDF within portal upload limits, with a light watermark. Premium removes the watermark and adds editable DOCX export."
+    },
+    {
+      "q": "How do I address 'The Director' vs 'The Manager'?",
+      "a": "Use the designation exactly as printed in the vacancy. If the advert says 'Head, Human Resources' write that; inventing fancier titles (e.g. 'The Big Boss') is a fast way to be discarded."
+    }
+  ]
+}

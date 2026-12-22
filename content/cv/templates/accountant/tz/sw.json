@@ -1,0 +1,73 @@
+{
+  "name": "Mhasibu",
+  "title": "Kiolezo cha CV — Mhasibu (Tanzania)",
+  "description": "CV ya mhasibu inayoongozwa na uzoefu, na sehemu ya vyeti kwa maendeleo ya CPA/ACCA na mafanikio yenye namba. Pakua PDF bure kwa maombi ya Tanzania.",
+  "intro": "CV ya mhasibu inayoongozwa na uzoefu, na sehemu maalum ya vyeti kwa maendeleo ya CPA/ACCA na mafanikio yenye namba.",
+  "overview": [
+    "Kiolezo cha Mhasibu hufungua kwa muhtasari mfupi, kisha huenda moja kwa moja kwenye uzoefu wa kazi, elimu, vyeti na ujuzi. Waajiri wa fedha huajiri kwa usahihi ulioonyeshwa: ulinganishaji uliokamilika, ukaguzi uliosaidiwa, marejesho yaliyowasilishwa kwa wakati. Muundo humpa kila nafasi nafasi ya mafanikio mawili au matatu yenye namba huku ukiweka CV nzima kuwa kurasa moja au mbili za A4.",
+    "Sehemu ya vyeti iko kati ya elimu na ujuzi ili hali ya sifa za sehemu (sehemu za CPA, karatasi za ACCA) ionekane bila kutawala ukurasa. Ujuzi huchapishwa kama orodha fupi ya maandishi halisi — majina ya programu, aina za kodi, viwango vya ripoti — jambo linaloweka ulinganishaji wa maneno muhimu kuwa wa kweli kwa programu za ATS na wasomaji.",
+    "Kidokezo kuhusu uaminifu: orodha fupi za uhasibu huthibitisha sifa na hali ya mitihani, hivyo kiolezo hutenganisha madai na ushahidi. Orodhesha ulinganishaji uliokamilisha kweli, marejesho uliyowasilisha kweli na mifumo unayoweza kuonyesha katika jaribio. Nidhamu hiyo husomeka kama utaalamu, na inakulinda kwenye mahojiano."
+  ],
+  "countryNote": [
+    "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+    "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+  ],
+  "suits": [
+    "Wahasibu, wakaguzi na maafisa fedha katika makampuni au taasisi",
+    "Watahiniwa wa CPA/ACCA wenye sifa za sehemu wanaoonyesha maendeleo ya mitihani",
+    "Wawekaji vitabu wanaopanda hadi nafasi kamili za uhasibu"
+  ],
+  "tips": [
+    "Taja mifumo unayoitumia kweli: QuickBooks, Sage, SAP, Excel — kama tangazo linavyoiandika.",
+    "Weka namba: thamani ya bajeti zilizolinganishwa, idadi ya matawi, ukubwa wa sampuli za ukaguzi.",
+    "Onyesha maendeleo ya mitihani kwa uaminifu (“CPA Sehemu ya II imekamilika”) badala ya kudokeza sifa kamili.",
+    "Weka aina za kodi wazi (VAT, PAYE, kodi ya kampuni) — ni maneno muhimu ya kawaida ya uchujaji.",
+    "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+  ],
+  "mistakes": [
+    "Kuandika “nina ujuzi wa namba” badala ya programu na viwango vilivyotajwa.",
+    "Kuzika vyeti chini ya wadhamini ambapo orodha fupi hazifiki.",
+    "Kugeuza mafanikio kuwa ukungu (“nilisimamia bajeti”) badala ya tarakimu."
+  ],
+  "atsNotes": "Inafaa ATS: safu wima moja, maandishi halisi, vichwa vya kawaida. Weka majina ya programu kama maandishi safi, si nembo.",
+  "roles": [
+    "Mhasibu",
+    "Mkaguzi",
+    "Afisa fedha",
+    "Mweka vitabu",
+    "Msaidizi wa kodi"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha Mhasibu",
+    "description": "Tengeneza CV ya uhasibu inayoongozwa na uzoefu na vyeti, kisha uipakue kama PDF.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa mhasibu."
+      },
+      {
+        "name": "Weka namba kwenye uzoefu",
+        "text": "Ongeza bajeti zilizolinganishwa, marejesho yaliyowasilishwa na ukaguzi uliosaidiwa kwa tarakimu."
+      },
+      {
+        "name": "Onyesha maendeleo ya mitihani",
+        "text": "Orodhesha sehemu za CPA/ACCA zilizokamilika kwa uaminifu kwenye sehemu ya vyeti."
+      },
+      {
+        "name": "Pakua",
+        "text": "Kagua maneno muhimu ya programu dhidi ya tangazo, kisha pakua PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

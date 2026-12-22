@@ -1,0 +1,71 @@
+{
+  "name": "Onyx Minimal",
+  "title": "Modèle de CV Onyx Minimal — International",
+  "description": "Un CV moderne et minimaliste en une colonne, typographie épurée et filets fins — un design discret qui met vos résultats en avant. Téléchargement PDF gratuit pour les candidatures : International.",
+  "intro": "Un CV moderne et minimaliste en une colonne, à la typographie épurée — un design discret qui garde le focus sur vos résultats.",
+  "overview": [
+    "Onyx Minimal réduit le CV à l’essentiel : votre nom dans un titre léger, un filet fin et des sections clairement séparées. Il s’inspire de la mise en page Onyx du projet open source Reactive Resume (licence MIT), reconstruite ici en HTML et CSS originaux pour un rendu identique dans l’aperçu du navigateur et dans le PDF téléchargé.",
+    "Comme il reste en une colonne avec du texte réel et une seule famille de police, Onyx est aussi sûr pour les systèmes ATS. L’espacement généreux rend deux pages calmes plutôt que chargées, ce qui convient aux professionnels de cinq à quinze ans d’expérience qui ont besoin de place pour les résultats, pas pour la décoration. Choisissez une couleur d’accent sombre pour un peu de personnalité sans casser la compatibilité ATS."
+  ],
+  "countryNote": [
+    "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+    "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+  ],
+  "suits": [
+    "Les professionnels expérimentés qui veulent un look moderne et sobre",
+    "Les candidatures où le goût du design compte mais où l’ATS reste important",
+    "Les consultants, managers et spécialistes au parcours stable"
+  ],
+  "tips": [
+    "Laissez le blanc travailler — ne remplissez pas chaque ligne juste pour atteindre deux pages.",
+    "Gardez le profil à trois phrases ; la mise en page aérée alourdit les longs paragraphes.",
+    "Choisissez la police selon le secteur : serif pour le droit et l’académique, sans pour le reste.",
+    "Vérifiez l’aperçu en bas de la première page ; ajustez si un titre se retrouve seul.",
+    "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+  ],
+  "mistakes": [
+    "Choisir une couleur d’accent vive qui s’imprime mal en niveaux de gris.",
+    "Ajouter une photo — Onyx est conçu sans, et beaucoup de marchés la déconseillent.",
+    "Entasser dix ans de tâches juniors au lieu de garder les postes les plus pertinents."
+  ],
+  "atsNotes": "Compatible ATS malgré son look moderne : une colonne, texte sélectionnable, titres standards. N’ajoutez ni images ni icônes hors du créateur.",
+  "roles": [
+    "Professionnel",
+    "Management",
+    "Conseil",
+    "Général"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle Onyx Minimal",
+    "description": "Créez un CV moderne et épuré en quatre étapes et téléchargez-le en PDF.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple Onyx dans le créateur."
+      },
+      {
+        "name": "Rédigez votre parcours",
+        "text": "Remplacez l’exemple par vos informations, avec un profil de trois phrases."
+      },
+      {
+        "name": "Réglez le style",
+        "text": "Choisissez une couleur d’accent sombre et une police adaptée à votre secteur."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Vérifiez la pagination dans l’aperçu, puis téléchargez le PDF prêt à imprimer."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

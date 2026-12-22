@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "ng",
+  "locale": "en",
+  "title": "Nigeria Reference Letter Generator (Employer, Teacher, Character & Scholarship, Free PDF)",
+  "seoDescription": "Write a Nigerian reference or testimonial letter in English — employer confirmation, NYSC and school testimonials, character and bursary references, free PDF.",
+  "intro": [
+    "In Nigeria, a reference letter is treated as a formal document by federal and state ministries, CBN-regulated banks, universities and verification agents. The expected format is recognisable at a glance: the referee's letterhead and P.M.B. or street address, the date, an 'ATTENTION:' or 'To:' block naming the recipient, an all-caps subject with the candidate's full name, specific paragraphs on role and conduct, and the referee's signature, designation and reachable phone number.",
+    "This tool drafts four Nigerian letter types in clear, formal English: employer confirmation of service (often requested alongside NYSC discharge documents), school or university testimonials, character references from a pastor, imam, chief or recognised community leader, and academic recommendations for NELFUND, PTDF, state bursaries and postgraduate admissions. Candidate name, role, organisation, duration, achievement and referee contacts are filled automatically.",
+    "Edit every sentence in the preview, choose a classic, modern or plain letterhead, and download a print-ready PDF with real, selectable text for free — suitable for Jobstreet, ministry portals or hand delivery. DOCX (Word) export is Premium. Nigerian verifiers frequently call or visit the referee's office, so the signatory must personally review and sign the final letter and confirm that they can be reached at the number printed on it."
+  ],
+  "authorities": ["Former employers & HR departments", "Schools, colleges & universities", "Chiefs, churches & mosques", "NELFUND, PTDF & state bursary boards"],
+  "addressing": {
+    "salutationLabel": "ATTENTION:",
+    "salutationLabels": ["The", "TO:"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Dear Sir/Madam,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Mrs. Folake A. Adeyemi",
+    "refereeTitle": "Human Resources Manager",
+    "refereeOrg": "Lagos Chamber Manufacturing Ltd",
+    "address": "P.M.B. 2108, Ikeja, Lagos",
+    "contact": "0802 345 6789 · f.adeyemi@example.com.ng",
+    "date": "",
+    "recipient": "The Registrar",
+    "recipientAddress": "Federal Ministry of Education\nP.M.B. 10967, Abuja",
+    "greetingName": "The Registrar",
+    "candidateName": "Tunde O. Balogun",
+    "role": "Accounts Officer",
+    "company": "Lagos Chamber Manufacturing Ltd",
+    "relationship": "as his line manager",
+    "duration": "four years (2022–2026)",
+    "achievement": "automated the monthly reconciliation and cleared a six-month backlog in the first quarter"
+  },
+  "ui": {
+    "headings": {
+      "type": "Choose the reference letter type",
+      "sender": "Referee details (person writing the letter)",
+      "recipient": "Recipient details",
+      "candidate": "Candidate details",
+      "preview": "Reference letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Referee's full name",
+      "refereeTitle": "Referee's designation/title",
+      "refereeOrg": "Referee's organisation",
+      "address": "P.M.B. or street address",
+      "contact": "Phone number and email",
+      "date": "Date",
+      "recipient": "To (recipient designation)",
+      "recipientAddress": "Ministry, school or company address",
+      "greetingName": "Recipient name or title (optional)",
+      "candidateName": "Candidate's full name",
+      "role": "Role held by the candidate",
+      "company": "Where they worked or studied",
+      "relationship": "How the referee knows the candidate",
+      "duration": "Length of service or acquaintance",
+      "achievement": "One specific, verifiable achievement"
+    },
+    "help": {
+      "editNote": "Edit the letter directly — your wording stays.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Name the institution giving or receiving this reference."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is Premium",
+      "upgradeBody": "PDF export is free for everyone. Premium adds watermark-free Word (DOCX) files.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Institution (centred)",
+      "modern": "Modern",
+      "minimal": "Plain ATS"
+    },
+    "links": {
+      "templates": "Nigeria CV templates",
+      "checker": "CV checker",
+      "jobs": "Nigeria job listings",
+      "siblingTool": "Application letter tool"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Employer confirmation of service",
+      "subjectLines": [
+        "CONFIRMATION OF SERVICE – {{candidateName}}",
+        "LETTER OF REFERENCE: {{candidateName}}, {{role}}, {{company}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}} of {{refereeOrg}}, confirm that {{candidateName}} was in our employment for {{duration}} holding the position of {{role}}.",
+        "This letter is written in support of {{candidateName}}, whom I supervised {{relationship}} for {{duration}} at {{company}}."
+      ],
+      "bodyParagraphs": [
+        "During the period, {{candidateName}} carried out assigned duties diligently, kept faith with reporting lines and worked cooperatively with colleagues, auditors and clients across the organisation.",
+        "A highlight of the tenure is that {{candidateName}} {{achievement}}. The candidate handled pressure calmly, protected confidential records and needed little follow-up from management.",
+        "I recommend {{candidateName}} for any appointment requiring integrity and sound judgment. The employer may verify these facts through {{contact}}; I remain available to answer specific enquiries."
+      ],
+      "closings": [
+        "This confirmation is issued at the candidate's request and remains open to verification.",
+        "Please accept the assurance of my highest regards."
+      ],
+      "tips": [
+        "State the exact designation, dates and last salary grade if requested — ministry and bank screeners in Nigeria check all three.",
+        "Print on the company's letterhead and add the official stamp; if the firm has since closed, the signatory should state their former role clearly.",
+        "Give a phone number that will be answered; verification officers often call the HR line rather than send an email."
+      ]
+    },
+    "teacher": {
+      "label": "School / university testimonial",
+      "subjectLines": [
+        "TESTIMONIAL OF GOOD CONDUCT – {{candidateName}}",
+        "LETTER OF RECOMMENDATION: {{candidateName}}"
+      ],
+      "openings": [
+        "As {{refereeTitle}} of {{refereeOrg}}, I write to testify to the character and academic record of {{candidateName}}, who was with us for {{duration}}.",
+        "I taught and supervised {{candidateName}} for {{duration}} {{relationship}}, and can attest to disciplined conduct and steady application to study."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} was respectful to staff and peers, punctual and consistently serious about coursework, showing particular strength in {{role}}.",
+        "Beyond the classroom, {{candidateName}} {{achievement}}, taking initiative without being prompted and working well with other students.",
+        "I recommend {{candidateName}} without reservation for admission, NYSC placement, teaching practice or employment. Further enquiries may be directed to {{contact}}."
+      ],
+      "closings": [
+        "I issue this testimonial in good faith at the request of the candidate.",
+        "Please accept my respectful regards."
+      ],
+      "tips": [
+        "Principals, deans or heads of department should sign and stamp; unstamped testimonials are treated cautiously by many Nigerian institutions.",
+        "Include the institution's official phone line or P.M.B. address in addition to a mobile number.",
+        "For teaching or NYSC applications, name the subject or area of strength alongside conduct."
+      ]
+    },
+    "character": {
+      "label": "Character reference (community or faith leader)",
+      "subjectLines": [
+        "CHARACTER REFERENCE – {{candidateName}}",
+        "ATTESTATION OF GOOD CHARACTER: {{candidateName}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}} at {{refereeOrg}}, have known {{candidateName}} for {{duration}} and write this attestation for {{company}}.",
+        "In my capacity within {{refereeOrg}}, I have observed the conduct of {{candidateName}} over {{duration}} and vouch for honesty and upright behaviour."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} is truthful, courteous and dependable in the community; I have no knowledge of dishonesty, criminal conduct or breach of trust.",
+        "Through {{achievement}}, the candidate showed responsibility toward neighbours and a willingness to settle disagreements peaceably and fairly.",
+        "I recommend {{candidateName}} for employment, admission, professional registration or licensing, and confirm that enquiries can reach me at {{contact}}."
+      ],
+      "closings": [
+        "Given under my hand and official designation, with respectful regards.",
+        "I am available should the recipient wish to verify this attestation."
+      ],
+      "tips": [
+        "Use an unrelated referee — a pastor, imam, traditional or community leader, or senior professional. Family references carry little weight in Nigeria.",
+        "Include the referee's official title, address and phone number; some visa and banking files also ask for the candidate's ID details.",
+        "Character references are often requested for security clearance, directorship and KYC files — keep a signed copy on record."
+      ]
+    },
+    "scholarship": {
+      "label": "Scholarship / academic recommendation",
+      "subjectLines": [
+        "LETTER OF RECOMMENDATION – {{candidateName}}",
+        "ACADEMIC REFERENCE: {{candidateName}} FOR {{company}}"
+      ],
+      "openings": [
+        "I confirm that {{candidateName}} studied under my supervision for {{duration}} as {{role}}, and recommend the candidate for the {{company}} scholarship.",
+        "As {{refereeTitle}} at {{refereeOrg}}, I know {{candidateName}} {{relationship}} and can testify to strong academic ability and motivation."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} analyses problems methodically, expresses ideas clearly in writing and sustains effort even when resources are scarce — qualities needed to succeed at postgraduate level.",
+        "The candidate {{achievement}}, completing the work with minimal supervision and a clear sense of purpose.",
+        "I support this application without reservation. With funding, {{candidateName}} is well placed to finish the programme on schedule and contribute to the field on return."
+      ],
+      "closings": [
+        "I am glad to provide further detail through {{contact}}.",
+        "Kindly consider this recommendation alongside the candidate's application."
+      ],
+      "tips": [
+        "Name the exact award — NELFUND, PTDF, NNPC, a state bursary or a university fellowship — and the intake year in the subject line.",
+        "Use an institutional email and official title; bursary boards routinely call the referee to confirm the letter.",
+        "Address both academic merit and financial need where the scheme asks for both, and tie the study plan to national or community benefit."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "What does a Nigerian reference letter usually contain?",
+      "a": "The referee's letterhead and address, the date, an 'ATTENTION:' or 'To:' line, a subject with the candidate's full name, paragraphs stating the role, exact period, specific achievements and conduct, then the referee's signature, designation, stamp and phone number. Keep it to one page."
+    },
+    {
+      "q": "Who is allowed to sign a reference letter?",
+      "a": "A former supervisor, principal, lecturer, pastor, imam or community leader who genuinely knows the candidate. You may draft the text with this tool, but the referee must review, edit, sign and stamp it — never sign on their behalf."
+    },
+    {
+      "q": "Do Nigerian employers verify references?",
+      "a": "Yes. Ministries, banks, NYSC-related employers and security agencies often telephone the named referee or visit the office. Always obtain the referee's consent and double-check the phone number before submitting."
+    },
+    {
+      "q": "Is a stamp required on the letter?",
+      "a": "Strongly expected on employer confirmations, school testimonials and character attestations. Where no stamp is available, the letter should at least be on official letterhead with verifiable office contact details."
+    },
+    {
+      "q": "Can I download the letter for an online application?",
+      "a": "Yes — 'Download PDF (free)' produces a real-text A4 PDF suitable for upload or printing for signature. An editable, watermark-free Word (DOCX) version is available with Premium."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "tz",
+  "name": "Tanzania",
+  "letterNotes": [
+    "Public-sector letters open with a subject line starting 'YAH:' (Kiswahili) and quote the exact post title and advert reference.",
+    "Address the letter to 'Ndugu Afisa Utumishi' or to the named panel chair when the advert gives one; close with 'Wako mtiifu,' followed by your full name.",
+    "Use DD/MM/YYYY dates and list the postal address and mobile number at the top of the letter.",
+    "Attach certified copies of certificates; most applicants upload them as one PDF through the portal."
+  ],
+  "cvNotes": [
+    "Many public-sector forms ask for a passport-size photo, date of birth, marital status and referees. Check the advert and fill those fields when asked.",
+    "Put your NIDA or passport number on the form if the portal requests it; do not guess identity numbers.",
+    "Keep the CV to two or three A4 pages and order it by most recent experience first.",
+    "Referees should include full name, position, organisation, phone number and email."
+  ],
+  "portal": {
+    "name": "Ajira Portal",
+    "urlHint": "Search for the official Ajira Portal, run by the Public Service Recruitment Secretariat.",
+    "uploadNote": "Upload limits are a guideline of about 2 MB per file. Compress scanned certificates before uploading."
+  },
+  "authorities": [
+    "Public Service Recruitment Secretariat (Ajira Portal)",
+    "Teachers Service Department (TSD)",
+    "Public Service Commission"
+  ],
+  "phrases": {
+    "en": [
+      "CV format Tanzania",
+      "CV sample Tanzania",
+      "application letter Tanzania",
+      "Ajira CV upload",
+      "passport photo size Tanzania"
+    ],
+    "sw": [
+      "barua ya maombi ya kazi",
+      "barua ya maombi ya kazi Ajira",
+      "barua ya uthibitisho wa kazi",
+      "mfano wa wasifu wa kazi",
+      "jinsi ya kuandika wasifu",
+      "maswali ya mahojiano kazi"
+    ]
+  }
+}

@@ -1,0 +1,955 @@
+{
+  "slug": "it",
+  "localized": {
+    "intl": {
+      "en": {
+        "name": "IT & Software",
+        "title": "IT & Software CV Template — International",
+        "description": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read alike. Free PDF download for International applications.",
+        "intro": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read the same way.",
+        "overview": [
+          "The IT template moves Key Skills directly under the summary, ahead of experience. Technical shortlists often start with a stack check, so putting Windows/Linux, TCP/IP, HTML/CSS/JavaScript and ticketing systems up front answers the first question immediately. Everything stays as real text — no skill bars, logos or rating graphics that parsers cannot read and recruiters cannot trust.",
+          "Experience bullets are written in the language of IT work: tickets resolved per week, onboarding time cut, backups automated, forms and payment pages fixed. Education and certifications (CompTIA, vendor courses) follow, and the whole document remains single-column and ATS-safe. Use the website field for a portfolio or GitHub link only if it is current and professional."
+        ],
+        "countryNote": [
+          "For international applications, default to an ATS-safe document: one column, standard English headings, no photo, date of birth or marital status. A4 suits most of the world; switch to US Letter for the United States and Canada. Keep dates consistent and the file name professional.",
+          "Multinational portals parse your PDF into fields before a human sees it, so avoid tables, graphics and creative headings. Tailor the summary and skills to each advert, and keep a master CV from which you cut a focused two-page version per application."
+        ],
+        "suits": [
+          "IT support, helpdesk and systems administrators",
+          "Junior developers and web maintainers",
+          "Technicians documenting certifications and practical fixes"
+        ],
+        "tips": [
+          "List technologies exactly as the advert spells them; “React” and “ReactJS” can match differently.",
+          "Quantify support work: tickets per week, users supported, uptime or time saved.",
+          "Link a portfolio only if it is live and relevant; a dead link hurts more than no link.",
+          "Keep certifications with dates — expired vendor certs should be labelled or removed.",
+          "Match the paper size and spelling conventions to the destination country before downloading."
+        ],
+        "mistakes": [
+          "Skill bars and star ratings that say nothing measurable and break ATS parsing.",
+          "A generic objective statement instead of a summary naming your actual stack.",
+          "Listing every language you touched once instead of the ones you can defend in an interview."
+        ],
+        "atsNotes": "ATS-friendly: skills print as a plain single list, one column, standard headings. Avoid icons and graphics.",
+        "roles": [
+          "IT support",
+          "Helpdesk",
+          "Web developer",
+          "Systems administrator",
+          "Network technician"
+        ],
+        "howTo": {
+          "name": "How to use the IT & Software template",
+          "description": "Build a skills-first IT CV with plain-text keywords and download it as PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the IT sample."
+            },
+            {
+              "name": "List your stack",
+              "text": "Enter technologies exactly as the advert spells them in the skills tab."
+            },
+            {
+              "name": "Quantify support",
+              "text": "Add tickets per week, users supported and time saved to experience bullets."
+            },
+            {
+              "name": "Download",
+              "text": "Check any portfolio link is live, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "TEHAMA na Programu",
+        "title": "Kiolezo cha CV — TEHAMA na Programu (Kimataifa)",
+        "description": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu. Pakua PDF bure kwa maombi ya Kimataifa.",
+        "intro": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu.",
+        "overview": [
+          "Kiolezo cha TEHAMA huhamisha Ujuzi Muhimu moja kwa moja chini ya muhtasari, kabla ya uzoefu. Orodha fupi za kiufundi mara nyingi huanza na ukaguzi wa teknolojia, hivyo kuweka Windows/Linux, TCP/IP, HTML/CSS/JavaScript na mifumo ya tiketi mbele hujibu swali la kwanza mara moja. Kila kitu kinabaki maandishi halisi — hakuna baa za ujuzi, nembo au picha za ukadiriaji ambazo programu haziwezi kusoma na waajiri hawawezi kuamini.",
+          "Mistari ya uzoefu imeandikwa kwa lugha ya kazi ya TEHAMA: tiketi zilizotatuliwa kwa wiki, muda wa kuanzisha wafanyakazi uliopunguzwa, nakala rudufu za kiotomatiki, fomu na kurasa za malipo zilizorekebishwa. Elimu na vyeti (CompTIA, kozi za wauzaji) hufuata, na hati nzima inabaki safu wima moja na salama kwa ATS. Tumia sehemu ya tovuti kwa kiungo cha kazi zako au GitHub tu kama ni cha sasa na cha kitaaluma."
+        ],
+        "countryNote": [
+          "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+          "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+        ],
+        "suits": [
+          "Msaada wa TEHAMA, helpdesk na wasimamizi wa mifumo",
+          "Wasanidi programu wadogo na watunzaji wa wavuti",
+          "Mafundi wanaorekodi vyeti na marekebisho ya vitendo"
+        ],
+        "tips": [
+          "Orodhesha teknolojia kama tangazo linavyoziandika; “React” na “ReactJS” vinaweza kulingana tofauti.",
+          "Weka namba za kazi ya msaada: tiketi kwa wiki, watumiaji waliosaidiwa, muda uliookolewa.",
+          "Weka kiungo cha kazi zako tu kama ni hai na kinahusika; kiungo kilichokufa kinadhuru zaidi ya kutokuwa nacho.",
+          "Weka vyeti na tarehe — vyeti vya wauzaji vilivyoisha muda viwekewe alama au kuondolewa.",
+          "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+        ],
+        "mistakes": [
+          "Baa za ujuzi na ukadiriaji wa nyota ambavyo havisemi chochote kinachopimika na kuvunja uchanganuzi wa ATS.",
+          "Taarifa ya lengo ya jumla badala ya muhtasari unaotaja teknolojia zako halisi.",
+          "Kuorodhesha kila lugha uliyoigusa mara moja badala ya zile unazoweza kuzitetea kwenye mahojiano."
+        ],
+        "atsNotes": "Inafaa ATS: ujuzi huchapishwa kama orodha moja safi, safu wima moja, vichwa vya kawaida. Epuka aikoni na picha za mapambo.",
+        "roles": [
+          "Msaada wa TEHAMA",
+          "Helpdesk",
+          "Msanidi wavuti",
+          "Msimamizi wa mifumo",
+          "Fundi wa mitandao"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha TEHAMA na Programu",
+          "description": "Tengeneza CV ya TEHAMA inayoanza na ujuzi na maneno muhimu ya maandishi safi, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa TEHAMA."
+            },
+            {
+              "name": "Orodhesha teknolojia zako",
+              "text": "Weka teknolojia kama tangazo linavyoziandika kwenye tabo ya ujuzi."
+            },
+            {
+              "name": "Weka namba za msaada",
+              "text": "Ongeza tiketi kwa wiki, watumiaji waliosaidiwa na muda uliookolewa kwenye mistari ya uzoefu."
+            },
+            {
+              "name": "Pakua",
+              "text": "Hakikisha kiungo chochote cha kazi zako ni hai, kisha pakua PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      },
+      "fr": {
+        "name": "Informatique",
+        "title": "Modèle de CV Informatique — International",
+        "description": "Un CV informatique axé sur les compétences pour le support, les réseaux et le développement — mots-clés en texte brut lisibles par ATS et humains. Téléchargement PDF gratuit pour les candidatures : International.",
+        "intro": "Un CV informatique axé sur les compétences pour le support, les réseaux et le développement — des mots-clés en texte brut lus de la même façon par les ATS et les humains.",
+        "overview": [
+          "Le modèle Informatique place les Compétences clés juste sous le profil, avant l’expérience. Les présélections techniques commencent souvent par une vérification de la stack : mettre Windows/Linux, TCP/IP, HTML/CSS/JavaScript et les systèmes de tickets en tête répond immédiatement à la première question. Tout reste en texte réel — pas de barres de compétences, logos ou graphiques de notation que les logiciels ne lisent pas et que les recruteurs ne peuvent pas vérifier.",
+          "Les lignes d’expérience sont écrites dans la langue du travail IT : tickets résolus par semaine, temps d’intégration réduit, sauvegardes automatisées, formulaires et pages de paiement corrigés. La formation et les certifications (CompTIA, cours éditeurs) suivent, et tout le document reste en une colonne, compatible ATS. N’utilisez le champ site web pour un portfolio ou GitHub que s’il est à jour et professionnel."
+        ],
+        "countryNote": [
+          "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+          "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+        ],
+        "suits": [
+          "Le support IT, le helpdesk et l’administration systèmes",
+          "Les développeurs juniors et mainteneurs de sites web",
+          "Les techniciens documentant certifications et correctifs concrets"
+        ],
+        "tips": [
+          "Listez les technologies exactement comme l’annonce les orthographie ; « React » et « ReactJS » peuvent matcher différemment.",
+          "Chiffrez le support : tickets par semaine, utilisateurs assistés, temps gagné.",
+          "Ne liez un portfolio que s’il est en ligne et pertinent ; un lien mort nuit plus que pas de lien.",
+          "Gardez les certifications avec dates — les certs éditeurs expirées doivent être signalées ou retirées.",
+          "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+        ],
+        "mistakes": [
+          "Barres de compétences et étoiles qui ne disent rien de mesurable et cassent l’analyse ATS.",
+          "Un objectif générique au lieu d’un profil nommant votre vraie stack.",
+          "Lister chaque langage touché une fois au lieu de ceux que vous pouvez défendre en entretien."
+        ],
+        "atsNotes": "Compatible ATS : compétences en liste simple, une colonne, titres standards. Évitez icônes et graphismes.",
+        "roles": [
+          "Support IT",
+          "Helpdesk",
+          "Développeur web",
+          "Administrateur systèmes",
+          "Technicien réseau"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle Informatique",
+          "description": "Créez un CV IT axé sur les compétences avec mots-clés en texte brut, puis téléchargez-le.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple IT."
+            },
+            {
+              "name": "Listez votre stack",
+              "text": "Saisissez les technologies telles qu’orthographiées dans l’annonce, onglet compétences."
+            },
+            {
+              "name": "Chiffrez le support",
+              "text": "Ajoutez tickets par semaine, utilisateurs assistés et temps gagné aux lignes d’expérience."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Vérifiez que tout lien portfolio est actif, puis téléchargez le PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "ke": {
+      "en": {
+        "name": "IT & Software",
+        "title": "IT & Software CV Template — Kenya",
+        "description": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read alike. Free PDF download for Kenya applications.",
+        "intro": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read the same way.",
+        "overview": [
+          "The IT template moves Key Skills directly under the summary, ahead of experience. Technical shortlists often start with a stack check, so putting Windows/Linux, TCP/IP, HTML/CSS/JavaScript and ticketing systems up front answers the first question immediately. Everything stays as real text — no skill bars, logos or rating graphics that parsers cannot read and recruiters cannot trust.",
+          "Experience bullets are written in the language of IT work: tickets resolved per week, onboarding time cut, backups automated, forms and payment pages fixed. Education and certifications (CompTIA, vendor courses) follow, and the whole document remains single-column and ATS-safe. Use the website field for a portfolio or GitHub link only if it is current and professional."
+        ],
+        "countryNote": [
+          "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+          "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+        ],
+        "suits": [
+          "IT support, helpdesk and systems administrators",
+          "Junior developers and web maintainers",
+          "Technicians documenting certifications and practical fixes"
+        ],
+        "tips": [
+          "List technologies exactly as the advert spells them; “React” and “ReactJS” can match differently.",
+          "Quantify support work: tickets per week, users supported, uptime or time saved.",
+          "Link a portfolio only if it is live and relevant; a dead link hurts more than no link.",
+          "Keep certifications with dates — expired vendor certs should be labelled or removed.",
+          "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+        ],
+        "mistakes": [
+          "Skill bars and star ratings that say nothing measurable and break ATS parsing.",
+          "A generic objective statement instead of a summary naming your actual stack.",
+          "Listing every language you touched once instead of the ones you can defend in an interview."
+        ],
+        "atsNotes": "ATS-friendly: skills print as a plain single list, one column, standard headings. Avoid icons and graphics.",
+        "roles": [
+          "IT support",
+          "Helpdesk",
+          "Web developer",
+          "Systems administrator",
+          "Network technician"
+        ],
+        "howTo": {
+          "name": "How to use the IT & Software template",
+          "description": "Build a skills-first IT CV with plain-text keywords and download it as PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the IT sample."
+            },
+            {
+              "name": "List your stack",
+              "text": "Enter technologies exactly as the advert spells them in the skills tab."
+            },
+            {
+              "name": "Quantify support",
+              "text": "Add tickets per week, users supported and time saved to experience bullets."
+            },
+            {
+              "name": "Download",
+              "text": "Check any portfolio link is live, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "TEHAMA na Programu",
+        "title": "Kiolezo cha CV — TEHAMA na Programu (Kenya)",
+        "description": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu. Pakua PDF bure kwa maombi ya Kenya.",
+        "intro": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu.",
+        "overview": [
+          "Kiolezo cha TEHAMA huhamisha Ujuzi Muhimu moja kwa moja chini ya muhtasari, kabla ya uzoefu. Orodha fupi za kiufundi mara nyingi huanza na ukaguzi wa teknolojia, hivyo kuweka Windows/Linux, TCP/IP, HTML/CSS/JavaScript na mifumo ya tiketi mbele hujibu swali la kwanza mara moja. Kila kitu kinabaki maandishi halisi — hakuna baa za ujuzi, nembo au picha za ukadiriaji ambazo programu haziwezi kusoma na waajiri hawawezi kuamini.",
+          "Mistari ya uzoefu imeandikwa kwa lugha ya kazi ya TEHAMA: tiketi zilizotatuliwa kwa wiki, muda wa kuanzisha wafanyakazi uliopunguzwa, nakala rudufu za kiotomatiki, fomu na kurasa za malipo zilizorekebishwa. Elimu na vyeti (CompTIA, kozi za wauzaji) hufuata, na hati nzima inabaki safu wima moja na salama kwa ATS. Tumia sehemu ya tovuti kwa kiungo cha kazi zako au GitHub tu kama ni cha sasa na cha kitaaluma."
+        ],
+        "countryNote": [
+          "Maombi ya Kenya hupitia Tume ya Utumishi wa Umma na, kwa walimu, Tume ya Huduma kwa Walimu (TSC) — taja namba yako ya TSC pale inapohusika. Wadhamini wanatarajiwa (watatu ni kawaida), tarehe hufuata DD/MM/YYYY, na A4 ndiyo karatasi ya kawaida. Picha ni hiari kwa nafasi nyingi za sekta binafsi.",
+          "Soko la sekta binafsi Nairobi linakwenda kasi: waajiri mara nyingi huangalia vyeo, waajiri na tarehe kwanza. Weka CV kuwa kurasa mbili, weka namba kwenye mafanikio, na bebe nakala zilizochapishwa kwenye mahojiano — kamati mara nyingi huomba nakala ngumu hata baada ya upakiaji wa mtandaoni."
+        ],
+        "suits": [
+          "Msaada wa TEHAMA, helpdesk na wasimamizi wa mifumo",
+          "Wasanidi programu wadogo na watunzaji wa wavuti",
+          "Mafundi wanaorekodi vyeti na marekebisho ya vitendo"
+        ],
+        "tips": [
+          "Orodhesha teknolojia kama tangazo linavyoziandika; “React” na “ReactJS” vinaweza kulingana tofauti.",
+          "Weka namba za kazi ya msaada: tiketi kwa wiki, watumiaji waliosaidiwa, muda uliookolewa.",
+          "Weka kiungo cha kazi zako tu kama ni hai na kinahusika; kiungo kilichokufa kinadhuru zaidi ya kutokuwa nacho.",
+          "Weka vyeti na tarehe — vyeti vya wauzaji vilivyoisha muda viwekewe alama au kuondolewa.",
+          "Kwa maombi ya TSC, hakikisha namba ya usajili kwenye CV inafanana kabisa na cheti chako cha TSC."
+        ],
+        "mistakes": [
+          "Baa za ujuzi na ukadiriaji wa nyota ambavyo havisemi chochote kinachopimika na kuvunja uchanganuzi wa ATS.",
+          "Taarifa ya lengo ya jumla badala ya muhtasari unaotaja teknolojia zako halisi.",
+          "Kuorodhesha kila lugha uliyoigusa mara moja badala ya zile unazoweza kuzitetea kwenye mahojiano."
+        ],
+        "atsNotes": "Inafaa ATS: ujuzi huchapishwa kama orodha moja safi, safu wima moja, vichwa vya kawaida. Epuka aikoni na picha za mapambo.",
+        "roles": [
+          "Msaada wa TEHAMA",
+          "Helpdesk",
+          "Msanidi wavuti",
+          "Msimamizi wa mifumo",
+          "Fundi wa mitandao"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha TEHAMA na Programu",
+          "description": "Tengeneza CV ya TEHAMA inayoanza na ujuzi na maneno muhimu ya maandishi safi, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa TEHAMA."
+            },
+            {
+              "name": "Orodhesha teknolojia zako",
+              "text": "Weka teknolojia kama tangazo linavyoziandika kwenye tabo ya ujuzi."
+            },
+            {
+              "name": "Weka namba za msaada",
+              "text": "Ongeza tiketi kwa wiki, watumiaji waliosaidiwa na muda uliookolewa kwenye mistari ya uzoefu."
+            },
+            {
+              "name": "Pakua",
+              "text": "Hakikisha kiungo chochote cha kazi zako ni hai, kisha pakua PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ng": {
+      "en": {
+        "name": "IT & Software",
+        "title": "IT & Software CV Template — Nigeria",
+        "description": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read alike. Free PDF download for Nigeria applications.",
+        "intro": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read the same way.",
+        "overview": [
+          "The IT template moves Key Skills directly under the summary, ahead of experience. Technical shortlists often start with a stack check, so putting Windows/Linux, TCP/IP, HTML/CSS/JavaScript and ticketing systems up front answers the first question immediately. Everything stays as real text — no skill bars, logos or rating graphics that parsers cannot read and recruiters cannot trust.",
+          "Experience bullets are written in the language of IT work: tickets resolved per week, onboarding time cut, backups automated, forms and payment pages fixed. Education and certifications (CompTIA, vendor courses) follow, and the whole document remains single-column and ATS-safe. Use the website field for a portfolio or GitHub link only if it is current and professional."
+        ],
+        "countryNote": [
+          "Nigerian applications commonly include NYSC discharge or exemption details — state your service year and status where relevant. Private-sector employers in Lagos and Abuja generally prefer CVs without photo, date of birth or marital status; A4 and DD/MM/YYYY are standard.",
+          "Recruiters skim for role titles, employers and measurable results, and many portals parse the PDF into fields. Keep one column, standard headings and a professional file name. Referees are usually “available on request” unless the advert asks for them upfront."
+        ],
+        "suits": [
+          "IT support, helpdesk and systems administrators",
+          "Junior developers and web maintainers",
+          "Technicians documenting certifications and practical fixes"
+        ],
+        "tips": [
+          "List technologies exactly as the advert spells them; “React” and “ReactJS” can match differently.",
+          "Quantify support work: tickets per week, users supported, uptime or time saved.",
+          "Link a portfolio only if it is live and relevant; a dead link hurts more than no link.",
+          "Keep certifications with dates — expired vendor certs should be labelled or removed.",
+          "Quote your NYSC status clearly — many graduate schemes filter on it before reading anything else."
+        ],
+        "mistakes": [
+          "Skill bars and star ratings that say nothing measurable and break ATS parsing.",
+          "A generic objective statement instead of a summary naming your actual stack.",
+          "Listing every language you touched once instead of the ones you can defend in an interview."
+        ],
+        "atsNotes": "ATS-friendly: skills print as a plain single list, one column, standard headings. Avoid icons and graphics.",
+        "roles": [
+          "IT support",
+          "Helpdesk",
+          "Web developer",
+          "Systems administrator",
+          "Network technician"
+        ],
+        "howTo": {
+          "name": "How to use the IT & Software template",
+          "description": "Build a skills-first IT CV with plain-text keywords and download it as PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the IT sample."
+            },
+            {
+              "name": "List your stack",
+              "text": "Enter technologies exactly as the advert spells them in the skills tab."
+            },
+            {
+              "name": "Quantify support",
+              "text": "Add tickets per week, users supported and time saved to experience bullets."
+            },
+            {
+              "name": "Download",
+              "text": "Check any portfolio link is live, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    },
+    "rw": {
+      "en": {
+        "name": "IT & Software",
+        "title": "IT & Software CV Template — Rwanda",
+        "description": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read alike. Free PDF download for Rwanda applications.",
+        "intro": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read the same way.",
+        "overview": [
+          "The IT template moves Key Skills directly under the summary, ahead of experience. Technical shortlists often start with a stack check, so putting Windows/Linux, TCP/IP, HTML/CSS/JavaScript and ticketing systems up front answers the first question immediately. Everything stays as real text — no skill bars, logos or rating graphics that parsers cannot read and recruiters cannot trust.",
+          "Experience bullets are written in the language of IT work: tickets resolved per week, onboarding time cut, backups automated, forms and payment pages fixed. Education and certifications (CompTIA, vendor courses) follow, and the whole document remains single-column and ATS-safe. Use the website field for a portfolio or GitHub link only if it is current and professional."
+        ],
+        "countryNote": [
+          "Rwandan public applications go through MIFOTRA and service commissions, and French is often the working language of the file — but many Kigali employers accept English. Match the CV language to the advert, keep A4 and DD/MM/YYYY, and include reachable referees. A photo is frequently requested.",
+          "The NGO and private sectors in Kigali skim quickly: lead with the most relevant role, quantify results and keep to two pages. Check the portal’s stated upload limit before attaching diplomas and certificates to the same PDF."
+        ],
+        "suits": [
+          "IT support, helpdesk and systems administrators",
+          "Junior developers and web maintainers",
+          "Technicians documenting certifications and practical fixes"
+        ],
+        "tips": [
+          "List technologies exactly as the advert spells them; “React” and “ReactJS” can match differently.",
+          "Quantify support work: tickets per week, users supported, uptime or time saved.",
+          "Link a portfolio only if it is live and relevant; a dead link hurts more than no link.",
+          "Keep certifications with dates — expired vendor certs should be labelled or removed.",
+          "For MIFOTRA files, repeat the exact job title and recruitment reference from the advert."
+        ],
+        "mistakes": [
+          "Skill bars and star ratings that say nothing measurable and break ATS parsing.",
+          "A generic objective statement instead of a summary naming your actual stack.",
+          "Listing every language you touched once instead of the ones you can defend in an interview."
+        ],
+        "atsNotes": "ATS-friendly: skills print as a plain single list, one column, standard headings. Avoid icons and graphics.",
+        "roles": [
+          "IT support",
+          "Helpdesk",
+          "Web developer",
+          "Systems administrator",
+          "Network technician"
+        ],
+        "howTo": {
+          "name": "How to use the IT & Software template",
+          "description": "Build a skills-first IT CV with plain-text keywords and download it as PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the IT sample."
+            },
+            {
+              "name": "List your stack",
+              "text": "Enter technologies exactly as the advert spells them in the skills tab."
+            },
+            {
+              "name": "Quantify support",
+              "text": "Add tickets per week, users supported and time saved to experience bullets."
+            },
+            {
+              "name": "Download",
+              "text": "Check any portfolio link is live, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "fr": {
+        "name": "Informatique",
+        "title": "Modèle de CV Informatique — Rwanda",
+        "description": "Un CV informatique axé sur les compétences pour le support, les réseaux et le développement — mots-clés en texte brut lisibles par ATS et humains. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+        "intro": "Un CV informatique axé sur les compétences pour le support, les réseaux et le développement — des mots-clés en texte brut lus de la même façon par les ATS et les humains.",
+        "overview": [
+          "Le modèle Informatique place les Compétences clés juste sous le profil, avant l’expérience. Les présélections techniques commencent souvent par une vérification de la stack : mettre Windows/Linux, TCP/IP, HTML/CSS/JavaScript et les systèmes de tickets en tête répond immédiatement à la première question. Tout reste en texte réel — pas de barres de compétences, logos ou graphiques de notation que les logiciels ne lisent pas et que les recruteurs ne peuvent pas vérifier.",
+          "Les lignes d’expérience sont écrites dans la langue du travail IT : tickets résolus par semaine, temps d’intégration réduit, sauvegardes automatisées, formulaires et pages de paiement corrigés. La formation et les certifications (CompTIA, cours éditeurs) suivent, et tout le document reste en une colonne, compatible ATS. N’utilisez le champ site web pour un portfolio ou GitHub que s’il est à jour et professionnel."
+        ],
+        "countryNote": [
+          "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+          "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+        ],
+        "suits": [
+          "Le support IT, le helpdesk et l’administration systèmes",
+          "Les développeurs juniors et mainteneurs de sites web",
+          "Les techniciens documentant certifications et correctifs concrets"
+        ],
+        "tips": [
+          "Listez les technologies exactement comme l’annonce les orthographie ; « React » et « ReactJS » peuvent matcher différemment.",
+          "Chiffrez le support : tickets par semaine, utilisateurs assistés, temps gagné.",
+          "Ne liez un portfolio que s’il est en ligne et pertinent ; un lien mort nuit plus que pas de lien.",
+          "Gardez les certifications avec dates — les certs éditeurs expirées doivent être signalées ou retirées.",
+          "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+        ],
+        "mistakes": [
+          "Barres de compétences et étoiles qui ne disent rien de mesurable et cassent l’analyse ATS.",
+          "Un objectif générique au lieu d’un profil nommant votre vraie stack.",
+          "Lister chaque langage touché une fois au lieu de ceux que vous pouvez défendre en entretien."
+        ],
+        "atsNotes": "Compatible ATS : compétences en liste simple, une colonne, titres standards. Évitez icônes et graphismes.",
+        "roles": [
+          "Support IT",
+          "Helpdesk",
+          "Développeur web",
+          "Administrateur systèmes",
+          "Technicien réseau"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle Informatique",
+          "description": "Créez un CV IT axé sur les compétences avec mots-clés en texte brut, puis téléchargez-le.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple IT."
+            },
+            {
+              "name": "Listez votre stack",
+              "text": "Saisissez les technologies telles qu’orthographiées dans l’annonce, onglet compétences."
+            },
+            {
+              "name": "Chiffrez le support",
+              "text": "Ajoutez tickets par semaine, utilisateurs assistés et temps gagné aux lignes d’expérience."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Vérifiez que tout lien portfolio est actif, puis téléchargez le PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "tz": {
+      "en": {
+        "name": "IT & Software",
+        "title": "IT & Software CV Template — Tanzania",
+        "description": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read alike. Free PDF download for Tanzania applications.",
+        "intro": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read the same way.",
+        "overview": [
+          "The IT template moves Key Skills directly under the summary, ahead of experience. Technical shortlists often start with a stack check, so putting Windows/Linux, TCP/IP, HTML/CSS/JavaScript and ticketing systems up front answers the first question immediately. Everything stays as real text — no skill bars, logos or rating graphics that parsers cannot read and recruiters cannot trust.",
+          "Experience bullets are written in the language of IT work: tickets resolved per week, onboarding time cut, backups automated, forms and payment pages fixed. Education and certifications (CompTIA, vendor courses) follow, and the whole document remains single-column and ATS-safe. Use the website field for a portfolio or GitHub link only if it is current and professional."
+        ],
+        "countryNote": [
+          "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+          "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+        ],
+        "suits": [
+          "IT support, helpdesk and systems administrators",
+          "Junior developers and web maintainers",
+          "Technicians documenting certifications and practical fixes"
+        ],
+        "tips": [
+          "List technologies exactly as the advert spells them; “React” and “ReactJS” can match differently.",
+          "Quantify support work: tickets per week, users supported, uptime or time saved.",
+          "Link a portfolio only if it is live and relevant; a dead link hurts more than no link.",
+          "Keep certifications with dates — expired vendor certs should be labelled or removed.",
+          "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+        ],
+        "mistakes": [
+          "Skill bars and star ratings that say nothing measurable and break ATS parsing.",
+          "A generic objective statement instead of a summary naming your actual stack.",
+          "Listing every language you touched once instead of the ones you can defend in an interview."
+        ],
+        "atsNotes": "ATS-friendly: skills print as a plain single list, one column, standard headings. Avoid icons and graphics.",
+        "roles": [
+          "IT support",
+          "Helpdesk",
+          "Web developer",
+          "Systems administrator",
+          "Network technician"
+        ],
+        "howTo": {
+          "name": "How to use the IT & Software template",
+          "description": "Build a skills-first IT CV with plain-text keywords and download it as PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the IT sample."
+            },
+            {
+              "name": "List your stack",
+              "text": "Enter technologies exactly as the advert spells them in the skills tab."
+            },
+            {
+              "name": "Quantify support",
+              "text": "Add tickets per week, users supported and time saved to experience bullets."
+            },
+            {
+              "name": "Download",
+              "text": "Check any portfolio link is live, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "TEHAMA na Programu",
+        "title": "Kiolezo cha CV — TEHAMA na Programu (Tanzania)",
+        "description": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu. Pakua PDF bure kwa maombi ya Tanzania.",
+        "intro": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu.",
+        "overview": [
+          "Kiolezo cha TEHAMA huhamisha Ujuzi Muhimu moja kwa moja chini ya muhtasari, kabla ya uzoefu. Orodha fupi za kiufundi mara nyingi huanza na ukaguzi wa teknolojia, hivyo kuweka Windows/Linux, TCP/IP, HTML/CSS/JavaScript na mifumo ya tiketi mbele hujibu swali la kwanza mara moja. Kila kitu kinabaki maandishi halisi — hakuna baa za ujuzi, nembo au picha za ukadiriaji ambazo programu haziwezi kusoma na waajiri hawawezi kuamini.",
+          "Mistari ya uzoefu imeandikwa kwa lugha ya kazi ya TEHAMA: tiketi zilizotatuliwa kwa wiki, muda wa kuanzisha wafanyakazi uliopunguzwa, nakala rudufu za kiotomatiki, fomu na kurasa za malipo zilizorekebishwa. Elimu na vyeti (CompTIA, kozi za wauzaji) hufuata, na hati nzima inabaki safu wima moja na salama kwa ATS. Tumia sehemu ya tovuti kwa kiungo cha kazi zako au GitHub tu kama ni cha sasa na cha kitaaluma."
+        ],
+        "countryNote": [
+          "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+          "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+        ],
+        "suits": [
+          "Msaada wa TEHAMA, helpdesk na wasimamizi wa mifumo",
+          "Wasanidi programu wadogo na watunzaji wa wavuti",
+          "Mafundi wanaorekodi vyeti na marekebisho ya vitendo"
+        ],
+        "tips": [
+          "Orodhesha teknolojia kama tangazo linavyoziandika; “React” na “ReactJS” vinaweza kulingana tofauti.",
+          "Weka namba za kazi ya msaada: tiketi kwa wiki, watumiaji waliosaidiwa, muda uliookolewa.",
+          "Weka kiungo cha kazi zako tu kama ni hai na kinahusika; kiungo kilichokufa kinadhuru zaidi ya kutokuwa nacho.",
+          "Weka vyeti na tarehe — vyeti vya wauzaji vilivyoisha muda viwekewe alama au kuondolewa.",
+          "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+        ],
+        "mistakes": [
+          "Baa za ujuzi na ukadiriaji wa nyota ambavyo havisemi chochote kinachopimika na kuvunja uchanganuzi wa ATS.",
+          "Taarifa ya lengo ya jumla badala ya muhtasari unaotaja teknolojia zako halisi.",
+          "Kuorodhesha kila lugha uliyoigusa mara moja badala ya zile unazoweza kuzitetea kwenye mahojiano."
+        ],
+        "atsNotes": "Inafaa ATS: ujuzi huchapishwa kama orodha moja safi, safu wima moja, vichwa vya kawaida. Epuka aikoni na picha za mapambo.",
+        "roles": [
+          "Msaada wa TEHAMA",
+          "Helpdesk",
+          "Msanidi wavuti",
+          "Msimamizi wa mifumo",
+          "Fundi wa mitandao"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha TEHAMA na Programu",
+          "description": "Tengeneza CV ya TEHAMA inayoanza na ujuzi na maneno muhimu ya maandishi safi, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa TEHAMA."
+            },
+            {
+              "name": "Orodhesha teknolojia zako",
+              "text": "Weka teknolojia kama tangazo linavyoziandika kwenye tabo ya ujuzi."
+            },
+            {
+              "name": "Weka namba za msaada",
+              "text": "Ongeza tiketi kwa wiki, watumiaji waliosaidiwa na muda uliookolewa kwenye mistari ya uzoefu."
+            },
+            {
+              "name": "Pakua",
+              "text": "Hakikisha kiungo chochote cha kazi zako ni hai, kisha pakua PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ug": {
+      "en": {
+        "name": "IT & Software",
+        "title": "IT & Software CV Template — Uganda",
+        "description": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read alike. Free PDF download for Uganda applications.",
+        "intro": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read the same way.",
+        "overview": [
+          "The IT template moves Key Skills directly under the summary, ahead of experience. Technical shortlists often start with a stack check, so putting Windows/Linux, TCP/IP, HTML/CSS/JavaScript and ticketing systems up front answers the first question immediately. Everything stays as real text — no skill bars, logos or rating graphics that parsers cannot read and recruiters cannot trust.",
+          "Experience bullets are written in the language of IT work: tickets resolved per week, onboarding time cut, backups automated, forms and payment pages fixed. Education and certifications (CompTIA, vendor courses) follow, and the whole document remains single-column and ATS-safe. Use the website field for a portfolio or GitHub link only if it is current and professional."
+        ],
+        "countryNote": [
+          "Ugandan public-service applications go through the Public Service Commission and district service boards; referees with reachable phone numbers carry real weight. A4 and DD/MM/YYYY are standard, and a photo is optional unless the advert asks for one.",
+          "Kampala’s NGO and private sectors both skim quickly, so lead with the most relevant role and keep the CV to two pages. Attachments and internships count as experience for graduate schemes — list them with dates and tasks, not as a footnote."
+        ],
+        "suits": [
+          "IT support, helpdesk and systems administrators",
+          "Junior developers and web maintainers",
+          "Technicians documenting certifications and practical fixes"
+        ],
+        "tips": [
+          "List technologies exactly as the advert spells them; “React” and “ReactJS” can match differently.",
+          "Quantify support work: tickets per week, users supported, uptime or time saved.",
+          "Link a portfolio only if it is live and relevant; a dead link hurts more than no link.",
+          "Keep certifications with dates — expired vendor certs should be labelled or removed.",
+          "For PSC forms, mirror the exact job title and reference number from the advert on your CV header."
+        ],
+        "mistakes": [
+          "Skill bars and star ratings that say nothing measurable and break ATS parsing.",
+          "A generic objective statement instead of a summary naming your actual stack.",
+          "Listing every language you touched once instead of the ones you can defend in an interview."
+        ],
+        "atsNotes": "ATS-friendly: skills print as a plain single list, one column, standard headings. Avoid icons and graphics.",
+        "roles": [
+          "IT support",
+          "Helpdesk",
+          "Web developer",
+          "Systems administrator",
+          "Network technician"
+        ],
+        "howTo": {
+          "name": "How to use the IT & Software template",
+          "description": "Build a skills-first IT CV with plain-text keywords and download it as PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the IT sample."
+            },
+            {
+              "name": "List your stack",
+              "text": "Enter technologies exactly as the advert spells them in the skills tab."
+            },
+            {
+              "name": "Quantify support",
+              "text": "Add tickets per week, users supported and time saved to experience bullets."
+            },
+            {
+              "name": "Download",
+              "text": "Check any portfolio link is live, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "TEHAMA na Programu",
+        "title": "Kiolezo cha CV — TEHAMA na Programu (Uganda)",
+        "description": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu. Pakua PDF bure kwa maombi ya Uganda.",
+        "intro": "CV ya TEHAMA inayoanza na ujuzi kwa nafasi za msaada, mitandao na usanidi — maneno muhimu ya maandishi safi yanayosomwa sawa na ATS na watu.",
+        "overview": [
+          "Kiolezo cha TEHAMA huhamisha Ujuzi Muhimu moja kwa moja chini ya muhtasari, kabla ya uzoefu. Orodha fupi za kiufundi mara nyingi huanza na ukaguzi wa teknolojia, hivyo kuweka Windows/Linux, TCP/IP, HTML/CSS/JavaScript na mifumo ya tiketi mbele hujibu swali la kwanza mara moja. Kila kitu kinabaki maandishi halisi — hakuna baa za ujuzi, nembo au picha za ukadiriaji ambazo programu haziwezi kusoma na waajiri hawawezi kuamini.",
+          "Mistari ya uzoefu imeandikwa kwa lugha ya kazi ya TEHAMA: tiketi zilizotatuliwa kwa wiki, muda wa kuanzisha wafanyakazi uliopunguzwa, nakala rudufu za kiotomatiki, fomu na kurasa za malipo zilizorekebishwa. Elimu na vyeti (CompTIA, kozi za wauzaji) hufuata, na hati nzima inabaki safu wima moja na salama kwa ATS. Tumia sehemu ya tovuti kwa kiungo cha kazi zako au GitHub tu kama ni cha sasa na cha kitaaluma."
+        ],
+        "countryNote": [
+          "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+          "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+        ],
+        "suits": [
+          "Msaada wa TEHAMA, helpdesk na wasimamizi wa mifumo",
+          "Wasanidi programu wadogo na watunzaji wa wavuti",
+          "Mafundi wanaorekodi vyeti na marekebisho ya vitendo"
+        ],
+        "tips": [
+          "Orodhesha teknolojia kama tangazo linavyoziandika; “React” na “ReactJS” vinaweza kulingana tofauti.",
+          "Weka namba za kazi ya msaada: tiketi kwa wiki, watumiaji waliosaidiwa, muda uliookolewa.",
+          "Weka kiungo cha kazi zako tu kama ni hai na kinahusika; kiungo kilichokufa kinadhuru zaidi ya kutokuwa nacho.",
+          "Weka vyeti na tarehe — vyeti vya wauzaji vilivyoisha muda viwekewe alama au kuondolewa.",
+          "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+        ],
+        "mistakes": [
+          "Baa za ujuzi na ukadiriaji wa nyota ambavyo havisemi chochote kinachopimika na kuvunja uchanganuzi wa ATS.",
+          "Taarifa ya lengo ya jumla badala ya muhtasari unaotaja teknolojia zako halisi.",
+          "Kuorodhesha kila lugha uliyoigusa mara moja badala ya zile unazoweza kuzitetea kwenye mahojiano."
+        ],
+        "atsNotes": "Inafaa ATS: ujuzi huchapishwa kama orodha moja safi, safu wima moja, vichwa vya kawaida. Epuka aikoni na picha za mapambo.",
+        "roles": [
+          "Msaada wa TEHAMA",
+          "Helpdesk",
+          "Msanidi wavuti",
+          "Msimamizi wa mifumo",
+          "Fundi wa mitandao"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha TEHAMA na Programu",
+          "description": "Tengeneza CV ya TEHAMA inayoanza na ujuzi na maneno muhimu ya maandishi safi, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa TEHAMA."
+            },
+            {
+              "name": "Orodhesha teknolojia zako",
+              "text": "Weka teknolojia kama tangazo linavyoziandika kwenye tabo ya ujuzi."
+            },
+            {
+              "name": "Weka namba za msaada",
+              "text": "Ongeza tiketi kwa wiki, watumiaji waliosaidiwa na muda uliookolewa kwenye mistari ya uzoefu."
+            },
+            {
+              "name": "Pakua",
+              "text": "Hakikisha kiungo chochote cha kazi zako ni hai, kisha pakua PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "za": {
+      "en": {
+        "name": "IT & Software",
+        "title": "IT & Software CV Template — South Africa",
+        "description": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read alike. Free PDF download for South Africa applications.",
+        "intro": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read the same way.",
+        "overview": [
+          "The IT template moves Key Skills directly under the summary, ahead of experience. Technical shortlists often start with a stack check, so putting Windows/Linux, TCP/IP, HTML/CSS/JavaScript and ticketing systems up front answers the first question immediately. Everything stays as real text — no skill bars, logos or rating graphics that parsers cannot read and recruiters cannot trust.",
+          "Experience bullets are written in the language of IT work: tickets resolved per week, onboarding time cut, backups automated, forms and payment pages fixed. Education and certifications (CompTIA, vendor courses) follow, and the whole document remains single-column and ATS-safe. Use the website field for a portfolio or GitHub link only if it is current and professional."
+        ],
+        "countryNote": [
+          "South African practice, shaped by the Employment Equity Act, discourages photos, date of birth, marital status and ID numbers on CVs — leave them out unless explicitly required. A4 is standard; dates may be DD/MM/YYYY or YYYY-MM-DD, but stay consistent. Referees are often listed as “available on request”.",
+          "Recruiters and ATS portals both expect clean, single-column documents with standard headings. Keep to two pages, quantify achievements, and use the paper size the advert implies. For roles targeting North America, switch the builder to US Letter."
+        ],
+        "suits": [
+          "IT support, helpdesk and systems administrators",
+          "Junior developers and web maintainers",
+          "Technicians documenting certifications and practical fixes"
+        ],
+        "tips": [
+          "List technologies exactly as the advert spells them; “React” and “ReactJS” can match differently.",
+          "Quantify support work: tickets per week, users supported, uptime or time saved.",
+          "Link a portfolio only if it is live and relevant; a dead link hurts more than no link.",
+          "Keep certifications with dates — expired vendor certs should be labelled or removed.",
+          "Omit personal details that could enable discrimination — use the space for skills and results instead."
+        ],
+        "mistakes": [
+          "Skill bars and star ratings that say nothing measurable and break ATS parsing.",
+          "A generic objective statement instead of a summary naming your actual stack.",
+          "Listing every language you touched once instead of the ones you can defend in an interview."
+        ],
+        "atsNotes": "ATS-friendly: skills print as a plain single list, one column, standard headings. Avoid icons and graphics.",
+        "roles": [
+          "IT support",
+          "Helpdesk",
+          "Web developer",
+          "Systems administrator",
+          "Network technician"
+        ],
+        "howTo": {
+          "name": "How to use the IT & Software template",
+          "description": "Build a skills-first IT CV with plain-text keywords and download it as PDF.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the IT sample."
+            },
+            {
+              "name": "List your stack",
+              "text": "Enter technologies exactly as the advert spells them in the skills tab."
+            },
+            {
+              "name": "Quantify support",
+              "text": "Add tickets per week, users supported and time saved to experience bullets."
+            },
+            {
+              "name": "Download",
+              "text": "Check any portfolio link is live, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    }
+  }
+}

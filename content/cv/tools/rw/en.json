@@ -1,0 +1,96 @@
+{
+  "locale": "en",
+  "country": "rw",
+  "photo": {
+    "title": "Passport & ID Photo Size for Rwanda — Free Resizer",
+    "description": "Resize a photo to Rwanda's passport and CV standard — 35 × 45 mm, 413 × 531 px at 300 DPI, plain background — and download a portal-ready JPEG. Free, no sign-up, nothing stored.",
+    "heading": "Passport & CV photo resizer for Rwanda",
+    "intro": "Rwandan job adverts and public-service forms usually attach a photo requirement. Upload yours and download a correctly sized 300 DPI JPEG in seconds — no studio visit needed.",
+    "guide": "Rwanda follows the international passport geometry: 35 × 45 mm, face centred and neutral, on a white or light-grey background, taken recently and without tinted glasses or head coverings unless worn for religious reasons. Public-sector and many private applications expect this photo on page one of the CV. A phone camera is enough: sit facing a window for even light, stand about a metre from a blank wall and dress as if for the interview. This tool crops to the exact ratio rather than stretching your face, saves onto a plain background and outputs a 300 DPI JPEG — sharp enough to print, light enough for any job portal. The same file serves national ID, passport and visa dossiers, which share the format.",
+    "howTo": [
+      "Keep the passport 35 × 45 mm preset unless the form states otherwise.",
+      "Drop in a JPG, PNG or WEBP photo up to 10 MB.",
+      "Check the preview — head and shoulders should fill the frame.",
+      "Download the resized 300 DPI JPEG.",
+      "Print it at a cyber or attach it to the online application."
+    ],
+    "faqs": [
+      {
+        "question": "Do Rwandan CVs need a photo?",
+        "answer": "Frequently, yes — especially for public-service and institutional vacancies. When the advert is silent, a recent passport-size photo on the first page is normal and accepted."
+      },
+      {
+        "question": "What is Rwanda's passport photo size?",
+        "answer": "35 × 45 mm — 413 × 531 pixels at 300 DPI — on a plain white or light background. It is the same geometry used for IDs, passports and most dossiers."
+      },
+      {
+        "question": "Is my photo stored on your servers?",
+        "answer": "No. It is processed in memory and returned as a JPEG immediately. There is no account, no storage and no human review."
+      },
+      {
+        "question": "Can I use a photo with a busy background?",
+        "answer": "The tool saves the final image onto a plain background, but it cannot cleanly cut you out of a crowded scene. Shoot against a plain wall for a usable result."
+      }
+    ]
+  },
+  "organizer": {
+    "title": "Merge CV, Cover Letter & Degrees into One PDF — Rwanda",
+    "description": "Combine your Rwandan CV, cover letter and certificates into one PDF, reorder documents and compress scans to fit portal limits (about 2 MB). Everything runs in memory — no documents are stored.",
+    "heading": "Application document organizer for Rwanda",
+    "intro": "MIFOTRA-linked applications and Rwandan institutions expect one compact, well-ordered PDF pack. Merge your CV, letter and degrees before the deadline closes.",
+    "guide": "Build the file in application order: CV first — bilingual French/English if the advert hints at either audience — then the cover letter with the « Objet : Candidature au poste de … » line addressed to the authority named in the advert, then degrees and attestations from highest qualification downwards. Only PDFs and images merge here, so run a Word letter through the free Word to PDF converter before adding it. Turn on compression when certificates are phone scans: images are reduced to about 1400 px wide, still perfectly readable for recruiters, and the merged size is measured against the ~2 MB limit typical of Rwandan portals before you upload. Each run handles up to 15 files and 50 MB, assembled entirely in memory and never kept.",
+    "howTo": [
+      "Upload CV, letter and certificates as PDF, JPG or PNG.",
+      "Reorder with the arrows: CV, letter, then certificates.",
+      "Tick “Compress to fit the portal limit” if you included scans.",
+      "Press “Merge into one PDF” — the download starts automatically.",
+      "Compare the reported size with the portal limit before sending."
+    ],
+    "faqs": [
+      {
+        "question": "Can a Word letter be merged with the pack?",
+        "answer": "Not directly — the organizer takes PDFs and images only. Convert the letter with the free Word to PDF tool first, then merge everything in one pass."
+      },
+      {
+        "question": "What upload limit do Rwandan portals use?",
+        "answer": "Plan for roughly 2 MB per file as a working rule; limits differ by institution. Check the live advert — the organizer shows your final file size beside that guideline."
+      },
+      {
+        "question": "Are my certificates kept on your servers?",
+        "answer": "No. Documents are combined in memory and returned as a single PDF; nothing remains after the download."
+      },
+      {
+        "question": "Do copies of degrees need certification?",
+        "answer": "Public-sector calls often require certified copies. A scan of the certified copy passes the portal stage; bring originals to the verification step."
+      }
+    ]
+  },
+  "cvToPdf": {
+    "title": "CV to PDF — Complete Rwandan Application Pack",
+    "description": "Turn your CV, cover letter, photo and certificates into portal-ready PDFs for Rwanda — MIFOTRA, institutions and private employers — using ZevPdf's free browser tools.",
+    "heading": "CV to PDF and application-ready files",
+    "intro": "Your CV is written — now package it in the PDF formats Rwandan employers and portals accept. Every tool below is free and runs in your browser.",
+    "guide": "The reliable sequence for a Rwandan application: (1) draft or refine the CV in the CV builder and export to PDF on A4, keeping the text selectable for ATS screening; (2) write the cover letter with the « Objet : » line and the authority named in the advert, then export it to PDF; (3) resize your photo to the passport standard when requested; (4) convert certificate scans to PDF with the JPG to PDF tool and merge the whole set with the document organizer; (5) compress until the pack clears the portal limit, commonly around 2 MB. Nothing installs and nothing is stored — processing happens in your browser and in memory. Archive the exact submitted files: interview summons quote the reference number from the advert, and you will be asked about the very documents you sent.",
+    "howTo": [
+      "Create or review your CV, then export it as a PDF.",
+      "Write the cover letter and export it to PDF.",
+      "Resize your photo to the passport standard if the advert asks.",
+      "Convert degree scans to PDF and merge the pack into one file.",
+      "Compress and verify the file size before submitting."
+    ],
+    "faqs": [
+      {
+        "question": "PDF or Word for a CV in Rwanda?",
+        "answer": "PDF unless the advert says otherwise. It locks your layout, renders identically everywhere and is what MIFOTRA-linked portals and institutions accept."
+      },
+      {
+        "question": "What is the quickest free way to get a CV into PDF?",
+        "answer": "Export from ZevPdf's CV builder, run a Word file through the Word to PDF converter, or use Print → Save as PDF. All free, all in the browser."
+      },
+      {
+        "question": "The portal rejected my file — what now?",
+        "answer": "Check size first, then format: compress the merged PDF, drop oversized scans, confirm it is a PDF and not a DOCX, and retry well before the deadline."
+      }
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "country": "intl",
+  "locale": "fr",
+  "title": "Vérificateur de CV international — Analyse gratuite compatible ATS",
+  "seoDescription": "Vérificateur de CV international gratuit : sections compatibles ATS, coordonnées, verbes d’action, dates avec mois en lettres, orthographe, longueur, et alerte photo, date de naissance ou situation familiale. Score 0–100.",
+  "intro": "Ce vérificateur de CV gratuit évalue votre CV selon des règles transparentes conçues pour les candidatures à chez les employeurs internationaux — sans IA, sans compte et sans conservation de fichiers. Il repère les sections attendues par les recruteurs, des coordonnées valides, des dates cohérentes, les longues pauses non expliquées et les fautes d’orthographe courantes avant l’envoi de votre CV via employer or international job board. Pour un CV utilisé chez les employeurs internationaux, les usages sont les suivants : la photo est généralement omise ; la date de naissance est généralement omise ; la situation familiale est généralement omise ; les références sont facultatives. Visez 1 à 2 pages et écrivez les dates sous la forme 22 December 2026 (DD Month YYYY). Les sections habituelles sont les coordonnées, le profil, la formation, l’expérience professionnelle, les compétences et les références. Collez le texte de votre CV ou importez un fichier PDF, DOCX ou TXT jusqu’à 3 Mo. Vous obtiendrez un score de 0 à 100, une liste de points validés, à améliorer et à corriger avec des conseils pratiques, ainsi que des liens pour corriger le CV dans notre générateur ou ajouter une lettre de motivation. Tout est traité en mémoire sur notre serveur et votre document est supprimé immédiatement après la vérification. Les employeurs internationaux et à distance attendent généralement un CV de 1 à 2 pages compatible ATS, avec des dates incluant le mois en lettres, sans photo et avec références disponibles sur demande.",
+  "instructions": "Importez un fichier PDF, DOCX ou TXT (3 Mo max.) ou collez le texte de votre CV, puis cliquez sur « Vérifier mon CV ». Le vérificateur renvoie un score avec les points validés, à améliorer et à corriger, et ne conserve jamais votre document.",
+  "howToSteps": [
+    "Importez un fichier PDF, DOCX ou TXT (3 Mo max.) ou collez le texte de votre CV.",
+    "Lancez la vérification par règles selon les usages du pays sélectionné.",
+    "Lisez le score et examinez chaque point validé, à améliorer ou à corriger.",
+    "Corrigez les problèmes dans le générateur de CV ou ajoutez une lettre de motivation adaptée."
+  ],
+  "checks": {
+    "length": {
+      "label": "Longueur du CV",
+      "pass": "La longueur de votre CV correspond à la plage attendue.",
+      "warn": "Votre CV est peut-être trop court ou trop long pour ce marché.",
+      "fail": "Votre CV est beaucoup trop court ou trop long pour être lu facilement.",
+      "tip": "Restez entre 1 et 2 pages (environ 400 à 900 mots) et mettez en avant l’expérience pertinente."
+    },
+    "contact_email": {
+      "label": "Adresse e-mail",
+      "pass": "Une adresse e-mail valide a été trouvée.",
+      "warn": "Le symbole @ apparaît, mais aucune adresse e-mail complète n’a été trouvée.",
+      "fail": "Aucune adresse e-mail n’a été trouvée.",
+      "tip": "Ajoutez une adresse e-mail professionnelle (ex. prenom.nom@exemple.com) près de votre nom."
+    },
+    "contact_phone": {
+      "label": "Numéro de téléphone",
+      "pass": "Un numéro de téléphone a été trouvé.",
+      "warn": "Le mot téléphone apparaît, mais le format du numéro semble incomplet.",
+      "fail": "Aucun numéro de téléphone n’a été trouvé.",
+      "tip": "Ajoutez un numéro joignable au format international, par exemple +250 788 123 456."
+    },
+    "contact_location": {
+      "label": "Localisation",
+      "pass": "Votre ville ou votre pays apparaît en haut du CV.",
+      "warn": "Aucune localisation claire n’a été trouvée.",
+      "fail": "Aucune localisation claire n’a été trouvée.",
+      "tip": "Ajoutez votre ville et votre pays (par exemple Kigali, Rwanda) dans l’en-tête."
+    },
+    "section_summary": {
+      "label": "Résumé ou profil",
+      "pass": "Une section résumé, profil ou objectif a été trouvée.",
+      "warn": "Aucune section résumé ou profil n’a été trouvée.",
+      "fail": "Aucune section résumé ou profil n’a été trouvée.",
+      "tip": "Ajoutez un profil de 2 à 4 lignes indiquant le poste visé et votre expérience la plus pertinente."
+    },
+    "section_experience": {
+      "label": "Expérience professionnelle",
+      "pass": "Une section d’expérience professionnelle a été trouvée.",
+      "warn": "Aucun titre d’expérience professionnelle n’a été trouvé.",
+      "fail": "Aucun titre d’expérience professionnelle n’a été trouvé.",
+      "tip": "Ajoutez une section Expérience avec le poste, l’employeur, le lieu et les dates pour chaque emploi."
+    },
+    "section_education": {
+      "label": "Formation",
+      "pass": "Une section formation a été trouvée.",
+      "warn": "Aucune section formation n’a été trouvée.",
+      "fail": "Aucune section formation n’a été trouvée.",
+      "tip": "Présentez vos diplômes du plus récent au plus ancien, avec l’établissement, le diplôme et l’année."
+    },
+    "section_skills": {
+      "label": "Compétences",
+      "pass": "Une section compétences a été trouvée.",
+      "warn": "Aucune section compétences n’a été trouvée.",
+      "fail": "Aucune section compétences n’a été trouvée.",
+      "tip": "Ajoutez une courte section compétences avec les outils, logiciels et aptitudes utiles au poste."
+    },
+    "dates_format": {
+      "label": "Format des dates",
+      "pass": "Vos dates respectent le format local attendu.",
+      "warn": "Les dates sont absentes ou ne suivent pas le format local de façon cohérente.",
+      "fail": "Les dates sont absentes ou ne suivent pas le format local de façon cohérente.",
+      "tip": "Écrivez les dates de façon cohérente : 22 December 2026 (DD Month YYYY) dans tout le CV."
+    },
+    "dates_future": {
+      "label": "Dates futures",
+      "pass": "Aucune date future n’a été trouvée.",
+      "warn": "Au moins une date est dans le futur. Vérifiez s’il s’agit d’une faute de frappe.",
+      "fail": "Au moins une date est dans le futur. Vérifiez s’il s’agit d’une faute de frappe.",
+      "tip": "Vérifiez chaque date ; seule une date d’obtention prévue du diplôme peut être future."
+    },
+    "work_gaps": {
+      "label": "Pauses professionnelles",
+      "pass": "Aucune pause de plus de 12 mois n’a été trouvée entre les périodes indiquées.",
+      "warn": "Une pause de plus de 12 mois a été trouvée entre deux périodes.",
+      "fail": "Une longue pause a été trouvée entre deux périodes.",
+      "tip": "Expliquez brièvement les longues pauses (études, formation, famille, recherche d’emploi) en une ligne."
+    },
+    "spelling": {
+      "label": "Orthographe",
+      "pass": "Aucune faute d’orthographe courante n’a été trouvée.",
+      "warn": "Des fautes d’orthographe courantes ont été trouvées.",
+      "fail": "Des fautes d’orthographe courantes ont été trouvées.",
+      "tip": "Corrigez les mots signalés et relisez le CV une dernière fois avant l’envoi."
+    },
+    "action_verbs": {
+      "label": "Verbes d’action",
+      "pass": "La plupart des puces commencent par des verbes d’action.",
+      "warn": "Les puces sont absentes ou ne commencent pas par des verbes d’action.",
+      "fail": "Les puces sont absentes ou ne commencent pas par des verbes d’action.",
+      "tip": "Commencez chaque puce par un verbe comme géré, enseigné, conçu, analysé ou piloté."
+    },
+    "photo": {
+      "label": "Photo",
+      "pass": "Aucune photo mentionnée — cela correspond aux recommandations locales.",
+      "warn": "Retirez la photo sauf si l’employeur la demande expressément.",
+      "fail": "Retirez la photo sauf si l’employeur la demande expressément.",
+      "tip": "Pour employeurs internationaux, la photo est généralement déconseillée afin de limiter les biais ; suivez l’annonce si elle l’exige."
+    },
+    "dob": {
+      "label": "Date de naissance",
+      "pass": "Date de naissance omise — c’est préférable, elle est déconseillée sur ce marché.",
+      "warn": "Envisagez de retirer votre date de naissance ; elle est déconseillée sur ce marché.",
+      "fail": "Retirez votre date de naissance ; elle est déconseillée sur ce marché.",
+      "tip": "De nombreux employeurs préfèrent un CV sans date de naissance pour éviter les discriminations liées à l’âge."
+    },
+    "marital_status": {
+      "label": "Situation familiale",
+      "pass": "Situation familiale omise — c’est préférable, elle est déconseillée sur ce marché.",
+      "warn": "Envisagez de retirer votre situation familiale ; elle est déconseillée sur ce marché.",
+      "fail": "Retirez votre situation familiale ; elle est déconseillée sur ce marché.",
+      "tip": "Les employeurs modernes préfèrent ici un CV centré sur les compétences et l’expérience plutôt que sur la situation personnelle."
+    },
+    "referees": {
+      "label": "Références",
+      "pass": "Les références sont facultatives ici ; les lister ou écrire « disponibles sur demande » convient.",
+      "warn": "Les références sont facultatives ici ; les lister ou écrire « disponibles sur demande » convient.",
+      "fail": "Les références sont facultatives ici ; les lister ou écrire « disponibles sur demande » convient.",
+      "tip": "Si vous les listez, ajoutez 2 ou 3 personnes avec fonction, organisme, téléphone et e-mail, avec leur accord."
+    },
+    "registration": {
+      "label": "Enregistrement professionnel",
+      "pass": "Des informations d’enregistrement professionnel ont été trouvées.",
+      "warn": "Aucune information d’enregistrement professionnel n’a été trouvée.",
+      "fail": "Aucune information d’enregistrement professionnel n’a été trouvée.",
+      "tip": "Ajoutez votre licence ou numéro d’enregistrement professionnel si le poste ou le pays l’exige."
+    }
+  },
+  "sectionKeywords": {
+    "summary": [
+      "profil",
+      "profil professionnel",
+      "résumé",
+      "resume",
+      "objectif",
+      "objectif professionnel",
+      "à propos",
+      "présentation"
+    ],
+    "experience": [
+      "expérience professionnelle",
+      "expériences professionnelles",
+      "expérience",
+      "expériences",
+      "parcours professionnel",
+      "emploi"
+    ],
+    "education": [
+      "formation",
+      "formations",
+      "éducation",
+      "education",
+      "parcours scolaire",
+      "diplômes",
+      "études"
+    ],
+    "skills": [
+      "compétences",
+      "competences",
+      "savoir-faire",
+      "aptitudes",
+      "expertises"
+    ],
+    "referees": [
+      "références",
+      "references",
+      "personnes de référence"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ce vérificateur de CV utilise-t-il l’IA ?",
+      "answer": "Non. La vérification repose sur un ensemble fixe de règles transparentes : coordonnées, sections, dates, pauses, orthographe et usages du pays. Le résultat est donc prévisible et vos données personnelles ne restent sur notre serveur que quelques secondes, le temps d’analyser le texte."
+    },
+    {
+      "question": "Que faut-il généralement dans un CV pour employeurs internationaux ?",
+      "answer": "Pour employeurs internationaux, la photo est généralement omise ; la date de naissance est généralement omise ; la situation familiale est généralement omise ; et les références sont facultatives. Limitez le CV à 1–2 pages et utilisez le format de date 22 December 2026 (DD Month YYYY). Les candidatures passent généralement par employer or international job board. Les employeurs internationaux et à distance attendent généralement un CV de 1 à 2 pages compatible ATS, avec des dates incluant le mois en lettres, sans photo et avec références disponibles sur demande."
+    },
+    {
+      "question": "Quels fichiers puis-je importer et mon CV est-il conservé ?",
+      "answer": "Vous pouvez importer un fichier PDF, DOCX ou TXT de 3 Mo maximum, ou coller le texte directement. Les fichiers sont traités en mémoire, ne sont jamais enregistrés sur disque ni en base de données et ne sont pas partagés avec des tiers. Pour un PDF scanné, convertissez-le en texte ou collez le texte pour la vérification."
+    },
+    {
+      "question": "Pourquoi mon score est-il plus bas que prévu ?",
+      "answer": "Le score est une moyenne pondérée de toutes les vérifications. Des coordonnées incomplètes, des sections absentes, des dates incohérentes, des pauses non expliquées, des fautes d’orthographe ou un écart avec les usages locaux sur la photo, la date de naissance ou les références font baisser le score. Ouvrez le générateur de CV pour corriger les points signalés, puis relancez la vérification."
+    }
+  ],
+  "ui": {
+    "uploadTitle": "Importez votre CV",
+    "uploadHint": "Glissez-déposez un fichier PDF, DOCX ou TXT ici, ou cliquez pour en choisir un (3 Mo max).",
+    "chooseFile": "Choisir un fichier",
+    "removeFile": "Retirer le fichier",
+    "pasteLabel": "Ou collez le texte de votre CV",
+    "pastePlaceholder": "Collez ici le texte complet de votre CV...",
+    "checkButton": "Vérifier mon CV",
+    "checkingButton": "Vérification en cours...",
+    "resetButton": "Vérifier un autre CV",
+    "scoreLabel": "Score du CV",
+    "wordsLabel": "mots",
+    "pagesLabel": "pages (est.)",
+    "passBadge": "Validé",
+    "warnBadge": "À améliorer",
+    "failBadge": "À corriger",
+    "passedTitle": "Points positifs",
+    "warningTitle": "Points à améliorer",
+    "failedTitle": "À corriger absolument",
+    "fixBuilder": "Corriger dans le générateur",
+    "addLetter": "Ajouter une lettre de motivation",
+    "privacyNote": "Votre fichier est traité en mémoire uniquement et n’est jamais conservé. Le vérificateur utilise des règles, pas d’IA.",
+    "emptyInput": "Importez un fichier ou collez le texte de votre CV d’abord.",
+    "errorGeneric": "Impossible de vérifier votre CV. Veuillez réessayer.",
+    "emptyFileError": "Aucun texte n’a pu être lu dans ce fichier. S’il s’agit d’un PDF scanné, collez le texte à la place.",
+    "fileTooLarge": "Le fichier dépasse 3 Mo. Importez un fichier plus petit ou collez le texte.",
+    "unsupportedFile": "Veuillez importer un fichier PDF, DOCX ou TXT.",
+    "extractedFrom": "Texte extrait de",
+    "faqHeading": "Questions fréquentes",
+    "howToHeading": "Comment fonctionne le vérificateur",
+    "introHeading": "Pourquoi vérifier votre CV ici",
+    "templatesLink": "Voir les modèles de CV",
+    "jobsLink": "Trouver un emploi",
+    "builderLink": "Ouvrir le générateur de CV",
+    "letterLink": "Rédiger une lettre de motivation",
+    "relatedHeading": "Étapes suivantes"
+  }
+}

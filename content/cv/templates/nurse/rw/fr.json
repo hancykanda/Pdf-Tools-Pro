@@ -1,0 +1,72 @@
+{
+  "name": "Infirmier",
+  "title": "Modèle de CV Infirmier — Rwanda",
+  "description": "Un CV infirmier avec numéro d’enregistrement, licences et certifications cliniques en tête, suivis de l’expérience en service. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+  "intro": "Un CV infirmier qui place l’enregistrement, les licences et les certifications cliniques en tête, avant l’expérience en service.",
+  "overview": [
+    "Le modèle Infirmier place Certifications et permis juste après le profil : le recruteur voit votre statut d’enregistrement et vos formations de réanimation avant tout historique. Pour les postes cliniques, cet ordre est décisif : les hôpitaux présélectionnent d’abord sur l’enregistrement valide et les formations obligatoires, ensuite sur l’expérience en service et les ratios de patients.",
+    "Les entrées d’expérience sont construites pour la preuve clinique — patients par garde, services de rotation, protocoles suivis. La mise en page reste en une colonne, une police, texte réel : elle se dépose proprement sur les portails hospitaliers et s’imprime lisiblement pour le jury d’entretien. Le champ d’enregistrement de l’en-tête convient aux numéros d’ordres infirmiers de tous les pays pris en charge.",
+    "Gardez un dossier clinique vérifiable : numéros d’enregistrement, dates de formation et noms de services doivent correspondre exactement à vos certificats et attestations d’emploi. Les jurys des hôpitaux publics et privés vérifient ces détails avant l’entretien, et un CV cohérent avec vos documents fait gagner du temps et inspire confiance dès la première page."
+  ],
+  "countryNote": [
+    "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+    "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+  ],
+  "suits": [
+    "Les infirmiers diplômés postulant dans des hôpitaux et centres de santé",
+    "Les stagiaires et étudiants en soins infirmiers construisant leur premier CV",
+    "Les agents cliniques et aidants documentant licences et formations"
+  ],
+  "tips": [
+    "Indiquez votre numéro d’ordre infirmier et son statut dans le champ d’en-tête.",
+    "Listez les formations obligatoires avec dates : BLS, prévention des infections, premiers secours.",
+    "Chiffrez les soins : patients par garde, capacité en lits, services de rotation.",
+    "Mentionnez la flexibilité des gardes et les services précis — les recruteurs ajustent les plannings à l’expérience.",
+    "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+  ],
+  "mistakes": [
+    "Laisser le statut d’enregistrement ambigu quand l’annonce exige un enregistrement valide.",
+    "Lister des qualités humaines (« bienveillant ») sans compétences cliniques pour les appuyer.",
+    "Oublier les dates d’expiration des licences qui doivent être valides."
+  ],
+  "atsNotes": "Texte compatible ATS en une colonne ; les noms de certifications s’impriment tels quels : utilisez les abréviations standards (BLS, ACLS).",
+  "roles": [
+    "Infirmier",
+    "Agent clinique",
+    "Aidant",
+    "Assistant de santé"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle Infirmier",
+    "description": "Créez un CV infirmier avec enregistrement et certifications en tête, puis téléchargez-le.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple infirmier."
+      },
+      {
+        "name": "Ajoutez l’enregistrement",
+        "text": "Saisissez votre numéro d’ordre et son statut actuel dans le champ d’en-tête."
+      },
+      {
+        "name": "Montrez la preuve clinique",
+        "text": "Remplacez les lignes d’exemple par patients par garde, services et protocoles."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Vérifiez les dates de formation, puis téléchargez le PDF pour les portails hospitaliers."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

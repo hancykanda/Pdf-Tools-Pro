@@ -1,0 +1,47 @@
+{
+  "country": "ke",
+  "locale": "en",
+  "title": "CV, Cover Letter & Interview Guide — Kenya",
+  "seoTitle": "CV Guide for Kenya: Format, Photo, Letters & Interviews",
+  "seoDescription": "How to write a CV and application letter for Kenya: local format, photo and referee rules, TSC and PSC online portals upload limits, templates and interview preparation.",
+  "intro": "This guide explains how to prepare a CV, application letter and interview for jobs in Kenya. Use it together with our CV templates, letter generator and interview question bank. Employers in Kenya usually expect a A4 document with dates written as DD/MM/YYYY (for example 22/12/2026) and a CV of about 2 to 3 pages. A photo is optional; include a recent passport-size photo only if the advert or the application form asks for one. Date of birth is optional and can be omitted unless the form asks for it. Marital status is optional; include it only if the form asks. Referees are expected, so list two or three people who can comment on your work, studies or character and make sure they have agreed. Typical sections include Personal details, Professional summary, Education and qualifications, Professional registration, Work experience, Co-curricular activities, Referees. Add details such as TSC number (teachers), KCSE grade (where relevant), National ID number (if requested) only when the advert or application form asks for them. Every claim should be truthful and easy to verify. Public-sector applications use Public Service Commission (PSC) and Teachers Service Commission (TSC), and the upload portal is TSC and PSC online portals, with a guideline limit of about 2 MB per file. Teaching posts ask for your TSC number, so include it on the first page. Other public-service posts go through the PSC. Before you apply, read the vacancy notice carefully: note the exact job title, reference number, required qualifications, closing date and documents to attach. Tailor your summary and work experience to the duties in the advert, and keep your referees informed so they can respond promptly. A clear, honest application that follows local conventions will always stand out more than a decorative template.",
+  "sections": [
+    {
+      "heading": "CV format and local conventions in Kenya",
+      "body": "Use a clean layout that is easy for both people and software to read: contact details, a short professional summary, education, work experience and skills. The sections expected here include Personal details, Professional summary, Education and qualifications, Professional registration, Work experience, Co-curricular activities, Referees. Write dates as DD/MM/YYYY, for example 22/12/2026, and list experience from most recent to oldest. For each role, describe your responsibility, what you achieved and one measurable result rather than generic statements. Keep the CV to 2 to 3 pages, proofread it carefully and make sure qualifications are verifiable. Where the advert requires supporting documents, attach certified copies and quote the vacancy reference."
+    },
+    {
+      "heading": "Writing the application letter",
+      "body": "Keep the letter to one page and address the specific post. Use the local subject format \"RE: APPLICATION FOR THE POST OF JOB TITLE\", open with \"Dear Sir/Madam,\" and close with \"Yours faithfully,\". Teaching posts ask for your TSC number, so include it on the first page. Other public-service posts go through the PSC. Explain in two paragraphs why you fit the role: your relevant skills, one example of a result and how you match the duties in the advert. Check that your name, address, email, phone and date are clear, and attach your CV and certificates as instructed."
+    },
+    {
+      "heading": "Uploading documents to TSC and PSC online portals",
+      "body": "Many applications use TSC and PSC online portals. Prepare PDF files with text that can be read by the system, each under about 2 MB. Guideline only: many government portals accept PDFs up to about 2 MB. Confirm the limit on the portal you use. Name files clearly, such as CV_YourName.pdf and Certificates_YourName.pdf, and read the advert again before submitting. If the portal rejects a file, reduce its size without making the text unreadable and keep a copy of everything you sent. Do not wait until the last day, because the network or portal may be busy."
+    },
+    {
+      "heading": "Preparing for the interview and next steps",
+      "body": "Re-read the advert, the institution’s profile and the duties of the post, then prepare three or four real examples using the situation, action and result structure. Practise the interview questions for your job and prepare two questions to ask the panel about the team, training or priorities. Use our country guide, CV templates, application letter generator and jobs listings to take the next step in your application."
+    }
+  ],
+  "tips": [
+    "Fill your CV with real examples and write dates as DD/MM/YYYY.",
+    "Check whether the advert requires TSC number (teachers), KCSE grade (where relevant), National ID number (if requested) before you submit.",
+    "Keep PDF files under about 2 MB for TSC and PSC online portals.",
+    "Adapt the letter to each vacancy and quote the exact job title and reference.",
+    "Prepare examples that show results, challenges and what you learned."
+  ],
+  "faqs": [
+    {
+      "q": "Should a CV in Kenya include a photo and date of birth?",
+      "a": "A photo is optional; include a recent passport-size photo only if the advert or the application form asks for one. Date of birth is optional and can be omitted unless the form asks for it. Check the advert or application form for specific requirements before sending."
+    },
+    {
+      "q": "What file size can I upload?",
+      "a": "As a guideline, use a PDF under about 2 MB per file on TSC and PSC online portals. Limits can change, so verify the instructions on the site before submitting."
+    },
+    {
+      "q": "What should I do after submitting my application?",
+      "a": "Keep a copy of your application, note the submission date and watch your email and phone. Prepare for interviews by practising job-specific questions and checking your certificates."
+    }
+  ]
+}

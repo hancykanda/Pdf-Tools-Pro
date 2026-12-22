@@ -1,0 +1,71 @@
+{
+  "name": "ATS ya Kiingereza",
+  "title": "Kiolezo cha CV — ATS ya Kiingereza (Kimataifa)",
+  "description": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa: vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi. Pakua PDF bure kwa maombi ya Kimataifa.",
+  "intro": "CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa — vichwa vya kawaida, safu wima moja, bila picha au taarifa binafsi.",
+  "overview": [
+    "Kiolezo cha ATS ya Kiingereza huonyesha vichwa vya sehemu kwa Kiingereza daima, bila kujali lugha unayotumia kuvinjari. Kimejengwa kwa maombi ya kimataifa ambapo programu ya uchanganuzi, mwajiri na lugha ya kazi zote ni Kiingereza: Professional Summary, Work Experience, Education, Key Skills, Referees. Hakuna picha, tarehe ya kuzaliwa au hali ya ndoa — taarifa ambazo mifumo ya kimataifa ya ATS hupuuza au ambazo mazoea ya kupinga ubaguzi hayapendekezi.",
+    "Muundo huu ndio mkali zaidi katika mkusanyiko: safu wima moja, familia moja ya fonti, vichwa vyeusi, ujuzi katika orodha moja na tarehe za kulia katika muundo thabiti. Huchapishwa kwa A4 kwa chaguo-msingi na hubadilika hadi US Letter kwa maombi ya Amerika Kaskazini. Itumie unapoomba kazi nje ya nchi, kwenye mifumo ya kimataifa, au tangazo linaposema “CV inayofaa ATS” bila maelezo zaidi."
+  ],
+  "countryNote": [
+    "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+    "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+  ],
+  "suits": [
+    "Maombi ya kimataifa na ya kampuni za kimataifa kwa Kiingereza",
+    "Mifumo inayoomba wazi CV inayofaa ATS",
+    "Waombi wanaolenga masoko ambapo picha na taarifa binafsi hazipendekezwi"
+  ],
+  "tips": [
+    "Andika mafanikio kwa Kiingereza hata kama lugha yako ya kazi ni tofauti; weka vitenzi katika wakati uliopita kwa nafasi za zamani.",
+    "Tumia vyeo vya kawaida ambavyo soko linavitambua, si vyeo vya ndani vya kampuni.",
+    "Badilisha ukubwa wa karatasi hadi US Letter kwa maombi ya Marekani na Kanada.",
+    "Weka jina la faili la kitaaluma: jina-la-kwanza-jina-la-ukoo-cv.pdf.",
+    "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+  ],
+  "mistakes": [
+    "Kuongeza picha au taarifa binafsi “kwa tahadhari” — zinaweza kudhuru katika masoko haya.",
+    "Kuchanganya lugha kwenye vichwa, jambo linalochanganya ulinganishaji wa maneno muhimu.",
+    "Kutumia vichwa vya ubunifu (“Safari yangu”) badala ya vya kawaida ambavyo programu inatarajia."
+  ],
+  "atsNotes": "Muundo mkali zaidi wa ATS katika mkusanyiko: vichwa vya Kiingereza, safu wima moja, fonti moja, hakuna picha za mapambo, hakuna taarifa binafsi.",
+  "roles": [
+    "Kimataifa",
+    "Maombi ya ATS",
+    "Kampuni za kimataifa",
+    "Kazi za mbali"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha ATS ya Kiingereza",
+    "description": "Tengeneza CV kali ya ATS ya Kiingereza kwa maombi ya kimataifa kwa hatua nne.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki”; vichwa vitaonyeshwa kwa Kiingereza kiotomatiki."
+      },
+      {
+        "name": "Andika kwa Kiingereza",
+        "text": "Jaza taarifa zako kwa Kiingereza kwa vyeo vya kawaida na vitenzi vya wakati uliopita."
+      },
+      {
+        "name": "Weka karatasi",
+        "text": "Chagua A4 au US Letter kulingana na nchi unayotuma."
+      },
+      {
+        "name": "Pakua",
+        "text": "Pakua PDF kwa jina la kitaaluma la faili na uipakie kwenye mfumo."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "intl",
+  "locale": "fr",
+  "title": "Générateur de Lettre de Candidature Internationale (PDF gratuit)",
+  "seoDescription": "Rédigez une lettre de candidature internationale en français : format ATS sobre, postes à l'étranger, ONG, universités et employeurs mondiaux — export PDF gratuit.",
+  "intro": [
+    "Une candidature internationale efficace suit la lettre commerciale simple : vos coordonnées, la date, le destinataire, un objet reprenant l'intitulé exact du poste, trois paragraphes resserrés et une formule de politesse sobre. Ce format est lu sans erreur par les logiciels de présélection (ATS) et reconnu par les recruteurs de tous les marchés.",
+    "L'outil rédige cette lettre pour neuf contextes : postes publics et organisations internationales (ONU, ambassades), enseignement et FLE, banque et finance, ONG et humanitaire, conduite et logistique, stages, bourses et études supérieures, entreprises privées et programmes pour jeunes diplômés. Vos nom, poste, entreprise, expérience et compétences sont insérés automatiquement.",
+    "Le résultat est du texte réel dans une mise en page propre : collez-le dans les formulaires web, téléchargez le PDF gratuit pour les portails, ou exportez en DOCX (Premium) pour un courriel. Attention aux normes selon la destination : pour les employeurs britanniques, américains ou canadiens, n'ajoutez ni photo, ni date de naissance, ni situation familiale ; ces mentions restent attendues dans certains pays du Golfe ou d'Afrique."
+  ],
+  "authorities": ["Agences des Nations Unies", "Ambassades et hauts-commissariats", "Employeurs mondiaux", "Universités et conseils de bourses"],
+  "addressing": {
+    "salutationLabel": "À l'attention de :",
+    "salutationLabels": ["Pour :", "À"],
+    "dateLabel": "",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Madame, Monsieur,",
+    "greetingNamed": "{{greetingName}},",
+    "signatureLabel": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
+  },
+  "samples": {
+    "fullName": "Alex Mensah",
+    "address": "Kigali / Télétravail — GMT+2",
+    "phone": "+250 78 123 4567",
+    "email": "alex.mensah@example.com",
+    "recipient": "Équipe de recrutement",
+    "recipientAddress": "Global Health Partners\nWashington, DC, États-Unis",
+    "authority": "Global Health Partners",
+    "greetingName": "Madame Alvarez",
+    "jobTitle": "Chargé de programme",
+    "refNumber": "GHP-2026-114",
+    "experience": "7",
+    "skills": "gestion de projet, suivi-évaluation, reporting bailleurs et coordination à distance"
+  },
+  "ui": {
+    "headings": {
+      "type": "Type de candidature",
+      "sender": "Vos coordonnées",
+      "recipient": "Destinataire",
+      "job": "Détails du poste",
+      "preview": "Votre lettre (modifiable)",
+      "letterhead": "Style d'en-tête",
+      "accent": "Couleur d'accent",
+      "tips": "Conseils pour ce type de lettre",
+      "faq": "Questions fréquentes",
+      "related": "Étapes suivantes"
+    },
+    "fields": {
+      "fullName": "Nom complet (tel que sur le passeport/CV)",
+      "address": "Adresse ou mention « Ville — Télétravail »",
+      "phone": "Téléphone avec indicatif pays",
+      "email": "E-mail",
+      "date": "Date de la lettre",
+      "recipient": "Équipe ou personne destinataire",
+      "recipientAddress": "Organisation et adresse",
+      "authority": "Organisation recruteuse",
+      "greetingName": "Nom du recruteur (facultatif)",
+      "jobTitle": "Intitulé exact du poste",
+      "refNumber": "Référence de l'offre",
+      "experience": "Années d'expérience pertinente",
+      "skills": "Compétences clés (séparées par des virgules)"
+    },
+    "help": {
+      "editNote": "Réécrivez librement l'aperçu ; vos modifications sont conservées.",
+      "staleNote": "Vous avez modifié la lettre. Les derniers changements du formulaire ne sont pas appliqués automatiquement.",
+      "regenerate": "Régénérer depuis le modèle",
+      "keepEdits": "Garder mes modifications",
+      "variant": "Autre version",
+      "authorityHint": "Saisissez l'employeur, l'agence ou l'université."
+    },
+    "buttons": {
+      "copy": "Copier le texte",
+      "print": "Imprimer",
+      "pdf": "Télécharger PDF (gratuit)",
+      "docx": "Télécharger DOCX",
+      "copied": "Copié !",
+      "pdfBusy": "Création du PDF…",
+      "docxBusy": "Création du DOCX…",
+      "failed": "Une erreur est survenue. Veuillez réessayer."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "L'export DOCX est réservé aux comptes Premium",
+      "upgradeBody": "Le PDF reste gratuit. Premium ajoute l'export Word (DOCX) modifiable et sans filigrane.",
+      "upgradeCta": "Passer à Premium"
+    },
+    "letterheads": {
+      "classic": "Classique (centré)",
+      "modern": "Moderne",
+      "minimal": "Sobre (ATS)"
+    },
+    "links": {
+      "templates": "Modèles de CV",
+      "checker": "Vérificateur de CV",
+      "jobs": "Offres d'emploi",
+      "siblingTool": "Outil de lettre de recommandation"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Secteur public et organisations internationales",
+      "subjectLines": [
+        "Objet : Candidature au poste de {{jobTitle}} (réf. {{refNumber}}) – {{authority}}",
+        "Objet : Candidature – {{jobTitle}}, {{authority}}"
+      ],
+      "openings": [
+        "J'ai l'honneur de soumettre ma candidature au poste de {{jobTitle}} (référence {{refNumber}}) au sein de {{authority}}. Mon parcours et {{experience}} années d'expérience correspondent aux critères essentiels de l'avis.",
+        "Veuillez trouver ci-joint ma candidature pour le poste de {{jobTitle}}. Je possède une compétence éprouvée en {{skills}} dans des environnements institutionnels multiculturels."
+      ],
+      "bodyParagraphs": [
+        "En {{experience}} années, j'ai assuré des fonctions de {{skills}} dans le respect des règles statutaires, du code de conduite et des normes de reddition de comptes, au service d'équipes internationales.",
+        "Je travaille couramment en français et en anglais, je traite l'information confidentielle avec rigueur et je m'adapte rapidement aux nouveaux cadres et lieux d'affectation.",
+        "Je joins mon CV et les pièces demandées. Je suis disponible pour les évaluations et entretiens, y compris pour des affectations à l'étranger."
+      ],
+      "closings": [
+        "Dans l'attente d'une suite favorable, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+        "Je vous remercie de l'attention portée à ma candidature."
+      ],
+      "tips": [
+        "Reprenez la référence exacte de l'avis ; les systèmes des Nations Unies trient par numéro.",
+        "Utilisez le vocabulaire des compétences clés de l'avis (« travail en équipe », « orientation client »).",
+        "Sur les portails type UNDP, la lettre ne remplace pas le formulaire P11 : remplissez tout."
+      ]
+    },
+    "teacher": {
+      "label": "Enseignement et FLE à l'international",
+      "subjectLines": [
+        "Objet : Candidature – enseignant de {{jobTitle}} à {{company}} (réf. {{refNumber}})",
+        "Objet : Poste de {{jobTitle}} – {{company}}"
+      ],
+      "openings": [
+        "Je candidate au poste d'enseignant de {{jobTitle}} à {{company}}. Je possède une qualification reconnue et {{experience}} années d'expérience en curricula internationaux et nationaux.",
+        "La mission et le programme de votre établissement motivent ma démarche : mon parcours en {{skills}} répond précisément à l'offre de {{jobTitle}}."
+      ],
+      "bodyParagraphs": [
+        "J'ai enseigné {{jobTitle}} (IB/Cambridge/programmes nationaux) pendant {{experience}} années : conception de séquences, évaluation fondée sur les données et accompagnement des apprenants allophones.",
+        "Je contribue à la vie de l'établissement (clubs, échanges, relation parents) et je collabore étroitement avec les équipes pédagogiques.",
+        "CV, diplômes certifiés et références joints ; je suis mobile et disponible selon le calendrier de recrutement et de visa."
+      ],
+      "closings": [
+        "Je me tiens à disposition pour une leçon d'essai ou un entretien.",
+        "Je vous remercie de l'attention portée à ma candidature."
+      ],
+      "tips": [
+        "Indiquez tôt le type de qualification (CAPES, PGCE, Master MEEF, heures TEFL) : c'est le premier filtre.",
+        "Précisez les programmes maîtrisés (IB MYP, Cambridge IGCSE, FLE) plutôt que le vague « international ».",
+        "Traitez d'emblée la mobilité et le statut de visa : les écoles éliminent sur ces points."
+      ]
+    },
+    "bank": {
+      "label": "Banque, finance et fintech",
+      "subjectLines": [
+        "Objet : Candidature – {{jobTitle}}, {{company}} (réf. {{refNumber}})",
+        "Objet : {{jobTitle}} chez {{company}}"
+      ],
+      "openings": [
+        "Je souhaite rejoindre {{company}} au poste de {{jobTitle}} (réf. {{refNumber}}). Je totalise {{experience}} années en opérations bancaires, risque et relation client dans des marchés régulés.",
+        "La rigueur et l'envergure de {{company}} m'attirent ; mon expérience de {{skills}} correspond aux responsabilités du poste."
+      ],
+      "bodyParagraphs": [
+        "J'ai traité l'ouverture de comptes, les contrôles KYC/AML, l'analyse de crédit et le reporting réglementaire, avec des audits conclus sans observation majeure.",
+        "Je maîtrise les socles bancaires core banking et {{skills}}, et j'ai régulièrement dépassé mes objectifs dans le strict respect des contrôles.",
+        "CV, diplômes et certifications (CFA/ACCA le cas échéant) joints ; je suis mobile géographiquement."
+      ],
+      "closings": [
+        "Je serais heureux(se) d'en discuter lors d'un entretien ; références sur demande.",
+        "Je vous remercie pour votre considération."
+      ],
+      "tips": [
+        "Un chiffre vaut mille mots : points de base économisés, NPL réduits, cost/income amélioré.",
+        "Reprenez l'intitulé exact de la req (« associate », « VP ») ; l'ATS filtre dessus.",
+        "Sobre et court : moins de 300 mots pour la finance."
+      ]
+    },
+    "ngo": {
+      "label": "ONG et humanitaire international",
+      "subjectLines": [
+        "Objet : Candidature – {{jobTitle}}, {{company}} (réf. {{refNumber}})",
+        "Objet : Manifestation d'intérêt – {{jobTitle}} chez {{company}}"
+      ],
+      "openings": [
+        "Je candidate au poste de {{jobTitle}} de {{company}}. Mes {{experience}} années en gestion de programmes, coordination et reporting bailleurs servent directement votre mandat.",
+        "Les activités de {{company}} dans cette région rejoignent mon parcours de terrain et mes convictions ; je souhaite être retenu(e) pour ce poste."
+      ],
+      "bodyParagraphs": [
+        "J'ai piloté des cycles complets de projets — conception, budget, gestion adaptative et reporting — pour l'UE, USAID/BHA, FCDO et les agences onusiennes, dans le respect des cadres de résultats.",
+        "J'apporte des compétences en {{skills}}, une coordination éprouvée avec les autorités et clusters, et une rédaction fiable en français et en anglais.",
+        "Formé(e) à la sauvegarde, à la PSEA et à la protection des données, je suis disponible pour des déploiements rapides."
+      ],
+      "closings": [
+        "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+        "Disponible pour un entretien d'évaluation à votre convenance."
+      ],
+      "tips": [
+        "Citez les bailleurs et dispositifs exacts ; les moteurs de recherche internes des ONG les scannent.",
+        "Mentionnez l'expérience des terrains difficiles et la gestion de la sécurité.",
+        "La lettre doit être courte : le détail des réalisations va dans le CV et le P11."
+      ]
+    },
+    "driver": {
+      "label": "Conduite, livraison et logistique",
+      "subjectLines": [
+        "Objet : Candidature – chauffeur {{jobTitle}}, {{company}} (réf. {{refNumber}})",
+        "Objet : Poste de chauffeur – {{company}}"
+      ],
+      "openings": [
+        "Je postule au poste de chauffeur {{jobTitle}} chez {{company}}. Je détiens un permis valide et {{experience}} années de conduite sans accident.",
+        "Vos opérations exigent ponctualité et sécurité : mon parcours en apporte la preuve."
+      ],
+      "bodyParagraphs": [
+        "J'ai conduit utilitaires, camions et 4x4 de mission en zones urbaines et sur pistes, dans le respect des plans de tournée, des règles tachygraphes et de l'arrimage des charges.",
+        "J'effectue les contrôles quotidiens, tiens des carnets de bord et de carburant exacts et signale tout incident par les canaux prévus.",
+        "Copie du permis, attestation de casier et références joints ; j'accepte les horaires décalés et les missions hors base."
+      ],
+      "closings": [
+        "Je me tiens à disposition pour une évaluation pratique de conduite.",
+        "Je vous remercie de considérer ma candidature."
+      ],
+      "tips": [
+        "Précisez les catégories (B, C, CE) et l'équivalence locale du permis pour un poste transfrontalier.",
+        "Mettez en avant FIMO/FCO, ADR ou premiers secours si vous les avez.",
+        "Un employeur terrain juge l'entretien du matériel : citez un fait concret."
+      ]
+    },
+    "internship": {
+      "label": "Stage international / placement",
+      "subjectLines": [
+        "Objet : Candidature – stage {{jobTitle}}, {{company}}",
+        "Objet : Demande de placement en {{jobTitle}} (réf. {{refNumber}})"
+      ],
+      "openings": [
+        "Étudiant(e)/diplômé(e) en {{jobTitle}}, je sollicite un stage chez {{company}} pour confronter mes acquis académiques au terrain et apprendre auprès de vos équipes.",
+        "Je demande un stage de trois à six mois dans votre département {{jobTitle}} ; je suis rigoureux(se) et respectueux(se) des règles de confidentialité."
+      ],
+      "bodyParagraphs": [
+        "Ma formation porte sur {{skills}} ; projets de promotion et bénévolat m'ont initié(e) au travail en équipe et aux livrables datés.",
+        "Retenu(e), j'exécuterai les tâches confiées avec soin, respecterai les horaires et transmettrai un point hebdomadaire à mon tuteur.",
+        "Je peux fournir une attestation de mon établissement et une assurance valables ; disponibilité immédiate."
+      ],
+      "closings": [
+        "Je vous remercie pour cette opportunité d'apprentissage et attends votre réponse.",
+        "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
+      ],
+      "tips": [
+        "Pour un stage à distance : fuseau horaire et équipement en une ligne.",
+        "Indiquez honnêtement vos contraintes de visa étudiant.",
+        "Demandez une attestation de fin de stage : elle pèse lourd ensuite."
+      ]
+    },
+    "scholarship": {
+      "label": "Bourses et études supérieures",
+      "subjectLines": [
+        "Objet : Candidature à la bourse {{jobTitle}} – {{authority}}",
+        "Objet : Demande de financement pour un master/programme en {{jobTitle}} ({{refNumber}})"
+      ],
+      "openings": [
+        "Je souhaite être considéré(e) pour le programme de bourses {{authority}} afin de poursuivre {{jobTitle}}. Mon dossier académique est solide, mon besoin réel et mon projet aligné sur la mission du programme.",
+        "Je sollicite un financement pour étudier {{jobTitle}} dans un établissement reconnu, avec un plan clair de contribution après le diplôme."
+      ],
+      "bodyParagraphs": [
+        "J'ai obtenu mes diplômes antérieurs avec mention dans les domaines {{skills}}, dont un mémoire lié au programme visé.",
+        "Sans bourse, je ne peux assumer les frais de scolarité et de vie ; ce financement transforme mon potentiel en diplôme achevé.",
+        "À l'issue de la formation, je prévois de travailler dans le secteur {{company}} et de transférer ces compétences à ma communauté."
+      ],
+      "closings": [
+        "Je vous remercie pour votre investissement dans les talents de demain et attends votre décision.",
+        "Veuillez agréer, Madame, Monsieur, l'expression de ma haute considération."
+      ],
+      "tips": [
+        "Les bourses type Chevening/Commonwealth évaluent le leadership : un rôle, une preuve, un résultat.",
+        "Joignez le score linguistique exigé (IELTS/TOEFL/DELF) s'il est compétitif.",
+        "Personnalisez chaque bailleur : une lettre générique échoue rarement deux fois de la même façon."
+      ]
+    },
+    "private": {
+      "label": "Entreprises privées (candidature générale)",
+      "subjectLines": [
+        "Objet : Candidature – {{jobTitle}}, {{company}} (réf. {{refNumber}})",
+        "Objet : {{jobTitle}} chez {{company}}"
+      ],
+      "openings": [
+        "Je candidate au poste de {{jobTitle}} de {{company}} (réf. {{refNumber}}). Mes {{experience}} années d'expérience répondent point par point aux exigences de l'offre.",
+        "La trajectoire de {{company}} sur ce marché est stimulante ; mon parcours en {{skills}} correspond au profil recherché."
+      ],
+      "bodyParagraphs": [
+        "Dans mes postes précédents, j'ai piloté {{skills}}, raccourci les délais et réduit les coûts — mes références peuvent le confirmer.",
+        "Je m'approprie vite les nouveaux outils, communique clairement et travaille efficacement en équipes distribuées.",
+        "Disponible pour un entretien à bref délai ; flexible sur le format de contrat et la localisation."
+      ],
+      "closings": [
+        "Je vous remercie de mon temps et vous prie d'agréer mes salutations distinguées.",
+        "Au plaisir d'échanger sur ma contribution."
+      ],
+      "tips": [
+        "Télétravail international : fuseau, connectivité et autonomie en une phrase.",
+        "Reprenez 2–3 formules de l'offre pour l'ATS.",
+        "Une page, fichier nommé « Nom-Entreprise-Poste.pdf »."
+      ]
+    },
+    "graduate": {
+      "label": "Programmes jeunes diplômés",
+      "subjectLines": [
+        "Objet : Candidature au programme jeunes diplômés {{company}} ({{jobTitle}})",
+        "Objet : Recrutement diplômés – réf. {{refNumber}}"
+      ],
+      "openings": [
+        "Diplômé(e) en {{jobTitle}}, je souhaite rejoindre le programme {{company}} pour apprendre vite, apporter des connaissances actuelles et construire une carrière avec vous.",
+        "Je soumets ma candidature à la promotion annoncée (réf. {{refNumber}}) ; mon cursus et mon engagement étudiant correspondent au profil."
+      ],
+      "bodyParagraphs": [
+        "À l'université, je me suis spécialisé(e) en {{skills}}, j'ai mené un mémoire utile à votre secteur et occupé des responsabilités estudiantines mesurables.",
+        "J'apprends vite, je collabore au-delà des cultures et j'ai piloté des projets bénévoles de bout en bout.",
+        "J'ai choisi {{company}} pour son encadrement structuré et sa position de marché ; je suis prêt(e) aux rotations et à la mobilité."
+      ],
+      "closings": [
+        "Je vous saurais gré de bien vouloir m'accorder un entretien.",
+        "Je vous remercie de l'attention portée à ma candidature."
+      ],
+      "tips": [
+        "Les promotions internationales ouvrent à dates fixes — candidatez dès l'ouverture.",
+        "Indiquez mention et date d'obtention : ce sont les filtres de tri.",
+        "Une référence de stage vaut mieux que trois références académiques."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Quel format fonctionne dans tous les pays ?",
+      "a": "La lettre commerciale sobre : coordonnées, date, destinataire, objet avec l'intitulé exact, trois paragraphes courts, formule de politesse. Elle s'imprime sur A4 comme sur Letter et se lit dans tous les ATS. Évitez colonnes, tableaux et logos."
+    },
+    {
+      "q": "Photo, date de naissance, situation familiale ?",
+      "a": "Pour le Royaume-Uni, les États-Unis ou le Canada : non — ces mentions peuvent disqualifier. En France, au Golfe ou en Afrique, certaines annonces les attendent : appliquez la norme du pays de destination, pas la vôtre."
+    },
+    {
+      "q": "PDF ou Word pour le recruteur ?",
+      "a": "PDF par défaut — la mise en page ne bouge sur aucun appareil. Le DOCX Premium s'impose seulement si l'annonce réclame explicitement un fichier Word."
+    },
+    {
+      "q": "Le PDF est-il vraiment gratuit ?",
+      "a": "Oui : export PDF en texte sélectionnable sans frais, avec un discret filigrane. Premium retire le filigrane et débloque le DOCX."
+    },
+    {
+      "q": "Longueur idéale d'une lettre internationale ?",
+      "a": "200 à 350 mots. Les recruteurs internationaux passent quelques secondes par candidature : objet clair, preuves concises, formule finale."
+    }
+  ]
+}

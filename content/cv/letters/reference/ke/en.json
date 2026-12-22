@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "ke",
+  "locale": "en",
+  "title": "Reference Letter Generator – Kenya",
+  "seoDescription": "Draft Kenyan employer, teacher, character and scholarship reference letters in English — letterhead, To Whom It May Concern format, TSC-style details, free PDF.",
+  "intro": [
+    "Kenyan HR departments, TSC officers, universities and visa panels treat the reference letter as evidence, not decoration. A good one sits on the referee's official letterhead, gives the date, states the candidate's title and exact period of service, describes conduct with specifics, and ends with contact details a verifier can actually call.",
+    "This generator writes four letter types in formal English: employer confirmation (the 'to whom it may concern' testimonial of service), school/teacher testimonials, community or faith-leader character references, and academic recommendations for scholarships such as HELB consent cases, county bursaries and university admission files. Candidate, role, duration, achievement and contact placeholders are filled automatically.",
+    "Edit any sentence, then export a clean A4 PDF with real, selectable text for free — print it for signature and stamp or attach it to an online application. DOCX is Premium. Remember the rule every Kenyan verifier knows: the referee must personally review, sign and stamp the draft — so prepare it here, then ask your former principal, supervisor or pastor to finalise it on their own letterhead."
+  ],
+  "authorities": ["Former employer / HR department", "TSC & school principals", "Chiefs, churches & mosques", "HELB / county bursary boards"],
+  "addressing": {
+    "salutationLabel": "TO:",
+    "salutationLabels": ["Attention:", "To Whom It May Concern"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "To Whom It May Concern,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Peter K. Mwangi",
+    "refereeTitle": "Human Resources Manager",
+    "refereeOrg": "Umoja General Agencies Ltd",
+    "address": "P.O. Box 45901-00100, Nairobi",
+    "contact": "0722 654 321 · hr@umoja-agencies.co.ke",
+    "date": "",
+    "recipient": "The Human Resource Manager",
+    "recipientAddress": "Brightpath Enterprises Limited\nP.O. Box 8820-00100, Nairobi",
+    "greetingName": "HR Manager",
+    "candidateName": "Wanjiku M. Kamau",
+    "role": "Senior Accountant",
+    "company": "Umoja General Agencies Ltd",
+    "relationship": "as her direct supervisor",
+    "duration": "five years (2021–2026)",
+    "achievement": "restructured the accounts-payable cycle and cut payment delays by 40%"
+  },
+  "ui": {
+    "headings": {
+      "type": "Choose the reference letter type",
+      "sender": "Referee details (person writing the letter)",
+      "recipient": "Recipient details",
+      "candidate": "Candidate details",
+      "preview": "Reference letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Referee's full name",
+      "refereeTitle": "Referee's title/position",
+      "refereeOrg": "Referee's organisation",
+      "address": "Organisation postal address",
+      "contact": "Referee's phone and email",
+      "date": "Date",
+      "recipient": "To (recipient)",
+      "recipientAddress": "Recipient address",
+      "greetingName": "Recipient name or title (optional)",
+      "candidateName": "Candidate's full name",
+      "role": "Role held by the candidate",
+      "company": "Where they worked/studied",
+      "relationship": "How the referee knows the candidate",
+      "duration": "Length of acquaintance/service",
+      "achievement": "One specific, verifiable achievement"
+    },
+    "help": {
+      "editNote": "Edit the letter directly — your wording stays.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Name the institution giving or receiving this reference."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is a Premium feature",
+      "upgradeBody": "PDF export is free for everyone. Premium adds watermark-free Word (DOCX) files.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Institution (centred)",
+      "modern": "Modern",
+      "minimal": "Plain"
+    },
+    "links": {
+      "templates": "Kenya CV templates",
+      "checker": "CV checker",
+      "jobs": "Open jobs in Kenya",
+      "siblingTool": "Application letter tool"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Employer / confirmation of service",
+      "subjectLines": [
+        "CONFIRMATION OF SERVICE – {{candidateName}}",
+        "LETTER OF REFERENCE: {{candidateName}}, {{role}}, {{company}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}} of {{refereeOrg}}, confirm that {{candidateName}} was in our employment for {{duration}} holding the position of {{role}}.",
+        "This letter provides a reference for {{candidateName}}, whom I supervised {{relationship}} for {{duration}} at {{company}}."
+      ],
+      "bodyParagraphs": [
+        "During {{duration}}, {{candidateName}} performed duties with integrity and diligence, met deadlines consistently and worked well with colleagues and customers across departments.",
+        "Most notably, {{achievement}}. The candidate handled pressure professionally, respected confidentiality and required minimal supervision.",
+        "I recommend {{candidateName}} for any position of similar responsibility; the organisation that hires them will find a dependable professional. Verifications are welcome through {{contact}}."
+      ],
+      "closings": [
+        "This letter is issued upon the candidate's request and remains available for confirmation.",
+        "Please accept my respectful regards."
+      ],
+      "tips": [
+        "Employment confirmation letters in Kenya should state title, dates and last grade — PSC and bank verifiers check all three.",
+        "Print on the employer's letterhead; if the company has closed, note that fact and have the signatory identify their former role.",
+        "Give a phone line that will be answered; unanswered verification calls count against candidates."
+      ]
+    },
+    "teacher": {
+      "label": "Teacher / principal testimonial",
+      "subjectLines": [
+        "TESTIMONIAL – {{candidateName}}",
+        "LETTER OF RECOMMENDATION FOR {{candidateName}}"
+      ],
+      "openings": [
+        "As {{refereeTitle}} of {{refereeOrg}}, I recommend {{candidateName}}, who was our learner/teacher for {{duration}}.",
+        "I taught {{candidateName}} for {{duration}} {{relationship}} and can testify to sound character and academic commitment."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} was disciplined, respectful to staff and peers, and persistent in coursework — notably in {{role}}, where the interest was strongest.",
+        "Beyond academics, {{candidateName}} led {{achievement}}, organising peers and completing tasks without prompting.",
+        "I endorse {{candidateName}} without reservation for college admission, teaching or attachment placements; they bring credit to any institution."
+      ],
+      "closings": [
+        "I issue this testimonial in good faith at the candidate's request.",
+        "Further enquiries can reach me at {{contact}}."
+      ],
+      "tips": [
+        "Principals should sign and stamp; Kenyan colleges treat unstamped school testimonials cautiously.",
+        "For teaching jobs, mention subject and level strengths alongside character.",
+        "Add the school's official line, not only a mobile number."
+      ]
+    },
+    "character": {
+      "label": "Character reference (community leader)",
+      "subjectLines": [
+        "CHARACTER REFERENCE – {{candidateName}}",
+        "TESTIMONY OF GOOD CONDUCT: {{candidateName}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}}, have known {{candidateName}} personally for {{duration}} and write this reference for {{company}}.",
+        "In my capacity at {{refereeOrg}}, I have observed {{candidateName}}'s conduct for {{duration}} and vouch for their honesty and reliability."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} is upright, courteous and dependable in the community; I have no knowledge of dishonesty or criminal conduct.",
+        "Through {{achievement}}, they demonstrated responsibility toward neighbours, keeping commitments and mediating disputes calmly.",
+        "I recommend {{candidateName}} for employment, admission or licensing; they will honour any trust placed in them."
+      ],
+      "closings": [
+        "Given under my hand, with respectful regards.",
+        "I am reachable through {{contact}} for verification."
+      ],
+      "tips": [
+        "Use unrelated referees: the area chief, pastor/imam, or a professional — kin references carry little weight.",
+        "State ID/passport number of the candidate if the recipient demands identity certainty.",
+        "Visa and directorship files (e.g. bank KYC) often need character references — keep a signed copy archived."
+      ]
+    },
+    "scholarship": {
+      "label": "Scholarship / academic recommendation",
+      "subjectLines": [
+        "LETTER OF RECOMMENDATION – {{candidateName}}",
+        "ACADEMIC REFERENCE: {{candidateName}} FOR {{company}}"
+      ],
+      "openings": [
+        "I confirm that {{candidateName}} studied with us for {{duration}} as {{role}}, and I recommend the candidate for the {{company}} scholarship.",
+        "As {{refereeTitle}} at {{refereeOrg}}, I know {{candidateName}} {{relationship}} and attest to strong academic potential."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} reasons analytically, writes clearly and sustains effort through difficulty — the profile of a successful postgraduate.",
+        "The candidate accomplished {{achievement}} with limited means; funded study would meet a highly disciplined recipient.",
+        "I support this application unequivocally; {{candidateName}}'s self-discipline assures timely completion of the programme."
+      ],
+      "closings": [
+        "I am happy to expand on this reference through {{contact}}.",
+        "Kindly admit this recommendation into the candidate's file."
+      ],
+      "tips": [
+        "HELB, county bursaries and university boards expect institutional emails and titles; personal Gmails weaken the letter.",
+        "Link the field of study to a development contribution — committees fund return-on-impact.",
+        "Match the exact award name and year of intake in the subject line."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "What does a Kenyan reference letter contain?",
+      "a": "Letterhead of the referee's institution, the date, 'TO:' or 'To Whom It May Concern', a subject naming the candidate, paragraphs stating role, exact period, conduct and a specific achievement, then the referee's signature, title and contact line. One page."
+    },
+    {
+      "q": "Who may sign a reference letter?",
+      "a": "Only the referee: a former supervisor, principal, area chief, pastor or lecturer who actually knows the candidate. Use this tool to draft, but let the signatory review, edit, sign and stamp — forged signatures are a criminal matter in Kenya."
+    },
+    {
+      "q": "Do employers verify reference letters?",
+      "a": "Yes — banks, the Public Service Commission and listed companies place verification calls. Keep the referee's office line accurate and warn the referee before you submit; a wrong answer to 'did this person work here?' is fatal to the application."
+    },
+    {
+      "q": "Is a stamp required?",
+      "a": "For school testimonials and employer confirmations it is strongly expected. Without a stamp, the signature must at least sit on official letterhead with verifiable contacts."
+    },
+    {
+      "q": "Can I get the letter as PDF for an online portal?",
+      "a": "Yes — 'Download PDF (free)' creates a real-text A4 PDF you can print for signing or upload to HELB, university and job portals. Premium adds the watermark-free DOCX version."
+    }
+  ]
+}

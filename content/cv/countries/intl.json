@@ -1,0 +1,43 @@
+{
+  "code": "intl",
+  "name": "International",
+  "letterNotes": [
+    "Use 'RE: APPLICATION FOR {position}' as the subject line and 'Dear Hiring Manager,' when no name is given.",
+    "Keep the letter to one page, with three short paragraphs: why the role, your most relevant result, and next steps.",
+    "Choose A4 or US Letter paper to match the country where you apply; the CV and letter should use the same format.",
+    "Use an unambiguous date format such as 22 December 2026 so readers in any country can parse it."
+  ],
+  "cvNotes": [
+    "Leave out photo, date of birth and marital status; they are not needed for most international roles and can cause bias concerns.",
+    "Use a plain layout with standard headings (Experience, Education, Skills) so applicant-tracking software can read it.",
+    "Use one or two pages and lead with a short summary that mirrors keywords from the job listing.",
+    "Avoid tables, text boxes, icons and headers or footers that hold key information."
+  ],
+  "portal": {
+    "name": "Employer or international job board",
+    "urlHint": "Apply through the employer's careers page or the job board that carried the listing.",
+    "uploadNote": "Most international boards accept PDF up to about 5 MB. Export the CV as a text-based PDF, not a scanned image."
+  },
+  "authorities": [
+    "The hiring employer",
+    "International job boards and recruitment agencies"
+  ],
+  "phrases": {
+    "en": [
+      "ATS friendly CV",
+      "CV template for any country",
+      "application letter sample",
+      "CV checker",
+      "how to write a cover letter"
+    ],
+    "sw": [
+      "barua ya maombi ya kazi",
+      "mfano wa CV"
+    ],
+    "fr": [
+      "modèle de CV",
+      "lettre de motivation exemple",
+      "CV compatible ATS"
+    ]
+  }
+}

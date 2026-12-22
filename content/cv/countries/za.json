@@ -1,0 +1,36 @@
+{
+  "code": "za",
+  "name": "South Africa",
+  "letterNotes": [
+    "Open with 'RE: APPLICATION FOR …' and quote the reference number from the advert in the subject line.",
+    "Use 'Yours faithfully,' when the recipient is unnamed and 'Yours sincerely,' once you know the name.",
+    "Keep the letter to one page. Name the role, your strongest matching achievement and your right to work in South Africa where relevant.",
+    "Use YYYY-MM-DD dates on the CV for consistency with official South African forms."
+  ],
+  "cvNotes": [
+    "Do not include a photo, date of birth or marital status; the Employment Equity Act means employers generally do not need them.",
+    "Write 'References available on request' or list two or three referees with their position and contact details.",
+    "Show measurable achievements (targets met, budgets managed, numbers served) in each role.",
+    "Include your driver's licence and right-to-work status only when they matter for the role."
+  ],
+  "portal": {
+    "name": "Employer portals and job sites",
+    "urlHint": "Apply on the employer's careers page or the job site that carried the advert.",
+    "uploadNote": "Most job sites accept PDF or DOCX. Check the listing for the size limit."
+  },
+  "authorities": [
+    "Department of Public Service and Administration (DPSA) for public posts",
+    "Private employers and recruitment agencies",
+    "Employment Equity Act (EEA) guidance for applicant information"
+  ],
+  "phrases": {
+    "en": [
+      "CV format South Africa",
+      "CV sample South Africa",
+      "application letter South Africa",
+      "CV without photo South Africa",
+      "CV checker South Africa",
+      "reference letter South Africa"
+    ]
+  }
+}

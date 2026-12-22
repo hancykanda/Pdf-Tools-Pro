@@ -1,0 +1,96 @@
+{
+  "locale": "en",
+  "country": "ug",
+  "photo": {
+    "title": "Passport Photo Size for Uganda — Free CV Photo Resizer",
+    "description": "Resize your photo to Uganda's passport and CV standard — 35 × 45 mm, 413 × 531 px at 300 DPI, plain background — and download a portal-ready JPEG. Free tool, no account, nothing stored.",
+    "heading": "Passport & CV photo resizer for Uganda",
+    "intro": "Ugandan CVs carry a photo more often than not, and every official form wants the same passport crop. Get a correctly sized 300 DPI headshot in seconds, from your phone.",
+    "guide": "A photo on a Ugandan CV is optional unless the advert asks, but when it is wanted — PSC-affiliated bodies, statutory institutions, many NGOs — the expected format is the passport crop: 35 × 45 mm, head centred, plain white or light-grey background, taken recently. You do not need a studio to pass review: sit facing a window so light reaches your face evenly, keep a plain wall about a metre behind you, dress as you would for interview and keep your expression neutral. The resizer crops to the exact ratio rather than stretching your face, outputs a clean 300 DPI JPEG, and keeps the file small enough for any Ugandan job portal. The same file works for national ID renewals, passports and professional council registrations, which all share the passport geometry.",
+    "howTo": [
+      "Leave the Uganda preset (passport 35 × 45 mm) selected unless the form differs.",
+      "Drop in a JPG, PNG or WEBP photo of up to 10 MB.",
+      "Confirm the preview crops evenly around your head and shoulders.",
+      "Download the resized 300 DPI JPEG.",
+      "Attach it to your CV or upload it to the portal — both accept this file."
+    ],
+    "faqs": [
+      {
+        "question": "Should a Ugandan CV include a photo?",
+        "answer": "It is common but not universal — many government and statutory applications expect one. If the advert is silent, a small passport-style photo on page one is still accepted practice in Uganda."
+      },
+      {
+        "question": "What photo size do Ugandan forms require?",
+        "answer": "The passport standard, 35 × 45 mm (413 × 531 pixels at 300 DPI), on a plain light background. This is the same geometry used for national IDs and passports."
+      },
+      {
+        "question": "Do you keep my photo?",
+        "answer": "No. The image is processed in memory and returned to you immediately — no storage, no review, no sign-up."
+      },
+      {
+        "question": "Why does the tool not see my face?",
+        "answer": "This resizer does not do face detection like a studio app; it centres the crop on the busiest part of the image. Take the photo closer, or crop head-and-shoulders yourself before uploading."
+      }
+    ]
+  },
+  "organizer": {
+    "title": "Merge CV, Letter & Certificates into One PDF — Uganda",
+    "description": "Combine your Ugandan CV, cover letter and certificates into a single PDF, arrange the order, and compress scans to fit portal limits (about 2 MB). In-memory processing — documents are never stored.",
+    "heading": "Application document organizer for Uganda",
+    "intro": "Ugandan portals — PSC-linked applications, statutory bodies and most large employers — reward a compact, well-ordered PDF pack. Merge CV, letter and certificates into one file before the deadline.",
+    "guide": "Uganda's strongest applications are typed, not handwritten, and arrive as tidy PDFs. Order the pack like this: CV first, with your two or three referees (most recent employer first) fully contacted; then the cover letter addressed to the Secretary or Head of Human Resources named in the advert; then certified academic and professional certificates, starting with your highest qualification. Only PDFs and images can be merged here, so export a Word cover letter through the free Word to PDF tool first. If your certificates are phone scans, enable compression — images drop to roughly 1400 px wide, enough for a recruiter reading on a laptop — and the tool reports the merged size against the ~2 MB guideline many Ugandan portals use. A batch takes up to 15 files and 50 MB, and everything is assembled in memory.",
+    "howTo": [
+      "Upload your CV, cover letter and certificates as PDF, JPG or PNG.",
+      "Use the arrows to set the order: CV, letter, then certificates.",
+      "Enable “Compress to fit the portal limit” when scans are included.",
+      "Press “Merge into one PDF” — the download starts automatically.",
+      "Check the reported size against the portal's limit before submitting."
+    ],
+    "faqs": [
+      {
+        "question": "Can the organizer merge my Word cover letter?",
+        "answer": "It accepts PDF and image files only, so convert the letter with the free Word to PDF tool first — then merge everything in one pass."
+      },
+      {
+        "question": "How large can uploads be on Ugandan portals?",
+        "answer": "Around 2 MB per file is a safe guideline for PSC-linked and institutional portals, though limits vary. Always re-check the live advert; this tool displays your final size beside that number."
+      },
+      {
+        "question": "Are my certificates safe with this tool?",
+        "answer": "Yes — nothing is stored. Files are combined in memory, returned to you as one PDF, and erased when the request ends."
+      },
+      {
+        "question": "Should certificates be certified copies?",
+        "answer": "Many Ugandan public applications ask for certified copies. A scan of a certified copy is fine for the portal; carry the originals to the shortlisting exercise."
+      }
+    ]
+  },
+  "cvToPdf": {
+    "title": "CV to PDF — Complete Application Pack for Uganda",
+    "description": "Convert your CV, cover letter, photo and certificates into portal-ready PDFs for Uganda — PSC-linked bodies, statutory institutions and private employers — with free ZevPdf tools.",
+    "heading": "CV to PDF and application-ready files",
+    "intro": "Ugandan recruiters skim hundreds of typed CVs — submit one that is searchable, correctly sized and complete. These free browser tools turn your CV, letter, photo and certificates into clean PDFs.",
+    "guide": "For a Ugandan application, aim for a small set of text-searchable PDFs. Build the CV in the CV builder — typed, two to three pages, referees with phone numbers and emails — and export it as PDF. Match it with a cover letter addressed to the named officer in the advert, exported the same way. If the advert requests a photo, resize it to the passport standard with the photo tool. Photographs of certificates become PDFs through the JPG to PDF converter; trim or reorder pages with the organize-PDF tool; finally, bundle everything with the document organizer and compress until the pack sits below the portal's limit, roughly 2 MB on many institutional systems. Submit early — Ugandan portals slow down near deadlines — and keep the exact submitted files for interview day.",
+    "howTo": [
+      "Build and export a typed CV as PDF (never handwritten).",
+      "Write and export a cover letter addressed to the named officer.",
+      "Resize your passport photo only if the advert requests one.",
+      "Convert certificate scans to PDF and merge the full pack.",
+      "Compress and verify the pack clears the portal's size limit."
+    ],
+    "faqs": [
+      {
+        "question": "Do Ugandan employers want PDF or Word CVs?",
+        "answer": "PDF unless the advert specifies Word. A PDF keeps your formatting identical on every device and is what institutional portals expect."
+      },
+      {
+        "question": "What is the fastest free way to turn a CV into PDF?",
+        "answer": "Export from ZevPdf's CV builder, convert a Word file with the Word to PDF tool, or use Print → Save as PDF. All are free and browser-based."
+      },
+      {
+        "question": "Why did the portal reject my upload?",
+        "answer": "Usually size or format. Compress the merged PDF, move heavy certificate scans to a second upload if allowed, and make sure you are submitting a PDF, not a DOCX."
+      }
+    ]
+  }
+}

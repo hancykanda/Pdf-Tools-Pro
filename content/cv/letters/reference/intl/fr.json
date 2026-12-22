@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "intl",
+  "locale": "fr",
+  "title": "Générateur de Lettre de Recommandation Internationale (PDF gratuit)",
+  "seoDescription": "Rédigez en français une lettre de référence internationale vérifiable : employeur, enseignant, bonne conduite ou bourse, avec export PDF gratuit.",
+  "intro": [
+    "Une lettre de recommandation destinée à un employeur ou à une université à l'étranger ne se limite pas à louer le candidat : elle identifie clairement son auteur, précise la nature et la durée exacte de la relation, cite un ou deux faits vérifiables et laisse des coordonnées utilisables depuis un autre fuseau horaire. Les commissions de sélection et les services d'immigration écartent souvent les attestations vagues, non datées ou dépourvues d'adresse institutionnelle.",
+    "Cet outil prépare quatre modèles en français soigné : confirmation d'emploi par un supérieur, témoignage d'un enseignant ou d'un professeur, lettre de bonne conduite délivrée par un responsable communautaire ou professionnel, et recommandation académique pour une bourse ou un master. Le nom du candidat, la fonction, l'organisation, la durée, une réalisation précise et les coordonnées du signataire sont insérés automatiquement.",
+    "L'aperçu reste entièrement modifiable ; téléchargez ensuite un PDF A4 au texte sélectionnable, gratuit, prêt à être joint à un dossier en ligne ou imprimé sur le papier à en-tête du rédacteur pour signature. L'export Word (DOCX) est réservé à Premium. Faites toujours relire et signer la version finale par la personne qui recommande, et vérifiez son accord avant de transmettre ses coordonnées, notamment lorsque des règles de protection des données s'appliquent."
+  ],
+  "authorities": ["Anciens employeurs et directions RH", "Universités et départements académiques", "Responsables communautaires et professionnels", "Commissions de bourses et de visas"],
+  "addressing": {
+    "salutationLabel": "À l'attention de :",
+    "salutationLabels": ["À qui de droit", "Pour :"],
+    "dateLabel": "",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Madame, Monsieur,",
+    "greetingNamed": "{{greetingName}},",
+    "signatureLabel": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
+  },
+  "samples": {
+    "fullName": "Claire Dubois",
+    "refereeTitle": "Directrice des Opérations",
+    "refereeOrg": "Alliance Santé Internationale",
+    "address": "12 rue de la Loi, 1040 Bruxelles, Belgique",
+    "contact": "+32 2 555 01 20 · claire.dubois@example.org",
+    "date": "",
+    "recipient": "Comité de sélection",
+    "recipientAddress": "Global Health Partners\n100 King Street West, Toronto, Canada",
+    "greetingName": "Madame Alvarez",
+    "candidateName": "Aïssatou Diallo",
+    "role": "Chargée de coordination de programmes",
+    "company": "Alliance Santé Internationale",
+    "relationship": "en qualité de responsable hiérarchique directe",
+    "duration": "trois ans (2023–2026)",
+    "achievement": "coordonné le déploiement de deux projets régionaux et réduit de moitié les délais de reporting"
+  },
+  "ui": {
+    "headings": {
+      "type": "Type de lettre de recommandation",
+      "sender": "Coordonnées du signataire",
+      "recipient": "Destinataire",
+      "candidate": "Détails du candidat",
+      "preview": "Lettre de recommandation (modifiable)",
+      "letterhead": "Style d'en-tête",
+      "accent": "Couleur d'accent",
+      "tips": "Conseils pour ce type de lettre",
+      "faq": "Questions fréquentes",
+      "related": "Étapes suivantes"
+    },
+    "fields": {
+      "fullName": "Nom complet du signataire",
+      "refereeTitle": "Fonction du signataire",
+      "refereeOrg": "Institution du signataire",
+      "address": "Adresse de l'institution (ville, pays)",
+      "contact": "Téléphone avec indicatif et e-mail",
+      "date": "Date",
+      "recipient": "À l'attention de (destinataire ou comité)",
+      "recipientAddress": "Organisation et adresse du destinataire",
+      "greetingName": "Nom ou titre du destinataire (facultatif)",
+      "candidateName": "Nom complet du candidat",
+      "role": "Fonction occupée par le candidat",
+      "company": "Établissement où il/elle a travaillé ou étudié",
+      "relationship": "Lien entre le signataire et le candidat",
+      "duration": "Durée de connaissance ou de service",
+      "achievement": "Une réalisation précise et vérifiable"
+    },
+    "help": {
+      "editNote": "Réécrivez librement l'aperçu ; vos modifications restent.",
+      "staleNote": "Vous avez modifié la lettre. Les derniers changements du formulaire ne sont pas appliqués automatiquement.",
+      "regenerate": "Régénérer depuis le modèle",
+      "keepEdits": "Garder mes modifications",
+      "variant": "Autre version",
+      "authorityHint": "Nommez l'institution qui délivre ou reçoit la recommandation."
+    },
+    "buttons": {
+      "copy": "Copier le texte",
+      "print": "Imprimer",
+      "pdf": "Télécharger PDF (gratuit)",
+      "docx": "Télécharger DOCX",
+      "copied": "Copié !",
+      "pdfBusy": "Création du PDF…",
+      "docxBusy": "Création du DOCX…",
+      "failed": "Une erreur est survenue. Veuillez réessayer."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "L'export DOCX est réservé aux comptes Premium",
+      "upgradeBody": "Le PDF reste gratuit. Premium ajoute l'export Word (DOCX) modifiable et sans filigrane.",
+      "upgradeCta": "Passer à Premium"
+    },
+    "letterheads": {
+      "classic": "Institution (centré)",
+      "modern": "Moderne",
+      "minimal": "Sobre (ATS)"
+    },
+    "links": {
+      "templates": "Modèles de CV",
+      "checker": "Vérificateur de CV",
+      "jobs": "Offres d'emploi internationales",
+      "siblingTool": "Outil de lettre de motivation"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Attestation de l'employeur",
+      "subjectLines": [
+        "ATTESTATION D'EMPLOI – {{candidateName}}",
+        "LETTRE DE RÉFÉRENCE : {{candidateName}}, {{role}} chez {{company}}"
+      ],
+      "openings": [
+        "Je soussigné(e), {{refereeName}}, {{refereeTitle}} de {{refereeOrg}}, atteste que {{candidateName}} a été employé(e) dans notre organisation pendant {{duration}}, en qualité de {{role}}.",
+        "La présente lettre est délivrée à la demande de {{candidateName}}, que j'ai encadré(e) {{relationship}} pendant {{duration}} au sein de {{company}}."
+      ],
+      "bodyParagraphs": [
+        "Durant cette période, {{candidateName}} a exécuté ses missions avec rigueur, communiqué clairement avec des collègues situés dans différents pays et respecté les échéances convenues avec une supervision mesurée.",
+        "On retiendra notamment que {{candidateName}} {{achievement}}. Ce travail a demandé de la méthode et un bon sens des priorités, et il a amélioré durablement les pratiques de l'équipe.",
+        "Je recommande {{candidateName}} sans réserve pour un poste de responsabilité équivalente. Toute vérification peut être effectuée auprès de moi à l'adresse ou au numéro suivant : {{contact}}."
+      ],
+      "closings": [
+        "Cette attestation est remise en toute bonne foi, à la demande de l'intéressé(e).",
+        "Je me tiens à disposition pour tout complément d'information."
+      ],
+      "tips": [
+        "Indiquez les dates exactes de début et de fin, l'intitulé du poste et le supérieur de référence : ce sont les trois points contrôlés en priorité par les RH à l'étranger.",
+        "Privilégiez une adresse e-mail professionnelle ou un numéro de bureau avec indicatif du pays ; une adresse personnelle sans rattachement est souvent jugée non vérifiable.",
+        "Prévenez le signataire qu'un recruteur d'un autre fuseau horaire pourrait le contacter par courriel plutôt que par téléphone."
+      ]
+    },
+    "teacher": {
+      "label": "Témoignage d'un enseignant ou professeur",
+      "subjectLines": [
+        "TÉMOIGNAGE ACADÉMIQUE – {{candidateName}}",
+        "LETTRE DE RECOMMANDATION : {{candidateName}}"
+      ],
+      "openings": [
+        "En tant que {{refereeTitle}} à {{refereeOrg}}, je recommande {{candidateName}}, qui a suivi nos enseignements pendant {{duration}}.",
+        "J'ai enseigné et accompagné {{candidateName}} pendant {{duration}} {{relationship}}, et je peux témoigner de ses qualités académiques comme de sa conduite."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} abordait les cours avec curiosité et méthode, posait des questions pertinentes et rendait des travaux régulièrement bien construits et dans les délais.",
+        "Parmi ses réalisations notables, {{candidateName}} {{achievement}}. Ce projet a démontré une capacité à travailler en autonomie, à croiser les sources et à présenter des conclusions avec clarté.",
+        "Je recommande {{candidateName}} pour une poursuite d'études, un poste d'enseignement ou un stage à l'international ; il/elle honorera toute institution qui l'accueillera. Les vérifications académiques peuvent être adressées à {{contact}}."
+      ],
+      "closings": [
+        "Je délivre ce témoignage à la demande du candidat, en toute sincérité.",
+        "Je suis disposé(e) à fournir tout complément utile au comité."
+      ],
+      "tips": [
+        "Faites signer sur papier à en-tête du département ou de l'université, avec le titre, la faculté et l'e-mail officiel du professeur.",
+        "Pour les admissions anglophones, une recommandation nominative détaillée pèse davantage que plusieurs signatures générales.",
+        "Si le dossier exige relevés de notes ou pièce d'identité, joignez-les séparément : la lettre doit rester limitée à une page."
+      ]
+    },
+    "character": {
+      "label": "Lettre de bonne conduite",
+      "subjectLines": [
+        "ATTESTATION DE BONNE CONDUITE – {{candidateName}}",
+        "TÉMOIGNAGE DE MORALITÉ : {{candidateName}}"
+      ],
+      "openings": [
+        "Je soussigné(e), {{refereeName}}, {{refereeTitle}} au sein de {{refereeOrg}}, connais {{candidateName}} personnellement depuis {{duration}} et délivre cette attestation pour {{company}}.",
+        "Dans l'exercice de mes fonctions à {{refereeOrg}}, j'ai observé la conduite de {{candidateName}} pendant {{duration}} et je peux répondre de son honnêteté et de sa fiabilité."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} fait preuve de probité, de courtoisie et de constance dans les engagements pris ; je n'ai connaissance d'aucun fait susceptible de mettre en cause sa droiture.",
+        "Dans la vie locale, {{candidateName}} {{achievement}}, montrant un sens aigu des responsabilités et une manière calme de prévenir ou d'apaiser les différends.",
+        "Pour un poste comportant la gestion de fonds, l'accès à des données sensibles ou un contact avec le public, je considère {{candidateName}} comme une personne sûre et digne de confiance. Je suis joignable à {{contact}} pour confirmation."
+      ],
+      "closings": [
+        "Délivré sous ma signature, avec mes salutations distinguées.",
+        "Je reste à disposition pour toute vérification complémentaire."
+      ],
+      "tips": [
+        "Évitez les liens de parenté : autorités consulaires, banques et employeurs chargés de la protection des personnes accordent peu de crédit à une lettre familiale.",
+        "Précisez comment vous connaissez le candidat et depuis quand ; une attestation sans lien ni durée précise perd toute valeur probante.",
+        "Si le pays destinataire exige une légalisation, une traduction certifiée ou une signature notariée, renseignez-vous avant d'imprimer la lettre."
+      ]
+    },
+    "scholarship": {
+      "label": "Recommandation académique pour bourse ou master",
+      "subjectLines": [
+        "RECOMMANDATION ACADÉMIQUE – {{candidateName}}",
+        "LETTRE DE SOUTIEN : {{candidateName}} pour {{company}}"
+      ],
+      "openings": [
+        "Je confirme que {{candidateName}} a étudié sous mon encadrement pendant {{duration}} en qualité de {{role}}, et je recommande vivement sa candidature à la bourse {{company}}.",
+        "En tant que {{refereeTitle}} à {{refereeOrg}}, je connais {{candidateName}} {{relationship}} et je peux attester d'un fort potentiel académique et d'un engagement constant."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} raisonne avec rigueur, rédige avec clarté et poursuit les tâches difficiles jusqu'au bout : un profil solide pour un programme exigeant.",
+        "Le candidat {{achievement}}, avec des moyens limités et un sens clair de ses objectifs. Un financement permettrait de convertir ce potentiel en un parcours mené à terme.",
+        "J'appuie sans réserve cette demande. Organisé(e), réceptif(ve) aux retours et motivé(e), {{candidateName}} est susceptible de contribuer ensuite à son domaine et à sa communauté."
+      ],
+      "closings": [
+        "Je me tiens à disposition pour développer cette recommandation à {{contact}}.",
+        "Je vous remercie de l'attention portée à la candidature."
+      ],
+      "tips": [
+        "Répondez aux critères annoncés (leadership, potentiel de recherche, besoin financier) plutôt qu'à des éloges génériques.",
+        "Utilisez l'e-mail et le titre institutionnels : les jurys vérifient fréquemment l'auteur de la recommandation.",
+        "Une page suffit, avec un résultat concret qui distingue le candidat parmi un grand nombre de dossiers."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Quels éléments rendent une recommandation acceptable à l'international ?",
+      "a": "Une lettre datée sur papier à en-tête, le nom et la fonction du signataire, la nature et la durée exacte de la relation, un exemple concret de travail ou de conduite, et un téléphone ou e-mail professionnel vérifiable. Une page, en français ou dans la langue demandée par le destinataire."
+    },
+    {
+      "q": "Qui peut signer cette lettre ?",
+      "a": "Un ancien supérieur, un enseignant, un responsable communautaire ou un conseiller ayant réellement connu le candidat. Les proches ne font pas foi. La personne désignée doit relire et signer elle-même la version finale."
+    },
+    {
+      "q": "Les employeurs à l'étranger vérifient-ils les références ?",
+      "a": "Souvent oui, en particulier pour les postes réglementés, les visas et la finance. La vérification se fait fréquemment par courriel à cause du décalage horaire : indiquez une adresse consultée et prévenez le signataire."
+    },
+    {
+      "q": "Une traduction ou une légalisation est-elle obligatoire ?",
+      "a": "Pas systématiquement. Certaines ambassades ou autorités demandent une traduction certifiée, une apostille ou une signature notariée ; vérifiez le cahier des charges avant d'engager des frais."
+    },
+    {
+      "q": "Puis-je obtenir un PDF ou un fichier Word ?",
+      "a": "Oui. « Télécharger PDF (gratuit) » produit un A4 d'une page en texte sélectionnable, prêt à imprimer ou à téléverser. L'export DOCX modifiable est disponible avec Premium."
+    }
+  ]
+}

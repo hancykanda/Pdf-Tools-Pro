@@ -1,0 +1,96 @@
+{
+  "locale": "en",
+  "country": "tz",
+  "photo": {
+    "title": "Passport & CV Photo Size for Tanzania — Free Resizer",
+    "description": "Resize your CV or passport photo to Tanzania's standard 35 × 45 mm (413 × 531 px at 300 DPI) on a plain background and download a clean JPEG. Free, no sign-up, and your photo is never stored.",
+    "heading": "Passport & CV photo resizer for Tanzania",
+    "intro": "Upload a studio or phone photo and ZevPdf crops and resizes it to the size Tanzanian employers, Ajira Portal forms and passport applications expect — in seconds.",
+    "guide": "Most Tanzanian application forms — public-sector and private — ask for a recent colour photo on a plain white or light-grey background, with your face centred and taking up roughly three-quarters of the frame. If you are taking your own photo, stand about a metre from a plain wall, let the light hit your face evenly, keep a neutral expression and remove hats and tinted glasses. This tool keeps your photo's proportions: it crops the extra edges instead of stretching, so your face never looks elongated. The default target is 35 × 45 mm (413 × 531 pixels, 300 DPI), which is large enough to print a sheet of passport photos and small enough for the Ajira Portal. For special forms — passports, driving licences, professional councils — always confirm the size quoted on the form before you pay a studio.",
+    "howTo": [
+      "Pick the photo size (Tanzania's standard passport 35 × 45 mm works for most CVs).",
+      "Drag your photo into the box or click to choose a file (JPG, PNG or WEBP, up to 10 MB).",
+      "Check the preview — the crop keeps the correct ratio without stretching.",
+      "Press Download photo to save the 300 DPI JPEG to your phone or computer.",
+      "Print it at any studio, or upload it straight to the Ajira Portal."
+    ],
+    "faqs": [
+      {
+        "question": "What size is a passport or CV photo in Tanzania?",
+        "answer": "The standard passport format is 35 × 45 mm — 413 × 531 pixels when saved at 300 DPI — on a plain white or light background. The same size is accepted on most CVs and Ajira application forms. If an advert specifies another size, follow the advert."
+      },
+      {
+        "question": "Is the photo saved on your servers?",
+        "answer": "No. Your photo is processed in memory and the result is sent straight back to you. Nothing is stored, there is no account, and no one at ZevPdf can view it afterwards."
+      },
+      {
+        "question": "Can I use a selfie or a WhatsApp photo?",
+        "answer": "Yes, as long as your face is sharp, the lighting is even and the wall behind you is plain. The tool can't do studio retouching, so avoid filters, shadows and tinted glasses."
+      },
+      {
+        "question": "Why is part of the background cropped away?",
+        "answer": "To keep your face undistorted, the tool crops to the target ratio instead of stretching the image. If your head is cut off, re-upload a photo taken from slightly further away so your head and shoulders fill most of the frame."
+      }
+    ]
+  },
+  "organizer": {
+    "title": "Merge CV, Letter & Certificates into One PDF — Tanzania",
+    "description": "Combine your CV, application letter and certificates into a single PDF, reorder the pages, and compress the file to fit the Ajira Portal's upload limit (about 2 MB). Files are processed in memory, never stored.",
+    "heading": "Application document organizer for Tanzania",
+    "intro": "The Ajira Portal and most Tanzanian employers want a tidy set of PDFs — not ten loose files. Merge your CV, letter and certificates into one document, in your order, at a size the portal accepts.",
+    "guide": "Prepare an Ajira-ready package in this order: your CV first (choose a clean layout so it stays text-searchable for ATS screening), then the application letter carrying the YAH: subject line and the exact post title and reference number from the advert, then your certificates — birth card or ID, academic and professional — in the sequence the advert lists them. This tool only merges PDFs and images, so if your letter is still a Word file, run it through the free Word to PDF converter first. Tick the compress option when you have big scanned certificates: it downsamples embedded images to about 1400 px wide, which is still perfectly readable on screen and in print at normal sizes. The merged file is capped at 15 documents and 50 MB, and the tool reports the final size against the portal's ~2 MB guideline before you upload, so there are no surprises at the deadline.",
+    "howTo": [
+      "Upload your CV, application letter and certificates (PDF, JPG or PNG).",
+      "Use the arrows to arrange them: CV first, letter second, certificates next.",
+      "Tick “Compress to fit the portal limit” if you included scans.",
+      "Press “Merge into one PDF” — the combined file downloads automatically.",
+      "Check the reported size against the Ajira Portal's ~2 MB guideline."
+    ],
+    "faqs": [
+      {
+        "question": "Can I merge a Word (DOCX) letter with my CV?",
+        "answer": "Not directly — this tool accepts PDF and image files only. Convert the letter with the free Word to PDF tool first, then come back and merge it with your CV and certificates in one pass."
+      },
+      {
+        "question": "How big may an upload be on the Ajira Portal?",
+        "answer": "As a working guideline, keep each uploaded file under about 2 MB. Portals change their rules, so verify on the live portal; the organizer always shows your merged file's size next to that limit."
+      },
+      {
+        "question": "Are my documents stored or shared?",
+        "answer": "No. Files are combined in memory, the finished PDF is streamed back to you and nothing is kept on the server afterwards."
+      },
+      {
+        "question": "What order should the documents go in?",
+        "answer": "CV first, then the application letter, then certificates in the order the advert lists them. When the advert is silent, put your highest qualification first."
+      }
+    ]
+  },
+  "cvToPdf": {
+    "title": "CV to PDF — Build a Complete Ajira Application Package (Tanzania)",
+    "description": "A short guide to turning your Tanzanian CV, letter, photo and certificates into clean PDFs that the Ajira Portal and employers accept — using free ZevPdf tools.",
+    "heading": "CV to PDF and application-ready files",
+    "intro": "Your CV is written — now get everything into the PDF formats the Ajira Portal and Tanzanian employers actually accept. Every tool below is free and works in your browser.",
+    "guide": "The workflow that works for a Tanzanian application: (1) build or polish your CV in the CV builder and export it to PDF — keep the layout simple so the text stays searchable; (2) write the application letter with the YAH: subject line quoting the exact post title and reference number, and export it to PDF; (3) resize your passport photo to the 35 × 45 mm standard; (4) convert phone scans of your certificates to PDF and merge everything into one file with the document organizer; (5) check the final size against the Ajira Portal's ~2 MB guideline and compress if needed. All the tools run in your browser or in memory — there is nothing to install and your documents are not stored. Keep a copy of every uploaded file on your own device so you can reapply, and never submit a Word file where the portal asks for a PDF.",
+    "howTo": [
+      "Build or edit your CV, then export it as a PDF.",
+      "Write the application letter (YAH: line + post reference) and export it to PDF.",
+      "Resize your photo to the passport standard.",
+      "Convert certificate scans to PDF and merge the package into one file.",
+      "Compare the file size with the Ajira Portal limit (~2 MB) before submitting."
+    ],
+    "faqs": [
+      {
+        "question": "Should I send a CV as PDF or Word in Tanzania?",
+        "answer": "Send a PDF unless the advert explicitly asks for Word. PDF keeps fonts, spacing and photos identical on every device, and the Ajira Portal accepts PDF uploads."
+      },
+      {
+        "question": "How do I convert my CV to PDF for free?",
+        "answer": "Export from the CV builder, run a Word file through the Word to PDF tool, or use Print → Save as PDF in your editor. All three are free at ZevPdf and need no sign-up."
+      },
+      {
+        "question": "The portal rejected my file — what should I check?",
+        "answer": "Almost always the size or the format. Compress the PDF, remove oversized scans, confirm the file is a PDF rather than a DOCX, and check the live Ajira limit before retrying."
+      }
+    ]
+  }
+}

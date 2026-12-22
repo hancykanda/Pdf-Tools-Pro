@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "tz",
+  "locale": "en",
+  "title": "Tanzania Application Letter Generator (Free PDF)",
+  "seoDescription": "Write a Tanzania-style application letter in English with YAH:/Kwa: addressing, Ajira–PSC–TSC reference numbers and authority names, then download it as a real-text PDF for free.",
+  "intro": [
+    "In Tanzania, a public-sector application letter is read like a document, not an email. Recruiters at Barua Kuu ya Ajira, the Public Service Commission, TSC and municipal councils expect the date line, the 'YAH:' block, a subject carrying the advertisement reference number, and the formal 'Yours faithfully' ending — letters that skip this structure are often set aside before the CV is even opened.",
+    "This generator writes that structure for you in English, with wording shaped for the job you are chasing: government posts under PSC or local authorities, teaching under TSC or private schools, banks, NGOs, driving jobs, internship (fungo) placements, scholarships such as HESLB, graduate trainee programmes and general private-sector applications. Each template fills in your name, the vacancy title, the reference number, your years of experience and skills automatically.",
+    "Everything stays editable: change any sentence in the preview, choose a classic, modern or ATS-plain letterhead, then download a print-quality PDF with selectable text at no cost — ideal for uploading to the Ajira portal or printing for a hand delivery. Word (DOCX) export is included with Premium. Remember that Tanzanian employers commonly expect a photo, date of birth, marital status and three referees on the CV itself; the letter complements the CV, it never replaces it."
+  ],
+  "authorities": ["Barua Kuu ya Ajira (PSC)", "TSC", "MIFOTRA", "City & District Councils"],
+  "addressing": {
+    "salutationLabel": "YAH:",
+    "salutationLabels": ["Kwa:", "To"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Dear Sir/Madam,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Neema Hassan Juma",
+    "address": "P.O. Box 1452, Mwananyamala, Dar es Salaam",
+    "phone": "0754 000 123",
+    "email": "neema.juma@example.com",
+    "recipient": "The City Director",
+    "recipientAddress": "Ilala Municipal Council\nP.O. Box 9002, Dodoma",
+    "authority": "Barua Kuu ya Ajira",
+    "greetingName": "City Director",
+    "jobTitle": "Human Resources and Development Officer",
+    "refNumber": "DPPSD/2026/0145",
+    "experience": "4",
+    "skills": "report writing, staff records management, payroll systems and Excel"
+  },
+  "ui": {
+    "headings": {
+      "type": "Choose the type of job you are applying for",
+      "sender": "Your details",
+      "recipient": "Recipient details",
+      "job": "Job details",
+      "preview": "Your letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Full name (as on your CV)",
+      "address": "Your postal address",
+      "phone": "Phone number",
+      "email": "Email address",
+      "date": "Letter date",
+      "recipient": "YAH / recipient office title",
+      "recipientAddress": "Institution and postal address",
+      "authority": "Recruiting authority or body",
+      "greetingName": "Recipient name or title (optional)",
+      "jobTitle": "Position you are applying for",
+      "refNumber": "Advertisement reference number",
+      "experience": "Years of working experience",
+      "skills": "Key skills (comma-separated)"
+    },
+    "help": {
+      "editNote": "You can edit the letter directly in the box. Your wording is kept when you change form fields.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Pick from the list or type the authority, e.g. Barua Kuu ya Ajira, TSC, MIFOTRA."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is a Premium feature",
+      "upgradeBody": "PDF is free for everyone. Unlock Premium to download your letter as an editable Word (DOCX) file without the watermark.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Classic (centred)",
+      "modern": "Modern",
+      "minimal": "ATS plain"
+    },
+    "links": {
+      "templates": "Tanzania CV templates",
+      "checker": "CV checker",
+      "jobs": "Open jobs & tenders",
+      "siblingTool": "Reference & confirmation letter tool"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Government & public service (Ajira / PSC / councils)",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE POSITION OF {{jobTitle}} (REF. NO. {{refNumber}})",
+        "RE: APPLICATION FOR THE POST OF {{jobTitle}} UNDER {{authority}}"
+      ],
+      "openings": [
+        "Pursuant to the advertisement by {{authority}} bearing reference {{refNumber}}, I respectfully apply for the position of {{jobTitle}}. I meet the academic and professional requirements stated in the advertisement and offer {{experience}} years of relevant service.",
+        "I wish to submit my application for the post of {{jobTitle}} as advertised by {{authority}}. My training, integrity and {{experience}} years of working experience make me a suitable candidate for this position."
+      ],
+      "bodyParagraphs": [
+        "Over the past {{experience}} years I have served in public and private institutions where I handled citizen-facing duties, maintained accurate records and reported on time, guided by the ethics and regulations of the public service.",
+        "I bring strong skills in {{skills}}. I am accustomed to working under established guidelines, coordinating with departments and keeping confidential matters secure, and I am committed to serving the nation with honesty and diligence.",
+        "Attached are my curriculum vitae with a passport photograph, certified copies of my academic certificates, my national ID (NIDA) and other documents required by the advertisement. I am available for interviews at your convenience."
+      ],
+      "closings": [
+        "I hope my application will receive your favourable consideration, and I remain at your service.",
+        "Kindly accept this letter as my formal application for the position stated above."
+      ],
+      "tips": [
+        "Always quote the reference number from the Barua Kuu ya Ajira, PSC or council advert in the subject line — applications without it are frequently excluded from shortlists.",
+        "Address the correct office: 'The City Director' for councils, 'The Executive Director' for TSC, 'The Chairman' for PSC. Getting the title wrong signals carelessness.",
+        "Public-sector letters in Tanzania commonly state your national service (HITASHA) status and attach NIDA and certificate copies; mention the enclosures you include."
+      ]
+    },
+    "teacher": {
+      "label": "Teaching (TSC, government & private schools)",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE POSITION OF TEACHER OF {{jobTitle}} (REF. NO. {{refNumber}})",
+        "RE: APPLICATION TO TEACH {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I wish to apply for the teaching post of {{jobTitle}} at your school as advertised by {{authority}} (ref. {{refNumber}}). I hold a teaching qualification and have {{experience}} years of experience at primary and secondary levels.",
+        "I am writing to express my interest in the {{jobTitle}} teacher vacancy at {{company}}. With a diploma/degree in education and hands-on classroom experience, I am confident I can contribute to your school's results and discipline."
+      ],
+      "bodyParagraphs": [
+        "I have taught {{jobTitle}} for over {{experience}} years in schools where I followed the national competency-based curriculum, prepared lesson plans and continuous assessment records, and tracked every learner's progress.",
+        "My strengths include {{skills}}. I support weaker learners through remedial sessions, participate actively in staff and parents' meetings, and maintain records expected by district and TSC officers.",
+        "I am registered where required and can provide my teaching qualification certificates, police clearance and three referees who can confirm my conduct and classroom performance."
+      ],
+      "closings": [
+        "I would welcome the opportunity to discuss my application in an interview. Thank you for your consideration.",
+        "Kindly consider this letter as my application for the teaching vacancy advertised."
+      ],
+      "tips": [
+        "Include your TSC registration number on the CV and mention the posting reference in the subject line if you respond to a TSC deployment advert.",
+        "Name the curriculum and classes you can handle (e.g. SLC Biology, CBC lower primary) — head teachers screen for subjects first.",
+        "Government school posts flow through district offices; copy your application 'Through: The District Education and Training Officer' where the advert instructs it."
+      ]
+    },
+    "bank": {
+      "label": "Banking & financial institutions",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE POSITION OF {{jobTitle}} AT {{company}}",
+        "RE: APPLICATION FOR {{jobTitle}} VACANCY (REF. NO. {{refNumber}})"
+      ],
+      "openings": [
+        "I respectfully apply for the position of {{jobTitle}} at {{company}} as advertised under reference {{refNumber}}. I offer {{experience}} years of customer service, credit and compliance experience in the banking sector.",
+        "{{company}} has a strong reputation for service quality and staff development. With my background in {{skills}} and {{experience}} years in financial services, I am confident I can add value to your branch network."
+      ],
+      "bodyParagraphs": [
+        "In my previous roles I processed account openings, assessed customer and business lending, and operated within AML, KYC and Bank of Tanzania reporting requirements without audit exceptions.",
+        "I am proficient in core banking platforms and in {{skills}}, and I consistently met deposit and portfolio targets while protecting the institution's integrity and customer confidentiality.",
+        "I am ready to sit for competency tests and to relocate as {{company}} requires. My CV, certificates and referee contacts are enclosed for your verification."
+      ],
+      "closings": [
+        "I look forward to the opportunity of an interview and thank you for considering my application.",
+        "Please accept this as my formal application; I remain available at your convenience."
+      ],
+      "tips": [
+        "Tanzanian banks verify employment gaps and credit checks — account for every year in your {{experience}} and attach good-conduct letters.",
+        "Mention certifications such as CIS, ACCA, AML or credit risk training; they carry real weight for teller-to-officer progression.",
+        "Apply through the bank's careers portal where one exists — branch-delivered letters alone often do not enter the system."
+      ]
+    },
+    "ngo": {
+      "label": "NGO / non-governmental organisations",
+      "subjectLines": [
+        "RE: APPLICATION FOR {{jobTitle}} – {{company}}",
+        "RE: EXPRESSION OF INTEREST: {{jobTitle}} WITH {{company}}"
+      ],
+      "openings": [
+        "I am writing to apply for the {{jobTitle}} position at {{company}}. My previous work on health, education and community development programmes has shown me how well-managed projects change lives, and I would like to contribute my skills to your team.",
+        "Your current programme work aligns closely with my experience of {{experience}} years in project implementation, monitoring, evaluation and donor reporting, and I wish to be considered for the {{jobTitle}} role."
+      ],
+      "bodyParagraphs": [
+        "I have supported the project cycle from needs assessment and proposal writing through implementation to reporting for partners such as Global Fund, USAID and local donors, always meeting logframe and financial deadlines.",
+        "I bring practical skills in {{skills}}, fluent written and spoken Kiswahili and English, and a track record of working with village leaders, community groups and government counterparts.",
+        "I value teamwork, transparency and safeguarding. I am willing to provide references from partners and supervisors from assignments I have supported."
+      ],
+      "closings": [
+        "Thank you for considering my application; I am available for an interview at any time convenient to you.",
+        "I would be glad to discuss how I can support {{company}}'s programme goals."
+      ],
+      "tips": [
+        "Name a real {{company}} project or region (e.g. maternal health in Mwanza) in your opening — interview panels notice who read the concept note.",
+        "NGO recruiters scan for logframes, budget management and donor reports; include one measurable result in your letter.",
+        "Where the advert asks for 'Duty of Care', child protection or PSEA training, list your certificates explicitly."
+      ]
+    },
+    "driver": {
+      "label": "Driving (public, corporate, NGO & transport)",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE POSITION OF {{jobTitle}} DRIVER – {{company}}",
+        "RE: APPLICATION FOR DRIVER VACANCY (REF. NO. {{refNumber}})"
+      ],
+      "openings": [
+        "I wish to apply for the position of {{jobTitle}} driver at {{company}}. I hold a valid Tanzanian driving licence of the appropriate class (C–FFF) and have {{experience}} years of accident-free experience with cargo, passengers and staff vehicles.",
+        "I saw your advertisement for a conscientious driver. I have a clean driving record, defensive driving training and thorough knowledge of routes within and outside Dar es Salaam."
+      ],
+      "bodyParagraphs": [
+        "I have driven goods lorries, passenger buses and executive vehicles on urban and trunk roads, observing traffic rules, speed limits and road safety standards at all times.",
+        "I carry out basic vehicle checks — oil, tyres, brakes and logbook records — keep accurate fuel and trip logs, and treat vehicles and cargo as my own property.",
+        "I am ready for outstation travel, shift duties and weekend availability as {{company}} requires. Copies of my licence, good-conduct letter and three referees are attached."
+      ],
+      "closings": [
+        "I would appreciate the chance to demonstrate my driving during a practical test at your convenience.",
+        "Kindly accept this application; I am ready to start immediately."
+      ],
+      "tips": [
+        "State your licence class (C, E, EE or FFF) and its expiry — employers verify the licence before anything else.",
+        "Mention specific routes and vehicle types you have handled (e.g. Dar–Dodoma highway, 7-seater, 10-tonne cargo).",
+        "NGOs and projects pay attention to passenger safety: attach any defensive-driving or first-aid certificate you hold."
+      ]
+    },
+    "internship": {
+      "label": "Internship / placement (fungo)",
+      "subjectLines": [
+        "RE: APPLICATION FOR INTERNSHIP PLACEMENT IN {{jobTitle}} – {{company}}",
+        "RE: REQUEST FOR {{jobTitle}} TRAINEE PLACEMENT"
+      ],
+      "openings": [
+        "I am a recent graduate in {{jobTitle}} seeking an internship placement with {{company}} so that I can apply what I learned at university to real work and grow under your professionals.",
+        "I respectfully request to be accepted into a three- to six-month trainee placement in your {{jobTitle}} unit. I am eager, disciplined and ready to follow your instructions and confidentiality rules."
+      ],
+      "bodyParagraphs": [
+        "During my studies I completed projects involving {{skills}} and volunteered at {{company}}, where I learned workplace discipline and reporting.",
+        "If accepted, I will carry out assigned duties diligently, keep time, and submit reports to my supervisor as required by your internship policy.",
+        "I can provide an introduction letter from my institution and I am available to begin immediately for the requested period."
+      ],
+      "closings": [
+        "I would be deeply grateful for this opportunity to build my career.",
+        "Thank you for considering my request; I look forward to a favourable response."
+      ],
+      "tips": [
+        "Many structured placements run through HITASHA or an institution's internship office — attach the introduction letter early.",
+        "State the exact months you can serve (e.g. February–July 2027) so the office can roster you.",
+        "Even for unpaid placements, ask for a confirmation letter at the end — it is gold for your first job applications."
+      ]
+    },
+    "scholarship": {
+      "label": "Scholarship / funding application",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE {{jobTitle}} SCHOLARSHIP SCHEME – {{authority}}",
+        "RE: REQUEST FOR SPONSORSHIP TO STUDY {{jobTitle}} (YEAR {{refNumber}})"
+      ],
+      "openings": [
+        "I wish to be considered under the {{authority}} scholarship scheme for my {{jobTitle}} studies in the coming academic year. I have strong examination results and a genuine financial need to proceed to higher education.",
+        "To build a career in {{jobTitle}}, I am applying for {{authority}} sponsorship to enrol at a recognised institution, with a clear plan to return and contribute to Tanzania."
+      ],
+      "bodyParagraphs": [
+        "I completed secondary school with top grades in {{skills}} subjects and, if selected, I will maintain a high GPA while participating constructively in university life.",
+        "My family cannot raise university fees; I have studied so far with the support of benefactors and small loans. This scholarship would remove that burden and let me focus fully on my studies.",
+        "After graduation I intend to work in the {{company}} sector and give back to my community, particularly in {{skills}}-related fields."
+      ],
+      "closings": [
+        "Thank you for investing in young dreamers; I look forward to a favourable decision.",
+        "Kindly treat this letter as my formal scholarship application."
+      ],
+      "tips": [
+        "HESLB and most Tanzanian funders require a birth certificate, exam slips and a family income declaration — state that you have attached them.",
+        "Describe your plan to return home and serve; decision panels reward clear give-back intentions.",
+        "Confirm your chosen institution and programme appear on the funder's approved list before you submit."
+      ]
+    },
+    "private": {
+      "label": "Private company (general applications)",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE POSITION OF {{jobTitle}} – {{company}}",
+        "RE: INTEREST IN THE {{jobTitle}} ROLE AT {{company}}"
+      ],
+      "openings": [
+        "I am applying for the {{jobTitle}} position at {{company}}. With {{experience}} years of experience and proven skills matched to the advert (ref. {{refNumber}}), I am confident I can contribute from day one.",
+        "{{company}} is growing fast in the Tanzanian market. My hands-on background in {{skills}} makes me a practical fit for your {{jobTitle}} vacancy."
+      ],
+      "bodyParagraphs": [
+        "In my previous role I handled {{skills}}, reduced avoidable costs and improved service turnaround for customers — results my referees can confirm.",
+        "I work well under pressure, pick up new systems quickly and communicate clearly within a team. Reliability and honest reporting are my habits.",
+        "I am available to start promptly and flexible on shifts or travel as {{company}} requires. My CV and references are attached."
+      ],
+      "closings": [
+        "I would welcome an interview to expand on how I can help your team.",
+        "Thank you for your time; I look forward to hearing from you."
+      ],
+      "tips": [
+        "Private employers want numbers: 'raised sales by 20%', 'cut queue time by 15 minutes' — replace vague claims.",
+        "If the advert has no reference number, put the position title and the advert date in the subject instead.",
+        "Keep the letter to one A4 page and save the PDF under a professional file name, e.g. Application-Neema-Juma.pdf."
+      ]
+    },
+    "graduate": {
+      "label": "Graduate trainee / entry-level programmes",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE {{jobTitle}} GRADUATE TRAINEE PROGRAMME – {{company}}",
+        "RE: APPLICATION FOR GRADUATE INTAKE {{refNumber}}"
+      ],
+      "openings": [
+        "Having graduated in {{jobTitle}}, I wish to join {{company}}'s graduate trainee programme. I bring fresh knowledge, energy and a strong willingness to learn your business from the ground up.",
+        "I respectfully apply for the graduate intake advertised under reference {{refNumber}}. My studies in {{skills}} and my student-leadership record align well with this programme."
+      ],
+      "bodyParagraphs": [
+        "At university I excelled in {{skills}}, completed a final-year project relevant to {{company}}'s field, and led the student council while maintaining a strong grade point average.",
+        "I learn quickly, work confidently with people from different departments, and took initiative in volunteer assignments that required accountability and follow-through.",
+        "I chose {{company}} because you invest in young talent and your trainee programme is respected across the industry. I am ready to relocate anywhere in Tanzania."
+      ],
+      "closings": [
+        "I would be grateful for the chance to be interviewed by your HR team.",
+        "Thank you for your consideration; I look forward to a positive response."
+      ],
+      "tips": [
+        "Trainee schemes (banks, TANESCO, utility authorities) often cap applicants by age and degree class — state both plainly if they favour you.",
+        "Show campus life: leadership, societies, volunteering. Panels assess attitude as much as grades.",
+        "Research one recent {{company}} initiative and mention it — it separates you from copy-paste applicants."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "How should a Tanzanian application letter be structured?",
+      "a": "Start with your details at the top (name, P.O. Box, phone, email), then the date line, then the 'YAH:' block with the recipient's title and postal address, a subject beginning with RE: that names the position (and reference number), the salutation, three short body paragraphs, 'Yours faithfully', and your signature and name. One A4 page is the norm."
+    },
+    {
+      "q": "Do I need to include the advertisement reference number?",
+      "a": "For official adverts from Barua Kuu ya Ajira, PSC, TSC, councils or statutory bodies — yes, put the reference (e.g. DPPSD/2026/0145) in the subject line so your file is tracked correctly. Private adverts sometimes have no number; then name the position and the advert date."
+    },
+    {
+      "q": "Can I download this letter as a PDF and upload it to the Ajira portal?",
+      "a": "Yes. Click 'Download PDF (free)' to get a file with real selectable text and a small file size, suitable for portal upload limits and printing. The free PDF carries a discreet watermark; DOCX (Word) export without watermark is part of Premium."
+    },
+    {
+      "q": "What is the difference between an application letter and a CV in Tanzania?",
+      "a": "Your CV lists your education, experience, referees and personal data; the application letter is a one-page narrative aimed at a single vacancy, explaining why you fit it. Most Tanzanian employers require both, often together with certified certificates."
+    },
+    {
+      "q": "How long should the letter be?",
+      "a": "Between 250 and 400 words on a single A4 page. Cover the purpose, the evidence (experience and results) and a polite request for an interview. Longer letters signal that you cannot prioritise information."
+    }
+  ]
+}

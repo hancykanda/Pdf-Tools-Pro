@@ -1,0 +1,71 @@
+{
+  "name": "Enseignant",
+  "title": "Modèle de CV Enseignant — International",
+  "description": "Un CV d’enseignant qui met en avant les diplômes et l’enregistrement — l’ordre attendu par les recruteurs scolaires et publics. Téléchargement PDF gratuit pour les candidatures : International.",
+  "intro": "Un CV d’enseignant qui met en avant les diplômes et l’enregistrement — l’ordre attendu par les recruteurs scolaires et publics.",
+  "overview": [
+    "Le modèle Enseignant place la Formation juste après le profil, suivie de l’expérience en classe, des certifications, des compétences et des références. Cet ordre correspond à la lecture des recruteurs scolaires et des commissions d’éducation : ils vérifient d’abord le diplôme et le statut d’enregistrement, puis les matières, les effectifs et les résultats. Le champ du numéro d’enregistrement dans l’en-tête est prévu pour les numéros TSC et d’ordres enseignants.",
+    "Chaque section est du texte simple en une colonne sur A4 (Letter en option) : le même fichier convient à un dépôt sur portail, à un dossier imprimé ou à un e-mail à un conseil d’école. L’exemple montre des résultats de classe chiffrés — scores de lecture, effectifs, routines d’évaluation — car les recruteurs de l’éducation réagissent aux preuves d’apprentissage, pas aux listes de tâches."
+  ],
+  "countryNote": [
+    "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+    "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+  ],
+  "suits": [
+    "Les enseignants du primaire et du secondaire postulant auprès d’écoles ou de commissions",
+    "Les candidatures TSC / service public en Afrique de l’Est",
+    "Les tuteurs et assistants pédagogiques visant un poste permanent"
+  ],
+  "tips": [
+    "Placez votre numéro d’enregistrement enseignant dans l’en-tête — beaucoup de présélections filtrent dessus.",
+    "Nommez matières et niveaux explicitement ; « enseigné le kiswahili et l’anglais en CM2 » vaut mieux que « diverses matières ».",
+    "Chiffrez les résultats : taux de réussite, progrès en lecture, effectifs, clubs animés.",
+    "Choisissez des références qui peuvent parler de votre enseignement — un directeur et un mentor pèsent plus qu’un ami de la famille.",
+    "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+  ],
+  "mistakes": [
+    "Cacher votre diplôme en page deux sous une expérience sans rapport.",
+    "Omettre le numéro d’enregistrement quand l’annonce le demande.",
+    "Lister des tâches sans un seul résultat de classe mesurable."
+  ],
+  "atsNotes": "Mise en page compatible ATS en une colonne avec titres standards ; la ligne d’enregistrement est du texte brut, donc capturée par les portails.",
+  "roles": [
+    "Enseignant",
+    "Tuteur",
+    "Assistant pédagogique",
+    "Agent d’éducation"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle Enseignant",
+    "description": "Créez un CV d’enseignant axé sur les diplômes et l’enregistrement, puis téléchargez-le.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple enseignant."
+      },
+      {
+        "name": "Ajoutez l’enregistrement",
+        "text": "Saisissez votre numéro TSC ou d’ordre enseignant dans le champ prévu."
+      },
+      {
+        "name": "Chiffrez l’enseignement",
+        "text": "Remplacez les lignes d’exemple par vos matières, effectifs et résultats mesurables."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Vérifiez références et dates, puis téléchargez le PDF pour votre candidature."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

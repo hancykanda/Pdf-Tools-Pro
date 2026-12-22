@@ -1,0 +1,145 @@
+{
+  "locale": "sw",
+  "country": "ke",
+  "photo": {
+    "title": "Ukubwa wa Picha ya Pasipoti Kenya — Kupanua Picha ya CV Bure",
+    "description": "Pangia picha yako ukubwa wa pasipoti na CV nchini Kenya (35 × 45 mm, 413 × 531 px, 300 DPI) kwenye mandhari meupe. Zana bure kwa maombi ya kazi Kenya — bila usajili, hakuna kinachohifadhiwa.",
+    "heading": "Kubadilisha ukubwa wa picha ya pasipoti na CV (Kenya)",
+    "intro": "Matangazo ya Kenya, fomu za TSC na vibali vinahitaji picha safi ya ukubwa wa pasipoti. Pakia yako na upakue JPEG ya 300 DPI kwa sekunde chache.",
+    "guide": "Waajiri wengi Kenya huhitaji picha, kwa hivyo soma tangazo kabla ya kuambatanisha — lakini fomu za TSC na baadhi ya taasisi za umma huniomba. Kiwango kinachokubalika ni 35 × 45 mm (pikseli 413 × 531 kwa 300 DPI) kwenye mandhari meupe, uso katikati na tabia ya kawaida. Ukijipiga mwenyewe, kaa karibu na dirisha mwanga usambae usoni, simama mita moja kutoka ukutani kufua ulio wazi, na uondoe kofia, miwani ya jua na vichujio. Kipanga hiki hukata kwa uwiano sahihi badala ya kuvuta picha, kwa hivyo uso hauoneki mpana; pia huweka picha kwenye mandhari safi mwishoni. JPEG inayotoka ni ndogo ya kutosha kupakia kwenye lango, lakini kali ya kutosha studio kubofya urasa mzima — infaa kwa vibali vya kazi, visa na fomu za Huduma.",
+    "howTo": [
+      "Wacha mpangilio wa Kenya (pasipoti 35 × 45 mm) isipokuwa tangazo linaukubwa mwingine.",
+      "Buruta picha ya JPG, PNG au WEBP (hadi 10 MB).",
+      "Angalia mstari wa mbele — uso unatakiwa kuchukua robo tatu ya fremu.",
+      "Bofya Pakua picha iliyopangwa.",
+      "Bofya studio yoyote au upakue kwenye lango la maombi moja kwa moja."
+    ],
+    "faqs": [
+      {
+        "question": "Je, CV za Kenya zinahitaji picha?",
+        "answer": "Kawaida hapana — CV nyingi za sekta binafsi Kenya hukubalika bila picha. Fomu za TSC na baadhi ya maombi ya umma huhitaji picha ya pasipoti, kwa hivfuata tangazo; zana hii hukutayarisha popote."
+      },
+      {
+        "question": "Kiwango cha picha ya pasipoti Kenya ni kipi?",
+        "answer": "Ni 35 × 45 mm, sawa na pikseli 413 × 531 kwa 300 DPI, kwenye mandhari meupe. Mpangilio huo huo unafaa kwa CV, fomu za TSC na maombi mengi ya vibali."
+      },
+      {
+        "question": "Picha yangu itahifadhiwa seva ni yenu?",
+        "answer": "Hapana. Picha husindikwa kwenye kumbukumbu, rudishwa kwako kama JPEG, na haohifadhiwi. Huna haja hata ya akaunti."
+      },
+      {
+        "question": "Ninaweza kutumia picha yenye mandhari ya rangi?",
+        "answer": "Picha huwekwa kwenye mandhari safi mwishoni, lakini zana haiwezi kukukata kwa usafi kwenye mandhari yenye vitu vingi. Jipige mbele ya ukutani kufua ulio wazi kwa matokeo mazuri."
+      }
+    ],
+    "ui": {
+      "presetHeading": "Ukubwa wa picha",
+      "uploadTitle": "Buruta picha hapa",
+      "uploadHint": "au bofya kuchagua faili (JPG, PNG, WEBP hadi 10 MB)",
+      "replace": "Chagua picha nyingine",
+      "download": "Pakua picha",
+      "processing": "Inasindika…",
+      "doneTitle": "Picha iko tayari",
+      "doneText": "JPEG ya 300 DPI — tayari kwa kubofya au kupakia kwenye lango.",
+      "specHeading": "Mahitaji — {country}",
+      "widthLabel": "Upana",
+      "heightLabel": "Urefu",
+      "printLabel": "Ukubwa wa kubofya",
+      "formatLabel": "Muundo",
+      "backgroundLabel": "Mandhari",
+      "privacy": "Picha husindikwa kwenye kumbukumbu tu na hauhifadhiwi kwenye seva yetu.",
+      "guideHeading": "Vidokezo vya picha inayokubalika",
+      "faqHeading": "Maswali yanayoulizwa mara kwa mara",
+      "relatedHeading": "Hatua inayofuata"
+    }
+  },
+  "organizer": {
+    "title": "Unganisha CV, Barua na Vyeti kuwa PDF Moja — Kenya",
+    "description": "Unganisha CV, barua ya maombi na vyeti vyako kuwa PDF moja, panga mpangilio na ubane kutoshea kikomo cha lango la TSC/PSC (takriban 2 MB). Faili husindikwa kwenye kumbukumbu — hauhifadhiwi.",
+    "heading": "Kipanga nyaraka za maombi (Kenya)",
+    "intro": "Malango ya PSC na TSC na waajiri wengi Kenya huyahitaji PDF mbili au tatu ndogo. Unganisha CV, barua na vyeti kuwa faili moja, kwa mpangilio wako, ukubwa unaopita.",
+    "guide": "Panga kifurushi chako cha maombi hivi: CV kwanza — walimu waonyeshe nambari ya TSC na usajili juu ya ukurasa wa kwanza — kisha barua ya maombi iliyoelekezwa kwa afisa aliye tajwa kwenye tangazo (kwa walimu, Mkurugenzi wa Elimu au Mkuu wa Shule), kisha vyeti: shahada za kitaaluma, alama za KCSE, vibali vya usajili wa kitaaluma na vyeti vyema. Kipanga hiki huchukua PDF na picha pekee; ikiwa barua yako iko Word, kwanza ibadilishe kwa zana ya bure ya Word kuwa PDF. Washa mgandamizo ukiwa na skani kubwa za simu — picha hupunguzwa hadi takriban pikseli 1400 upana, inayotosha kusomwa na wavinjari wa lango. Kifurushi hulinganishwa na kikomo cha takriban 2 MB kinachotumika kwenye malango ya serikali, na unaona ukubwa kabla ya kupakia; kikomo ni faili 15 na 50 MB kwa kila mwendo.",
+    "howTo": [
+      "Pakia CV, barua na vyeti kama PDF, JPG au PNG.",
+      "Panga kwa mishale: CV, barua, kisha vyeti.",
+      "Tia tiki “Bana ili kutoshea kikomo” ukiwa na skani.",
+      "Bofya “Unganisha kuwa PDF moja” — faili litapakiwa kiotomatiki.",
+      "Thibitisha ukubwa ulioripotiwa unakubalika kwenye lango (~2 MB)."
+    ],
+    "faqs": [
+      {
+        "question": "Ninaweza kuunganisha barua ya DOCX?",
+        "answer": "Mojawapo pekee huhusisha — PDF na faili za picha ndizo zinazokubalika. Kwanza badilisha barua kwa zana ya bure ya Word kuwa PDF, kisha uunganishe na nyaraka zingine."
+      },
+      {
+        "question": "Malango ya serikali ya Kenya huruhusu faili ya ukubwa gani?",
+        "answer": "Malango mengi ya PSC na TSC yana kikomo cha takriban 2 MB kwa kila faili. Vikomo hubadilika, hivyo thibitisha kwenye lango unalotumia; kipanga hiki huuonyesha ukubwa wa mwisho kando ya kikomo hicho."
+      },
+      {
+        "question": "Je, vyeti vyangu vitahifadhiwa?",
+        "answer": "Hapana. Faili hunganishwa kwenye kumbukumbu na matokeo hurudishwa mara moja. Hakuna kinachobaki kwenye seva, na hakuna kinachoshirikiwa."
+      },
+      {
+        "question": "Vyeti vipi ni lazima kwa kazi ya ualimu?",
+        "answer": "Kawaida shahada ya digrii na alama za KCSE, usajili wa TSC, na vibali vya kitaaluma (kama TPCC) — katika mpangilio ulioorodheshwa kwenye tangazo."
+      }
+    ],
+    "ui": {
+      "addTitle": "Buruta nyaraka hapa",
+      "addHint": "au bofya kuchagua PDF, JPG au PNG (hadi faili 15, jumla 50 MB)",
+      "orderHeading": "Mpangilio wa nyaraka",
+      "moveUp": "Sogeza juu",
+      "moveDown": "Sogeza chini",
+      "remove": "Ondoa",
+      "compressLabel": "Bana ili kutoshea kikomo cha lango",
+      "compressHint": "Hupunguza picha na kuondoa data ya ziada ya PDF.",
+      "mergeBtn": "Unganisha kuwa PDF moja",
+      "merging": "Inaunganisha…",
+      "resultTitle": "PDF ya maombi iko tayari",
+      "fitsNote": "{size} — ndani ya kikomo cha {portal} ({limit} MB).",
+      "overNote": "{size} yanazidi kikomo cha {portal} ({limit} MB). Washa mgandamizo na ujaribu tena.",
+      "retryCompress": "Jaribu tena na mgandamizo",
+      "startOver": "Anza upya",
+      "filesLabel": "Faili {count}",
+      "totalLabel": "Jumla ya ukubwa",
+      "privacy": "Faili husindikwa kwenye kumbukumbu na hauhifadhiwi baada ya kupakua.",
+      "guideHeading": "Jinsi ya kupanga ombi lako",
+      "faqHeading": "Maswali yanayoulizwa mara kwa mara",
+      "relatedHeading": "Zana zinazohusiana"
+    }
+  },
+  "cvToPdf": {
+    "title": "CV kuwa PDF — Kifurushi Kamili cha Maombi Kenya",
+    "description": "Badilisha CV, barua, picha na vyeti vyako kuwa PDF tayari kwa malango ya Kenya — TSC, PSC na waajiri binafsi — kwa zana bure za ZevPdf.",
+    "heading": "CV kuwa PDF na maandalizi ya maombi (Kenya)",
+    "intro": "Kamilisha kazi za karatasi kwa njia ya Kenya: PDF safi za CV, barua, picha na vyeti, ndogo za kutosha malango ya TSC na PSC. Zana zote hapa ni za bure na zinafanya kazi kwenye kivinjari.",
+    "guide": "Maombi ya Kenya mara nyingi hupitia lango la mtandaoni, kwa hivyo lengo ni PDF chache ndogo zenye maandishi yatakayotafutwa. Anza kwa kutoa CV kutoka kijengee cha CV — nambari ya TSC na mawasilizo uweko ukurasa wa kwanza. Andaa barua ya maombi yenye kichwa sahihi na uelekeze kwa afisa aliye tajwa, kisha uitoe kuwa PDF. Pangia picha ukubwa wa 35 × 45 mm ikiwa tangazo laliiomba. Badilisha skani za vyeti kuwa PDF kwa zana ya JPG kuwa PDF, panga kurasa kwa zana ya kupanga PDF, na mwisho kunga kila kitu kwa kipanga nyaraka, ukibana hadi kifurushi kipite kikomo cha lango (takriban 2 MB kwenye mifumo mingi ya serikali). Weka nakala ya kila faili ulilowasilisha kwenye kifaa chako — usaili wa umma mara nyingi huhajiwa kumbukumbu ya nambari ya kazi — na kagua CV kabla ya kuwasilisha.",
+    "howTo": [
+      "Toa CV yako kuwa PDF (nambari ya TSC na mawasilizo ukurasa wa kwanza).",
+      "Andaa na toa barua ya maombi kuwa PDF.",
+      "Pangia picha ukubwa wa pasipoti ikiwa tangazo laliiomba.",
+      "Badilisha skani za vyeti kuwa PDF na uunganishe kifurushi chote.",
+      "Bana na thibitisha faili inakubalika kwenye lango."
+    ],
+    "faqs": [
+      {
+        "question": "Je, TSC huhitaji nyaraka za PDF?",
+        "answer": "TSC na malango mengi ya umma Kenya huhitaji pakio za PDF. PDF huhifadhi mpangilio wako na hukubalika kila mahali; tumia DOCX pale tangazo linapouliza."
+      },
+      {
+        "question": "Naibadilishaje CV kuwa PDF bila kulipa?",
+        "answer": "Toa kutoka kijengee cha CV cha ZevPdf, tumia kipangua Word kuwa PDF, au chagua Print → Save as PDF kwenye kihariri chako. Zote ni za bure, bila usajili."
+      },
+      {
+        "question": "Pakio langu lilikataliwa kwenye lango — nifanye nini?",
+        "answer": "Kwanza angalia ukubwa, kisha muundo. Bana PDF iliyounganishwa, gawanya vyeti kuwa faili pili lango likiruhusu, na thibitisha unapakia PDF si Word."
+      }
+    ],
+    "ui": {
+      "builderHeading": "Jenga na utoe",
+      "toolsHeading": "Zana za PDF",
+      "guideHeading": "Mpangilio wa kazi wa ombi kamili",
+      "faqHeading": "Maswali yanayoulizwa mara kwa mara"
+    }
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "ug",
+  "locale": "en",
+  "title": "Uganda Application Letter Generator (Free PDF)",
+  "seoDescription": "Write a Uganda-standard application letter in English for PSC, local government, teaching, banks and NGOs — proper reference numbers, free editable preview and PDF download.",
+  "intro": [
+    "Uganda's Public Service Commission, local councils and school boards read application letters as formal documents. They expect your postal address and date at the top, the recipient's full title (for example 'The Permanent Secretary and Secretary to the Cabinet'), a subject quoting the vacancy reference, the salutation 'SIR,' and the closing 'Yours faithfully'. Miss any of these and your file looks like every careless one in the pile.",
+    "This tool builds that letter for the job you are chasing: posts under the PSC or local government, teaching (MoES and NTC-registered private schools), banks and SACCOs, NGOs, driving and logistics, industrial attachment (IATA), government scholarships and bursaries, graduate trainee schemes and general private applications. Placeholders for your name, position, advert number, experience and skills are filled automatically.",
+    "The preview is fully editable — rewrite any sentence, pick a classic, modern or ATS-plain letterhead, then download a clean A4 PDF with selectable text for free, ready for the PSC portal or a printed envelope. DOCX (Word) export is Premium. Ugandan CVs commonly list referees with phone contacts and, where requested, NSSF and URA TIN details — match the letter to a CV that follows the same conventions."
+  ],
+  "authorities": ["Public Service Commission (PSC)", "Ministry of Education and Sports", "Local Government / District Councils", "NTC / UNEB"],
+  "addressing": {
+    "salutationLabel": "ATTENTION:",
+    "salutationLabels": ["To:", "The"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Sir/Madam,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Sarah Nakato Bbosa",
+    "address": "P.O. Box 21555, Kampala",
+    "phone": "0772 345 678",
+    "email": "sarah.nakato@example.ug",
+    "recipient": "The Permanent Secretary and Secretary to the Cabinet",
+    "recipientAddress": "Ministry of Public Service\nP.O. Box 7120, Kampala",
+    "authority": "Public Service Commission",
+    "greetingName": "Permanent Secretary",
+    "jobTitle": "Accountant II",
+    "refNumber": "PS/MPS/2026/17",
+    "experience": "5",
+    "skills": "government financial reporting, IFMIS, payroll and auditing"
+  },
+  "ui": {
+    "headings": {
+      "type": "Choose the job you are applying for",
+      "sender": "Your details",
+      "recipient": "Recipient details",
+      "job": "Job details",
+      "preview": "Your letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Full name (as on your CV and national ID)",
+      "address": "Your postal address",
+      "phone": "Phone number",
+      "email": "Email address",
+      "date": "Letter date",
+      "recipient": "Recipient title (Attention block)",
+      "recipientAddress": "Ministry / institution and postal address",
+      "authority": "Recruiting authority or body",
+      "greetingName": "Recipient name or title (optional)",
+      "jobTitle": "Position/grade you are applying for",
+      "refNumber": "Advert / vacancy reference",
+      "experience": "Years of working experience",
+      "skills": "Key skills (comma-separated)"
+    },
+    "help": {
+      "editNote": "Edit the letter directly in the box — your wording survives form changes.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Pick or type the authority: PSC, MoES, a district service commission, or the employer."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is a Premium feature",
+      "upgradeBody": "PDF export is free for everyone. Premium unlocks editable Word (DOCX) files without a watermark.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Classic (centred)",
+      "modern": "Modern",
+      "minimal": "ATS plain"
+    },
+    "links": {
+      "templates": "Uganda CV templates",
+      "checker": "CV checker",
+      "jobs": "Uganda job listings",
+      "siblingTool": "Reference & recommendation letter tool"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Public service (PSC / ministries / local government)",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF {{jobTitle}} – VACANCY REF. {{refNumber}}",
+        "APPLICATION FOR THE POST OF {{jobTitle}} IN {{authority}}"
+      ],
+      "openings": [
+        "Pursuant to the advertisement {{refNumber}} by {{authority}}, I wish to apply for the position of {{jobTitle}}. I meet the academic qualifications, experience and clearance requirements stated in the advert.",
+        "I respectfully submit my application for the post of {{jobTitle}}. I bring {{experience}} years of disciplined service, integrity and demonstrable competence in the duties listed against this position."
+      ],
+      "bodyParagraphs": [
+        "Over {{experience}} years in public and private employment I have handled {{skills}}, applying the Public Service Standing Orders and the values of accountability, impartiality and secrecy of office.",
+        "I am proficient in {{skills}} and in government systems such as IFMIS; I deliver reports on time, manage resources prudently and relate well with colleagues and the public.",
+        "Enclosed are my curriculum vitae, certified academic and professional certificates, national ID, and other documents required by the advertisement. I am available for interviews as scheduled."
+      ],
+      "closings": [
+        "I trust this application will receive your favourable consideration. Thank you.",
+        "Kindly accept this letter as my formal application for the advertised post."
+      ],
+      "tips": [
+        "Quote the PSC vacancy reference exactly (e.g. PS/MPS/2026/17); applications to ministries are addressed to 'The Permanent Secretary and Secretary to the Cabinet'.",
+        "District and LC positions go through the 'District Service Commission' — use the exact addressee named in the advert.",
+        "Attach certified copies, not originals; state the enclosures at the end so nothing is lost in the registry."
+      ]
+    },
+    "teacher": {
+      "label": "Teaching (MoES, UCE/S6, private schools)",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF TEACHER OF {{jobTitle}} – REF. {{refNumber}}",
+        "APPLICATION TO TEACH {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I wish to apply for the position of teacher of {{jobTitle}} at your institution as advertised by {{authority}} (ref. {{refNumber}}). I hold a NTC-registered teaching qualification and {{experience}} years' classroom experience.",
+        "I write to apply for the vacancy of {{jobTitle}} at {{company}}. My training in education, results in UNEB subjects and commitment to learner discipline position me to serve your school well."
+      ],
+      "bodyParagraphs": [
+        "I have taught {{jobTitle}} for {{experience}} years under the national curriculum, preparing schemes of work, sitting panel discussions for KCSE/UCE marking and running continuous assessment.",
+        "My strengths include {{skills}}, classroom management founded on respect, parental engagement and involvement in clubs and co-curricular duties.",
+        "I am registered with the National Teachers' Council where applicable and attach my certificates, results slips and referees who can confirm my teaching record."
+      ],
+      "closings": [
+        "I would welcome a teaching demonstration or interview at your convenience.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "NTC registration is now central to hiring — state your registration status in the letter and CV.",
+        "Match the exact subjects and levels in the advert (e.g. 'Mathematics and Physics, S4–S6').",
+        "For government school vacancies via MoES/districts, address the District Education Officer and quote the advert number."
+      ]
+    },
+    "bank": {
+      "label": "Banking & financial institutions",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF {{jobTitle}} – {{company}}",
+        "APPLICATION FOR {{jobTitle}} (REF. {{refNumber}})"
+      ],
+      "openings": [
+        "I apply for the position of {{jobTitle}} at {{company}} as advertised under reference {{refNumber}}. I offer {{experience}} years of customer-facing and operations experience consistent with Bank of Uganda prudential standards.",
+        "{{company}} has a strong franchise and a people-first culture. My record in {{skills}} and financial-services discipline makes me a dependable fit for this role."
+      ],
+      "bodyParagraphs": [
+        "I have handled account opening, KYC/AML checks, credit appraisals and exception reporting with clean audit outcomes over {{experience}} years.",
+        "I am fluent in core banking systems and {{skills}}, and have consistently met deposit, recovery and service-level targets without compromising controls.",
+        "My CV, certificates (CPA Uganda where applicable) and referee contacts are attached. I accept placement at any branch of {{company}}."
+      ],
+      "closings": [
+        "I look forward to an interview and thank you for your consideration.",
+        "Please treat this as my formal application for the stated vacancy."
+      ],
+      "tips": [
+        "Ugandan banks verify with previous employers — list supervisors with direct lines among your referees.",
+        "Mention CPA Uganda, CIS or treasury training; they lift you above general applicants.",
+        "Use the advert's job family naming ('Officer, Retail Banking II') exactly in the subject."
+      ]
+    },
+    "ngo": {
+      "label": "NGO & development organisations",
+      "subjectLines": [
+        "APPLICATION FOR {{jobTitle}} – {{company}}",
+        "EXPRESSION OF INTEREST: {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I am writing to apply for the {{jobTitle}} position at {{company}}. I bring {{experience}} years in programme delivery, monitoring and partner coordination in this region.",
+        "Your advertised {{jobTitle}} role closely matches my background in community development and donor-funded programmes, and I wish to be considered."
+      ],
+      "bodyParagraphs": [
+        "I have supported programmes from design and proposals to implementation with district local governments, and reporting for USAID, EU and foundation donors within budget and logframe targets.",
+        "I bring competence in {{skills}}, strong Kiswahili/English writing, and respectful working relationships with communities and LC structures.",
+        "I understand safeguarding and data-protection obligations, and can provide references from partners I have worked with."
+      ],
+      "closings": [
+        "Thank you for your consideration; I am available for interviews at short notice.",
+        "I would be glad to discuss my contribution to {{company}}'s objectives."
+      ],
+      "tips": [
+        "Kampala-based NGOs shortlist on portal keywords — mirror the advert's duty titles in your letter.",
+        "Name a specific project and cycle to prove sector knowledge.",
+        "Reference district liaison experience; it is prized in Northern and Southwestern Uganda programmes."
+      ]
+    },
+    "driver": {
+      "label": "Driving & logistics",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF DRIVER ({{jobTitle}}) – {{company}}",
+        "APPLICATION FOR DRIVER VACANCY – REF. {{refNumber}}"
+      ],
+      "openings": [
+        "I wish to apply for the position of driver {{jobTitle}} at {{company}}. I hold a valid Ugandan driving permit of the required class and have {{experience}} years of accident-free driving.",
+        "I saw your advert for a dependable driver. I hold verified driving permits with a clean record, basic mechanical skill and disciplined fuel-log keeping."
+      ],
+      "bodyParagraphs": [
+        "I have driven cargo trucks, passenger vans and staff vehicles on urban roads and the Kampala–Gulu, Kampala–Mbarara and Jinja corridors, strictly observing traffic rules.",
+        "I perform daily vehicle checks, report faults promptly and keep trip and fuel records that reconcile; my previous employer can confirm my care of vehicles and cargo.",
+        "I am ready for outstation trips, early starts and weekend work. Copies of my permit, good-conduct reference and referees are attached."
+      ],
+      "closings": [
+        "I would appreciate a practical driving assessment at your convenience.",
+        "Kindly consider this my application; I am ready to start immediately."
+      ],
+      "tips": [
+        "State your permit class (A1–F) and its expiry date; Kampala employers verify at the liaison office.",
+        "Mention long-route experience (Kampala–Arua, border runs to Malaba) and cargo types carried.",
+        "For NGO fleets add any first-aid or safety training certificates."
+      ]
+    },
+    "internship": {
+      "label": "Industrial attachment / internship",
+      "subjectLines": [
+        "APPLICATION FOR INDUSTRIAL ATTACHMENT IN {{jobTitle}} – {{company}}",
+        "REQUEST FOR {{jobTitle}} INTERNSHIP PLACEMENT"
+      ],
+      "openings": [
+        "I am a university student of {{jobTitle}} seeking an industrial attachment with {{company}} to translate coursework into practice and learn from your professionals.",
+        "I respectfully request a 12-week placement in your {{jobTitle}} department, starting {{refNumber}}. I am disciplined and respectful of workplace rules and confidentiality."
+      ],
+      "bodyParagraphs": [
+        "My studies have covered {{skills}}, and a class project plus volunteering taught me workplace discipline and reporting.",
+        "If accepted, I will execute duties diligently, keep time and file weekly reports to my supervisor per your attachment guidelines.",
+        "I can provide an introduction letter from my university and evidence of insurance cover, and I am ready to start on the stated date."
+      ],
+      "closings": [
+        "I would be grateful for this opportunity to build a professional foundation.",
+        "Thank you for considering my request."
+      ],
+      "tips": [
+        "IATA placements require a university introduction letter and insurance — attach both up front.",
+        "Give exact start and end dates so supervisors can roster you.",
+        "Request an end-of-attachment report; it feeds directly into graduate applications."
+      ]
+    },
+    "scholarship": {
+      "label": "Scholarship & bursary applications",
+      "subjectLines": [
+        "APPLICATION FOR THE {{authority}} SCHOLARSHIP TO STUDY {{jobTitle}}",
+        "REQUEST FOR SPONSORSHIP – {{jobTitle}} PROGRAMME ({{refNumber}})"
+      ],
+      "openings": [
+        "I wish to be considered for the {{authority}} scholarship to pursue {{jobTitle}} in the coming academic year. My results are strong and my financial need is genuine.",
+        "To build a career in {{jobTitle}}, I am applying for {{authority}} sponsorship at a recognised institution, with a clear plan to serve Uganda after graduation."
+      ],
+      "bodyParagraphs": [
+        "I completed my examinations with distinction in {{skills}} subjects and, if awarded, I will sustain a high standard while contributing to university life.",
+        "My family cannot meet tuition costs; I have studied on partial support. This award would remove that barrier and let me concentrate fully on my studies.",
+        "After graduation I intend to work in the {{company}} sector, starting in my home district, and to repay the investment through service."
+      ],
+      "closings": [
+        "Thank you for investing in Uganda's students; I look forward to a favourable decision.",
+        "Kindly treat this letter as my formal application for the award."
+      ],
+      "tips": [
+        "Functional scholarships (health, education, engineering) track service to specific facilities — name yours if the advert lists one.",
+        "Attach results slips, a national ID copy and proof of need exactly as the scheme's checklist orders them.",
+        "Write a realistic study-and-return plan; selection panels score it heavily."
+      ]
+    },
+    "private": {
+      "label": "Private sector (general applications)",
+      "subjectLines": [
+        "APPLICATION FOR THE POSITION OF {{jobTitle}} – {{company}}",
+        "INTEREST IN THE {{jobTitle}} ROLE AT {{company}}"
+      ],
+      "openings": [
+        "I am applying for the {{jobTitle}} position at {{company}} (advert ref. {{refNumber}}). With {{experience}} years of practical experience, I can carry out the advertised duties from day one.",
+        "{{company}} is expanding in this market, and my record in {{skills}} makes me a useful addition to your team for the {{jobTitle}} vacancy."
+      ],
+      "bodyParagraphs": [
+        "In my previous role I handled {{skills}}, improved turnaround times and reduced avoidable costs — outcomes my referees can confirm.",
+        "I adapt quickly to new systems, communicate clearly and work reliably under pressure.",
+        "I am available to start promptly and open on work location. My CV and referees are attached."
+      ],
+      "closings": [
+        "I would welcome the chance to discuss my fit in an interview.",
+        "Thank you for your time and consideration."
+      ],
+      "tips": [
+        "Kampala HR reads fast: one quantified achievement beats three vague claims.",
+        "Where no reference exists, use the advert date and source in the subject line.",
+        "Attach a one-page CV; keep the letter to one page as well."
+      ]
+    },
+    "graduate": {
+      "label": "Graduate trainee programmes",
+      "subjectLines": [
+        "APPLICATION FOR THE {{company}} GRADUATE TRAINEE PROGRAMME ({{jobTitle}})",
+        "GRADUATE INTAKE APPLICATION – REF. {{refNumber}}"
+      ],
+      "openings": [
+        "Having graduated in {{jobTitle}}, I wish to join {{company}}'s graduate trainee programme to apply current knowledge, grow with your teams and serve with dedication.",
+        "I submit my application for the advertised graduate intake (ref. {{refNumber}}). My coursework, project work and leadership record match the profile you seek."
+      ],
+      "bodyParagraphs": [
+        "At university I focused on {{skills}}, completed a final-year project relevant to your sector and held leadership roles with measurable results.",
+        "I learn quickly, collaborate across teams and took ownership of volunteer assignments end to end.",
+        "I chose {{company}} because of your investment in young professionals and the breadth of your trainee rotations. I am ready to serve anywhere in Uganda."
+      ],
+      "closings": [
+        "I would value the opportunity for an interview.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "Programmes (banks, UMB, Umeme, NWSC) filter on class of degree and sometimes age — state your class plainly.",
+        "Mention one recent {{company}} initiative to show you follow business news.",
+        "One referee should be a supervisor from an attachment, not only a lecturer."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "How are application letters addressed in Uganda?",
+      "a": "Give your P.O. Box and the date first, then the recipient's full official title and address — ministries are addressed to 'The Permanent Secretary and Secretary to the Cabinet', statutory bodies to their Executive Secretary or Chairperson. Close with 'Yours faithfully' unless you addressed a named person."
+    },
+    {
+      "q": "Must I quote the vacancy reference?",
+      "a": "Yes for Public Service Commission, ministry and local-government adverts — the reference (e.g. PS/MPS/2026/17) routes your file to the right list. Private adverts sometimes lack one; then cite the advert date and where you saw it."
+    },
+    {
+      "q": "Do I need NSSF or TIN details in the letter?",
+      "a": "Not in the letter itself. Keep NSSF, URA TIN and clearance data in your CV or application forms if requested; you can state in the letter that supporting documents are attached."
+    },
+    {
+      "q": "Can I download the letter as PDF for the PSC portal?",
+      "a": "Yes — 'Download PDF (free)' gives a real-text A4 file small enough for portal limits. Free PDFs carry a light watermark; Premium removes it and adds DOCX export for editing in Microsoft Word."
+    },
+    {
+      "q": "How long should the letter be?",
+      "a": "One page (roughly 250–350 words) is the Ugandan norm: purpose, evidence, and a respectful closing. Two pages risks losing the reader; half a page signals low effort."
+    }
+  ]
+}

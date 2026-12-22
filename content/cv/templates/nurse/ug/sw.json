@@ -1,0 +1,72 @@
+{
+  "name": "Muuguzi",
+  "title": "Kiolezo cha CV — Muuguzi (Uganda)",
+  "description": "CV ya uuguzi yenye namba ya usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi. Pakua PDF bure kwa maombi ya Uganda.",
+  "intro": "CV ya uuguzi inayoweka usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi.",
+  "overview": [
+    "Kiolezo cha Muuguzi huweka Vyeti na Leseni mara tu baada ya muhtasari, ili mwajiri aone hali yako ya usajili na mafunzo ya msaada wa uhai kabla ya historia yoyote ya kazi. Kwa nafasi za kliniki mpangilio huo ni wa kuamua: hospitali huorodhesha kwa usajili wa sasa na mafunzo ya lazima kwanza, kisha uzoefu wa wodi na uwiano wa wagonjwa.",
+    "Vipengele vya uzoefu vimejengwa kwa ushahidi wa kliniki — wagonjwa kwa zamu, idara zilizozungukwa, itifaki zilizofuatwa. Muundo unabaki safu wima moja na familia moja ya fonti na maandishi halisi, ikimaanisha hupakiwa vizuri kwenye mifumo ya ajira ya hospitali na kuchapishwa kwa usomekaji kwa jopo la mahojiano. Sehemu ya namba ya usajili kwenye kichwa inafaa namba za mabaraza ya uuguzi katika nchi zote zinazoungwa mkono.",
+    "Weka rekodi ya kliniki iweze kuthibitishwa: namba za usajili, tarehe za mafunzo na majina ya wodi yanapaswa kulingana kabisa na vyeti na barua za ajira. Kamati za hospitali za umma na binafsi huangalia maelezo haya kabla ya mahojiano, na CV inayokubaliana na nyaraka zako huokoa muda wa kila mtu na kujenga imani kuanzia ukurasa wa kwanza."
+  ],
+  "countryNote": [
+    "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+    "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+  ],
+  "suits": [
+    "Wauguzi waliosajiliwa wanaoomba hospitali na vituo vya afya",
+    "Wauguzi wanafunzi wanaojenga CV yao ya kwanza ya kitaaluma",
+    "Maafisa kliniki na walezi wanaorekodi leseni na mafunzo"
+  ],
+  "tips": [
+    "Taja namba yako ya usajili wa baraza la uuguzi na hali yake kwenye sehemu ya kichwa.",
+    "Orodhesha mafunzo ya lazima na tarehe: BLS, kuzuia maambukizi, huduma ya kwanza.",
+    "Weka namba za huduma: wagonjwa kwa zamu, uwezo wa vitanda, idara zilizozungukwa.",
+    "Taja unyumbufu wa zamu na wodi mahususi — waajiri hulinganisha ratiba na uzoefu.",
+    "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+  ],
+  "mistakes": [
+    "Kuiacha hali ya usajili kuwa na utata wakati tangazo linahitaji usajili wa sasa.",
+    "Kuorodhesha ujuzi wa tabia (“mwenye huruma”) bila umahiri wa kliniki kuusaidia.",
+    "Kusahau tarehe za mwisho za leseni zinazopaswa kuwa halali."
+  ],
+  "atsNotes": "Maandishi yanayofaa ATS ya safu wima moja; majina ya vyeti huchapishwa kama yalivyoandikwa, hivyo tumia vifupisho vya kawaida (BLS, ACLS).",
+  "roles": [
+    "Muuguzi",
+    "Afisa kliniki",
+    "Mlezi",
+    "Msaidizi wa afya"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha Muuguzi",
+    "description": "Tengeneza CV ya uuguzi yenye usajili na vyeti kwanza, kisha uipakue.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa uuguzi."
+      },
+      {
+        "name": "Ongeza usajili",
+        "text": "Weka namba yako ya baraza la uuguzi na hali ya sasa kwenye sehemu ya kichwa."
+      },
+      {
+        "name": "Onyesha ushahidi wa kliniki",
+        "text": "Badilisha mistari ya mfano na wagonjwa kwa zamu, wodi na itifaki."
+      },
+      {
+        "name": "Pakua",
+        "text": "Kagua tarehe za mafunzo, kisha pakua PDF kwa mifumo ya hospitali."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

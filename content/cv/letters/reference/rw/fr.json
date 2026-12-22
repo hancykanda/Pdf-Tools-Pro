@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "rw",
+  "locale": "fr",
+  "title": "Générateur de Lettre de Recommandation – Rwanda",
+  "seoDescription": "Rédigez une lettre de référence ou d'attestation rwandaise en français : employeur, enseignant, bonne conduite ou bourse — export PDF gratuit.",
+  "intro": [
+    "Au Rwanda, l'attestation (reference/confirmation letter) est une pièce du dossier, au même titre que le CV. Les employeurs publics, les écoles agréées, les banques et les universités attendent une lettre sur papier à en-tête du signataire, datée, adressée « À l'attention de » ou « À qui de droit », précisant la fonction, la durée exacte des services et les coordonnées vérifiables du rédacteur.",
+    "Cet outil rédige quatre types de lettres en français soigné : attestation de l'employeur (poste, période, conduite), témoignage d'un enseignant ou d'un directeur d'école, attestation de bonne vie et mœurs d'un leader communautaire ou religieux, et lettre de recommandation académique pour une bourse ou une admission. Le nom du candidat, la fonction, la durée, une réalisation précise et les coordonnées sont insérés automatiquement.",
+    "Réécrivez librement l'aperçu, puis téléchargez un PDF A4 d'une page au texte réellement sélectionnable — gratuit, prêt à imprimer pour signature et cachet, ou à joindre à un dépôt en ligne. L'export Word (DOCX) est Premium. Rappel indispensable : seule la personne qui recommande doit relire, signer et, si possible, apposer le cachet de son institution — utilisez cet outil pour préparer la version que votre ancien directeur, superviseur ou pasteur finalisera."
+  ],
+  "authorities": ["Administration communale & ministères", "Écoles agréées / REB", "Autorités locales & leaders religieux", "Universités & bailleurs"],
+  "addressing": {
+    "salutationLabel": "À l'attention de :",
+    "salutationLabels": ["À qui de droit", "Amakuru"],
+    "dateLabel": "Kigali, le",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "À qui de droit,",
+    "greetingNamed": "{{greetingName}},",
+    "signatureLabel": "Fait à Kigali,"
+  },
+  "samples": {
+    "fullName": "Jean Bosco HABIMANA",
+    "refereeTitle": "Directeur des Ressources Humaines",
+    "refereeOrg": "Ineza Distribution Ltd",
+    "address": "BP 215, Kimironko, Kigali",
+    "contact": "078 234 5678 · rh@ineza-distribution.rw",
+    "date": "",
+    "recipient": "Madame la Directrice des Ressources Humaines",
+    "recipientAddress": "Horizon Services Ltd\nBP 1234, Kigali",
+    "greetingName": "Madame la Directrice",
+    "candidateName": "Alice Mukamana",
+    "role": "Comptable principal",
+    "company": "Ineza Distribution Ltd",
+    "relationship": "en qualité de superviseur direct",
+    "duration": "cinq ans (2021–2026)",
+    "achievement": "réorganisé le cycle de clôture mensuelle, ramené de dix à quatre jours"
+  },
+  "ui": {
+    "headings": {
+      "type": "Type de lettre de référence",
+      "sender": "Coordonnées du signataire",
+      "recipient": "Destinataire",
+      "candidate": "Détails du candidat",
+      "preview": "Lettre de référence (modifiable)",
+      "letterhead": "Style d'en-tête",
+      "accent": "Couleur d'accent",
+      "tips": "Conseils pour ce type de lettre",
+      "faq": "Questions fréquentes",
+      "related": "Étapes suivantes"
+    },
+    "fields": {
+      "fullName": "Nom complet du signataire",
+      "refereeTitle": "Titre/fonction du signataire",
+      "refereeOrg": "Institution du signataire",
+      "address": "Adresse postale de l'institution",
+      "contact": "Téléphone et e-mail du signataire",
+      "date": "Date",
+      "recipient": "À l'attention de",
+      "recipientAddress": "Adresse du destinataire",
+      "greetingName": "Nom ou titre du destinataire (facultatif)",
+      "candidateName": "Nom complet du candidat",
+      "role": "Fonction occupée par le candidat",
+      "company": "Établissement où il/elle a travaillé ou étudié",
+      "relationship": "Lien entre le signataire et le candidat",
+      "duration": "Durée de connaissance/service",
+      "achievement": "Une réalisation précise et vérifiable"
+    },
+    "help": {
+      "editNote": "Réécrivez librement dans l'aperçu ; vos modifications restent.",
+      "staleNote": "Vous avez modifié la lettre. Les derniers changements du formulaire ne sont pas appliqués automatiquement.",
+      "regenerate": "Régénérer depuis le modèle",
+      "keepEdits": "Garder mes modifications",
+      "variant": "Autre version",
+      "authorityHint": "Nommez l'institution qui délivre ou reçoit la référence."
+    },
+    "buttons": {
+      "copy": "Copier le texte",
+      "print": "Imprimer",
+      "pdf": "Télécharger PDF (gratuit)",
+      "docx": "Télécharger DOCX",
+      "copied": "Copié !",
+      "pdfBusy": "Création du PDF…",
+      "docxBusy": "Création du DOCX…",
+      "failed": "Une erreur est survenue. Veuillez réessayer."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "L'export DOCX est réservé aux comptes Premium",
+      "upgradeBody": "Le PDF est gratuit. Premium ajoute le Word (DOCX) modifiable, sans filigrane.",
+      "upgradeCta": "Passer à Premium"
+    },
+    "letterheads": {
+      "classic": "Institution (centré)",
+      "modern": "Moderne",
+      "minimal": "Sobre"
+    },
+    "links": {
+      "templates": "Modèles de CV Rwanda",
+      "checker": "Vérificateur de CV",
+      "jobs": "Offres d'emploi au Rwanda",
+      "siblingTool": "Outil de lettre de motivation"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Attestation de l'employeur",
+      "subjectLines": [
+        "ATTESTATION DE TRAVAIL – {{candidateName}}",
+        "LETTRE DE RÉFÉRENCE : {{candidateName}}, {{role}} chez {{company}}"
+      ],
+      "openings": [
+        "Je soussigné(e), {{refereeName}}, {{refereeTitle}} de {{refereeOrg}}, atteste que {{candidateName}} a travaillé chez nous pendant {{duration}} en qualité de {{role}}.",
+        "La présente répond à la demande de référence concernant {{candidateName}}, que j'ai encadré(e) {{relationship}} pendant {{duration}} au sein de {{company}}."
+      ],
+      "bodyParagraphs": [
+        "Durant cette période, {{candidateName}} s'est acquitté(e) de ses tâches avec honnêteté, rigueur et esprit d'équipe, respectant les délais et les procédures de l'institution.",
+        "Parmi ses réalisations, il/elle a {{achievement}}. Sous pression, {{candidateName}} est resté(e) professionnel(le), discret(e) et autonome.",
+        "Je recommande {{candidateName}} sans réserve pour toute fonction de responsabilité comparable. Les employeurs qui l'accueilleront gagneront en fiabilité. Vérifications possibles au {{contact}}."
+      ],
+      "closings": [
+        "Cette attestation est délivrée à la demande de l'intéressé(e) pour servir et valoir ce que de droit.",
+        "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+      ],
+      "tips": [
+        "« Pour servir et valoir ce que de droit » est la formule consacrée des attestations au Rwanda — gardez-la.",
+        "Indiquez l'intitulé exact du poste et les dates de début et de fin ; les services RH vérifient auprès de la CNSS.",
+        "La lettre doit porter le logo, le cachet et la signature du signataire pour être retenue dans un dossier public."
+      ]
+    },
+    "teacher": {
+      "label": "Témoignage d'enseignant / directeur",
+      "subjectLines": [
+        "TÉMOIGNAGE – {{candidateName}}",
+        "LETTRE DE RECOMMANDATION : {{candidateName}}"
+      ],
+      "openings": [
+        "En ma qualité de {{refereeTitle}} de {{refereeOrg}}, j'atteste connaître {{candidateName}}, qui a été notre élève/enseignant pendant {{duration}}.",
+        "J'ai enseigné à {{candidateName}} {{relationship}} pendant {{duration}} et je peux témoigner de sa conduite exemplaire et de son sérieux scolaire."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} faisait preuve de discipline, de respect envers le personnel et les camarades, et d'un constant effort, notamment en {{role}}.",
+        "En dehors des cours, {{candidateName}} a porté {{achievement}}, révélant sens des responsabilités et esprit d'initiative.",
+        "Je le/la recommande sans réserve pour une admission, un stage ou un emploi ; il/elle fera honneur à toute institution qui l'accueillera."
+      ],
+      "closings": [
+        "Je délivre ce témoignage en toute bonne foi pour aider {{candidateName}} dans sa démarche.",
+        "Renseignements complémentaires disponibles au {{contact}}."
+      ],
+      "tips": [
+        "Le directeur signe, date et appose le cachet de l'école ; une lettre non tamponnée perd sa valeur administrative.",
+        "Pour un dossier de bourse, combinez volet académique et volet moral en une seule lettre.",
+        "Mentionnez les langues de travail maîtrisées (kinyarwanda, français, anglais) : c'est un critère réel de recrutement au Rwanda."
+      ]
+    },
+    "character": {
+      "label": "Attestation de bonne conduite",
+      "subjectLines": [
+        "ATTESTATION DE BONNE VIE ET MŒURS – {{candidateName}}",
+        "TÉMOIGNAGE DE CONDUITE : {{candidateName}}"
+      ],
+      "openings": [
+        "Je soussigné(e), {{refereeName}}, {{refereeTitle}}, connais {{candidateName}} depuis {{duration}} et délivre la présente attestation pour {{company}}.",
+        "En tant que responsable de {{refereeOrg}}, j'ai pu observer la conduite de {{candidateName}} pendant {{duration}} et je garantis son intégrité."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} est reconnu(e) dans son milieu pour sa probité, sa courtoisie et sa fiabilité ; je n'ai jamais eu connaissance de comportement malhonnête ou violent.",
+        "Dans la communauté, {{candidateName}} s'est illustré(e) par {{achievement}}, tenant parole et cherchant des solutions pacifiques aux conflits.",
+        "J'atteste que {{candidateName}} mérite confiance pour un emploi, une admission ou une demande de licence, et le/la recommande sans hésitation."
+      ],
+      "closings": [
+        "Fait pour servir et valoir ce que de droit, avec mes salutations respectueuses.",
+        "Contact pour vérification : {{contact}}."
+      ],
+      "tips": [
+        "Faites signer par une autorité locale (chef de cellule, bourgmestre) ou un leader religieux crédible — jamais un parent proche.",
+        "L'attestation de bonne conduite accompagne souvent un dossier de visa, de permis ou d'emploi public : citez le numéro national d'identité si le dossier l'exige.",
+        "Joignez une copie de la carte de résident du signataire quand l'administration le demande."
+      ]
+    },
+    "scholarship": {
+      "label": "Recommandation académique / bourse",
+      "subjectLines": [
+        "LETTRE DE RECOMMANDATION – {{candidateName}}",
+        "RÉFÉRENCE ACADÉMIQUE : {{candidateName}} POUR {{company}}"
+      ],
+      "openings": [
+        "J'atteste que {{candidateName}} a étudié sous ma supervision pendant {{duration}} en {{role}} et je le/la recommande pour le programme de bourses {{company}}.",
+        "En qualité de {{refereeTitle}} à {{refereeOrg}}, j'ai connu {{candidateName}} {{relationship}} et certifie de ses qualités académiques."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} allie curiosité intellectuelle et persévérance, rédige avec précision et mène ses travaux à terme — le profil du chercheur accompli.",
+        "Il/elle a réalisé {{achievement}} malgré des moyens limités ; un financement lui permettrait d'atteindre tout son potentiel.",
+        "J'appuie cette candidature sans la moindre réserve : sa discipline garantit l'achèvement du programme dans les délais."
+      ],
+      "closings": [
+        "Je me tiens à disposition pour tout complément via {{contact}}.",
+        "Veuillez recevoir, Madame, Monsieur, mes salutations distinguées."
+      ],
+      "tips": [
+        "Utilisez l'adresse e-mail institutionnelle du signataire ; les commissions de bourses vérifient les titres.",
+        "Reliez le programme visé aux priorités nationales (main-d'œuvre qualifiée, Vision 2050).",
+        "Nommez la bourse et l'année d'entrée exactes dans l'objet de la lettre."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Comment rédiger une lettre de référence au Rwanda ?",
+      "a": "En-tête de l'institution du signataire, date (« Kigali, le … »), mention « À l'attention de » ou « À qui de droit », objet clair, paragraphes confirmant fonction, durée exacte, conduite et une réalisation précise, puis formule de politesse, signature, cachet et coordonnées. Une page maximum."
+    },
+    {
+      "q": "Qui doit signer ?",
+      "a": "Le signataire lui-même : ancien superviseur, directeur d'école, autorité locale ou professeur. L'outil prépare la lettre ; la personne qui recommande doit la relire, la modifier si besoin, la signer et la cacheter. Signer à la place d'autrui est un faux."
+    },
+    {
+      "q": "L'attestation de bonne conduite remplace-t-elle le casier judiciaire ?",
+      "a": "Non. Le casier judiciaire (antecedents) se demande au Ministère de la Justice/Omni-Service ; l'attestation de conduite complète le dossier en apportant un témoignage humain et local."
+    },
+    {
+      "q": "Le cachet est-il obligatoire ?",
+      "a": "Fortement attendu pour les dossiers publics et scolaires. Sans cachet, la lettre doit au moins être sur papier à en-tête officiel, datée, signée et joignable par téléphone."
+    },
+    {
+      "q": "Puis-je exporter la lettre en PDF ?",
+      "a": "Oui — « Télécharger PDF (gratuit) » génère une page A4 en texte sélectionnable, prête à imprimer pour signature ou à téléverser sur un portail. Le DOCX sans filigrane est inclus dans Premium."
+    }
+  ]
+}

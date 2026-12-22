@@ -1,0 +1,72 @@
+{
+  "name": "Tanzania Public Sector",
+  "title": "Tanzania Public Sector CV Template — Tanzania",
+  "description": "A public-sector CV with photo, date of birth, marital status, nationality and referees — the details many Tanzanian forms expect. Free PDF download for Tanzania applications.",
+  "intro": "A public-sector CV format with photo, date of birth, marital status, nationality and referees — the details many Tanzanian forms expect.",
+  "overview": [
+    "The TZ Public template follows the conventions of Tanzanian public-sector applications: a passport-style photo, a Personal Details block (date of birth, marital status, nationality), then summary, experience, education, skills and referees. Many Ajira and TSC-style forms and printed application packs expect exactly these fields, and leaving them out can make an otherwise strong application look incomplete.",
+    "The template is not limited to Tanzania — the personal-details block only prints fields you fill in, so it adapts to other markets that request similar information. It is deliberately not ATS-optimised: a photo and personal table can confuse parsers, so use it for public-sector forms and printed packs, and switch to ATS Classic for private-sector portals. Three referees are customary; the sample includes a supervisor, an academic and a local-government officer."
+  ],
+  "countryNote": [
+    "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+    "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+  ],
+  "suits": [
+    "Ajira / TSC and other public-service applications in Tanzania",
+    "Printed application packs for government and parastatal roles",
+    "Applicants asked explicitly for photo, DOB and marital status"
+  ],
+  "tips": [
+    "Use a recent passport-style photo with a plain background; the builder keeps it in your browser only.",
+    "Fill date of birth in DD/MM/YYYY and keep it consistent with your certificates.",
+    "List three referees with working phone numbers — public-sector panels do call them.",
+    "Check the portal’s stated upload limit before attaching certificates to the same PDF.",
+    "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+  ],
+  "mistakes": [
+    "Using this photo-heavy format for a strict ATS portal that parses text.",
+    "Leaving marital status or nationality blank when the form asks for them.",
+    "Listing referees who cannot be reached or do not know your work."
+  ],
+  "atsNotes": "Not ATS-safe by design: photo and personal-details table suit public-sector forms, not parsers. Use ATS Classic for portal uploads.",
+  "roles": [
+    "Public sector",
+    "Government",
+    "Teaching (TSC)",
+    "Local government",
+    "Parastatal"
+  ],
+  "howTo": {
+    "name": "How to use the Tanzania Public Sector template",
+    "description": "Build a public-sector CV with photo and personal details, then download it.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the public-sector sample."
+      },
+      {
+        "name": "Add personal details",
+        "text": "Fill date of birth, marital status and nationality as the form requires."
+      },
+      {
+        "name": "Upload a photo",
+        "text": "Add a recent passport-style photo; it stays in your browser."
+      },
+      {
+        "name": "Download",
+        "text": "List three reachable referees, then download the PDF for your application."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

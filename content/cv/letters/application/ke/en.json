@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "ke",
+  "locale": "en",
+  "title": "Kenya Application Letter Generator (Free PDF)",
+  "seoDescription": "Create a Kenya-standard application letter in English: P.O. Box layout, PSC/TSC/county advert references, HELB and KRA PIN mentions, editable preview and free PDF download.",
+  "intro": [
+    "Kenyan recruiters at the Public Service Commission, TSC, county governments and HR desks in Nairobi filter hundreds of applications per advert. A letter that opens with your P.O. Box and date, quotes the vacancy reference, states your TSC number or KRA PIN where asked and closes with 'Yours faithfully' reads as someone who knows the workplace — and it survives the first pass.",
+    "Choose the letter type that matches your target: government and county posts, teaching (TSC and private schools), banking and SACRAs, NGO roles, driving jobs, industrial attachment, HELB and county bursaries, graduate traineeships or general private applications. Each template is written for Kenyan conventions, with the authority names, subject-line style and paragraph flow that Kenyan employers expect.",
+    "The generator fills the templates from your details, keeps whatever you rewrite in the preview, and exports a print-quality PDF with real text at no cost — sized for portals like PSC eRecruitment and county job boards. DOCX export is a Premium feature. For CVs, Kenyan practice commonly adds referees with contacts and, for teacher or police-type posts, a certificate number; check the advert and pair the letter with a matching CV."
+  ],
+  "authorities": ["Public Service Commission (PSC)", "TSC", "County Public Service Boards", "NITA / HELB"],
+  "addressing": {
+    "salutationLabel": "TO:",
+    "salutationLabels": ["Attention:", "The Secretary"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Dear Sir/Madam,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Wanjiku M. Kamau",
+    "address": "P.O. Box 2561-00100, Nairobi",
+    "phone": "0712 345 678",
+    "email": "wanjiku.kamau@example.co.ke",
+    "recipient": "The Head of Public Service",
+    "recipientAddress": "Public Service Commission\nP.O. Box 30144-00100, Nairobi",
+    "authority": "Public Service Commission",
+    "greetingName": "Ms. Wanjiru",
+    "jobTitle": "Accounting Officer",
+    "refNumber": "PSC/GEN/2026/44B",
+    "experience": "5",
+    "skills": "financial reporting, IFMIS, payroll and data analysis"
+  },
+  "ui": {
+    "headings": {
+      "type": "Choose the job you are applying for",
+      "sender": "Your details",
+      "recipient": "Recipient details",
+      "job": "Job details",
+      "preview": "Your letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Full name (as on your CV and ID)",
+      "address": "Your postal address",
+      "phone": "Phone number",
+      "email": "Email address",
+      "date": "Letter date",
+      "recipient": "Recipient title (To: block)",
+      "recipientAddress": "Institution and postal address",
+      "authority": "Recruiting authority or body",
+      "greetingName": "Recipient name or title (optional)",
+      "jobTitle": "Position you are applying for",
+      "refNumber": "Advert / vacancy reference",
+      "experience": "Years of working experience",
+      "skills": "Key skills (comma-separated)"
+    },
+    "help": {
+      "editNote": "Edit any sentence directly in the box — your wording is kept when form fields change.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Pick or type the employer: PSC, TSC, a county secretariat, or the company name."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is a Premium feature",
+      "upgradeBody": "PDF is always free. Unlock Premium to receive your letter as an editable Word (DOCX) file with no watermark.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Classic (centred)",
+      "modern": "Modern",
+      "minimal": "ATS plain"
+    },
+    "links": {
+      "templates": "Kenya CV templates",
+      "checker": "CV checker",
+      "jobs": "Open jobs in Kenya",
+      "siblingTool": "Reference & confirmation letter tool"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Government & county service (PSC / county governments)",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE POSITION OF {{jobTitle}} – VACANCY REF. {{refNumber}}",
+        "RE: APPLICATION FOR THE POST OF {{jobTitle}} IN {{authority}}"
+      ],
+      "openings": [
+        "As advertised in the {{authority}} vacancy announcement {{refNumber}}, I submit my application for the position of {{jobTitle}}. I meet the academic, professional and clearance requirements set out in the advert.",
+        "I wish to apply for the post of {{jobTitle}} within {{authority}}. I bring {{experience}} years of dedicated service, a clean clearance record and the competencies listed against this position."
+      ],
+      "bodyParagraphs": [
+        "In my career of {{experience}} years I have served with integrity in roles involving {{skills}}, upholding the Code of Conduct and Ethics for public officers and delivering on performance contracts.",
+        "I am competent in {{skills}} and at ease with public financial and personnel systems, inter-governmental coordination and timely reporting. I treat public resources and information with strict confidentiality.",
+        "My CV, certified certificates, KRA PIN certificate, HELB clearance and other documents required by the advert are enclosed. I hold valid professional membership where applicable and am available for interview as scheduled."
+      ],
+      "closings": [
+        "I trust my application will receive favourable consideration. Thank you.",
+        "Kindly accept this as my formal application for the advertised position."
+      ],
+      "tips": [
+        "PSC eRecruitment rejects applications without the vacancy reference — copy it exactly, including suffix letters.",
+        "State clearances early (KRA, HELB, CPSP where required); they are frequent tie-breakers in county listings.",
+        "For county posts address the Secretary of Administration & Human Resource Management of that county, not 'The Governor'."
+      ]
+    },
+    "teacher": {
+      "label": "Teaching (TSC & private schools)",
+      "subjectLines": [
+        "RE: APPLICATION FOR TEACHER OF {{jobTitle}} – REF. {{refNumber}}",
+        "RE: APPLICATION TO JOIN {{company}} AS TEACHER OF {{jobTitle}}"
+      ],
+      "openings": [
+        "I apply for the post of teacher of {{jobTitle}} at {{company}} as advertised by {{authority}} (ref. {{refNumber}}). I am a registered teacher with {{experience}} years of classroom experience in junior and senior school.",
+        "I wish to be considered for the {{jobTitle}} teaching vacancy at your school. I hold a diploma/degree in education plus TTC/TVET pedagogy training and a record of strong subject results."
+      ],
+      "bodyParagraphs": [
+        "I have taught {{jobTitle}} for {{experience}} years under the CBC/competency-based pathway, preparing schemes of work, running CBA assessments and using simple digital tools where available.",
+        "My strengths include {{skills}}, classroom discipline built on respect, parental engagement and participation in clubs. My TSC service number and clearance records are in good standing.",
+        "I attach certified copies of my teaching certificates, degree/diploma, TPCC status where applicable, and referees who can speak to my practice."
+      ],
+      "closings": [
+        "I would value the chance to demonstrate my teaching in a lesson or interview.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "Include your TSC registration/service number near the top of your CV and repeat it in the letter when the advert asks.",
+        "Match your subject combination to the advertised learning areas; TSC postings are screened subject-by-subject.",
+        "Private schools in Kenya reply faster to hand-delivered letters with the principal's exact title on the 'To:' block."
+      ]
+    },
+    "bank": {
+      "label": "Banking, SACRAs & fintech",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE POSITION OF {{jobTitle}} AT {{company}}",
+        "RE: {{jobTitle}} VACANCY – REF. {{refNumber}}"
+      ],
+      "openings": [
+        "I am applying for the position of {{jobTitle}} at {{company}} (advert ref. {{refNumber}}). With {{experience}} years in branch and back-office operations, I meet the CBK-compliance expectations for this grade.",
+        "{{company}} is known for disciplined growth and staff development. My experience in {{skills}} positions me to protect your standards while meeting commercial targets."
+      ],
+      "bodyParagraphs": [
+        "I have handled customer onboarding, KYC and AML checks, lending analysis and exception reporting with zero adverse audit findings across {{experience}} years.",
+        "I work confidently on core banking and mobile-channel platforms, and my record in {{skills}} includes measurable improvements in turnaround time and portfolio quality.",
+        "My CV, academic and professional certificates (CPS/CPA where held) and referee contacts are enclosed. I am willing to serve in any branch {{company}} assigns."
+      ],
+      "closings": [
+        "I look forward to the opportunity of an interview.",
+        "Thank you for considering my application; I remain available at your convenience."
+      ],
+      "tips": [
+        "Kenyan banks ask for a good-conduct letter from KBA/accredited institutions — attach it if you already have one.",
+        "Mention CPA Parts I–II, CPS(K) or CMA progress; they filter graduate screening in this sector.",
+        "Use the advert's exact job group (e.g. 'Officer II, Retail Banking') in the subject line."
+      ]
+    },
+    "ngo": {
+      "label": "NGO & development partners",
+      "subjectLines": [
+        "RE: APPLICATION FOR {{jobTitle}} – {{company}}",
+        "RE: EXPRESSION OF INTEREST: {{jobTitle}} AT {{company}}"
+      ],
+      "openings": [
+        "I am writing to apply for the {{jobTitle}} position at {{company}}. Having followed your work in the region, I would like to contribute {{experience}} years of programme, M&E and partner-coordination experience.",
+        "Your advertised role of {{jobTitle}} matches my background in community programmes and donor-funded work, and I wish to be considered for it."
+      ],
+      "bodyParagraphs": [
+        "I have supported programmes from design and proposal writing to implementation, county-government liaison and reporting for USAID, EU, Global Fund and foundation donors, always within budget and logframe targets.",
+        "I bring proven ability in {{skills}}, fluent Kiswahili and English report writing, and respectful engagement with communities and chiefs' offices.",
+        "I understand safeguarding and data protection duties in NGO work and can supply references from partners I have served with."
+      ],
+      "closings": [
+        "Thank you for your consideration; I am available for interview at short notice.",
+        "I would be glad to discuss how I can advance {{company}}'s objectives."
+      ],
+      "tips": [
+        "Nairobi NGO applications move through portal systems — upload both letter and CV as separate, clearly named PDFs.",
+        "Quote a donor project by name and cycle (e.g. 'PEPFAR county HIV grant') to show sector literacy.",
+        "Data protection (Kenya DPA) compliance is now standard in adverts; mention any training you hold."
+      ]
+    },
+    "driver": {
+      "label": "Driving & logistics",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE POSITION OF DRIVER ({{jobTitle}}) – {{company}}",
+        "RE: DRIVER VACANCY – REF. {{refNumber}}"
+      ],
+      "openings": [
+        "I wish to apply for the driver position of {{jobTitle}} at {{company}}. I hold a valid Kenyan driving licence (PSV where applicable) and have {{experience}} years of safe driving on urban and upcountry routes.",
+        "I saw your advert for a dependable driver. I have a clean record with NTSA verification, basic mechanical knowledge and fuel-log discipline."
+      ],
+      "bodyParagraphs": [
+        "I have driven matatus, cargo lorries, staff buses and executive vehicles, obeying traffic law, tachograph rules and company route policies.",
+        "I maintain daily checklists, report defects early, and keep trip and fuel records that reconcile — my last employer can confirm zero write-offs in {{experience}} years.",
+        "I am available for outstation work, night shifts and weekend duty. Copies of my licence, good-conduct and referees are attached."
+      ],
+      "closings": [
+        "I would appreciate a practical driving test at your convenience.",
+        "Kindly consider this my application; I am ready to start immediately."
+      ],
+      "tips": [
+        "State licence class (A–G/PSV) and NTSA status; employers verify before interviews.",
+        "Mention routes you know (Nairobi–Naivasha–Kisumu) and vehicle types handled.",
+        "For NGO or construction fleets, add first-aid and defensive-driving certificates if you hold them."
+      ]
+    },
+    "internship": {
+      "label": "Internship / industrial attachment",
+      "subjectLines": [
+        "RE: APPLICATION FOR INDUSTRIAL ATTACHMENT IN {{jobTitle}} – {{company}}",
+        "RE: REQUEST FOR {{jobTitle}} INTERNSHIP PLACEMENT"
+      ],
+      "openings": [
+        "I am a university student/recent graduate in {{jobTitle}} seeking an industrial attachment with {{company}} to apply my coursework to practice under your mentorship.",
+        "I respectfully request a three-month attachment in your {{jobTitle}} department. I am disciplined, curious and ready to follow workplace rules and confidentiality."
+      ],
+      "bodyParagraphs": [
+        "My coursework has covered {{skills}}, and I completed a class project and volunteering stint that built workplace discipline and reporting habits.",
+        "If accepted, I will execute assigned duties diligently, keep time and file weekly reports to my supervisor as required by your attachment policy.",
+        "I can provide an introduction letter from my university and my insurance cover for the period. I am available to begin immediately."
+      ],
+      "closings": [
+        "I would be grateful for this foundation-building opportunity.",
+        "Thank you for considering my request."
+      ],
+      "tips": [
+        "Most Kenyan attachments require a university intro letter and NHIF/insurance cover — attach both proactively.",
+        "Specify the exact window (e.g. 9 Jan – 4 Apr 2027) so the HR office can slot you.",
+        "Ask for an end-of-attachment confirmation; it feeds directly into your first graduate applications."
+      ]
+    },
+    "scholarship": {
+      "label": "Scholarship & bursary applications",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE {{jobTitle}} SCHOLARSHIP – {{authority}}",
+        "RE: REQUEST FOR {{authority}} BURSARY TO STUDY {{jobTitle}}"
+      ],
+      "openings": [
+        "I wish to be considered for the {{authority}} scholarship to pursue {{jobTitle}} in the coming academic year. I have strong academic results and a demonstrated financial need.",
+        "To build a career in {{jobTitle}}, I am applying for {{authority}} sponsorship, with a clear plan of how the qualification will serve my community after graduation."
+      ],
+      "bodyParagraphs": [
+        "I completed KCSE/university stages with strong grades in {{skills}} areas and intend to maintain that standard if funded.",
+        "My family cannot meet tuition costs; I have studied on partial support and loans. This award would remove that barrier and let me focus entirely on academics.",
+        "After graduation I plan to work in the {{company}} field and contribute back through mentorship and community service."
+      ],
+      "closings": [
+        "Thank you for investing in students; I look forward to a favourable decision.",
+        "Kindly treat this letter as my formal application for the award."
+      ],
+      "tips": [
+        "County bursaries ask for KCSL results slips, a household income declaration and sometimes a chief's letter — reference the attachments.",
+        "HELB-related applications reward clear study-and-return plans over generic need stories.",
+        "Apply to multiple funders with tailored letters — never submit the same general one to a county, a foundation and a university."
+      ]
+    },
+    "private": {
+      "label": "Private sector (general applications)",
+      "subjectLines": [
+        "RE: APPLICATION FOR THE POSITION OF {{jobTitle}} – {{company}}",
+        "RE: INTEREST IN THE {{jobTitle}} ROLE AT {{company}}"
+      ],
+      "openings": [
+        "I am applying for the {{jobTitle}} position at {{company}} as advertised (ref. {{refNumber}}). With {{experience}} years of hands-on experience, I can deliver on the key duties from the advert.",
+        "{{company}} operates in a fast-moving market; my record in {{skills}} makes me a practical fit for this role."
+      ],
+      "bodyParagraphs": [
+        "Previously I handled {{skills}}, improved response times and cut avoidable costs — achievements my referees will confirm.",
+        "I adapt quickly to new systems, communicate clearly and can be trusted to report honestly under pressure.",
+        "I am available to start immediately and flexible on work location. My CV and referees are attached."
+      ],
+      "closings": [
+        "I would welcome an interview to discuss my contribution.",
+        "Thank you for your time and consideration."
+      ],
+      "tips": [
+        "Nairobi employers scan for results — use at least one percentage or figure.",
+        "Put the advert's exact job title in the subject line; HR sorts inbox folders by title.",
+        "Keep it to one page, save as a clean PDF, and email it with the subject line repeated in your message."
+      ]
+    },
+    "graduate": {
+      "label": "Graduate trainee programmes",
+      "subjectLines": [
+        "RE: APPLICATION FOR {{company}} GRADUATE TRAINEE PROGRAMME – {{jobTitle}}",
+        "RE: GRADUATE INTAKE APPLICATION – REF. {{refNumber}}"
+      ],
+      "openings": [
+        "Having graduated in {{jobTitle}}, I wish to join {{company}}'s graduate programme. I bring current knowledge, energy and a commitment to learn your business end-to-end.",
+        "I submit my application for the advertised graduate intake (ref. {{refNumber}}). My studies and leadership record match the profile you seek."
+      ],
+      "bodyParagraphs": [
+        "At university I focused on {{skills}}, completed a relevant final-year project and held student-leadership roles with measurable outcomes.",
+        "I learn fast, collaborate across teams and volunteered on assignments that demanded ownership and follow-through.",
+        "I applied to {{company}} because of your investment in young talent and the strength of your trainee rotation. I am open to any placement in Kenya."
+      ],
+      "closings": [
+        "I would value the opportunity to be interviewed.",
+        "Thank you for considering my application."
+      ],
+      "tips": [
+        "Trainee schemes often set minimum second-class-upper grades and age caps — state your class clearly.",
+        "Kenyan graduate listings test commercial awareness: mention one recent {{company}} deal or initiative.",
+        "Network links help: attach your LinkedIn and give one referee who hired or supervised you at an attachment."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "What format do Kenyan employers expect for application letters?",
+      "a": "Your P.O. Box block and the date at the top, the recipient's title and address after a 'To:' or attention line, a subject beginning 'RE:' with the position and vacancy reference, 'Dear Sir/Madam,' as the salutation, three short paragraphs of evidence, and 'Yours faithfully,' before your name and signature. One page, A4, PDF."
+    },
+    {
+      "q": "Do I need a KRA PIN or HELB clearance letter?",
+      "a": "Public-service and county adverts increasingly require you to confirm a valid KRA PIN and, for graduates with loans, a HELB clearance certificate. You do not paste the numbers in the letter — state that the certificates are attached and upload them where the portal asks."
+    },
+    {
+      "q": "Where does the TSC number go?",
+      "a": "On teaching applications, place your TSC registration/service number with your personal details near the top of the CV, and reference the posting's advert number in the letter's subject line. Principals and TSC officers match teachers by subject and number, not name alone."
+    },
+    {
+      "q": "Can I get my letter as a PDF for the PSC eRecruitment portal?",
+      "a": "Yes — 'Download PDF (free)' produces a real-text A4 PDF small enough for portal upload caps. The free PDF includes a light watermark; Premium removes it and adds editable Word (DOCX) export."
+    },
+    {
+      "q": "How is a Kenyan letter different from US or UK formats?",
+      "a": "Kenya keeps postal addresses and date blocks on the letter itself (US resumes rarely do), uses 'Yours faithfully' when the recipient is unnamed, and expects advert reference numbers in the subject. Avoid first-person slang and keep the tone formal."
+    }
+  ]
+}

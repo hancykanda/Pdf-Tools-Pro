@@ -1,0 +1,72 @@
+{
+  "name": "IT & Software",
+  "title": "IT & Software CV Template — International",
+  "description": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read alike. Free PDF download for International applications.",
+  "intro": "A skills-first IT CV for support, networking and development roles — plain-text keywords that ATS parsers and humans read the same way.",
+  "overview": [
+    "The IT template moves Key Skills directly under the summary, ahead of experience. Technical shortlists often start with a stack check, so putting Windows/Linux, TCP/IP, HTML/CSS/JavaScript and ticketing systems up front answers the first question immediately. Everything stays as real text — no skill bars, logos or rating graphics that parsers cannot read and recruiters cannot trust.",
+    "Experience bullets are written in the language of IT work: tickets resolved per week, onboarding time cut, backups automated, forms and payment pages fixed. Education and certifications (CompTIA, vendor courses) follow, and the whole document remains single-column and ATS-safe. Use the website field for a portfolio or GitHub link only if it is current and professional."
+  ],
+  "countryNote": [
+    "For international applications, default to an ATS-safe document: one column, standard English headings, no photo, date of birth or marital status. A4 suits most of the world; switch to US Letter for the United States and Canada. Keep dates consistent and the file name professional.",
+    "Multinational portals parse your PDF into fields before a human sees it, so avoid tables, graphics and creative headings. Tailor the summary and skills to each advert, and keep a master CV from which you cut a focused two-page version per application."
+  ],
+  "suits": [
+    "IT support, helpdesk and systems administrators",
+    "Junior developers and web maintainers",
+    "Technicians documenting certifications and practical fixes"
+  ],
+  "tips": [
+    "List technologies exactly as the advert spells them; “React” and “ReactJS” can match differently.",
+    "Quantify support work: tickets per week, users supported, uptime or time saved.",
+    "Link a portfolio only if it is live and relevant; a dead link hurts more than no link.",
+    "Keep certifications with dates — expired vendor certs should be labelled or removed.",
+    "Match the paper size and spelling conventions to the destination country before downloading."
+  ],
+  "mistakes": [
+    "Skill bars and star ratings that say nothing measurable and break ATS parsing.",
+    "A generic objective statement instead of a summary naming your actual stack.",
+    "Listing every language you touched once instead of the ones you can defend in an interview."
+  ],
+  "atsNotes": "ATS-friendly: skills print as a plain single list, one column, standard headings. Avoid icons and graphics.",
+  "roles": [
+    "IT support",
+    "Helpdesk",
+    "Web developer",
+    "Systems administrator",
+    "Network technician"
+  ],
+  "howTo": {
+    "name": "How to use the IT & Software template",
+    "description": "Build a skills-first IT CV with plain-text keywords and download it as PDF.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template” to load the IT sample."
+      },
+      {
+        "name": "List your stack",
+        "text": "Enter technologies exactly as the advert spells them in the skills tab."
+      },
+      {
+        "name": "Quantify support",
+        "text": "Add tickets per week, users supported and time saved to experience bullets."
+      },
+      {
+        "name": "Download",
+        "text": "Check any portfolio link is live, then download the PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

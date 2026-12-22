@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "tz",
+  "locale": "en",
+  "title": "Reference & Confirmation Letter Generator – Tanzania",
+  "seoDescription": "Write employer, teacher, character or scholarship reference letters in Tanzania — proper YAH:/To Whom It May Concern format, signature block and free PDF download.",
+  "intro": [
+    "In Tanzania the reference letter (often called a confirmation or testimonial letter) carries as much weight as the CV. Public-service recruiters, TSC, banks and universities expect it on the referee's official letterhead, dated, addressed to 'YAH:' the requesting office or 'To Whom It May Concern', stating the role, exact period of service and verifiable contact details of the referee.",
+    "This tool drafts four kinds of letters in polished English: employer confirmation (position, duration, conduct), teacher or head-teacher testimonials, character references from religious or community leaders, and academic recommendations supporting scholarship applications. Candidate name, role, duration, achievements and contact details flow automatically into every paragraph.",
+    "Finish by editing any sentence you like, then download a one-page A4 PDF with real text at no cost — print it for signature and stamp, or upload it to the Ajira portal, school or sponsor. DOCX (Word) is a Premium export. Important: the referee must review, sign and stamp the letter personally — use this generator to prepare the draft, then ask your supervisor, head teacher or leader to finalise and sign it on their letterhead."
+  ],
+  "authorities": ["Former employer / HR office", "Schools & District Education Officer", "Religious & community leaders", "Universities & sponsors"],
+  "addressing": {
+    "salutationLabel": "TO:",
+    "salutationLabels": ["YAH:", "To Whom It May Concern"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "To Whom It May Concern,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Yours faithfully,"
+  },
+  "samples": {
+    "fullName": "Juma M. Bakari",
+    "refereeTitle": "Headmaster",
+    "refereeOrg": "Kigamboni Secondary School",
+    "address": "P.O. Box 2210, Kigamboni, Dar es Salaam",
+    "contact": "0712 456 789 · j.bakari@example.or.tz",
+    "date": "",
+    "recipient": "The City Director",
+    "recipientAddress": "Ilala Municipal Council\nP.O. Box 9002, Dodoma",
+    "greetingName": "City Director",
+    "candidateName": "Neema Hassan Juma",
+    "role": "Teacher of Mathematics",
+    "company": "Kigamboni Secondary School",
+    "relationship": "as her direct supervisor",
+    "duration": "four years (2022–2026)",
+    "achievement": "raised her class' Form Four mathematics pass rate from 48% to 76%"
+  },
+  "ui": {
+    "headings": {
+      "type": "Choose the type of reference letter",
+      "sender": "Referee details (person giving the reference)",
+      "recipient": "Recipient details",
+      "candidate": "Candidate details",
+      "preview": "Reference letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Referee's full name",
+      "refereeTitle": "Referee's title/position",
+      "refereeOrg": "Referee's institution",
+      "address": "Institution/referee postal address",
+      "contact": "Referee's phone and email",
+      "date": "Date",
+      "recipient": "To (recipient office)",
+      "recipientAddress": "Recipient address",
+      "greetingName": "Recipient name or title (optional)",
+      "candidateName": "Candidate's full name",
+      "role": "Role the candidate held",
+      "company": "Institution where they worked/studied",
+      "relationship": "How the referee knows the candidate",
+      "duration": "How long the referee has known them",
+      "achievement": "A specific, verifiable achievement"
+    },
+    "help": {
+      "editNote": "Edit the letter freely in the box — your wording is preserved.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Name the institution issuing or receiving the reference."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is a Premium feature",
+      "upgradeBody": "PDF is free for everyone. Premium unlocks editable Word (DOCX) files without a watermark.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Institution (centred)",
+      "modern": "Modern",
+      "minimal": "Plain"
+    },
+    "links": {
+      "templates": "Tanzania CV templates",
+      "checker": "CV checker",
+      "jobs": "Open jobs & tenders",
+      "siblingTool": "Application letter tool"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Employer confirmation / reference",
+      "subjectLines": [
+        "CONFIRMATION OF EMPLOYMENT – {{candidateName}}",
+        "LETTER OF REFERENCE: {{candidateName}}, {{role}} at {{company}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}} of {{refereeOrg}}, confirm that {{candidateName}} was employed by us for {{duration}} serving as {{role}}.",
+        "This letter responds to a request for a reference on {{candidateName}}, whom I know {{duration}} {{relationship}} while {{candidateName}} held the position of {{role}} at {{company}}."
+      ],
+      "bodyParagraphs": [
+        "Throughout that period {{candidateName}} discharged duties with honesty, diligence and initiative, completing assignments without constant supervision and cooperating well with colleagues and clients.",
+        "Notably, {{achievement}}. Under pressure {{candidateName}} remained professional, respected deadlines and safeguarded confidential institutional information.",
+        "I recommend {{candidateName}} unreservedly; any employer who engages them will gain a dependable staff member. Further details are available on request through {{contact}}."
+      ],
+      "closings": [
+        "This confirmation is issued at the request of {{candidateName}} for whatever legitimate purpose it may serve.",
+        "Please accept the assurances of my consideration."
+      ],
+      "tips": [
+        "Print on the institution's official letterhead and add the stamp where possible — HR teams verify both.",
+        "State the exact job title and full period (start–end years); vague durations raise doubts in public-service checks.",
+        "For Ajira/PSC files this letter doubles as the required proof of previous employment — keep one signed PDF on hand."
+      ]
+    },
+    "teacher": {
+      "label": "Teacher / head teacher testimonial",
+      "subjectLines": [
+        "TESTIMONIAL FOR {{candidateName}} – {{role}}",
+        "LETTER OF RECOMMENDATION: {{candidateName}}"
+      ],
+      "openings": [
+        "As {{refereeTitle}} of {{refereeOrg}}, I write to recommend {{candidateName}}, who studied/taught under my watch for {{duration}}.",
+        "I taught and supervised {{candidateName}} for {{duration}} {{relationship}}, and I am pleased to testify to their character and academic diligence."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} displayed discipline, respect for staff and peers, and steady commitment to coursework, particularly in {{role}} where interest ran deepest.",
+        "Beyond the classroom, {{candidateName}} contributed to {{achievement}}, showing leadership and reliability in school activities.",
+        "I endorse {{candidateName}} without reservation for teaching posts, internships or further study; they will credit any institution that admits them."
+      ],
+      "closings": [
+        "I give this testimonial in good faith to assist {{candidateName}} in their career.",
+        "Enquiries may be directed to me through {{contact}}."
+      ],
+      "tips": [
+        "The head teacher should sign — principals' names, titles and the school phone line make the letter verifiable.",
+        "For scholarship files, combine academic praise with a character line in one letter.",
+        "Include the date; undated testimonials are rejected in most Tanzanian public applications."
+      ]
+    },
+    "character": {
+      "label": "Character reference (community/faith leader)",
+      "subjectLines": [
+        "CHARACTER REFERENCE FOR {{candidateName}}",
+        "TESTIMONY OF CONDUCT: {{candidateName}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}}, have known {{candidateName}} for {{duration}} and write this character testimony for the attention of {{company}}.",
+        "As a leader at {{refereeOrg}} I have watched {{candidateName}}'s conduct in our community for {{duration}} and can vouch for their integrity."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} is truthful, courteous and dependable in dealings with neighbours; I have never encountered deceit or dishonesty in them.",
+        "In community life {{candidateName}} has shown {{achievement}} — assisting the vulnerable, keeping commitments and resolving disagreements calmly.",
+        "I recommend {{candidateName}} fully for employment, admissions or any responsibility they pursue."
+      ],
+      "closings": [
+        "Issued under my name and signature, with respectful regards.",
+        "Further information is available via {{contact}}."
+      ],
+      "tips": [
+        "Choose leaders who are credible and unrelated: faith leaders, ten-cell or street leaders, association chairpersons — not relatives.",
+        "Include the referee's full name, title and address; an anonymous reference is worth nothing.",
+        "Passport, permit and school files sometimes require character testimonies — keep a signed PDF ready to re-send."
+      ]
+    },
+    "scholarship": {
+      "label": "Academic / scholarship recommendation",
+      "subjectLines": [
+        "LETTER OF RECOMMENDATION – {{candidateName}}",
+        "ACADEMIC REFERENCE FOR {{candidateName}} FOR THE {{company}} SCHOLARSHIP"
+      ],
+      "openings": [
+        "I confirm that {{candidateName}} studied/worked under my supervision for {{duration}} as {{role}}, and I recommend them for the {{company}} scholarship.",
+        "As {{refereeTitle}} at {{refereeOrg}}, I have known {{candidateName}} {{relationship}} and write to attest to their academic ability."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} combines curiosity with persistence, writes precisely and handles demanding workloads — qualities essential for advanced study.",
+        "They achieved {{achievement}} despite limited resources; funded, they will maximise the opportunity.",
+        "I support this application without reservation; {{candidateName}}'s discipline and self-reliance assure completion of the programme."
+      ],
+      "closings": [
+        "I am glad to provide further detail through {{contact}} in support of this candidate.",
+        "Kindly receive this recommendation as part of {{candidateName}}'s application file."
+      ],
+      "tips": [
+        "Sponsors verify: the referee should use an institutional address and title, not a personal name only.",
+        "Balance merit and need — decision committees read both sides.",
+        "Name the exact programme and intake year so the letter is not generic."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "How is a Tanzanian reference letter formatted?",
+      "a": "Referee letterhead first (name, title, institution, address, phone), the date, then 'TO:'/'YAH:' with the requesting office — or 'To Whom It May Concern' when the recipient is unknown — a clear subject such as CONFIRMATION OF EMPLOYMENT, body paragraphs covering role, period and conduct, a complimentary close, then signature, name and stamp."
+    },
+    {
+      "q": "Who signs a reference letter?",
+      "a": "The referee personally: your former supervisor, head teacher, faith or community leader. Draft it here, then ask them to review, edit, sign (and stamp) on their own letterhead. Never sign on someone else's behalf — that is forgery."
+    },
+    {
+      "q": "Do reference letters need a stamp in Tanzania?",
+      "a": "Whenever the institution allows it, yes — public-service (Ajira/PSC) and school admissions give more weight to stamped letters. Failing a stamp, a signed letter on official letterhead with a verifiable office phone line is the minimum."
+    },
+    {
+      "q": "Should referee contact details be included?",
+      "a": "Yes — include the referee's work phone and email so verifiers can call. Confirm with the referee first; a failed verification call can sink an otherwise strong application."
+    },
+    {
+      "q": "Can I download the finished letter as PDF?",
+      "a": "Yes. 'Download PDF (free)' produces a single-page A4 file with selectable text — ready to print for signing or to upload with your Ajira, school or scholarship documents. DOCX export is part of Premium."
+    }
+  ]
+}

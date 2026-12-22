@@ -1,0 +1,71 @@
+{
+  "name": "English ATS",
+  "title": "English ATS CV Template — Tanzania",
+  "description": "A strict English ATS CV for international applications: standard headings, single column, no photo or personal details. Free PDF download for Tanzania applications.",
+  "intro": "A strict English ATS CV for international applications — standard headings, single column, no photo or personal details.",
+  "overview": [
+    "The English ATS template always renders English section headings, regardless of the language you are browsing in. It is built for international applications where the parsing software, the recruiter and the working language are all English: Professional Summary, Work Experience, Education, Key Skills, Referees. No photo, no date of birth, no marital status — details that international ATS pipelines ignore or that anti-discrimination practice discourages.",
+    "The layout is the strictest in the suite: one column, one font family, dark headings, single-list skills and right-aligned dates in a consistent format. It prints on A4 by default and switches to US Letter for North American applications. Use it when applying abroad, to multinational portals, or whenever an advert says “ATS-compatible CV” without further detail."
+  ],
+  "countryNote": [
+    "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+    "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+  ],
+  "suits": [
+    "International and multinational applications in English",
+    "Portals that explicitly request an ATS-compatible CV",
+    "Applicants targeting markets where photos and personal details are discouraged"
+  ],
+  "tips": [
+    "Write achievements in English even if your working language is different; keep verbs in past tense for past roles.",
+    "Use standard job titles the market recognises, not internal company ranks.",
+    "Switch paper size to US Letter for US and Canadian applications.",
+    "Keep the file name professional: firstname-lastname-cv.pdf.",
+    "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+  ],
+  "mistakes": [
+    "Adding a photo or personal details “to be safe” — they can hurt in these markets.",
+    "Mixing languages in headings, which confuses keyword matching.",
+    "Using creative headings (“My journey”) instead of the standard ones parsers expect."
+  ],
+  "atsNotes": "The strictest ATS layout in the suite: English headings, one column, one font, no graphics, no personal details.",
+  "roles": [
+    "International",
+    "ATS applications",
+    "Multinational",
+    "Remote roles"
+  ],
+  "howTo": {
+    "name": "How to use the English ATS template",
+    "description": "Build a strict English ATS CV for international applications in four steps.",
+    "steps": [
+      {
+        "name": "Open the builder",
+        "text": "Click “Use this template”; headings will render in English automatically."
+      },
+      {
+        "name": "Write in English",
+        "text": "Enter your details in English with standard job titles and past-tense verbs."
+      },
+      {
+        "name": "Set the paper",
+        "text": "Choose A4 or US Letter to match the destination country."
+      },
+      {
+        "name": "Download",
+        "text": "Download the PDF with a professional file name and upload it to the portal."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Use this template",
+    "overview": "Overview",
+    "suits": "Who this template suits",
+    "tips": "Tips for a strong CV",
+    "mistakes": "Common mistakes to avoid",
+    "atsNotes": "ATS notes",
+    "related": "Related templates",
+    "sample": "Sample preview",
+    "roles": "Suitable roles"
+  }
+}

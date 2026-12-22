@@ -1,0 +1,96 @@
+{
+  "locale": "en",
+  "country": "intl",
+  "photo": {
+    "title": "Passport Photo Size Converter — 35 × 45 mm, Free & Private",
+    "description": "Crop and resize any photo to the standard 35 × 45 mm passport format (413 × 531 px at 300 DPI) and download a clean JPEG. Free, no sign-up, and the image is never stored.",
+    "heading": "Passport & visa photo resizer",
+    "intro": "Most of the world — the EU, UK, Schengen visa, East Africa and beyond — shares one passport geometry: 35 × 45 mm. Get a correctly cropped 300 DPI JPEG in seconds, from your phone or laptop.",
+    "guide": "International standards (ICAO-derived) want a recent colour photo, face centred and fully visible from hairline to chin, neutral expression, mouth closed, no tinted glasses, against a plain light background — head height between roughly 32 and 36 mm of the 45 mm frame. The 35 × 45 mm ratio produced here fits Schengen, UK, EU national IDs, most African passports and CVs outside North America, while US documents use a square 2 × 2 inch crop instead — pick another country preset if your form is American. When photographing yourself, face a window, keep a plain wall a metre behind you and shoot from chest height. This tool crops to the exact ratio without stretching, flattens the result onto a plain background and exports a 300 DPI JPEG: printable by any studio, and light enough for online portals.",
+    "howTo": [
+      "Keep the 35 × 45 mm passport preset (or switch to another country's size).",
+      "Upload a JPG, PNG or WEBP image of up to 10 MB.",
+      "Check the preview: head and shoulders centred, plain space around.",
+      "Download the 300 DPI JPEG.",
+      "Print a sheet at any photo booth or upload straight to the form."
+    ],
+    "faqs": [
+      {
+        "question": "Which photo size does my form need?",
+        "answer": "35 × 45 mm covers the UK, EU, Schengen visas and most African and Asian passports and CVs. The US and India use 2 × 2 inches (square) and Canada 50 × 70 mm — choose the matching preset before downloading."
+      },
+      {
+        "question": "Is the tool private?",
+        "answer": "Yes. Your photo is processed in memory, returned as a JPEG and never stored, shared or reviewed. No account is required."
+      },
+      {
+        "question": "Can I use this for a CV, not just passports?",
+        "answer": "Yes — where a photo is customary (much of Africa, Asia and continental Europe), this crop is the accepted style. For US/UK CVs, leave the photo off entirely unless the employer asks."
+      },
+      {
+        "question": "Why does the crop cut my ears?",
+        "answer": "The 35 × 45 mm frame expects the head to occupy about three-quarters of the height. Step back when taking the photo so your whole head and shoulders fit inside the crop."
+      }
+    ]
+  },
+  "organizer": {
+    "title": "Merge Documents into One Application PDF — Free & Private",
+    "description": "Combine your CV, cover letter and certificates into a single PDF, reorder the files and compress scans to fit portal limits. PDFs stay text-searchable; nothing is stored on the server.",
+    "heading": "Application document organizer",
+    "intro": "Job portals around the world want one small PDF, not five attachments. Arrange your CV, letter and certificates in any order and merge them into a single, portal-ready file.",
+    "guide": "The general assembly order that reads well everywhere: CV first (keep it text-searchable — no full-page images), then the cover letter tailored to the role, then supporting documents in the sequence the listing requests — usually highest degree, then licences, then transcripts. This organizer merges PDFs and images; a Word or Pages file must be exported to PDF first, which the free Word to PDF tool does in seconds. Turn on compression when your certificates are high-resolution scans: embedded images drop to about 1400 px wide, enough for on-screen review, while text pages from PDFs stay crisp and searchable. A run accepts up to 15 files and 50 MB, reports the final size against your portal's upload limit, and processes everything in memory — your documents are never written to storage.",
+    "howTo": [
+      "Upload your CV, letter and certificates as PDF, JPG or PNG.",
+      "Use the arrows to set the page order for the merged file.",
+      "Enable “Compress to fit the portal limit” for scanned documents.",
+      "Click “Merge into one PDF” — the download starts automatically.",
+      "Verify the reported size against the portal's upload limit."
+    ],
+    "faqs": [
+      {
+        "question": "Can I merge a Word document?",
+        "answer": "Not directly — the organizer handles PDF and image files. Convert the document with the free Word to PDF tool, then add it to the batch."
+      },
+      {
+        "question": "What upload limit should I aim for?",
+        "answer": "2–5 MB per file covers most applicant systems; the tool compares your merged size with the limit for your selected country so you can compress before uploading."
+      },
+      {
+        "question": "Do merged PDFs stay searchable?",
+        "answer": "Yes. Existing PDF pages are copied without rasterising, so text stays selectable for ATS parsers; only embedded images are downscaled when compression is on."
+      },
+      {
+        "question": "Where do my files go after merging?",
+        "answer": "Nowhere — they are assembled in memory, streamed back as one PDF and discarded when the request ends."
+      }
+    ]
+  },
+  "cvToPdf": {
+    "title": "CV to PDF — Convert & Prepare Your Application for Free",
+    "description": "Every free ZevPdf tool for turning a finished CV into a clean application pack: CV builder, PDF export, photo sizing, merging, compression and document organizing.",
+    "heading": "CV to PDF hub",
+    "intro": "Finished writing? This hub gathers every free tool you need to deliver a job application as clean PDFs — CV, letter, photo and certificates — without installing anything.",
+    "guide": "A complete application pack comes together in five steps: build or review the CV so it exports as a text-searchable PDF; turn the cover letter into a PDF with the right subject line; size the passport photo to the standard your region expects; convert certificate scans into PDF pages and trim any junk; then merge the whole set into one file and compress it below the portal's upload limit. ZevPdf covers each step with a free browser tool — nothing to install, no account, and user documents are never stored. For US- and UK-style applications, skip the photo and the personal details page entirely, keep the CV to two pages, and save the final pack with your name in the file title so recruiters can find it again in a crowded inbox.",
+    "howTo": [
+      "Build or polish the CV, then export it as a PDF.",
+      "Convert the cover letter to PDF.",
+      "Resize the passport photo to your region's standard.",
+      "Turn certificate scans into PDF pages and merge everything.",
+      "Compress below the portal's upload limit, then submit."
+    ],
+    "faqs": [
+      {
+        "question": "Why must a CV be a PDF?",
+        "answer": "PDF freezes fonts, spacing and layout across every device and is parsed reliably by applicant tracking systems — as long as the text is selectable rather than a scanned image."
+      },
+      {
+        "question": "Which tool do I need for my situation?",
+        "answer": "Writing from scratch? Start with the CV builder. Have a Word file? Use Word to PDF. Need the documents combined? Use the application document organizer. Just too big? Use the PDF compressor."
+      },
+      {
+        "question": "Are these tools really free?",
+        "answer": "Yes — every linked tool works free in the browser with no sign-up. Premium only adds extras like DOCX export and watermarked-free downloads."
+      }
+    ]
+  }
+}

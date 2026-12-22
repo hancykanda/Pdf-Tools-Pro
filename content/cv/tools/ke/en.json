@@ -1,0 +1,96 @@
+{
+  "locale": "en",
+  "country": "ke",
+  "photo": {
+    "title": "Passport Photo Size for Kenya — Free CV Photo Resizer",
+    "description": "Resize a photo to Kenya's passport and CV standard (35 × 45 mm, 413 × 531 px at 300 DPI) on a plain background. Free online tool for Kenyan job applications — no sign-up, nothing stored.",
+    "heading": "Passport & CV photo resizer for Kenya",
+    "intro": "Kenyan adverts, TSC forms and embassies all ask for a clean passport-size photo. Upload yours and download a correctly sized 300 DPI JPEG in seconds.",
+    "guide": "Most Kenyan employers treat a photo as optional, so check the advert before you attach one — TSC and many statutory forms, however, do require a recent passport-size photograph. The accepted standard is 35 × 45 mm (413 × 531 pixels at 300 DPI) against a plain white background, head centred, with a neutral expression. When shooting at home, sit near a window so daylight falls evenly on your face, stand a metre from a blank wall, and take off caps, sunglasses and heavy filters. This resizer crops to the exact ratio instead of stretching, so faces never look wide, and it flattens the image onto a plain background where needed. The output JPEG is small enough for portal uploads yet sharp enough for a studio to print a full sheet — useful for Huduma Namba-style forms, work permits and visa applications that ask for the same square-centimetre rules.",
+    "howTo": [
+      "Keep the default Kenya preset (passport 35 × 45 mm) unless the advert states another size.",
+      "Drag in a JPG, PNG or WEBP photo up to 10 MB.",
+      "Preview the crop — your face should fill about three-quarters of the frame.",
+      "Download the resized JPEG.",
+      "Print at any studio or upload directly to the application portal."
+    ],
+    "faqs": [
+      {
+        "question": "Do Kenyan CVs need a photo?",
+        "answer": "Usually not — most private-sector CVs in Kenya are accepted without one. Teachers Service Commission forms and some public applications do ask for a passport photo, so follow the advert. This tool prepares one either way."
+      },
+      {
+        "question": "What is the standard passport photo size in Kenya?",
+        "answer": "35 × 45 mm, which equals 413 × 531 pixels at 300 DPI, on a plain white background. The same crop suits CVs, TSC forms and most permit applications."
+      },
+      {
+        "question": "Is my photo kept on your server?",
+        "answer": "No. The image is resized in memory, returned to you as a JPEG and never saved. You don't even need an account."
+      },
+      {
+        "question": "Can the tool fix a colourful background behind me?",
+        "answer": "It places the final image on a plain background when saving, but it cannot cleanly cut you out of a busy scene. For best results, photograph against a plain wall."
+      }
+    ]
+  },
+  "organizer": {
+    "title": "Merge CV, Letter & Certificates into One PDF — Kenya",
+    "description": "Combine your Kenyan CV, application letter and certificates into one PDF, reorder files, and compress to fit the TSC/PSC portal size limits (about 2 MB). Processed in memory — your documents are never stored.",
+    "heading": "Application document organizer for Kenya",
+    "intro": "PSC and TSC portals, and most Kenyan employers, want a compact PDF pack. Merge your CV, letter and certificates into one file, in your order, sized to pass the upload limit.",
+    "guide": "Assemble your Kenyan application like this: CV first — teachers should show the TSC number and registration details at the top — then the application letter addressed to the body named in the advert (for teaching posts, the Director of Education or the Head of Institution), then your certificates: academic transcripts, KCSE slip, professional licences and any good-conduct or clearance certificates. The organizer merges PDFs and images only, so convert a Word letter with the free Word to PDF tool before adding it. Enable compression when your certificates are camera scans; images are reduced to about 1400 px wide and re-encoded, which cuts the file size dramatically while staying readable for portal reviewers. The merged pack is checked against the ~2 MB guideline used by most government portals, and you see the final size before you upload — batches are limited to 15 files and 50 MB per run.",
+    "howTo": [
+      "Upload your CV, letter and certificates as PDF, JPG or PNG.",
+      "Reorder with the arrows — CV, letter, then certificates.",
+      "Tick “Compress to fit the portal limit” if scans are included.",
+      "Click “Merge into one PDF” and the file downloads automatically.",
+      "Confirm the reported size fits the portal guideline (~2 MB)."
+    ],
+    "faqs": [
+      {
+        "question": "Can I include a DOCX letter in the merged PDF?",
+        "answer": "Not directly — only PDF and image files are accepted. Convert the letter with ZevPdf's free Word to PDF tool first, then merge it with the rest of your application."
+      },
+      {
+        "question": "What upload size do Kenyan government portals allow?",
+        "answer": "Many PSC and TSC uploads sit around a 2 MB limit per file. Limits change, so confirm on the portal you are using; this tool always shows your final file size next to that guideline."
+      },
+      {
+        "question": "Are my certificates stored anywhere?",
+        "answer": "No. Files are merged in memory and the result is returned immediately. Nothing is retained on the server, and nothing is shared."
+      },
+      {
+        "question": "Which certificates should I attach for a teaching post?",
+        "answer": "Typically degree and KCSE certificates or result slips, your TSC registration proof, and any TPCC or clearance documents — in the exact order the advert lists them."
+      }
+    ]
+  },
+  "cvToPdf": {
+    "title": "CV to PDF — Build a Complete Kenyan Application Pack",
+    "description": "Turn your CV, letter, photo and certificates into portal-ready PDFs for Kenyan applications — TSC, PSC and private employers — with free ZevPdf tools.",
+    "heading": "CV to PDF and application-ready files",
+    "intro": "Finish the paperwork the Kenyan way: clean PDFs for your CV, letter, photo and certificates, small enough for TSC and PSC portals. Every tool below is free and runs in your browser.",
+    "guide": "A Kenyan application usually travels through an online portal, so the goal is one set of small, text-searchable PDFs. Start by exporting your CV from the CV builder — keep your TSC number and contacts on page one. Generate the application letter with the correct subject line and address it to the named officer, then export it to PDF. Resize your photo to the 35 × 45 mm passport standard if the advert asks for one. Convert certificate photos into PDFs with the JPG to PDF tool, tidy page order with the organize-PDF tool, and finally bundle everything with the document organizer, compressing until the pack clears the portal's size limit (around 2 MB on many government systems). Keep a copy of the exact submitted files on your device — public-service calls for shortlist interviews often quote the reference from the advert — and re-run the checker before you submit.",
+    "howTo": [
+      "Export your CV as a PDF (TSC number and contacts visible on page one).",
+      "Write and export the application letter to PDF.",
+      "Resize your passport photo only if the advert requests one.",
+      "Convert certificate scans to PDF and merge the whole pack.",
+      "Compress and verify the file fits the portal's size limit."
+    ],
+    "faqs": [
+      {
+        "question": "Does TSC require PDF documents?",
+        "answer": "TSC and most Kenyan public portals expect PDF uploads. PDFs keep your formatting intact and are accepted everywhere; save a DOCX only when the advert asks for it."
+      },
+      {
+        "question": "How do I get a CV to PDF without paying?",
+        "answer": "Export from ZevPdf's CV builder, use the Word to PDF converter, or choose Print → Save as PDF in your word processor. All are free, with no sign-up required."
+      },
+      {
+        "question": "My upload failed on the portal — now what?",
+        "answer": "Check size first, then format. Compress the merged PDF, split certificates into a second file if the portal allows, and confirm you uploaded a PDF rather than a Word document."
+      }
+    ]
+  }
+}

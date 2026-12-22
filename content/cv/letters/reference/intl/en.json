@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "intl",
+  "locale": "en",
+  "title": "International Reference Letter Generator (Employer, Academic & Character, Free PDF)",
+  "seoDescription": "Draft a clear, verifiable international reference letter in English — employer, teacher, character or scholarship — with letterhead and free real-text PDF export.",
+  "intro": [
+    "A reference letter used across borders has to do more than praise a candidate: it has to identify the writer, state the exact relationship and dates, give one or two concrete examples, and leave contact details a stranger in another time zone can actually use. Recruiters, universities and licensing bodies in different countries often cannot phone a referee casually, so vague 'to whom it may concern' notes without an institutional address or email are frequently discounted.",
+    "This generator prepares four international formats in plain, formal English: an employer confirmation of service, a teacher or professor testimonial, a character reference from a community or professional leader, and an academic recommendation for scholarships or graduate study. Candidate name, role, organisation, duration, achievement and referee contact details are inserted automatically into every paragraph.",
+    "Edit the wording freely, then download a clean A4 PDF with selectable text at no cost — suitable for an online application portal, an email attachment, or printing on the referee's own letterhead for signature. Word (DOCX) export is Premium. Always ask the referee to review and sign the draft themselves, and confirm they consent to being contacted before you submit it; some jurisdictions require written permission before personal details are shared."
+  ],
+  "authorities": ["Former employers & HR teams", "Universities & academic departments", "Community, faith & professional leaders", "Scholarship & fellowship committees"],
+  "addressing": {
+    "salutationLabel": "TO:",
+    "salutationLabels": ["To Whom It May Concern:", "Attention:"],
+    "dateLabel": "Date:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "To Whom It May Concern,",
+    "greetingNamed": "Dear {{greetingName}},",
+    "signatureLabel": "Sincerely,"
+  },
+  "samples": {
+    "fullName": "Daniel Okafor",
+    "refereeTitle": "Operations Director",
+    "refereeOrg": "Meridian Logistics GmbH",
+    "address": "Friedrichstraße 88, 10117 Berlin, Germany",
+    "contact": "+49 30 1234 5678 · d.okafor@example.org",
+    "date": "",
+    "recipient": "Talent Acquisition Committee",
+    "recipientAddress": "Northstar Health Initiative\n100 King Street West, Toronto, Canada",
+    "greetingName": "Ms. Patel",
+    "candidateName": "Amara Bello",
+    "role": "Programme Coordinator",
+    "company": "Meridian Logistics GmbH",
+    "relationship": "as her direct manager",
+    "duration": "four years (2022–2026)",
+    "achievement": "led a cross-border vendor onboarding project that cut approval times by a third"
+  },
+  "ui": {
+    "headings": {
+      "type": "Choose the reference letter type",
+      "sender": "Referee details (person writing the letter)",
+      "recipient": "Recipient details",
+      "candidate": "Candidate details",
+      "preview": "Reference letter (editable)",
+      "letterhead": "Letterhead style",
+      "accent": "Accent colour",
+      "tips": "Tips for this letter type",
+      "faq": "Frequently Asked Questions",
+      "related": "Next steps for your application"
+    },
+    "fields": {
+      "fullName": "Referee's full name",
+      "refereeTitle": "Referee's job title",
+      "refereeOrg": "Referee's organisation",
+      "address": "Organisation address",
+      "contact": "Phone and email (with country code)",
+      "date": "Date",
+      "recipient": "To (recipient or committee)",
+      "recipientAddress": "Recipient organisation and address",
+      "greetingName": "Recipient name or title (optional)",
+      "candidateName": "Candidate's full name",
+      "role": "Role held by the candidate",
+      "company": "Where they worked or studied",
+      "relationship": "How the referee knows the candidate",
+      "duration": "Period of acquaintance or service",
+      "achievement": "One specific, verifiable achievement"
+    },
+    "help": {
+      "editNote": "Edit the letter directly — your wording stays.",
+      "staleNote": "You have edited the letter. Recent form changes are not applied automatically.",
+      "regenerate": "Regenerate from template",
+      "keepEdits": "Keep my edits",
+      "variant": "Show another version",
+      "authorityHint": "Name the institution giving or receiving this reference."
+    },
+    "buttons": {
+      "copy": "Copy text",
+      "print": "Print",
+      "pdf": "Download PDF (free)",
+      "docx": "Download DOCX",
+      "copied": "Copied!",
+      "pdfBusy": "Creating PDF…",
+      "docxBusy": "Creating DOCX…",
+      "failed": "Sorry, something went wrong. Please try again."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX download is Premium",
+      "upgradeBody": "PDF export is free for everyone. Premium adds watermark-free Word (DOCX) files.",
+      "upgradeCta": "Unlock Premium"
+    },
+    "letterheads": {
+      "classic": "Institution (centred)",
+      "modern": "Modern",
+      "minimal": "Plain ATS"
+    },
+    "links": {
+      "templates": "CV templates",
+      "checker": "CV checker",
+      "jobs": "International job listings",
+      "siblingTool": "Application letter tool"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Employer confirmation of service",
+      "subjectLines": [
+        "CONFIRMATION OF EMPLOYMENT – {{candidateName}}",
+        "LETTER OF REFERENCE: {{candidateName}}, {{role}} at {{company}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}} of {{refereeOrg}}, confirm that {{candidateName}} was employed with us for {{duration}} in the role of {{role}}.",
+        "This letter is provided at the request of {{candidateName}}, whom I supervised {{relationship}} for {{duration}} at {{company}}."
+      ],
+      "bodyParagraphs": [
+        "Throughout this period, {{candidateName}} delivered assigned work reliably, communicated clearly with colleagues in different locations and met agreed deadlines with little supervision.",
+        "A particular example is the way {{candidateName}} {{achievement}}. That work required careful planning and steady judgment under competing priorities, and it left a measurable improvement in how the team operates.",
+        "I recommend {{candidateName}} without reservation for a role of comparable responsibility. Referee verification is welcome by email or telephone at {{contact}}, and I am happy to answer specific questions about the duties performed."
+      ],
+      "closings": [
+        "This letter is issued in good faith and without obligation on the part of {{refereeOrg}}.",
+        "Please feel free to contact me directly should you require further detail."
+      ],
+      "tips": [
+        "Include the exact start and end dates, job title and reporting line — international HR checks these three points first.",
+        "Use an institutional email or office number; a personal address with no affiliation is often treated as unverifiable.",
+        "Ask the referee to confirm that they are willing to be contacted by an employer in another country before you submit the letter."
+      ]
+    },
+    "teacher": {
+      "label": "Teacher / professor testimonial",
+      "subjectLines": [
+        "ACADEMIC TESTIMONIAL – {{candidateName}}",
+        "LETTER OF RECOMMENDATION FOR {{candidateName}}"
+      ],
+      "openings": [
+        "As {{refereeTitle}} at {{refereeOrg}}, I am pleased to recommend {{candidateName}}, who studied with us for {{duration}}.",
+        "I taught and advised {{candidateName}} for {{duration}} {{relationship}}, and can speak to both academic ability and personal conduct."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} approached coursework with curiosity and discipline, asked incisive questions and produced written work that was consistently well structured and on time.",
+        "Among notable contributions, {{candidateName}} {{achievement}}. The project showed an ability to work independently, synthesise sources and present findings clearly to an audience.",
+        "I recommend {{candidateName}} for further study, a teaching post or an international placement; they would represent our institution well. Academic verification can be directed to {{contact}}."
+      ],
+      "closings": [
+        "I issue this testimonial at the candidate's request, in the belief that it is accurate and fair.",
+        "I would be glad to provide additional information if your committee requires it."
+      ],
+      "tips": [
+        "Ask the academic to sign on departmental letterhead and include their title, faculty and official email.",
+        "Where admissions offices require ID verification or transcripts, attach these separately — the testimonial should stay to one page.",
+        "For US or Canadian applications, a named recommender who knows the work closely carries more weight than several generic signatures."
+      ]
+    },
+    "character": {
+      "label": "Character reference",
+      "subjectLines": [
+        "CHARACTER REFERENCE – {{candidateName}}",
+        "TESTIMONIAL OF GOOD CONDUCT: {{candidateName}}"
+      ],
+      "openings": [
+        "I, {{refereeName}}, {{refereeTitle}} at {{refereeOrg}}, have known {{candidateName}} personally for {{duration}} and write this character reference for {{company}}.",
+        "In my role with {{refereeOrg}}, I have observed {{candidateName}}'s conduct over {{duration}} and can vouch for their integrity and reliability."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} is honest, courteous and considerate toward others, and honours commitments without needing reminders. I am not aware of any conduct that would call their trustworthiness into question.",
+        "In community life, {{candidateName}} {{achievement}}, showing a willingness to take responsibility and to resolve disagreements calmly and respectfully.",
+        "For roles involving access to people, finances or sensitive information, I consider {{candidateName}} a safe and dependable choice. I can be reached at {{contact}} for verification."
+      ],
+      "closings": [
+        "Given under my hand, with sincere regards.",
+        "Please contact me if any further clarification is needed."
+      ],
+      "tips": [
+        "Choose a referee who is not a family member — visa panels, banks and safeguarding employers routinely discount relatives.",
+        "State how you know the candidate and for how long; an unnamed acquaintance carries little evidential value.",
+        "If the destination requires notarisation or a sworn statement, ask the referee before drafting so the format fits."
+      ]
+    },
+    "scholarship": {
+      "label": "Scholarship / graduate recommendation",
+      "subjectLines": [
+        "LETTER OF RECOMMENDATION – {{candidateName}}",
+        "ACADEMIC REFERENCE FOR {{candidateName}} – {{company}}"
+      ],
+      "openings": [
+        "I confirm that {{candidateName}} studied under my supervision for {{duration}} as {{role}}, and I strongly recommend the candidate for the {{company}} award.",
+        "As {{refereeTitle}} at {{refereeOrg}}, I know {{candidateName}} {{relationship}} and can attest to strong academic promise and sustained effort."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} thinks analytically, writes persuasively and follows through on difficult assignments — habits that predict success in demanding postgraduate programmes.",
+        "The candidate {{achievement}}, doing so with limited resources and a clear sense of purpose. A funded place would allow that potential to translate into finished, useful work.",
+        "I support this application wholeheartedly. {{candidateName}} is well organised, receptive to feedback and likely to contribute back to their field and community after completing the programme."
+      ],
+      "closings": [
+        "I am happy to expand on this recommendation through {{contact}}.",
+        "Thank you for considering the candidate's application."
+      ],
+      "tips": [
+        "Match the award's stated criteria — leadership, research potential or financial need — rather than offering only general praise.",
+        "Use an institutional email and title; scholarship committees often verify recommenders directly.",
+        "Keep to one page and give one concrete comparison or result so the candidate stands out in a large shortlist."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "What makes a reference letter acceptable across countries?",
+      "a": "A dated letter on the referee's letterhead, naming the writer and their role, stating the exact relationship and dates, giving a concrete example of performance or conduct, and providing an institutional phone or email. Keep it to one page in plain, formal prose."
+    },
+    {
+      "q": "Who should write the letter?",
+      "a": "Someone who directly supervised or taught the candidate and can be contacted: a former manager, professor, community leader or advisor. Family members and personal friends carry little weight. The referee must personally review and sign the final text."
+    },
+    {
+      "q": "Do international employers actually verify references?",
+      "a": "Many do, especially for regulated roles, visas and financial positions. Verification may arrive by email rather than a phone call across time zones, so include an email the referee checks and warn them in advance."
+    },
+    {
+      "q": "Is a translation or notarisation needed?",
+      "a": "Only if the receiving institution asks for it. Some visa and licensing authorities require a certified translation or a notarised signature; check the instructions before paying for one, since an unstamped English letter is accepted by most international employers."
+    },
+    {
+      "q": "Can I export the finished letter as a PDF or Word file?",
+      "a": "Yes. 'Download PDF (free)' produces a one-page A4 document with selectable text, ready to print for signature or upload to a portal. Export to editable DOCX is available with Premium."
+    }
+  ]
+}

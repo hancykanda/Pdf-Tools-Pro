@@ -1,0 +1,229 @@
+{
+  "kind": "reference",
+  "country": "ug",
+  "locale": "sw",
+  "title": "Kizalishaji cha Barua za Uthibitisho – Uganda",
+  "seoDescription": "Andika barua ya uthibitisho wa kazi, shuhuda ya shule, barua ya maadili au pendeko za udhamini Uganda kwa Kiswahili — na upakue PDF bure.",
+  "intro": [
+    "Taasisi za Uganda husoma barua ya uthibitisho kama tangazo la kisheria. Iwe ni shuhuda ya shule, uthibitisho wa huduma kutoka kwa mtumiaji-kazi, barua ya maadili kwa leseni au mapendekezo ya kitaaluma kwenye vyuo kama Makerere — muundo unaochukuliwa kwa uzito ni ule wenye kichwa cha taasisi, tarehe, 'Kwa Anayehusika', cheo na kipindi kamili cha mgombea, na anwani ya mtunza.",
+    "Zana hii huandaa aina nne za barua kwa Kiswahili: uthibitisho wa mtumiaji-kazi, shuhuda ya mwalimu/mkuu wa shule, barua ya maadili kutoka kwa kiongozi wa dini au mtaa (mf. Mwenyekiti wa LC1), na mapendekezo ya udhamini. Jaza mara moja jina la mgombea, cheo, muda na fanikio — kila aya litavitumia.",
+    "Onyesho linaweza kuhaririwa; ukisharidhika pakua PDF yenye maandishi halisi (bure) ili kuichapisha, kusaini na muhuri, au kuiambatanisha mtandaoni. DOCX ni ya Premium. Barua husainiwa na mtunza mwenyewe — andaa rasamu hapa kisha umpe mtunza (mkuu wa shule, bosi wa zamani, kiongozi wa dini) aikitathmini, asaini na aitie muhuri."
+  ],
+  "authorities": ["Wizara na kamati za wilaya", "Shule na makuu wa shule", "Viongozi wa LC1 na wa dini", "Vyuo vikuu (Makerere n.k.)"],
+  "addressing": {
+    "salutationLabel": "YAH:",
+    "salutationLabels": ["Kwa:", "Kwa Anayehusika"],
+    "dateLabel": "Tarehe:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Kwa Anayehusika,",
+    "greetingNamed": "Mheshimiwa {{greetingName}},",
+    "signatureLabel": "Yako waaminifu,"
+  },
+  "samples": {
+    "fullName": "Godfrey S. Okello",
+    "refereeTitle": "Meneja wa Rasilimali Watu",
+    "refereeOrg": "Lake Victoria Hardware Ltd",
+    "address": "Barua Kuu 21555, Kampala",
+    "contact": "0772 654 321 · hr@lvhardware.co.ug",
+    "date": "",
+    "recipient": "Meneja wa Rasilimali Watu",
+    "recipientAddress": "Nile Fabrics Limited\nPlot 12, Ntinda Road, Kampala",
+    "greetingName": "Meneja",
+    "candidateName": "Sarah Nakato Bbosa",
+    "role": "Simamizi wa Bojemala",
+    "company": "Lake Victoria Hardware Ltd",
+    "relationship": "kama msimamizi wake wa karibu",
+    "duration": "miaka mitano (2021–2026)",
+    "achievement": "alipunguza upotevu wa bidhaa kwa asilimia 30 kupitia mfumo mpya wa ukaguzi wa bohemala"
+  },
+  "ui": {
+    "headings": {
+      "type": "Chagua aina ya barua ya uthibitisho",
+      "sender": "Maelezo ya mtunza",
+      "recipient": "Maelezo ya mpokeaji",
+      "candidate": "Maelezo ya mgombea",
+      "preview": "Barua ya uthibitisho (hariri hapa)",
+      "letterhead": "Muundo wa kichwa cha barua",
+      "accent": "Rangi ya mwonekano",
+      "tips": "Vidokezo kwa aina hii",
+      "faq": "Maswali Yanayoulizwa Mara kwa Mara",
+      "related": "Hatua zinazofuata"
+    },
+    "fields": {
+      "fullName": "Jina kamili la mtunza",
+      "refereeTitle": "Cheo cha mtunza",
+      "refereeOrg": "Taasisi ya mtunza",
+      "address": "Anwani ya taasisi",
+      "contact": "Simu na barua pepe ya mtunza",
+      "date": "Tarehe",
+      "recipient": "Yah kwa (mpokeaji)",
+      "recipientAddress": "Anwani ya mpokeaji",
+      "greetingName": "Jina/cheo cha mpokeaji (hiari)",
+      "candidateName": "Jina kamili la mgombea",
+      "role": "Cheo alichokuwa nacho",
+      "company": "Mahali alifanyia kazi/kusoma",
+      "relationship": "Jinsi mtunza anavyomjua",
+      "duration": "Muda wa kutambuliana",
+      "achievement": "Fanikio maalum linaloweza kuthibitishwa"
+    },
+    "help": {
+      "editNote": "Hariri barua hapa; mabadiliko yako yanabaki.",
+      "staleNote": "Umeihariri barua. Mabadiliko mapya ya fomu hayajaonyeshwa kiotomatiki.",
+      "regenerate": "Tengeneza upya kutoka kwenye kiolezo",
+      "keepEdits": "Weka mabadiliko yangu",
+      "variant": "Onyesha toleo jingine",
+      "authorityHint": "Andika taasisi inayotoa au inayopokea."
+    },
+    "buttons": {
+      "copy": "Nakili maandishi",
+      "print": "Chapisha",
+      "pdf": "Pakua PDF (bure)",
+      "docx": "Pakua DOCX",
+      "copied": "Imenakiliwa!",
+      "pdfBusy": "Inatengeneza PDF…",
+      "docxBusy": "Inatengeneza DOCX…",
+      "failed": "Samahani, hitilafu imetokea. Jaribu tena."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "DOCX ni ya Premium",
+      "upgradeBody": "PDF ni bure. Premium hutoa faili za Word (DOCX) bila watermark.",
+      "upgradeCta": "Fungua Premium"
+    },
+    "letterheads": {
+      "classic": "Ya taasisi (katikati)",
+      "modern": "Ya kisasa",
+      "minimal": "Bila mapambo"
+    },
+    "links": {
+      "templates": "Kiolezo za CV za Uganda",
+      "checker": "Kikaguzi cha CV",
+      "jobs": "Ajira Uganda",
+      "siblingTool": "Kiolezo cha barua ya maombi"
+    }
+  },
+  "letterTypes": {
+    "employer": {
+      "label": "Uthibitisho wa Mtumiaji-Kazi",
+      "subjectLines": [
+        "UTHIBITISHO WA HUDUMA – {{candidateName}}",
+        "BARUA YA MAREJEO: {{candidateName}}, {{role}}, {{company}}"
+      ],
+      "openings": [
+        "Mimi, {{refereeName}}, {{refereeTitle}} wa {{refereeOrg}}, ninathibitisha kuwa {{candidateName}} alifanya kazi nasi kwa {{duration}} kama {{role}}.",
+        "Ninaandika marejeo haya ya {{candidateName}} ambaye nilimsimamia kwa {{duration}} {{relationship}} katika {{company}}."
+      ],
+      "bodyParagraphs": [
+        "Katika kipindi chote {{candidateName}} alitekeleza majukumu kwa uaminifu na kujitolea, alikabidhi taarifa kwa wakati na kuwa na uhusiano mzuri na wenzake na wateja.",
+        "Mchango wake mkubwa ulikuwa {{achievement}}. Alifanya kazi chini ya shinikizo kwa utulivu, alihifadhi siri na hahitaji usimamizi wa karibu.",
+        "Nampendekeza {{candidateName}} katika cheo chochote cha kiwango hicho; mtumiaji wake mpya atapata mfanyakazi wa kuaminiwa. Uthibitisho upo kupitia {{contact}}."
+      ],
+      "closings": [
+        "Barua hii inatolewa kwa ombi la mgombea kwa matumizi ya kisheria.",
+        "Kubali salamu zangu za heshima."
+      ],
+      "tips": [
+        "Taja cheo, giredi ya mshahara kama ipo na tarehe kamili za huduma — wahakiki wa Uganda huangalia haya.",
+        "Kichwa cha kampuni pamoja na saini na muhuri ndiyo kiwango kinachokubalika benki na taasisi.",
+        "Kampuni ikiwa imefungwa, mtunza ataje cheo chake cha zamani ili barua iweze kuthibitishwa."
+      ]
+    },
+    "teacher": {
+      "label": "Shuhuda ya Mwalimu/Mkuu wa Shule",
+      "subjectLines": [
+        "SHUHUDA YA {{candidateName}}",
+        "BARUA YA MAPENDEKEZO: {{candidateName}}"
+      ],
+      "openings": [
+        "Kama {{refereeTitle}} wa {{refereeOrg}}, natoa shuhuda hii ya {{candidateName}} ambaye alikuwa mwanafunzi/mwalimu wetu kwa {{duration}}.",
+        "Nilimfundisha na kumsimamia {{candidateName}} kwa {{duration}} {{relationship}}, na ninaweza kushuhudia maadili na bidii yake."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} alikuwa na mpangilio, heshima kwa walimu na wenzake, na kujitolea katika masomo — hasa {{role}}.",
+        "Nje ya masomo, {{candidateName}} aliongoza {{achievement}}, akionyesha utashi na uaminifu katika majukumu ya shule.",
+        "Namridhia {{candidateName}} bila kikwazo kwa usajili, ufundishaji au attachment; atakuwa faida kwa taasisi yoyote."
+      ],
+      "closings": [
+        "Natoa shuhuda hii kwa dhati kwa ombi la mgombea.",
+        "Maswali yanaweza kufika kupitia {{contact}}."
+      ],
+      "tips": [
+        "Mkuu wa shule asaini na atie muhuri; vyuo huangalia shuhuda zisizo na muhuri kwa shaka.",
+        "Taja masomo nguzo au wezo za ufundishaji pamoja na maadili.",
+        "Andika anwani rasmi ya shule, si simu ya mtu binafsi pekee."
+      ]
+    },
+    "character": {
+      "label": "Barua ya Maadili (kiongozi wa jamii)",
+      "subjectLines": [
+        "BARUA YA MAADILI – {{candidateName}}",
+        "SHUHUDA YA MWENENDO: {{candidateName}}"
+      ],
+      "openings": [
+        "Mimi, {{refereeName}}, {{refereeTitle}}, namjua {{candidateName}} kwa {{duration}} na ninaandika marejeo haya kwa ajili ya {{company}}.",
+        "Nikiwa katika nafasi yangu ya {{refereeOrg}}, nimeuona mwenendo wa {{candidateName}} kwa {{duration}} na ninajibu kwa uaminifu wake."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} ni mwaminifu, mwenye heshima na mtu wa kutegemewa; sina taarifa yoyote ya uhalifu au ulaghai wake.",
+        "Katika jamii ameichangia kupitia {{achievement}}, akitimiza ahadi na kusuluhisha migogoro kwa amani.",
+        "Nampendekeza {{candidateName}} kwa kazi, usajili au vibali — huhifadhi kila amana anayopewa."
+      ],
+      "closings": [
+        "Natoa hii kwa mkono na saini yangu.",
+        "Ninapatikana kupitia {{contact}} kwa uthibitisho."
+      ],
+      "tips": [
+        "Tumia mwenyekiti wa LC1, kiongozi wa dini au mtaalamu — ndugu hudhoofisha shuhuda.",
+        "Jumuisha nafasi na eneo la mtunza; bodi kama URB na polisi huhakiki anwani.",
+        "Baadhi ya maombi huhitaji namba ya kitambulisho cha taifa kwenye barua — soma maelekezo."
+      ]
+    },
+    "scholarship": {
+      "label": "Mapendekezo ya udhamini/kitaaluma",
+      "subjectLines": [
+        "BARUA YA MAPENDEKEZO – {{candidateName}}",
+        "UTHIBITISHO WA KITAALUMA: {{candidateName}} KWA {{company}}"
+      ],
+      "openings": [
+        "Ninathibitisha kuwa {{candidateName}} alisoma chini ya usimamizi wangu kwa {{duration}} katika {{role}}, na nampendekeza kwa tuzo ya {{company}}.",
+        "Kama {{refereeTitle}} wa {{refereeOrg}}, namjua {{candidateName}} {{relationship}} na ninaandika kushuhudia wezo zake za kitaaluma."
+      ],
+      "bodyParagraphs": [
+        "{{candidateName}} hufikiri kwa kina, huandika kwa usahihi na huvumilia shinikizo — sifa za mwanafunzi wa digrii ya juu.",
+        "Alipata {{achievement}} ingawa rasilimali ziliwa chache; ufadhili utatumika kwa busara.",
+        "Naunga mkono maombi haya kwa kikamilifu; nidhamu yake ni dhamana ya kumaliza programu kwa wakati."
+      ],
+      "closings": [
+        "Maelezo zaidi yapo kupitia {{contact}}.",
+        "Shikiliza mapendekezo haya kwenye faili la mgombea."
+      ],
+      "tips": [
+        "Tumia barua pepe ya taasisi na cheo rasmi — vyuo na wafadhili huhakiki hayo.",
+        "Unganisha somo na huduma kwa taifa katika sentensi moja.",
+        "Andika jina halisi la tuzo na mwaka wa kuingia kwenye mada."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Muundo wa barua ya uthibitisho Uganda ni upi?",
+      "a": "Kichwa cha taasisi ya mtunza, tarehe, 'YAH:' au 'Kwa Anayehusika', mada yenye jina la mgombea, aya zinazothibitisha cheo, kipindi kamili, maadili na fanikio moja, kisha saini, jina, cheo na mawasiliano. Ukurasa mmoja."
+    },
+    {
+      "q": "Nani asainiye?",
+      "a": "Mtunza peke yake — msimamizi wa zamani, mkuu wa shule, mwenyekiti wa LC1 au mhadharia anayekujua. Andaa rasamu hapa, lakini yeye atathmini, asaini na atie muhuri; kusaini kwa mtu mwingine ni uongo mkubwa."
+    },
+    {
+      "q": "Je, barua za marejeo huhakikiwa?",
+      "a": "Ndiyo, mara kwa mara. Benki, vyuo na serikali hupiga simu zilizotajwa. Mwambie mtunza kabla ya kuwasilisha na uhakikishe namba inafanya kazi."
+    },
+    {
+      "q": "Muhuri unahitajika?",
+      "a": "Unategemwa sana kwa uthibitisho wa waajiri na shuhuda za shule. Ukikosekana, tumia kichwa rasmi cha taasisi na saini halisi yenye anwani za kuthibitisha."
+    },
+    {
+      "q": "Naweza kupata PDF?",
+      "a": "Ndiyo — 'Pakua PDF (bure)' hutoa ukurasa mmoja wa A4 wenye maandishi halisi, tayari kwa saini, muhuri au kupakia mtandaoni. Premium huongeza DOCX bila watermark."
+    }
+  ]
+}

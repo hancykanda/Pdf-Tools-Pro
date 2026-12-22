@@ -1,0 +1,145 @@
+{
+  "locale": "sw",
+  "country": "tz",
+  "photo": {
+    "title": "Picha ya Pasipoti na CV — Kubadilisha Ukubwa Bure (Tanzania)",
+    "description": "Pangia picha yako ya CV au pasipoti ukubwa sahihi wa Tanzania (35 × 45 mm, 413 × 531 px, 300 DPI), katika ukuta mweupe, kama JPEG safi. Bure, bila usajili, na picha hauhifadhiwi.",
+    "heading": "Kubadilisha ukubwa wa picha ya pasipoti na CV",
+    "intro": "Pakia picha yako — ya studio au ya simu — na ZevPdf aitoe kwa ukubwa unaotakiwa kwenye fomu za Ajira, maombi ya kazi na pasipoti, ndani ya sekunde chache.",
+    "guide": "Waajiri na fomu za umma nchini Tanzania hutaka picha mpya, ya rangi, iliyowekwa kwenye ukuta mweupe au wa rangi nyepesi, na uso ukiwa katikati ukichukua takriban asilimia themanini ya urefu wake. Ukijipiga selfie, simama mita moja kutoka ukutani, acha mwanga uje mbele (sio kivuli juu ya macho), usitumie vichujio wala kofia. Zana hii huhifadhi uwiano wa picha: inakata kwa upana badala ya kuivuta, kwa hivyo uso hauruka kuwa mrefu au mpana. Ukubwa chaguo-msingi ni 35 × 45 mm (413 × 531 pikseli, 300 DPI), inayofaa kubofya na kupakia kwenye Lango la Ajira. Kama fomu maalum — kama pasipoti, leseni ya kuendesha gari au udhususi — inauliza ukubwa tofauti, hakikisha kabla ya kulipia studio; chagua mpangilio wa nchi nyingye hapo chini.",
+    "howTo": [
+      "Chagua ukubwa (kwa kawaida Passport 35 × 45 mm kwa CV za Tanzania).",
+      "Buruta picha yako kwenye kisanduku au bofya kuchagua faili (JPG, PNG au WEBP, hadi 10 MB).",
+      "Angalia mstari wa mbele — Zana hukata kwa uwiano sahihi bila kuvuta picha.",
+      "Bofya Pakua picha; faili la JPEG (300 DPI) litapakiwa kwenye simu au kompyuta yako.",
+      "Kama unahitaji kubofya chini ya kikomo cha Lango la Ajira, picha hii ndogo ya JPEG tayari inafaa."
+    ],
+    "faqs": [
+      {
+        "question": "Picha ya CV Tanzania ni ukubwa gani?",
+        "answer": "Kawaida ni ukubwa wa pasipoti: 35 × 45 mm, yaani 413 × 531 pikseli ukichapishwa kwa 300 DPI, kwenye mandhari meupe au yawepesi. Mpangilio huu unatosha kwa fomu nyingi za umma na Lango la Ajira; kama tangazo linaukubwa tofauti, litumie."
+      },
+      {
+        "question": "Je, picha yangu inahifadhiwa kwenye seva?",
+        "answer": "Hapana. Picha inasindikwa kwenye kumbukumbu tu na kukaushwa mara baada ya kupakua. Hakuna akaunti, hakuna hifadhi, na hakuna mtu anayeiona."
+      },
+      {
+        "question": "Naweza kutumia selfie au picha ya WhatsApp?",
+        "answer": "Ndiyo, kama tu uso uko wazi, mwanga ume sawa na una ukuta mepesi nyuma. Zana hutaona uso kama studio, kwa hivyo epuka mivuli, vichujio na miwani ya jua."
+      },
+      {
+        "question": "Kwa nini sehemu ya mandhari inakatika?",
+        "answer": "Ili picha isivutike, zana hukata ncha za ziada (hii aitwa crop) badala ya kubadilisha uwiano. Kama kichwa kimekatika, pakia picha iliyoko mbali kidogo ili uso uchukue sehemu nzuri ya fremu."
+      }
+    ],
+    "ui": {
+      "presetHeading": "Ukubwa wa picha",
+      "uploadTitle": "Buruta picha hapa",
+      "uploadHint": "au bofya kuchagua faili (JPG, PNG, WEBP hadi 10 MB)",
+      "replace": "Chagua picha nyingine",
+      "download": "Pakua picha",
+      "processing": "Inasindika…",
+      "doneTitle": "Picha iko tayari",
+      "doneText": "JPEG kwa 300 DPI — tayari kwa kubofya au kupakia kwenye Lango la Ajira.",
+      "specHeading": "Mahitaji ya {country}",
+      "widthLabel": "Upana",
+      "heightLabel": "Urefu",
+      "printLabel": "Ukubwa wa kubofya",
+      "formatLabel": "Muundo",
+      "backgroundLabel": "Mandhari",
+      "privacy": "Picha yako inasindikwa kwenye kumbukumbu tu na hauhifadhiwi kwenye seva yetu.",
+      "guideHeading": "Vidokezo kwa picha inayokubalika",
+      "faqHeading": "Maswali yanayoulizwa mara kwa mara",
+      "relatedHeading": "Hatua inayofuata"
+    }
+  },
+  "organizer": {
+    "title": "Unganisha CV, Barua na Vyeti kuwa PDF Moja — Tanzania",
+    "description": "Pakia CV yako, barua ya maombi na vyeti, panga mpangilio, na uunganishe kuwa PDF moja. Bana faili ili lipite kikomo cha ukubwa cha Lango la Ajira (takriban 2 MB), na uone ukubwa kabla ya kupakia.",
+    "heading": "Kipanga nyaraka za maombi",
+    "intro": "Lango la Ajira na waajiri wengi wanataka faili chache zilizopangwa. Zana hii huunganisha CV, barua ya maombi na vyeti vyako kuwa PDF moja — mpangilio wako, ukubwa unaoruhusiwa.",
+    "guide": "Kabla ya kupakia kwenye Lango la Ajira, andaa nyaraka zako kama ifuatavyo: CV kwanza (maya zaidi kwa ATS), kisha barua ya maombi yenye kumbukumbu \"YAH:\" na nambari ya cheo, kisha vyeti vikiwa katika mpangilio unaotaka tangazo — kwa kawaida cheti cha kuzaliwa/ID, elimu na kitaalamu. Pakia PDF pekee; ikiwa barua yako iko Word, kwanza ibadilishe kwa zana yetu bure ya Word kuwa PDF. Skani kubwa za vyeti hupunguzwa ukibwaga \"Bana\"; hii hupunguza picha hadi 1400 px upana kwa ubora wa chini, ambayo inatosha kusoma kwenye skrini. Kumbuka: faili lisilewe zaidi ya nyaraka 15 na 50 MB hapa, na ukubwa wa mwisho unaonekana kabla ya kupakua ili ujue utapita kikomo cha takriban 2 MB cha Lango la Ajira.",
+    "howTo": [
+      "Pakia CV, barua ya maombi na vyeti vyako (PDF, JPG au PNG).",
+      "Tumia mishale kupanga: CV kwanza, barua pili, kisha vyeti.",
+      "Bwaga \"Bana ili kutoshea kikomo\" kama una skani kubwa.",
+      "Bofya Unganisha kuwa PDF moja — faili litapakiwa kiotomatiki.",
+      "Angalia ukubwa ulioripotiwa dhidi ya kikomo cha Lango la Ajira (2 MB)."
+    ],
+    "faqs": [
+      {
+        "question": "Ninaweza kuunganisha barua ya Word (DOCX)?",
+        "answer": "Hapana moja kwa moja. Zana hii huchukua PDF na picha tu. Badilisha barua yako kuwa PDF kwanza kwa zana yetu bure ya Word kuwa PDF, kisha urudie hapa kuiunganisha na CV na vyeti."
+      },
+      {
+        "question": "Kikomo cha faili kwenye Lango la Ajira ni kiasi gani?",
+        "answer": "Kama mwongozo, weka kila faili chini ya takriban 2 MB. Lango hubadilisha kanuni, kwa hivyo angalia ukweli uliopo; zana hii hukuonyesha ukubwa wa PDF yako mpya na kulinganisha na kikomo hicho."
+      },
+      {
+        "question": "Je, nyaraka zangu zinasazwa au kuhifadhiwa?",
+        "answer": "Hapana. Vyombo vinachakatwa kwenye kumbukumbu na PDF huundwa hapo hapo; hakuna nakala inayobaki kwenye seva zetu baada ya kupakua."
+      },
+      {
+        "question": "Ni ipi mpangilio bora wa nyaraka kwenye ombi?",
+        "answer": "CV kwanza, kisha barua ya maombi, kisha vyeti katika mpangilio uliotajwa kwenye tangazo. Kama tangazo halibainishi mpangilio, weka vyeti vya juu zaidi (shahada/diploma) kabla ya vidogo."
+      }
+    ],
+    "ui": {
+      "addTitle": "Buruta nyaraka hapa",
+      "addHint": "au bofya kuchagua PDF, JPG au PNG (hadi faili 15, jumla 50 MB)",
+      "orderHeading": "Mpangilio wa nyaraka",
+      "moveUp": "Sogeza juu",
+      "moveDown": "Sogeza chini",
+      "remove": "Ondoa",
+      "compressLabel": "Bana ili kutoshea kikomo cha Lango",
+      "compressHint": "Hupunguza ukubwa wa picha na kuondoa data isiyo ya lazima ya PDF.",
+      "mergeBtn": "Unganisha kuwa PDF moja",
+      "merging": "Inaunganisha…",
+      "resultTitle": "PDF ya maombi iko tayari",
+      "fitsNote": "{size} — ndani ya kikomo cha {portal} ({limit} MB).",
+      "overNote": "{size} yanazidi kikomo cha {portal} ({limit} MB). Washa mgandamizo na ujaribu tena.",
+      "retryCompress": "Jaribu tena na mgandamizo",
+      "startOver": "Anza upya",
+      "filesLabel": "Faili {count}",
+      "totalLabel": "Jumla ya ukubwa",
+      "privacy": "Faili husindikwa kwenye kumbukumbu na hauhifadhiwi baada ya kupakua.",
+      "guideHeading": "Jinsi ya kupanga ombi lako",
+      "faqHeading": "Maswali yanayoulizwa mara kwa mara",
+      "relatedHeading": "Zana zinazohusiana"
+    }
+  },
+  "cvToPdf": {
+    "title": "CV kuwa PDF — Kifurushi Kamili cha Ombi kwa Ajira (Tanzania)",
+    "description": "Njia fupi ya kubadilisha CV, barua, picha na vyeti vyako kuwa PDF safi zinazokubalika na Lango la Ajira na waajiri wa Tanzania — kutumia zana za bure za ZevPdf.",
+    "heading": "CV kuwa PDF na maandalizi ya maombi",
+    "intro": "Umeshadirisha CV yako sasa — hebu tuweke kila kitu katika muundo wa PDF ambao Lango la Ajira na waajiri wanakutaka. Zana hizi ni za bure na hazihitaji usajili.",
+    "guide": "Mpangilio wa kazi unaofaa kwa ombi la Tanzania ni huu: (1) andaa CV au uipatie muundo mzuri na kipengele cha kujenga CV, kisha uitoe kuwa PDF; (2) andaa barua ya maombi yenye \"YAH:\" na jina la cheo kutoka tangazoni, na uitoe kuwa PDF; (3) pakia picha yako sawasawa na kiwango cha pasipoti; (4) changanua vyeti vyako (PDF) na picha za skani kuwa kurasa sahihi; na (5) ungafisha faili kuwa PDF moja ili lipate kubwa na Lango. Zana zote zinafanya kazi kwenye kivinjari chako au kwenye kumbukumbu yetu ya muda — hakuna programu za kusanidua. Kumbuka weka nakala ya PDF uliyopakia kwenye kompyuta yako kwa kumbukumbu, na uhakiki ukubwa wa faili dhidi ya kikomo cha Lango kabla ya tarehe ya mwisho.",
+    "howTo": [
+      "Jenga au rekebisha CV yako, kisha isanye kuwa PDF.",
+      "Andaa barua ya maombi (YAH: + kumbukumbu ya cheo) na uitoe kuwa PDF.",
+      "Pangia picha ukubwa wa pasipoti unaotakiwa.",
+      "Badilisha skani za vyeti kuwa PDF, na uunganishe vyote kuwa faili moja.",
+      "Linganisha ukubwa wa faili na kikomo cha Lango la Ajira (takriban 2 MB) kabla ya kuwasilisha."
+    ],
+    "faqs": [
+      {
+        "question": "CV yangu iwe PDF au Word kwa maombi Tanzania?",
+        "answer": "Tumia PDF isipokuwa tangazo linauliza Word. PDF huhifadhi mpangilio, fonti na picha sawa kwenye simu na kompyuta zote, na Lango la Ajira hukubali PDF."
+      },
+      {
+        "question": "Nibadilishaje CV yangu kuwa PDF bure?",
+        "answer": "Unda CV katika kipengele cha kujenga CV cha ZevPdf kisha ubofye \"Pakua PDF\"; au pakia faili la Word kwenye zana ya Word kuwa PDF. Hata kubofya \"Print → Save as PDF\" kwenye Word hufanya kazi hiyohiyo — zote ni za bure."
+      },
+      {
+        "question": "Lango la Ajira linakataa faili langu — nifanye nini?",
+        "answer": "Kwa kawaida ni ukubwa au muundo. Bana PDF kwa zana ya kubana, ondoa skani zisizo za lazima, hakikisha faili ni PDF (si DOCX) na jaribu tena kabla ya muda wa mwisho."
+      }
+    ],
+    "ui": {
+      "builderHeading": "Jenga na utoe",
+      "toolsHeading": "Zana za PDF",
+      "guideHeading": "Mpangilio wa kazi wa ombi kamili",
+      "faqHeading": "Maswali yanayoulizwa mara kwa mara"
+    }
+  }
+}

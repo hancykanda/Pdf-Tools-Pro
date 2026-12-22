@@ -1,0 +1,71 @@
+{
+  "name": "Onyx Minimal",
+  "title": "Kiolezo cha CV — Onyx Minimal (Kimataifa)",
+  "description": "CV ya kisasa ya safu wima moja yenye maandishi safi na mistari miembamba — muundo mtulivu unaoweka mafanikio yako mbele. Pakua PDF bure kwa maombi ya Kimataifa.",
+  "intro": "CV ndogo ya kisasa ya safu wima moja yenye maandishi safi — muundo mtulivu unaoweka mafanikio yako mbele.",
+  "overview": [
+    "Onyx Minimal hurudisha CV kwenye msingi: jina lako katika kichwa chepesi, mstari mwembamba, na sehemu zilizotenganishwa wazi. Imechochewa na muundo wa Onyx kutoka mradi wa chanzo huria wa Reactive Resume (leseni ya MIT), na imejengwa hapa upya kama HTML na CSS ya asili ili ionekane sawa katika onyesho la kivinjari na katika PDF unayopakua.",
+    "Kwa sababu inabaki safu wima moja na maandishi halisi na familia moja ya fonti, Onyx pia ni salama kwa mifumo ya ATS. Nafasi ya kutosha hufanya kurasa mbili zionekeane mtulivu badala ya kubanana, jambo linalowafaa wataalamu wenye uzoefu wa miaka mitano hadi kumi na mitano wanaohitaji nafasi ya matokeo, si mapambo. Chagua rangi kuu nyeusi kama unataka utu kidogo bila kuvunja usalama wa ATS."
+  ],
+  "countryNote": [
+    "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+    "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+  ],
+  "suits": [
+    "Wataalamu wenye uzoefu wanaotaka muundo wa kisasa na mtulivu",
+    "Maombi ambapo muundo mzuri unahusika lakini usalama wa ATS bado ni muhimu",
+    "Washauri, wasimamizi na wataalamu wenye historia thabiti ya kazi"
+  ],
+  "tips": [
+    "Acha nafasi wazi ifanye kazi — epuka kujaza kila mstari ili kufika kurasa mbili tu.",
+    "Weka muhtasari kuwa sentensi tatu; muundo wa nafasi hufanya aya ndefu zionekane nzito zaidi.",
+    "Tumia kichagua fonti kulingana na sekta: serif kwa sheria na elimu, sans kwa nyinginezo.",
+    "Kagua onyesho mwishoni mwa ukurasa wa kwanza; rekebisha maudhui kama kichwa kinabaki peke yake.",
+    "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+  ],
+  "mistakes": [
+    "Kuchagua rangi kuu angavu isiyochapishwa vizuri katika nyeusi-na-nyeupe.",
+    "Kuongeza picha — Onyx imeundwa bila picha, na masoko mengi hayaipendekezi.",
+    "Kubanisha miaka kumi ya majukumu madogo badala ya kuchagua nafasi muhimu zaidi."
+  ],
+  "atsNotes": "Inafaa ATS licha ya muundo wake wa kisasa: safu wima moja, maandishi yanayochaguliwa, vichwa vya kawaida. Epuka kuongeza picha au aikoni nje ya mtengenezaji.",
+  "roles": [
+    "Kitaaluma",
+    "Usimamizi",
+    "Ushauri",
+    "Kwa ujumla"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha Onyx Minimal",
+    "description": "Tengeneza CV safi ya kisasa kwa hatua nne na uipakue kama PDF.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa Onyx kwenye mtengenezaji wa CV."
+      },
+      {
+        "name": "Hariri hadithi yako",
+        "text": "Badilisha mfano na taarifa zako, ukiweka sentensi tatu za muhtasari."
+      },
+      {
+        "name": "Weka muundo",
+        "text": "Chagua rangi kuu nyeusi na fonti inayolingana na sekta yako."
+      },
+      {
+        "name": "Pakua",
+        "text": "Kagua mgawanyo wa kurasa kwenye onyesho, kisha pakua PDF tayari kwa kuchapishwa."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

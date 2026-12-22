@@ -1,0 +1,72 @@
+{
+  "name": "Azurill (Upande)",
+  "title": "Kiolezo cha CV — Azurill (Upande) (Tanzania)",
+  "description": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume. Pakua PDF bure kwa maombi ya Tanzania.",
+  "intro": "CV ya safu wima mbili yenye upande wa rangi kwa mawasiliano, ujuzi na lugha — muundo mzuri uliochochewa na Reactive Resume.",
+  "overview": [
+    "Azurill Sidebar huweka jina lako, picha, mawasiliano, ujuzi, lugha na vyeti katika safu wima ya kushoto yenye rangi, na kuiacha safu wima pana ya kulia kwa muhtasari, uzoefu na elimu. Muundo umerekebishwa kutoka dhana ya kiolezo cha Azurill katika Reactive Resume, mradi wa chanzo huria wenye leseni ya MIT na Amruth Pillai; utekelezaji huu ni HTML/CSS ya asili iliyoandikwa kwa ZevPdf.",
+    "Upande wa pembeni hufanya kazi ya taarifa nyingi kuwa rahisi: mwajiri huona ujuzi na lugha zako kabla ya kusoma mstari mmoja wa maelezo. Nguvu hiyo pia ni changamoto yake — mifumo mingine ya zamani ya ATS husoma safu wima kwa mpangilio usio sahihi, hivyo Azurill inafaa zaidi kwa maombi ya moja kwa moja, barua pepe na nafasi za ubunifu au za kuhudumia wateja kuliko mifumo mikali ya ATS. Ni kiolezo cha premium; watumiaji wa bure wanaweza kukiona na kuboresha ili kupakua."
+  ],
+  "countryNote": [
+    "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+    "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+  ],
+  "suits": [
+    "Nafasi za ubunifu, masoko na kuhudumia wateja ambapo muundo unahusika",
+    "Maombi ya moja kwa moja yanayotumwa kwa barua pepe kwa meneja wa ajira",
+    "Waombaji wenye orodha nzuri za ujuzi na lugha zinazostahili kuonyeshwa"
+  ],
+  "tips": [
+    "Weka vipengele vya upande wa pembeni vifupi — neno moja au mawili kwa ujuzi ili safu wima ibaki nyembamba.",
+    "Tumia nafasi ya picha tu wakati soko linaitarajia; maombi ya sekta ya umma Afrika Mashariki mara nyingi huitaka.",
+    "Chagua rangi kuu ya kina; maandishi meupe ya upande wa pembeni yanahitaji utofauti ili yasomeke katika chapisho.",
+    "Kwa upakiaji wa mifumo, badilisha hadi ATS Classic au ATS ya Kiingereza na uweke Azurill kwa nakala ya mahojiano.",
+    "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+  ],
+  "mistakes": [
+    "Kupakia CV ya safu wima mbili kwenye mfumo mkali wa ATS unaosoma kuvuka safu wima.",
+    "Kujaza upande wa pembeni kupita kiasi hadi uwe mrefu kuliko safu wima kuu.",
+    "Kutumia rangi kuu hafifu inayofanya maandishi meupe ya upande wa pembeni yasosomeke."
+  ],
+  "atsNotes": "Si salama kwa ATS: miundo ya safu wima mbili inaweza kuchanganuliwa kwa mpangilio usio sahihi. Itumie kwa wasomaji na maombi ya moja kwa moja; chagua kiolezo cha safu wima moja kwa mifumo.",
+  "roles": [
+    "Ubunifu",
+    "Masoko",
+    "Ubunifu wa kazi",
+    "Kuhudumia wateja",
+    "Kwa ujumla"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha Azurill Sidebar",
+    "description": "Tengeneza CV ya safu wima mbili yenye upande wa rangi na uipakue kama PDF.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa Azurill (kiolezo cha premium)."
+      },
+      {
+        "name": "Jaza upande wa pembeni",
+        "text": "Ongeza ujuzi, lugha na vyeti vifupi; weka kila kipengele kuwa maneno machache."
+      },
+      {
+        "name": "Chagua rangi na picha",
+        "text": "Chagua rangi kuu ya kina na ongeza picha tu kama ombi linaitaka."
+      },
+      {
+        "name": "Pakua",
+        "text": "Kagua safu wima zote mbili, kisha pakua PDF kwa maombi ya moja kwa moja."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

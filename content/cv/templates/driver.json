@@ -1,0 +1,955 @@
+{
+  "slug": "driver",
+  "localized": {
+    "intl": {
+      "en": {
+        "name": "Driver",
+        "title": "Driver CV Template — International",
+        "description": "A driver CV that shows licence class, defensive-driving courses and a clean record before work history. Free PDF download for International applications.",
+        "intro": "A driver CV that surfaces licence class and safety training immediately, then route and delivery experience.",
+        "overview": [
+          "The Driver template is compact and practical: summary, licences and certifications, experience, education, skills and referees. Employers hiring drivers screen on three things first — licence class, driving record and vehicle familiarity — so the template puts those facts at the top instead of burying them under school history.",
+          "The sample shows the kind of evidence logistics employers trust: accident-free years, parcels per day, daily vehicle checklists, fuel logs. Everything is plain text on A4, easy to print for a transport office or upload to a job portal. Keep it to one page if you can; driver shortlists are fast, and a tight CV respects the reader’s time.",
+          "Transport employers also value paperwork discipline: trip logs, fuel records and delivery proofs show you can be trusted with vehicles and cash. If you have handled cash-on-delivery or maintained checklists, say so with numbers. Those details separate professional drivers from casual applicants faster than any adjective about being hardworking."
+        ],
+        "countryNote": [
+          "For international applications, default to an ATS-safe document: one column, standard English headings, no photo, date of birth or marital status. A4 suits most of the world; switch to US Letter for the United States and Canada. Keep dates consistent and the file name professional.",
+          "Multinational portals parse your PDF into fields before a human sees it, so avoid tables, graphics and creative headings. Tailor the summary and skills to each advert, and keep a master CV from which you cut a focused two-page version per application."
+        ],
+        "suits": [
+          "Company, delivery and long-haul drivers",
+          "Boda-boda and courier riders moving into formal employment",
+          "Drivers with clean records and safety certificates to show"
+        ],
+        "tips": [
+          "State your licence class and expiry in the certifications block, not only in the summary.",
+          "Lead with your safety record: years accident-free, defensive-driving courses.",
+          "Quantify the work: parcels per day, kilometres per week, vehicle types driven.",
+          "Add a referee from a previous transport employer who can confirm your record.",
+          "Match the paper size and spelling conventions to the destination country before downloading."
+        ],
+        "mistakes": [
+          "Omitting the licence class — the first thing a transport officer checks.",
+          "Listing every short job instead of consolidating similar driving work.",
+          "Claiming “clean licence” without the licence number or class to verify it."
+        ],
+        "atsNotes": "ATS-friendly: single column, standard headings, plain-text licence details that portals can extract.",
+        "roles": [
+          "Driver",
+          "Delivery rider",
+          "Logistics assistant",
+          "Transport officer"
+        ],
+        "howTo": {
+          "name": "How to use the Driver template",
+          "description": "Build a driver CV that leads with licence and safety record, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the driver sample."
+            },
+            {
+              "name": "Add licence details",
+              "text": "Enter your licence class, number and expiry in the certifications block."
+            },
+            {
+              "name": "Show the record",
+              "text": "Replace sample bullets with accident-free years, deliveries and vehicle checks."
+            },
+            {
+              "name": "Download",
+              "text": "Keep it to one page where possible, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Dereva",
+        "title": "Kiolezo cha CV — Dereva (Kimataifa)",
+        "description": "CV ya dereva inayoonyesha daraja la leseni, kozi za udereva wa kujilinda na rekodi safi kabla ya historia ya kazi. Pakua PDF bure kwa maombi ya Kimataifa.",
+        "intro": "CV ya dereva inayoleta daraja la leseni na mafunzo ya usalama mbele mara moja, kisha uzoefu wa njia na uwasilishaji.",
+        "overview": [
+          "Kiolezo cha Dereva ni kifupi na cha vitendo: muhtasari, leseni na vyeti, uzoefu, elimu, ujuzi na wadhamini. Waajiri wanaoajiri madereva huchuja vitu vitatu kwanza — daraja la leseni, rekodi ya udereva na ujuzi wa gari — hivyo kiolezo huweka ukweli huo juu badala ya kuuzika chini ya historia ya shule.",
+          "Mfano unaonyesha aina ya ushahidi ambao waajiri wa usafirishaji huamini: miaka bila ajali, vifurushi kwa siku, orodha za ukaguzi wa gari za kila siku, kumbukumbu za mafuta. Kila kitu ni maandishi safi kwenye A4, rahisi kuchapisha kwa ofisi ya usafirishaji au kupakia kwenye mfumo wa ajira. Weka ukurasa mmoja uwezavyo; orodha fupi za madereva huwa za haraka, na CV fupi inaheshimu muda wa msomaji.",
+          "Waajiri wa usafirishaji pia huthamini nidhamu ya karatasi: kumbukumbu za safari, rekodi za mafuta na ushahidi wa uwasilishaji huonyesha unaweza kuaminika kwa magari na fedha. Kama umeshughulikia malipo ya fedha wakati wa uwasilishaji au kutunza orodha za ukaguzi, sema hivyo kwa namba. Maelezo hayo hutenganisha madereva wa kitaaluma na waombaji wa kawaida haraka kuliko kivumishi chochote cha bidii."
+        ],
+        "countryNote": [
+          "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+          "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+        ],
+        "suits": [
+          "Madereva wa kampuni, uwasilishaji na safari ndefu",
+          "Waendesha boda-boda na wajumbe wanaoingia ajira rasmi",
+          "Madereva wenye rekodi safi na vyeti vya usalama vya kuonyesha"
+        ],
+        "tips": [
+          "Taja daraja la leseni yako na tarehe ya mwisho kwenye sehemu ya vyeti, si kwenye muhtasari tu.",
+          "Anza na rekodi yako ya usalama: miaka bila ajali, kozi za udereva wa kujilinda.",
+          "Weka namba za kazi: vifurushi kwa siku, kilomita kwa wiki, aina za magari uliyoendesha.",
+          "Ongeza mdhamini kutoka kwa mwajiri wa zamani wa usafirishaji anayeweza kuthibitisha rekodi yako.",
+          "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+        ],
+        "mistakes": [
+          "Kuacha daraja la leseni — kitu cha kwanza afisa usafirishaji huangalia.",
+          "Kuorodhesha kila kazi fupi badala ya kuunganisha kazi za udereva zinazofanana.",
+          "Kudai “leseni safi” bila namba ya leseni au daraja la kuithibitisha."
+        ],
+        "atsNotes": "Inafaa ATS: safu wima moja, vichwa vya kawaida, maelezo ya leseni katika maandishi safi ambayo mifumo inaweza kutoa.",
+        "roles": [
+          "Dereva",
+          "Mwendesha uwasilishaji",
+          "Msaidizi wa usafirishaji",
+          "Afisa usafirishaji"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Dereva",
+          "description": "Tengeneza CV ya dereva inayoanza na leseni na rekodi ya usalama, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa dereva."
+            },
+            {
+              "name": "Ongeza maelezo ya leseni",
+              "text": "Weka daraja, namba na tarehe ya mwisho ya leseni kwenye sehemu ya vyeti."
+            },
+            {
+              "name": "Onyesha rekodi",
+              "text": "Badilisha mistari ya mfano na miaka bila ajali, uwasilishaji na ukaguzi wa gari."
+            },
+            {
+              "name": "Pakua",
+              "text": "Weka ukurasa mmoja uwezavyo, kisha pakua PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      },
+      "fr": {
+        "name": "Chauffeur",
+        "title": "Modèle de CV Chauffeur — International",
+        "description": "Un CV de chauffeur qui montre la catégorie de permis, les stages de conduite préventive et un dossier vierge avant l’expérience. Téléchargement PDF gratuit pour les candidatures : International.",
+        "intro": "Un CV de chauffeur qui met immédiatement en avant la catégorie de permis et les formations sécurité, puis l’expérience de route et de livraison.",
+        "overview": [
+          "Le modèle Chauffeur est compact et pratique : profil, permis et certifications, expérience, formation, compétences et références. Les employeurs qui recrutent des chauffeurs vérifient d’abord trois choses — catégorie de permis, dossier de conduite et connaissance des véhicules — le modèle place donc ces faits en tête au lieu de les enterrer sous la scolarité.",
+          "L’exemple montre le type de preuves auxquelles les employeurs logistique font confiance : années sans accident, colis par jour, check-lists quotidiennes du véhicule, journaux de carburant. Tout est en texte brut sur A4, facile à imprimer pour un bureau de transport ou à déposer sur un portail. Tenez une page si possible ; les présélections de chauffeurs sont rapides, et un CV serré respecte le temps du lecteur.",
+          "Les employeurs transport valorisent aussi la rigueur administrative : journaux de trajet, registres de carburant et preuves de livraison montrent qu’on peut vous confier véhicules et espèces. Si vous avez géré des paiements à la livraison ou tenu des check-lists, dites-le avec des chiffres. Ces détails distinguent les chauffeurs professionnels des candidats occasionnels plus vite que n’importe quel adjectif sur le sérieux."
+        ],
+        "countryNote": [
+          "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+          "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+        ],
+        "suits": [
+          "Les chauffeurs d’entreprise, de livraison et longue distance",
+          "Les conducteurs de boda-boda et coursiers passant à l’emploi formel",
+          "Les chauffeurs avec un dossier vierge et des certificats sécurité à montrer"
+        ],
+        "tips": [
+          "Indiquez la catégorie et l’expiration du permis dans le bloc certifications, pas seulement dans le profil.",
+          "Ouvrez sur votre dossier sécurité : années sans accident, stages de conduite préventive.",
+          "Chiffrez le travail : colis par jour, kilomètres par semaine, types de véhicules conduits.",
+          "Ajoutez une référence d’un ancien employeur transport pouvant confirmer votre dossier.",
+          "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+        ],
+        "mistakes": [
+          "Omettre la catégorie de permis — la première chose que vérifie un responsable transport.",
+          "Lister chaque petit job au lieu de regrouper les missions de conduite similaires.",
+          "Affirmer « permis vierge » sans numéro ni catégorie pour le vérifier."
+        ],
+        "atsNotes": "Compatible ATS : une colonne, titres standards, détails de permis en texte brut extractibles par les portails.",
+        "roles": [
+          "Chauffeur",
+          "Livreur",
+          "Assistant logistique",
+          "Agent de transport"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle Chauffeur",
+          "description": "Créez un CV de chauffeur axé sur le permis et le dossier sécurité, puis téléchargez-le.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple chauffeur."
+            },
+            {
+              "name": "Ajoutez le permis",
+              "text": "Saisissez catégorie, numéro et expiration du permis dans le bloc certifications."
+            },
+            {
+              "name": "Montrez le dossier",
+              "text": "Remplacez les lignes d’exemple par années sans accident, livraisons et vérifications."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Gardez une page si possible, puis téléchargez le PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "ke": {
+      "en": {
+        "name": "Driver",
+        "title": "Driver CV Template — Kenya",
+        "description": "A driver CV that shows licence class, defensive-driving courses and a clean record before work history. Free PDF download for Kenya applications.",
+        "intro": "A driver CV that surfaces licence class and safety training immediately, then route and delivery experience.",
+        "overview": [
+          "The Driver template is compact and practical: summary, licences and certifications, experience, education, skills and referees. Employers hiring drivers screen on three things first — licence class, driving record and vehicle familiarity — so the template puts those facts at the top instead of burying them under school history.",
+          "The sample shows the kind of evidence logistics employers trust: accident-free years, parcels per day, daily vehicle checklists, fuel logs. Everything is plain text on A4, easy to print for a transport office or upload to a job portal. Keep it to one page if you can; driver shortlists are fast, and a tight CV respects the reader’s time.",
+          "Transport employers also value paperwork discipline: trip logs, fuel records and delivery proofs show you can be trusted with vehicles and cash. If you have handled cash-on-delivery or maintained checklists, say so with numbers. Those details separate professional drivers from casual applicants faster than any adjective about being hardworking."
+        ],
+        "countryNote": [
+          "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+          "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+        ],
+        "suits": [
+          "Company, delivery and long-haul drivers",
+          "Boda-boda and courier riders moving into formal employment",
+          "Drivers with clean records and safety certificates to show"
+        ],
+        "tips": [
+          "State your licence class and expiry in the certifications block, not only in the summary.",
+          "Lead with your safety record: years accident-free, defensive-driving courses.",
+          "Quantify the work: parcels per day, kilometres per week, vehicle types driven.",
+          "Add a referee from a previous transport employer who can confirm your record.",
+          "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+        ],
+        "mistakes": [
+          "Omitting the licence class — the first thing a transport officer checks.",
+          "Listing every short job instead of consolidating similar driving work.",
+          "Claiming “clean licence” without the licence number or class to verify it."
+        ],
+        "atsNotes": "ATS-friendly: single column, standard headings, plain-text licence details that portals can extract.",
+        "roles": [
+          "Driver",
+          "Delivery rider",
+          "Logistics assistant",
+          "Transport officer"
+        ],
+        "howTo": {
+          "name": "How to use the Driver template",
+          "description": "Build a driver CV that leads with licence and safety record, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the driver sample."
+            },
+            {
+              "name": "Add licence details",
+              "text": "Enter your licence class, number and expiry in the certifications block."
+            },
+            {
+              "name": "Show the record",
+              "text": "Replace sample bullets with accident-free years, deliveries and vehicle checks."
+            },
+            {
+              "name": "Download",
+              "text": "Keep it to one page where possible, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Dereva",
+        "title": "Kiolezo cha CV — Dereva (Kenya)",
+        "description": "CV ya dereva inayoonyesha daraja la leseni, kozi za udereva wa kujilinda na rekodi safi kabla ya historia ya kazi. Pakua PDF bure kwa maombi ya Kenya.",
+        "intro": "CV ya dereva inayoleta daraja la leseni na mafunzo ya usalama mbele mara moja, kisha uzoefu wa njia na uwasilishaji.",
+        "overview": [
+          "Kiolezo cha Dereva ni kifupi na cha vitendo: muhtasari, leseni na vyeti, uzoefu, elimu, ujuzi na wadhamini. Waajiri wanaoajiri madereva huchuja vitu vitatu kwanza — daraja la leseni, rekodi ya udereva na ujuzi wa gari — hivyo kiolezo huweka ukweli huo juu badala ya kuuzika chini ya historia ya shule.",
+          "Mfano unaonyesha aina ya ushahidi ambao waajiri wa usafirishaji huamini: miaka bila ajali, vifurushi kwa siku, orodha za ukaguzi wa gari za kila siku, kumbukumbu za mafuta. Kila kitu ni maandishi safi kwenye A4, rahisi kuchapisha kwa ofisi ya usafirishaji au kupakia kwenye mfumo wa ajira. Weka ukurasa mmoja uwezavyo; orodha fupi za madereva huwa za haraka, na CV fupi inaheshimu muda wa msomaji.",
+          "Waajiri wa usafirishaji pia huthamini nidhamu ya karatasi: kumbukumbu za safari, rekodi za mafuta na ushahidi wa uwasilishaji huonyesha unaweza kuaminika kwa magari na fedha. Kama umeshughulikia malipo ya fedha wakati wa uwasilishaji au kutunza orodha za ukaguzi, sema hivyo kwa namba. Maelezo hayo hutenganisha madereva wa kitaaluma na waombaji wa kawaida haraka kuliko kivumishi chochote cha bidii."
+        ],
+        "countryNote": [
+          "Maombi ya Kenya hupitia Tume ya Utumishi wa Umma na, kwa walimu, Tume ya Huduma kwa Walimu (TSC) — taja namba yako ya TSC pale inapohusika. Wadhamini wanatarajiwa (watatu ni kawaida), tarehe hufuata DD/MM/YYYY, na A4 ndiyo karatasi ya kawaida. Picha ni hiari kwa nafasi nyingi za sekta binafsi.",
+          "Soko la sekta binafsi Nairobi linakwenda kasi: waajiri mara nyingi huangalia vyeo, waajiri na tarehe kwanza. Weka CV kuwa kurasa mbili, weka namba kwenye mafanikio, na bebe nakala zilizochapishwa kwenye mahojiano — kamati mara nyingi huomba nakala ngumu hata baada ya upakiaji wa mtandaoni."
+        ],
+        "suits": [
+          "Madereva wa kampuni, uwasilishaji na safari ndefu",
+          "Waendesha boda-boda na wajumbe wanaoingia ajira rasmi",
+          "Madereva wenye rekodi safi na vyeti vya usalama vya kuonyesha"
+        ],
+        "tips": [
+          "Taja daraja la leseni yako na tarehe ya mwisho kwenye sehemu ya vyeti, si kwenye muhtasari tu.",
+          "Anza na rekodi yako ya usalama: miaka bila ajali, kozi za udereva wa kujilinda.",
+          "Weka namba za kazi: vifurushi kwa siku, kilomita kwa wiki, aina za magari uliyoendesha.",
+          "Ongeza mdhamini kutoka kwa mwajiri wa zamani wa usafirishaji anayeweza kuthibitisha rekodi yako.",
+          "Kwa maombi ya TSC, hakikisha namba ya usajili kwenye CV inafanana kabisa na cheti chako cha TSC."
+        ],
+        "mistakes": [
+          "Kuacha daraja la leseni — kitu cha kwanza afisa usafirishaji huangalia.",
+          "Kuorodhesha kila kazi fupi badala ya kuunganisha kazi za udereva zinazofanana.",
+          "Kudai “leseni safi” bila namba ya leseni au daraja la kuithibitisha."
+        ],
+        "atsNotes": "Inafaa ATS: safu wima moja, vichwa vya kawaida, maelezo ya leseni katika maandishi safi ambayo mifumo inaweza kutoa.",
+        "roles": [
+          "Dereva",
+          "Mwendesha uwasilishaji",
+          "Msaidizi wa usafirishaji",
+          "Afisa usafirishaji"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Dereva",
+          "description": "Tengeneza CV ya dereva inayoanza na leseni na rekodi ya usalama, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa dereva."
+            },
+            {
+              "name": "Ongeza maelezo ya leseni",
+              "text": "Weka daraja, namba na tarehe ya mwisho ya leseni kwenye sehemu ya vyeti."
+            },
+            {
+              "name": "Onyesha rekodi",
+              "text": "Badilisha mistari ya mfano na miaka bila ajali, uwasilishaji na ukaguzi wa gari."
+            },
+            {
+              "name": "Pakua",
+              "text": "Weka ukurasa mmoja uwezavyo, kisha pakua PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ng": {
+      "en": {
+        "name": "Driver",
+        "title": "Driver CV Template — Nigeria",
+        "description": "A driver CV that shows licence class, defensive-driving courses and a clean record before work history. Free PDF download for Nigeria applications.",
+        "intro": "A driver CV that surfaces licence class and safety training immediately, then route and delivery experience.",
+        "overview": [
+          "The Driver template is compact and practical: summary, licences and certifications, experience, education, skills and referees. Employers hiring drivers screen on three things first — licence class, driving record and vehicle familiarity — so the template puts those facts at the top instead of burying them under school history.",
+          "The sample shows the kind of evidence logistics employers trust: accident-free years, parcels per day, daily vehicle checklists, fuel logs. Everything is plain text on A4, easy to print for a transport office or upload to a job portal. Keep it to one page if you can; driver shortlists are fast, and a tight CV respects the reader’s time.",
+          "Transport employers also value paperwork discipline: trip logs, fuel records and delivery proofs show you can be trusted with vehicles and cash. If you have handled cash-on-delivery or maintained checklists, say so with numbers. Those details separate professional drivers from casual applicants faster than any adjective about being hardworking."
+        ],
+        "countryNote": [
+          "Nigerian applications commonly include NYSC discharge or exemption details — state your service year and status where relevant. Private-sector employers in Lagos and Abuja generally prefer CVs without photo, date of birth or marital status; A4 and DD/MM/YYYY are standard.",
+          "Recruiters skim for role titles, employers and measurable results, and many portals parse the PDF into fields. Keep one column, standard headings and a professional file name. Referees are usually “available on request” unless the advert asks for them upfront."
+        ],
+        "suits": [
+          "Company, delivery and long-haul drivers",
+          "Boda-boda and courier riders moving into formal employment",
+          "Drivers with clean records and safety certificates to show"
+        ],
+        "tips": [
+          "State your licence class and expiry in the certifications block, not only in the summary.",
+          "Lead with your safety record: years accident-free, defensive-driving courses.",
+          "Quantify the work: parcels per day, kilometres per week, vehicle types driven.",
+          "Add a referee from a previous transport employer who can confirm your record.",
+          "Quote your NYSC status clearly — many graduate schemes filter on it before reading anything else."
+        ],
+        "mistakes": [
+          "Omitting the licence class — the first thing a transport officer checks.",
+          "Listing every short job instead of consolidating similar driving work.",
+          "Claiming “clean licence” without the licence number or class to verify it."
+        ],
+        "atsNotes": "ATS-friendly: single column, standard headings, plain-text licence details that portals can extract.",
+        "roles": [
+          "Driver",
+          "Delivery rider",
+          "Logistics assistant",
+          "Transport officer"
+        ],
+        "howTo": {
+          "name": "How to use the Driver template",
+          "description": "Build a driver CV that leads with licence and safety record, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the driver sample."
+            },
+            {
+              "name": "Add licence details",
+              "text": "Enter your licence class, number and expiry in the certifications block."
+            },
+            {
+              "name": "Show the record",
+              "text": "Replace sample bullets with accident-free years, deliveries and vehicle checks."
+            },
+            {
+              "name": "Download",
+              "text": "Keep it to one page where possible, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    },
+    "rw": {
+      "en": {
+        "name": "Driver",
+        "title": "Driver CV Template — Rwanda",
+        "description": "A driver CV that shows licence class, defensive-driving courses and a clean record before work history. Free PDF download for Rwanda applications.",
+        "intro": "A driver CV that surfaces licence class and safety training immediately, then route and delivery experience.",
+        "overview": [
+          "The Driver template is compact and practical: summary, licences and certifications, experience, education, skills and referees. Employers hiring drivers screen on three things first — licence class, driving record and vehicle familiarity — so the template puts those facts at the top instead of burying them under school history.",
+          "The sample shows the kind of evidence logistics employers trust: accident-free years, parcels per day, daily vehicle checklists, fuel logs. Everything is plain text on A4, easy to print for a transport office or upload to a job portal. Keep it to one page if you can; driver shortlists are fast, and a tight CV respects the reader’s time.",
+          "Transport employers also value paperwork discipline: trip logs, fuel records and delivery proofs show you can be trusted with vehicles and cash. If you have handled cash-on-delivery or maintained checklists, say so with numbers. Those details separate professional drivers from casual applicants faster than any adjective about being hardworking."
+        ],
+        "countryNote": [
+          "Rwandan public applications go through MIFOTRA and service commissions, and French is often the working language of the file — but many Kigali employers accept English. Match the CV language to the advert, keep A4 and DD/MM/YYYY, and include reachable referees. A photo is frequently requested.",
+          "The NGO and private sectors in Kigali skim quickly: lead with the most relevant role, quantify results and keep to two pages. Check the portal’s stated upload limit before attaching diplomas and certificates to the same PDF."
+        ],
+        "suits": [
+          "Company, delivery and long-haul drivers",
+          "Boda-boda and courier riders moving into formal employment",
+          "Drivers with clean records and safety certificates to show"
+        ],
+        "tips": [
+          "State your licence class and expiry in the certifications block, not only in the summary.",
+          "Lead with your safety record: years accident-free, defensive-driving courses.",
+          "Quantify the work: parcels per day, kilometres per week, vehicle types driven.",
+          "Add a referee from a previous transport employer who can confirm your record.",
+          "For MIFOTRA files, repeat the exact job title and recruitment reference from the advert."
+        ],
+        "mistakes": [
+          "Omitting the licence class — the first thing a transport officer checks.",
+          "Listing every short job instead of consolidating similar driving work.",
+          "Claiming “clean licence” without the licence number or class to verify it."
+        ],
+        "atsNotes": "ATS-friendly: single column, standard headings, plain-text licence details that portals can extract.",
+        "roles": [
+          "Driver",
+          "Delivery rider",
+          "Logistics assistant",
+          "Transport officer"
+        ],
+        "howTo": {
+          "name": "How to use the Driver template",
+          "description": "Build a driver CV that leads with licence and safety record, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the driver sample."
+            },
+            {
+              "name": "Add licence details",
+              "text": "Enter your licence class, number and expiry in the certifications block."
+            },
+            {
+              "name": "Show the record",
+              "text": "Replace sample bullets with accident-free years, deliveries and vehicle checks."
+            },
+            {
+              "name": "Download",
+              "text": "Keep it to one page where possible, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "fr": {
+        "name": "Chauffeur",
+        "title": "Modèle de CV Chauffeur — Rwanda",
+        "description": "Un CV de chauffeur qui montre la catégorie de permis, les stages de conduite préventive et un dossier vierge avant l’expérience. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+        "intro": "Un CV de chauffeur qui met immédiatement en avant la catégorie de permis et les formations sécurité, puis l’expérience de route et de livraison.",
+        "overview": [
+          "Le modèle Chauffeur est compact et pratique : profil, permis et certifications, expérience, formation, compétences et références. Les employeurs qui recrutent des chauffeurs vérifient d’abord trois choses — catégorie de permis, dossier de conduite et connaissance des véhicules — le modèle place donc ces faits en tête au lieu de les enterrer sous la scolarité.",
+          "L’exemple montre le type de preuves auxquelles les employeurs logistique font confiance : années sans accident, colis par jour, check-lists quotidiennes du véhicule, journaux de carburant. Tout est en texte brut sur A4, facile à imprimer pour un bureau de transport ou à déposer sur un portail. Tenez une page si possible ; les présélections de chauffeurs sont rapides, et un CV serré respecte le temps du lecteur.",
+          "Les employeurs transport valorisent aussi la rigueur administrative : journaux de trajet, registres de carburant et preuves de livraison montrent qu’on peut vous confier véhicules et espèces. Si vous avez géré des paiements à la livraison ou tenu des check-lists, dites-le avec des chiffres. Ces détails distinguent les chauffeurs professionnels des candidats occasionnels plus vite que n’importe quel adjectif sur le sérieux."
+        ],
+        "countryNote": [
+          "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+          "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+        ],
+        "suits": [
+          "Les chauffeurs d’entreprise, de livraison et longue distance",
+          "Les conducteurs de boda-boda et coursiers passant à l’emploi formel",
+          "Les chauffeurs avec un dossier vierge et des certificats sécurité à montrer"
+        ],
+        "tips": [
+          "Indiquez la catégorie et l’expiration du permis dans le bloc certifications, pas seulement dans le profil.",
+          "Ouvrez sur votre dossier sécurité : années sans accident, stages de conduite préventive.",
+          "Chiffrez le travail : colis par jour, kilomètres par semaine, types de véhicules conduits.",
+          "Ajoutez une référence d’un ancien employeur transport pouvant confirmer votre dossier.",
+          "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+        ],
+        "mistakes": [
+          "Omettre la catégorie de permis — la première chose que vérifie un responsable transport.",
+          "Lister chaque petit job au lieu de regrouper les missions de conduite similaires.",
+          "Affirmer « permis vierge » sans numéro ni catégorie pour le vérifier."
+        ],
+        "atsNotes": "Compatible ATS : une colonne, titres standards, détails de permis en texte brut extractibles par les portails.",
+        "roles": [
+          "Chauffeur",
+          "Livreur",
+          "Assistant logistique",
+          "Agent de transport"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle Chauffeur",
+          "description": "Créez un CV de chauffeur axé sur le permis et le dossier sécurité, puis téléchargez-le.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple chauffeur."
+            },
+            {
+              "name": "Ajoutez le permis",
+              "text": "Saisissez catégorie, numéro et expiration du permis dans le bloc certifications."
+            },
+            {
+              "name": "Montrez le dossier",
+              "text": "Remplacez les lignes d’exemple par années sans accident, livraisons et vérifications."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Gardez une page si possible, puis téléchargez le PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "tz": {
+      "en": {
+        "name": "Driver",
+        "title": "Driver CV Template — Tanzania",
+        "description": "A driver CV that shows licence class, defensive-driving courses and a clean record before work history. Free PDF download for Tanzania applications.",
+        "intro": "A driver CV that surfaces licence class and safety training immediately, then route and delivery experience.",
+        "overview": [
+          "The Driver template is compact and practical: summary, licences and certifications, experience, education, skills and referees. Employers hiring drivers screen on three things first — licence class, driving record and vehicle familiarity — so the template puts those facts at the top instead of burying them under school history.",
+          "The sample shows the kind of evidence logistics employers trust: accident-free years, parcels per day, daily vehicle checklists, fuel logs. Everything is plain text on A4, easy to print for a transport office or upload to a job portal. Keep it to one page if you can; driver shortlists are fast, and a tight CV respects the reader’s time.",
+          "Transport employers also value paperwork discipline: trip logs, fuel records and delivery proofs show you can be trusted with vehicles and cash. If you have handled cash-on-delivery or maintained checklists, say so with numbers. Those details separate professional drivers from casual applicants faster than any adjective about being hardworking."
+        ],
+        "countryNote": [
+          "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+          "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+        ],
+        "suits": [
+          "Company, delivery and long-haul drivers",
+          "Boda-boda and courier riders moving into formal employment",
+          "Drivers with clean records and safety certificates to show"
+        ],
+        "tips": [
+          "State your licence class and expiry in the certifications block, not only in the summary.",
+          "Lead with your safety record: years accident-free, defensive-driving courses.",
+          "Quantify the work: parcels per day, kilometres per week, vehicle types driven.",
+          "Add a referee from a previous transport employer who can confirm your record.",
+          "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+        ],
+        "mistakes": [
+          "Omitting the licence class — the first thing a transport officer checks.",
+          "Listing every short job instead of consolidating similar driving work.",
+          "Claiming “clean licence” without the licence number or class to verify it."
+        ],
+        "atsNotes": "ATS-friendly: single column, standard headings, plain-text licence details that portals can extract.",
+        "roles": [
+          "Driver",
+          "Delivery rider",
+          "Logistics assistant",
+          "Transport officer"
+        ],
+        "howTo": {
+          "name": "How to use the Driver template",
+          "description": "Build a driver CV that leads with licence and safety record, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the driver sample."
+            },
+            {
+              "name": "Add licence details",
+              "text": "Enter your licence class, number and expiry in the certifications block."
+            },
+            {
+              "name": "Show the record",
+              "text": "Replace sample bullets with accident-free years, deliveries and vehicle checks."
+            },
+            {
+              "name": "Download",
+              "text": "Keep it to one page where possible, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Dereva",
+        "title": "Kiolezo cha CV — Dereva (Tanzania)",
+        "description": "CV ya dereva inayoonyesha daraja la leseni, kozi za udereva wa kujilinda na rekodi safi kabla ya historia ya kazi. Pakua PDF bure kwa maombi ya Tanzania.",
+        "intro": "CV ya dereva inayoleta daraja la leseni na mafunzo ya usalama mbele mara moja, kisha uzoefu wa njia na uwasilishaji.",
+        "overview": [
+          "Kiolezo cha Dereva ni kifupi na cha vitendo: muhtasari, leseni na vyeti, uzoefu, elimu, ujuzi na wadhamini. Waajiri wanaoajiri madereva huchuja vitu vitatu kwanza — daraja la leseni, rekodi ya udereva na ujuzi wa gari — hivyo kiolezo huweka ukweli huo juu badala ya kuuzika chini ya historia ya shule.",
+          "Mfano unaonyesha aina ya ushahidi ambao waajiri wa usafirishaji huamini: miaka bila ajali, vifurushi kwa siku, orodha za ukaguzi wa gari za kila siku, kumbukumbu za mafuta. Kila kitu ni maandishi safi kwenye A4, rahisi kuchapisha kwa ofisi ya usafirishaji au kupakia kwenye mfumo wa ajira. Weka ukurasa mmoja uwezavyo; orodha fupi za madereva huwa za haraka, na CV fupi inaheshimu muda wa msomaji.",
+          "Waajiri wa usafirishaji pia huthamini nidhamu ya karatasi: kumbukumbu za safari, rekodi za mafuta na ushahidi wa uwasilishaji huonyesha unaweza kuaminika kwa magari na fedha. Kama umeshughulikia malipo ya fedha wakati wa uwasilishaji au kutunza orodha za ukaguzi, sema hivyo kwa namba. Maelezo hayo hutenganisha madereva wa kitaaluma na waombaji wa kawaida haraka kuliko kivumishi chochote cha bidii."
+        ],
+        "countryNote": [
+          "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+          "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+        ],
+        "suits": [
+          "Madereva wa kampuni, uwasilishaji na safari ndefu",
+          "Waendesha boda-boda na wajumbe wanaoingia ajira rasmi",
+          "Madereva wenye rekodi safi na vyeti vya usalama vya kuonyesha"
+        ],
+        "tips": [
+          "Taja daraja la leseni yako na tarehe ya mwisho kwenye sehemu ya vyeti, si kwenye muhtasari tu.",
+          "Anza na rekodi yako ya usalama: miaka bila ajali, kozi za udereva wa kujilinda.",
+          "Weka namba za kazi: vifurushi kwa siku, kilomita kwa wiki, aina za magari uliyoendesha.",
+          "Ongeza mdhamini kutoka kwa mwajiri wa zamani wa usafirishaji anayeweza kuthibitisha rekodi yako.",
+          "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+        ],
+        "mistakes": [
+          "Kuacha daraja la leseni — kitu cha kwanza afisa usafirishaji huangalia.",
+          "Kuorodhesha kila kazi fupi badala ya kuunganisha kazi za udereva zinazofanana.",
+          "Kudai “leseni safi” bila namba ya leseni au daraja la kuithibitisha."
+        ],
+        "atsNotes": "Inafaa ATS: safu wima moja, vichwa vya kawaida, maelezo ya leseni katika maandishi safi ambayo mifumo inaweza kutoa.",
+        "roles": [
+          "Dereva",
+          "Mwendesha uwasilishaji",
+          "Msaidizi wa usafirishaji",
+          "Afisa usafirishaji"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Dereva",
+          "description": "Tengeneza CV ya dereva inayoanza na leseni na rekodi ya usalama, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa dereva."
+            },
+            {
+              "name": "Ongeza maelezo ya leseni",
+              "text": "Weka daraja, namba na tarehe ya mwisho ya leseni kwenye sehemu ya vyeti."
+            },
+            {
+              "name": "Onyesha rekodi",
+              "text": "Badilisha mistari ya mfano na miaka bila ajali, uwasilishaji na ukaguzi wa gari."
+            },
+            {
+              "name": "Pakua",
+              "text": "Weka ukurasa mmoja uwezavyo, kisha pakua PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ug": {
+      "en": {
+        "name": "Driver",
+        "title": "Driver CV Template — Uganda",
+        "description": "A driver CV that shows licence class, defensive-driving courses and a clean record before work history. Free PDF download for Uganda applications.",
+        "intro": "A driver CV that surfaces licence class and safety training immediately, then route and delivery experience.",
+        "overview": [
+          "The Driver template is compact and practical: summary, licences and certifications, experience, education, skills and referees. Employers hiring drivers screen on three things first — licence class, driving record and vehicle familiarity — so the template puts those facts at the top instead of burying them under school history.",
+          "The sample shows the kind of evidence logistics employers trust: accident-free years, parcels per day, daily vehicle checklists, fuel logs. Everything is plain text on A4, easy to print for a transport office or upload to a job portal. Keep it to one page if you can; driver shortlists are fast, and a tight CV respects the reader’s time.",
+          "Transport employers also value paperwork discipline: trip logs, fuel records and delivery proofs show you can be trusted with vehicles and cash. If you have handled cash-on-delivery or maintained checklists, say so with numbers. Those details separate professional drivers from casual applicants faster than any adjective about being hardworking."
+        ],
+        "countryNote": [
+          "Ugandan public-service applications go through the Public Service Commission and district service boards; referees with reachable phone numbers carry real weight. A4 and DD/MM/YYYY are standard, and a photo is optional unless the advert asks for one.",
+          "Kampala’s NGO and private sectors both skim quickly, so lead with the most relevant role and keep the CV to two pages. Attachments and internships count as experience for graduate schemes — list them with dates and tasks, not as a footnote."
+        ],
+        "suits": [
+          "Company, delivery and long-haul drivers",
+          "Boda-boda and courier riders moving into formal employment",
+          "Drivers with clean records and safety certificates to show"
+        ],
+        "tips": [
+          "State your licence class and expiry in the certifications block, not only in the summary.",
+          "Lead with your safety record: years accident-free, defensive-driving courses.",
+          "Quantify the work: parcels per day, kilometres per week, vehicle types driven.",
+          "Add a referee from a previous transport employer who can confirm your record.",
+          "For PSC forms, mirror the exact job title and reference number from the advert on your CV header."
+        ],
+        "mistakes": [
+          "Omitting the licence class — the first thing a transport officer checks.",
+          "Listing every short job instead of consolidating similar driving work.",
+          "Claiming “clean licence” without the licence number or class to verify it."
+        ],
+        "atsNotes": "ATS-friendly: single column, standard headings, plain-text licence details that portals can extract.",
+        "roles": [
+          "Driver",
+          "Delivery rider",
+          "Logistics assistant",
+          "Transport officer"
+        ],
+        "howTo": {
+          "name": "How to use the Driver template",
+          "description": "Build a driver CV that leads with licence and safety record, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the driver sample."
+            },
+            {
+              "name": "Add licence details",
+              "text": "Enter your licence class, number and expiry in the certifications block."
+            },
+            {
+              "name": "Show the record",
+              "text": "Replace sample bullets with accident-free years, deliveries and vehicle checks."
+            },
+            {
+              "name": "Download",
+              "text": "Keep it to one page where possible, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Dereva",
+        "title": "Kiolezo cha CV — Dereva (Uganda)",
+        "description": "CV ya dereva inayoonyesha daraja la leseni, kozi za udereva wa kujilinda na rekodi safi kabla ya historia ya kazi. Pakua PDF bure kwa maombi ya Uganda.",
+        "intro": "CV ya dereva inayoleta daraja la leseni na mafunzo ya usalama mbele mara moja, kisha uzoefu wa njia na uwasilishaji.",
+        "overview": [
+          "Kiolezo cha Dereva ni kifupi na cha vitendo: muhtasari, leseni na vyeti, uzoefu, elimu, ujuzi na wadhamini. Waajiri wanaoajiri madereva huchuja vitu vitatu kwanza — daraja la leseni, rekodi ya udereva na ujuzi wa gari — hivyo kiolezo huweka ukweli huo juu badala ya kuuzika chini ya historia ya shule.",
+          "Mfano unaonyesha aina ya ushahidi ambao waajiri wa usafirishaji huamini: miaka bila ajali, vifurushi kwa siku, orodha za ukaguzi wa gari za kila siku, kumbukumbu za mafuta. Kila kitu ni maandishi safi kwenye A4, rahisi kuchapisha kwa ofisi ya usafirishaji au kupakia kwenye mfumo wa ajira. Weka ukurasa mmoja uwezavyo; orodha fupi za madereva huwa za haraka, na CV fupi inaheshimu muda wa msomaji.",
+          "Waajiri wa usafirishaji pia huthamini nidhamu ya karatasi: kumbukumbu za safari, rekodi za mafuta na ushahidi wa uwasilishaji huonyesha unaweza kuaminika kwa magari na fedha. Kama umeshughulikia malipo ya fedha wakati wa uwasilishaji au kutunza orodha za ukaguzi, sema hivyo kwa namba. Maelezo hayo hutenganisha madereva wa kitaaluma na waombaji wa kawaida haraka kuliko kivumishi chochote cha bidii."
+        ],
+        "countryNote": [
+          "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+          "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+        ],
+        "suits": [
+          "Madereva wa kampuni, uwasilishaji na safari ndefu",
+          "Waendesha boda-boda na wajumbe wanaoingia ajira rasmi",
+          "Madereva wenye rekodi safi na vyeti vya usalama vya kuonyesha"
+        ],
+        "tips": [
+          "Taja daraja la leseni yako na tarehe ya mwisho kwenye sehemu ya vyeti, si kwenye muhtasari tu.",
+          "Anza na rekodi yako ya usalama: miaka bila ajali, kozi za udereva wa kujilinda.",
+          "Weka namba za kazi: vifurushi kwa siku, kilomita kwa wiki, aina za magari uliyoendesha.",
+          "Ongeza mdhamini kutoka kwa mwajiri wa zamani wa usafirishaji anayeweza kuthibitisha rekodi yako.",
+          "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+        ],
+        "mistakes": [
+          "Kuacha daraja la leseni — kitu cha kwanza afisa usafirishaji huangalia.",
+          "Kuorodhesha kila kazi fupi badala ya kuunganisha kazi za udereva zinazofanana.",
+          "Kudai “leseni safi” bila namba ya leseni au daraja la kuithibitisha."
+        ],
+        "atsNotes": "Inafaa ATS: safu wima moja, vichwa vya kawaida, maelezo ya leseni katika maandishi safi ambayo mifumo inaweza kutoa.",
+        "roles": [
+          "Dereva",
+          "Mwendesha uwasilishaji",
+          "Msaidizi wa usafirishaji",
+          "Afisa usafirishaji"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Dereva",
+          "description": "Tengeneza CV ya dereva inayoanza na leseni na rekodi ya usalama, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa dereva."
+            },
+            {
+              "name": "Ongeza maelezo ya leseni",
+              "text": "Weka daraja, namba na tarehe ya mwisho ya leseni kwenye sehemu ya vyeti."
+            },
+            {
+              "name": "Onyesha rekodi",
+              "text": "Badilisha mistari ya mfano na miaka bila ajali, uwasilishaji na ukaguzi wa gari."
+            },
+            {
+              "name": "Pakua",
+              "text": "Weka ukurasa mmoja uwezavyo, kisha pakua PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "za": {
+      "en": {
+        "name": "Driver",
+        "title": "Driver CV Template — South Africa",
+        "description": "A driver CV that shows licence class, defensive-driving courses and a clean record before work history. Free PDF download for South Africa applications.",
+        "intro": "A driver CV that surfaces licence class and safety training immediately, then route and delivery experience.",
+        "overview": [
+          "The Driver template is compact and practical: summary, licences and certifications, experience, education, skills and referees. Employers hiring drivers screen on three things first — licence class, driving record and vehicle familiarity — so the template puts those facts at the top instead of burying them under school history.",
+          "The sample shows the kind of evidence logistics employers trust: accident-free years, parcels per day, daily vehicle checklists, fuel logs. Everything is plain text on A4, easy to print for a transport office or upload to a job portal. Keep it to one page if you can; driver shortlists are fast, and a tight CV respects the reader’s time.",
+          "Transport employers also value paperwork discipline: trip logs, fuel records and delivery proofs show you can be trusted with vehicles and cash. If you have handled cash-on-delivery or maintained checklists, say so with numbers. Those details separate professional drivers from casual applicants faster than any adjective about being hardworking."
+        ],
+        "countryNote": [
+          "South African practice, shaped by the Employment Equity Act, discourages photos, date of birth, marital status and ID numbers on CVs — leave them out unless explicitly required. A4 is standard; dates may be DD/MM/YYYY or YYYY-MM-DD, but stay consistent. Referees are often listed as “available on request”.",
+          "Recruiters and ATS portals both expect clean, single-column documents with standard headings. Keep to two pages, quantify achievements, and use the paper size the advert implies. For roles targeting North America, switch the builder to US Letter."
+        ],
+        "suits": [
+          "Company, delivery and long-haul drivers",
+          "Boda-boda and courier riders moving into formal employment",
+          "Drivers with clean records and safety certificates to show"
+        ],
+        "tips": [
+          "State your licence class and expiry in the certifications block, not only in the summary.",
+          "Lead with your safety record: years accident-free, defensive-driving courses.",
+          "Quantify the work: parcels per day, kilometres per week, vehicle types driven.",
+          "Add a referee from a previous transport employer who can confirm your record.",
+          "Omit personal details that could enable discrimination — use the space for skills and results instead."
+        ],
+        "mistakes": [
+          "Omitting the licence class — the first thing a transport officer checks.",
+          "Listing every short job instead of consolidating similar driving work.",
+          "Claiming “clean licence” without the licence number or class to verify it."
+        ],
+        "atsNotes": "ATS-friendly: single column, standard headings, plain-text licence details that portals can extract.",
+        "roles": [
+          "Driver",
+          "Delivery rider",
+          "Logistics assistant",
+          "Transport officer"
+        ],
+        "howTo": {
+          "name": "How to use the Driver template",
+          "description": "Build a driver CV that leads with licence and safety record, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the driver sample."
+            },
+            {
+              "name": "Add licence details",
+              "text": "Enter your licence class, number and expiry in the certifications block."
+            },
+            {
+              "name": "Show the record",
+              "text": "Replace sample bullets with accident-free years, deliveries and vehicle checks."
+            },
+            {
+              "name": "Download",
+              "text": "Keep it to one page where possible, then download the PDF."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "kind": "application",
+  "country": "tz",
+  "locale": "sw",
+  "title": "Kizalishaji cha Barua za Maombi ya Kazi – Tanzania",
+  "seoDescription": "Andika barua ya maombi ya kazi Tanzania kwa Kiswahili au Kiingereza: mpangilio wa YAH:, OMBASHO, kumbukumbu ya tangazo la Ajira/PSC/TSC, na upakue PDF bure.",
+  "intro": [
+    "Barua ya maombi (application letter) ndiyo mlango wa kwanza wa kazi Tanzania. Kamishina, meneja wa rasilimali watu au hajaji ajiri wa Ajira wanapitia maelfu ya maombi — barua yenye mpangilio sahihi wa YAH:, tarehe, OMBASHO na kumbukumbu ya tangazo hupewa uzito zaidi kuliko nakala zinazotumwa bila mpangilio.",
+    "Kizalishaji hiki kukusaidia kuandika barua kamili kwa Kiswahili au Kiingereza, ikozo kwa aina ya kazi unayooombwa: kazi za umma (Barua Kuu ya Ajira/PSC), walimu (TSC na shule binafsi), mabenki, mashirika yasiyo ya kiserikali, madereva, mafunzo ya ufungo, omutsha wa omaha na kazi za kampuni binafsi. Kila kiolezo kinaandika mada, utangulizi na vifungu kulingana na desturi za Tanzania.",
+    "Baada ya kujaza fomu, unaweza kuhariri kila neno kwenye onyesho moja kwa moja, kisha kupakua barua yako kama PDF yenye ubora wa kuchapisha (bure) au DOCX kwa wanachama Premium. Kumbuka kwamba Tangazani la Ajira na fomu za umma mara nyingi huhitaji CV yenye picha, tarehe ya kuzaliwa, hali ya ndoa na majina ya washuhuda watatu — barua hii ni nyongeza ya CV, sio mbadala wake."
+  ],
+  "authorities": ["Barua Kuu ya Ajira (PSC)", "TSC", "MIFOTRA", "Halmashauri za Manispaa na Wilaya"],
+  "addressing": {
+    "salutationLabel": "YAH:",
+    "salutationLabels": ["Kwa:", "Barua yako kwa"],
+    "dateLabel": "Tarehe:",
+    "dateFormat": "DD/MM/YYYY",
+    "greetingDefault": "Mheshimiwa,",
+    "greetingNamed": "Mheshimiwa {{greetingName}},",
+    "signatureLabel": "Yako waaminifu,"
+  },
+  "samples": {
+    "fullName": "Nina Hassan Juma",
+    "address": "S.L. 1452, Mwananyamala, Dar es Salaam",
+    "phone": "0754 000 123",
+    "email": "nina.juma@mfano.com",
+    "recipient": "Kamishina wa Jiji",
+    "recipientAddress": "Halmashauri ya Manispaa ya Ilala\nS.L. 9002, Dodoma",
+    "authority": "Barua Kuu ya Ajira",
+    "greetingName": "Kamishina",
+    "jobTitle": "Afisa Utawala na Maendeleo ya Rasilimali Watu",
+    "refNumber": "DPPSD/2026/0145",
+    "experience": "4",
+    "skills": "uandaaji wa ripoti, usimamizi wa kumbukumbu za wafanyakazi, Excel na sistem za mshahara"
+  },
+  "ui": {
+    "headings": {
+      "type": "Chagua aina ya kazi unaooombwa",
+      "sender": "Maelezo yako",
+      "recipient": "Maelezo ya mpokeaji",
+      "job": "Maelezo ya kazi unayooomba",
+      "preview": "Barua yako (unaweza kuhariri hapa)",
+      "letterhead": "Muundo wa kichwa cha barua",
+      "accent": "Rangi ya mwonekano",
+      "tips": "Vidokezo kwa aina hii ya barua",
+      "faq": "Maswali Yanayoulizwa Mara kwa Mara",
+      "related": "Zana zinazofuata kwa maombi yako"
+    },
+    "fields": {
+      "fullName": "Jina kamili kama lilivyo kwenye CV",
+      "address": "Anwani yako ya posta",
+      "phone": "Namba ya simu",
+      "email": "Barua pepe",
+      "date": "Tarehe ya barua",
+      "recipient": "Yah kwa (cheo au jina la afisa)",
+      "recipientAddress": "Anwani ya taasisi/mamlaka",
+      "authority": "Mamlaka au chombo kinachotangaza",
+      "greetingName": "Jina/mcheo wa mpokeaji kwa heshima (hiari)",
+      "jobTitle": "Cheo unaookiomba",
+      "refNumber": "Kumbukumbu ya tangazo (reference)",
+      "experience": "Miaka ya uzoefu wa kazi",
+      "skills": "Ujuzi muhimu (tenganisha kwa koma)"
+    },
+    "help": {
+      "editNote": "Unaweza kuhariri barua moja kwa moja kwenye kisanduku. Mabadiliko yako hayapotei utakapobadilisha sehemu za fomu.",
+      "staleNote": "Umeihariri barua. Mabadiliko mapya ya fomu hujaonyeshwa kiotomatiki.",
+      "regenerate": "Tengeneza upya kutoka kwenye kiolezo",
+      "keepEdits": "Weka mabadiliko yangu",
+      "variant": "Onyesha toleo jingine",
+      "authorityHint": "Chagua kutoka orodha au andika jina la mamlaka (mf. Barua Kuu ya Ajira, TSC, MIFOTRA)."
+    },
+    "buttons": {
+      "copy": "Nakili maandishi",
+      "print": "Chapisha",
+      "pdf": "Pakua PDF (bure)",
+      "docx": "Pakua DOCX",
+      "copied": "Imenakiliwa!",
+      "pdfBusy": "Inatengeneza PDF...",
+      "docxBusy": "Inatengeneza DOCX...",
+      "failed": "Samahani, hitilafu imetokea. Tafadhali jaribu tena."
+    },
+    "premium": {
+      "badge": "Premium",
+      "upgradeTitle": "Upakuaji wa DOCX unapatikana kwa Premium",
+      "upgradeBody": "PDF ni bure kwa wote. Fungua Premium ili kupakua barua yako katika muundo wa Word (DOCX) na uendeleze kuhariri kwenye kompyuta yako.",
+      "upgradeCta": "Fungua Premium"
+    },
+    "letterheads": {
+      "classic": "Kiafrika (katikati)",
+      "modern": "Ya kisasa",
+      "minimal": "Sawa na ATS (bila mapambo)"
+    },
+    "links": {
+      "templates": "Kiolezo za CV za Tanzania",
+      "checker": "Kikaguzi cha CV",
+      "jobs": "Ajira na mitaala nchini",
+      "siblingTool": "Tazama kiolezo cha Barua ya Uthibitisho"
+    }
+  },
+  "jobTypes": {
+    "government": {
+      "label": "Kazi za Umma (Barua Kuu ya Ajira / PSC / Halmashauri)",
+      "subjectLines": [
+        "OMBASHO: MAOMBIO YA KAZI YA {{jobTitle}} (KUMB. NA: {{refNumber}})",
+        "OMBASHO: KUNAOMBA CHEO CHA {{jobTitle}} CHINI YA {{authority}}"
+      ],
+      "openings": [
+        "Ninaomba kuchaguliwa kwa cheo cha {{jobTitle}} iliyotangazwa na {{authority}} (Kumb. {{refNumber}}). Nina uadilifu, nidhama na ujuzi unaolingana na maelezo ya cheo huo kama yameelezwa kwenye tangazo.",
+        "Ninawasilisha maombi ya cheo cha {{jobTitle}} kama imetangazwa na {{authority}}. Ninaamini uzoefu wangu wa miaka {{experience}} na mafunzo yangu manifaa kuniwezesha kushikilia cheo hiko kwa ufanisi."
+      ],
+      "bodyParagraphs": [
+        "Nimeshikilia nyadhifa mbalimbali katika utumishi wa umma na sekta binafsi kwa zaidi ya miaka {{experience}}, ambapo nimetoa huduma kwa wananchi nikizingatia maadili ya utumishi, utuajiri sahihi na utoaji wa taarifa kwa wakati.",
+        "Nina ujuzi wa {{skills}}, ambao umeinisha kuwa mtumishi mwaminifu anayelenga kuleta mabadiliko chanya. Nimezoea kufanya kazi chini ya kanuni na miongozo ya {{authority}} na kuhakikisha malengo ya taasisi yanatimizwa.",
+        "Ninaambatanisha CV yangu yenye picha, nakala za vyeti vyangu vya elimu, kitambulisho cha taifa (NIDA), na hati nyingine zinazohitajika kama ilivyoagizwa kwenye tangazo. Niko tayari kufikia mahojiano kwa wakati utakaopangwa."
+      ],
+      "closings": [
+        "Ninakwenda mbele kwa kutumia fursa hii kuomba upendeleo wa kuzingatia maombi yangu, muna shukrani.",
+        "Naomba barua hii ipokelewe kama maombi rasmi ya cheo kilichotajwa, nitashukuru sana."
+      ],
+      "tips": [
+        "Kwa tangazo la Barua Kuu ya Ajira/PSC, tumia kumbukumbu ya tangazo (mf. DPPSD/2026/0145) kwenye mada — maombi bila kumbukumbu mara nyingi hukataliwa.",
+        "Katika umma wa Tanzania hakuna 'Mh. Director' bila cheo kamili; andika cheo halisi kama Kamishina, Mkurugenzi Mtendaji au Mhifadhi wa Rekodi.",
+        "Barua rasmi za umma huhitaji muhuri wa kumbukumbu au saini ya mtu wenye dhamana ikiwa umepatia kazi; kumbuka kutaja washauri wanaofaa (madereva au watu waadilifu)."
+      ]
+    },
+    "teacher": {
+      "label": "Mwalimu (TSC, Shule za Serikali na Binafsi)",
+      "subjectLines": [
+        "OMBASHO: MAOMBIO YA KUWA MWALIMI WA {{jobTitle}} (KUMB. NA: {{refNumber}})",
+        "OMBASHO: KUNAOMBA KUFUNDISHA SOMA LA {{jobTitle}} – {{company}}"
+      ],
+      "openings": [
+        "Ninaomba kuchaguliwa kwa cheo cha mwalimu wa {{jobTitle}} katika shule yenu, kama ilivyo katika tangazo la {{authority}} lenye kumbukumbu {{refNumber}}. Nina cheti cha ufundishaji na uzoefu wa miaka {{experience}} kufundisha darasa za msingi na sekondari.",
+        "Nina hisia kubwa ya kutoa elimu bora kwa watoto wa Tanzania. Nimeona tangazo la {{company}} la kutafuta mwalimu wa {{jobTitle}}, na ninaamini mafunzo yangu ya UCT/DPP na uzoefu wangu wanginufaisha."
+      ],
+      "bodyParagraphs": [
+        "Nimefundisha {{jobTitle}} katika shule za {{company}} na shule za serikali kwa zaidi ya miaka {{experience}}, nikifanya kazi kulingana na mtaala mpya wa Ukadiriaji wa Ubora wa Elimu na njia za kufundisha zinazowaweka wanafunzi katikati.",
+        "Ujuzi wangu ni pamoja na {{skills}}. Ninapima mafanikio ya kila mwanafunzi, hutoa msaada wa ziada kwa wanafunzi wa kasi ndogo, na kuhudhuria mikutano ya walimu na wazazi kwa bidii.",
+        "Nina vyeti vinavyohitajika vya ufundishaji, rekodi ya uhalifu safi, na orodha ya washuhuda watatu wanaoweza kuthibitisha tabia na ufanisi wangu kama mwalimu."
+      ],
+      "closings": [
+        "Nitafurahi kupata fursa ya kuongea zaidi katika mahojiano. Asanteni kwa kuzingatia maombi yangu.",
+        "Naomba ukubali salamu hizi za heshima na utuevie barua yangu ya maombi."
+      ],
+      "tips": [
+        "TSC huhitaji namba ya usajili wa TSC — ikiwa una, iandike kwenye CV, na utaje kumbukumbu ya uhitaji kwenye mada.",
+        "Shule binafsi hupenda kusikia mtaala unaoujua (CBC/Ubora wa Elimu) na lugha za kufundishia; tafuta tangazo kabla hujaandika.",
+        "Ambatanisha nakala ya stashahada ya ufundishaji na cheti cha elimu kama tangazo limeomba."
+      ]
+    },
+    "bank": {
+      "label": "Benki na Taasisi za Fedha",
+      "subjectLines": [
+        "OMBASHO: MAOMBIO YA CHEO CHA {{jobTitle}} – {{company}}",
+        "OMBASHO: KUNAOMBA KAJI YA {{jobTitle}} (KUMB. NA: {{refNumber}})"
+      ],
+      "openings": [
+        "Ninaomba kuchaguliwa kwa cheo cha {{jobTitle}} katika {{company}} kama ilivyoangaliwa kwenye tangazo la {{refNumber}}. Nina uzoefu wa miaka {{experience}} katika huduma za wateja, utoaji mikopo na kufuata kanuni za Benki Kuu.",
+        "{{company}} ina sifa nzuri ya ubora wa huduma na maendeleo ya wafanyakazi. Kwa elimu yangu ya fedha na uzoefu wa {{experience}} katika sekta ya benki, ninaamini nitaichangia timu yako vizuri."
+      ],
+      "bodyParagraphs": [
+        "Katika ajira zangu za awali nimewasilisha huduma za akaunti, mikopo ya wateja na biashara, nikizingatia kanuni za kuzuia upandikizaji wa pesa (AML), usalama wa fedha na siri za wateja.",
+        "Nina ujuzi wa {{skills}}, kutumia mifumo ya kibenki kama FlexiCube na Tembo, pamoja na uwezo wa kufikia malengo ya biashara bila kuvunja kanuni za uadilifu.",
+        "Niko tayari kufanya majaribio ya ujuzi na kusafiri kama {{company}} inavyotaka. Ninaambatanisha CV, vyeti vyangu na marejeo ya waajiri wa zamani."
+      ],
+      "closings": [
+        "Nasikitia kuchelewesha, nasubiri jibu chanya. Asanteni kwa muda wenu.",
+        "Nitashukuru kupata fursa ya kujidhaminia zaidi katika mahojiano."
+      ],
+      "tips": [
+        "Benki nchini huhakiki utiifu wa kanuni (compliance) na uaminifu wa mgombea — ikiwa umeshafanya kazi kibenki, taja muda wote wa huduma usiache pengo bila maelezo.",
+        "Orodhesha vyeti kama CIS, ACCA au mafunzo ya AML; huongeza uzito wa barua.",
+        "Tuma maombi kupitia lango rasmi la {{company}} kabla ya tarehe ya mwisho; barua za email peke yake huwa hazitoshi."
+      ]
+    },
+    "ngo": {
+      "label": "Shirika Lisilo la Kiserikali (NGO/CBO)",
+      "subjectLines": [
+        "OMBASHO: MAOMBIO YA KAZI YA {{jobTitle}} – {{company}}",
+        "OMBASHO: KUNAOMBA KUJIUNGA NA TIMU YA {{company}} KAMA {{jobTitle}}"
+      ],
+      "openings": [
+        "Ninaomba kushiriki katika kazi ya {{jobTitle}} katika {{company}}. Kazi zangu za awali katika miradi ya afya, elimu na maendeleo ya jamii ziniongoza kuona matokeo chanya ya programu zinazoendeshwa vizuri, na nataka kuchangia ujuzi wangu katika mradi wenu.",
+        "Shirika lako lina sifa nzuri ya kuboresha maisha ya jamii. Mradi unaoajiri (kumb. {{refNumber}}) unalingana na ujuzi wangu wa miaka {{experience}} katika utekelezaji wa miradi, ufuatiliaji na tathmini."
+      ],
+      "bodyParagraphs": [
+        "Nimeshiriki katika mizunguko ya mradi kuanzia utambuzi wa mahitaji, kuandika pendekezo (proposal), tekeleza shughuli hadi ripoti za watoa huduma kama Global Fund, USAID na shirikishi wa ndani.",
+        "Nina ujuzi wa {{skills}}, pamoja na kufanya kazi na wadau wa kimataifa, jamii za vijijini na viongozi wa mitaa kwa lugha nzuri za Kiswahili na Kiingereza.",
+        "Ninaamini kazi ya timu, uwazi na heshima ya jamii ninayoshughulikia. Nitafurahi kutoa majina ya washirika wa miradi niliyoshiriki nayo."
+      ],
+      "closings": [
+        "Asanteni kwa kuzingatia maombi yangu; nipo tayari kwa mahojiano kwa wakati unaofaa.",
+        "Ninasubiri fursa ya kujadili jinsi nitakavyochangia malengo ya {{company}}."
+      ],
+      "tips": [
+        "Taja mradi au eneo {{company}} anafanyia kazi (mf. afya ya uzazi Morogoro) — huo ni ushahido kwamba umesoma tangazo.",
+        "NGO hupima fremu ya mantiki (logframe), usimamizi wa bajeti na ripoti kwa wafadhili; andika mfano mmoja wa kipimo cha matokeo ulichoshiriki.",
+        "Ikiwa tangazo linaomba 'duty of care', umalama haki, au kinga ya mtoto, taja ukozo wa mafunzo yako ya aina hiyo."
+      ]
+    },
+    "driver": {
+      "label": "Dariva (Umma, Kampuni, NGO na Usafiri)",
+      "subjectLines": [
+        "OMBASHO: MAOMBIO YA KAZI YA DARIVA WA {{jobTitle}} – {{company}}",
+        "OMBASHO: KUNAOMBA KAJI YA DARIVA (KUMB. NA: {{refNumber}})"
+      ],
+      "openings": [
+        "Ninaomba kazi ya dariva {{jobTitle}} katika {{company}}. Nina leseni ya kuendesha gari ya daraja linalofaa (C hadi FFF) yenye uzoefu wa miaka {{experience}} wa kuendesha mizigo, mabasi na magari ya abiria bila ajali wala malalamiko.",
+        "Nimeona tangazo la {{company}} la kutafuta dariva maminifu. Nina leseni halali ya Tanzania, rekodi safi ya uendeshaji na elimu ya usalama barabarani."
+      ],
+      "bodyParagraphs": [
+        "Nimeendesha aina mbalimbali za magari — mizigo, mabasi ya abiria, magari ya wageni na magari ya maofisa — katika miji na njia za vijijini, nikizingatia kanuni za usalama barabarani na matumizi sahihi ya GPS.",
+        "Ninajua matengenezo ya kimsingi ya gari, uhakiki wa mafuta, taya na kumbukumbu za matumizi ya mafuta (logbook) bila kupoteza nyaraka, na ninawajibika katika kutunza gari na bidhaa za kampuni.",
+        "Niko tayari kufanya kazi mbio za wakati, kusafiri mikoani na kubadilishana na wenzangu. Ninaambatanisha nakala ya leseni, barua ya kazi zamani na majina ya washuhuda watatu."
+      ],
+      "closings": [
+        "Nitashukuru fursa ya kuonyesha uwezo wangu wa uendeshaji wakati wa jaribio la gari.",
+        "Naomba mkubali maombi haya, mna salamu za heshima."
+      ],
+      "tips": [
+        "Andika daraja la leseni (C, E, EE, FFF) na tarehe ya mwisho wa muda wake; makampuni huhakiki leseni halali kabla ya kuajiri.",
+        "Taja uzoefu wa njia maalum (mf. Dar es Salaam–Dodoma barabara kuu) na aina za magari uliyowahi kuendesha.",
+        "Kwa NGO na mashirika ya kimataifa, ongeza kusisitiza usalama wa abiria (defensive driving) ikiwa una cheti cha aina hiyo."
+      ]
+    },
+    "internship": {
+      "label": "Fungo la Mafunzo (Internship/Fungo)",
+      "subjectLines": [
+        "OMBASHO: MAOMBIO YA FUNGO LA MAFUNZO – {{jobTitle}} ({{company}})",
+        "OMBASHO: KUOMA FUNGO LA {{jobTitle}} KATIKA {{company}}"
+      ],
+      "openings": [
+        "Mimi ni mhiti(m)u wa somo la {{jobTitle}} na ninaomba kupokelewa kwenye kipindi cha mafunzo (fungo) katika {{company}} ili kutumia maarifa yangu katika kazi halisi na kujifunza kwa wataalamu.",
+        "Ninaomba kupokelewa katika kipindi cha mafunzo ya miezi mitatu hadi sita chini ya mpango wa {{authority}}. Nipo tayari kujifunza haraka, kufanya kazi kwa bidii na heshimu siri ya taasisi."
+      ],
+      "bodyParagraphs": [
+        "Katika masomo yangu nimefanya miradi ya {{skills}} na kuwa na wastani wa digrii inayoridhisha; pia nimehudumu kwa hiari katika {{company}} ambapo nilijifunza {{skills}}.",
+        "Nikipokelewa, nitajitahidi kutekeleza majukumu yaliyopangwa kwa ukamilifu, kufika kwa wakati na kuripoti kwa mwalimu wa fungo kama inavyotakiwa na mpango wa mafunzo wa nchi.",
+        "Nina barua ya utangulizi kutoka chuo ikiwa inahitajika katika vipindi vya mafunzo kama hivyo. Nipo tayari kuanza papo hapo."
+      ],
+      "closings": [
+        "Nitashukuru sana kama mtanipa fursa hii ya kujenga siku zangu kazi.",
+        "Naomba mkaribisha maombi yangu, mna salamu za heshima."
+      ],
+      "tips": [
+        "Mafunzo ya ufungo nchini mara nyingi hupangwa na Barua Kuu ya Ajira, HITASHA au ofisi za rasilimali watu wa kampuni; taja muda unaouomba (miezi 3–6) ili waweze kukupanga.",
+        "Ingiza jina la chuo na mwaka wa kumaliza kwenye mwili wa barua — inawapa wahariri uhakika.",
+        "Fuata taratibu za kampuni; fungo mara nyingi huanza na hati ya chuo, sio barua yako peke yake."
+      ]
+    },
+    "scholarship": {
+      "label": "Maombi ya Udhamini/Waimu (Scholarship)",
+      "subjectLines": [
+        "OMBASHO: MAOMBIO YA UDHAMINI WA KUSOMA {{jobTitle}} KUPITIA {{authority}}",
+        "OMBASHO: KUOMBWA WAIMU WA {{jobTitle}} – MWAKA {{refNumber}}"
+      ],
+      "openings": [
+        "Ninaomba kushiriki katika mpango wa udhamini wa {{authority}} kwa ajili ya kusoma {{jobTitle}} mwaka ujao. Nina matokeo mazuri ya masomo na haja halisi ya kifedha ili kuendelea na elimu ya juu.",
+        "Kwa lengo la kuwa mtaalamu wa {{jobTitle}}, ninaomba udhamini wa {{authority}} ili nisome katika chuo kinachotambulika na nirudishe maarifa hayo kwa jamii yangu."
+      ],
+      "bodyParagraphs": [
+        "Nilimaliza kidato cha sita kwa alama za juu katika masomo ya {{skills}}; nikiteuliwa, nitajitahidi kudumisha wastani wa juu na kushiriki katika shughuli za chuo.",
+        "Familia yangu haiwezi kugharamia ada ya chuo; nimesoma kwa msaada wa walemi na mikopo midogo. Udhamini huu ungeondoa mzigo huo na kuniruhusu kuzingatia masomo pekee.",
+        "Baada ya kuhitimu, nitalenga kufanya kazi katika nyanja ya {{skills}} na kurudisha mchango wangu kwa jamii yangu, hasa katika sekta ya {{company}}."
+      ],
+      "closings": [
+        "Mna shukrani kwa kuendelea kufadhili vijana wenye ndoto kamaangu; nasubiri jibu chanya.",
+        "Naomba mkariri barua hii kama maombi rasmi ya udhamini, mna salamu za heshima."
+      ],
+      "tips": [
+        "Bodi ya Mikopo ya Wanafunzi wa Vyuo Vikuu (HESLB) na watoa udhamini wengine huhitaji cheti cha kuzaliwa, alama za mitihani na uthibitisho wa mapato ya familia — taja kwamba umeviambatanisha.",
+        "Eleza wazi jita kumbuka kurudi kujenga nchi na jamii yako; waamuzi hupenda mpango wa kurudi.",
+        "Hakikisha chuo na somo unalotaka viko kwenye orodha ya udhamini unaouomba."
+      ]
+    },
+    "private": {
+      "label": "Kampuni ya Binafsi (Kazi za Jumla)",
+      "subjectLines": [
+        "OMBASHO: MAOMBIO YA KAZI YA {{jobTitle}} – {{company}}",
+        "OMBASHO: KUNAOMBA KUJIUNGA NA {{company}} KAMA {{jobTitle}}"
+      ],
+      "openings": [
+        "Ninaomba kuchaguliwa kwa cheo cha {{jobTitle}} katika {{company}}. Nina uzoefu wa miaka {{experience}}, hamu ya kufanya kazi na ujuzi unaolingana na mahitaji ya kazi hii kama ilivyo katika tangazo namba {{refNumber}}.",
+        "{{company}} ina ukuaji mkubwa soko la Tanzania. Ninaamini {{skills}} wangu watanifanya niwe mgombea anayefaa wa kazi ya {{jobTitle}}."
+      ],
+      "bodyParagraphs": [
+        "Katika {{company}} yangu ya zamani, nilishiriki katika {{skills}}, nikipunguza gharama na kuongeza upatikanaji wa huduma kwa wateja; matokeo hayo yanaweza kuthibitishwa na marejeo yangu.",
+        "Nina uwezo wa kufanya kazi chini ya shinikizo, kutumia {{skills}}, na kujifunza mifumo mipya ya kampuni kwa muda mfupi. Msaada wa timu na uwazi katika mawasiliano ni nguvu zangu.",
+        "Niko tayari kuanza haraka, kufanya kazi siku na usiku kama mradi unahitaji, na kuzingatia kanuni za kampuni. Ninaambatanisha CV na marejeo."
+      ],
+      "closings": [
+        "Nasubiri fursa ya kuongea nawe katika mahojiano ili kuongeza wazi.",
+        "Asante kwa kuzingatia; nitashukuru jibu lolote."
+      ],
+      "tips": [
+        "Kampuni binafsi hutaka matokeo: tumia takwimu (mf. 'kuongeza mauzo asilimia 20').",
+        "Kama tangazo halina kumbukumbu, andika tu jina la kazi na tarehe ya tangazo.",
+        "Barua nzuri ya Kampuni binafsi haina zaidi ya maneno 350 na kurasa 1 A4."
+      ]
+    },
+    "graduate": {
+      "label": "Mtaali wa Digrii (Graduate Trainee/Watu Wapya)",
+      "subjectLines": [
+        "OMBASHO: MAOMBIO YA PROGRAMU YA {{jobTitle}} – {{company}}",
+        "OMBASHO: KUOMA KUSHIRIKI MPANGO WA WATAALIMA WAPYA (KUMB. NA: {{refNumber}})"
+      ],
+      "openings": [
+        "Nimehitimu {{jobTitle}} katika chuo kikuu na ninaomba kujisajili kwenye mpango wa mafunzo ya wahitimu wa {{company}}. Nina hamu ya kujifunza na utoaji wa maarifa yangu ya kisasa katika kazi halisi.",
+        "Ninawasilisha maombi ya kushiriki katika {{refNumber}} ya programu ya wataali. Uzoefu wangu wa {{skills}} na uongozi wa vikundi vya wanafunzi wanikaribisha na kazi hii."
+      ],
+      "bodyParagraphs": [
+        "Choni nilijitahidi katika masomo ya {{skills}} na kufanya mradi wa kumaliza unaohusiana na kazi za aina ya {{company}}; pia niliongoza baraza la wanafunzi na kupata tuzo za shughuli za nje ya masomo.",
+        "Nina uwezo mkubwa wa kujifunza haraka, kutumia {{skills}} na kufanya kazi na watu kutoka nyanja mbalimbali. Nimefanya kazi za hiari katika kampuni ndogo na kujifunza uwajibikaji mkubwa.",
+        "Ninachochagua {{company}} ni kwamba mnavwekeza katika vijana na mpango wenu wa mafunzo una sifa nzuri nchini. Nipo tayari kuhamia popote litakapo."
+      ],
+      "closings": [
+        "Nitashukuru kupokea fursa ya kuongea na timu ya rasilimali watu.",
+        "Asanteni kwa muda wenu; nasubiri matokeo chanya ya maombi haya."
+      ],
+      "tips": [
+        "Programu za wahitimu (CRDB, NMB, VAT, TANESCO) huhitaji umri mfupi (mf. chini ya miaka 28) na digrii ya kwanza au pili (second class upper); taja daraja lako kama lina nguvu.",
+        "Onyesha maisha ya chuo: uongozi, hiari, michezo — hizi ni kipimo cha 'cultural fit'.",
+        "Soma habari za {{company}} wiki iliyopita na utaje kitu kimoja hasa baruani — hutofautisha na nakala (copy-paste)."
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Barua ya maombi Tanzania inaandikwaje kwa mpangilio?",
+      "a": "Anza na maelezo yako juu kushoto (jina, S.L., simu, barua pepe), tarehe chini yake, kisha sehemu ya 'YAH:' ikifuatiwa na cheo na anwani ya mpokeaji. Weka mada kuanza na OMBASHO: na cheo unaookiomba. Funga kwa 'Yako waaminifu,' na jina lako. Ukurasa mmoja wa A4 unatosha."
+    },
+    {
+      "q": "Je, lazima niandike kumbukumbu ya tangazo (reference number)?",
+      "a": "Kwa tangazo rasmi za serikali — Barua Kuu ya Ajira, TSC, halmashauri au mikopo kama HITASHA — ndiyo, kumbukumbu ya tangazo (mf. DPPSD/2026/0145) lazima iwe kwenye mada ili maombi yako yapewe nambari sahihi. Kwa tangazo la kampuni isiyo na kumbukumbu, hii si lazima."
+    },
+    {
+      "q": "Naweza kupakua barua hii kama PDF na kuipeleka Ajira?",
+      "a": "Ndiyo. Bonyeza 'Pakua PDF' ili kupata faili yenye maandishi halisi (si picha), yenye ukubwa mdogo unaofaa kwa kupakia. PDF ni bure, ingawa ina watermark ndogo. Upakuzi wa DOCX (bila watermark na muundo wa Word) unapatikana kwa Premium."
+    },
+    {
+      "q": "Barua ya maombi na CV vina tofauti gani?",
+      "a": "CV ni orodha ya historia yako ya kielimu na kitaaluma; barua ya maombi ni hadithi fupi iliyolenga cheo kimoja. Kwa Tanzania, barua hutumika kueleza kwa nina unafaa, ilhali CV huonyesha unachojua kufanya. Taasisi nyingi huhitaji vyote viwili pamoja na vyeti."
+    },
+    {
+      "q": "Barua yangu inapaswa kuwa ndefu kiasi gani?",
+      "a": "Aina moja ya A4 (maneno 250 hadi 400) hufaanya vizuri. Anza na maana (maana gani kazi), endelea na ushahidi (utozoefu), na ushikilie mwisho (omba mahojiano). Barua ndefu mno husababisha wahariri kukosa uvumilivu."
+    }
+  ]
+}

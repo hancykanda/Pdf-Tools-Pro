@@ -1,0 +1,955 @@
+{
+  "slug": "nurse",
+  "localized": {
+    "intl": {
+      "en": {
+        "name": "Nurse",
+        "title": "Nurse CV Template — International",
+        "description": "A nursing CV with registration number, licences and clinical certifications up front, followed by ward experience. Free PDF download for International applications.",
+        "intro": "A nursing CV that puts registration, licences and clinical certifications up front, followed by ward experience.",
+        "overview": [
+          "The Nurse template places Certifications & Licences immediately after the summary, so a recruiter sees your registration status and life-support training before any work history. For clinical roles that ordering is decisive: hospitals shortlist on current registration and mandatory training first, then on ward experience and patient ratios.",
+          "Experience entries are built for clinical evidence — patients per shift, departments rotated, protocols followed. The layout stays single-column with one font family and real text, which means it uploads cleanly to hospital career portals and prints legibly for the interview panel. The registration number field in the header suits nursing-council numbers in any of the supported countries.",
+          "Keep the clinical record verifiable: registration numbers, training dates and ward names should match your certificates and employment letters exactly. Panels in both public and private hospitals check these details before the interview, and a CV that agrees with your documents saves everyone time and builds trust from the first page."
+        ],
+        "countryNote": [
+          "For international applications, default to an ATS-safe document: one column, standard English headings, no photo, date of birth or marital status. A4 suits most of the world; switch to US Letter for the United States and Canada. Keep dates consistent and the file name professional.",
+          "Multinational portals parse your PDF into fields before a human sees it, so avoid tables, graphics and creative headings. Tailor the summary and skills to each advert, and keep a master CV from which you cut a focused two-page version per application."
+        ],
+        "suits": [
+          "Registered nurses applying to hospitals and health centres",
+          "Nursing interns and students building their first professional CV",
+          "Clinical officers and caregivers documenting licences and training"
+        ],
+        "tips": [
+          "State your nursing-council registration number and its status in the header field.",
+          "List mandatory training with dates: BLS, infection prevention, first aid.",
+          "Quantify care: patients per shift, bed capacity, departments rotated.",
+          "Mention shift flexibility and specific wards — recruiters match rosters to experience.",
+          "Match the paper size and spelling conventions to the destination country before downloading."
+        ],
+        "mistakes": [
+          "Leaving registration status ambiguous when the advert requires current registration.",
+          "Listing soft skills (“caring”) without clinical competencies to back them.",
+          "Forgetting expiry dates on licences that must be current."
+        ],
+        "atsNotes": "ATS-friendly single-column text; certification names print exactly as typed, so use the standard abbreviations (BLS, ACLS).",
+        "roles": [
+          "Nurse",
+          "Clinical officer",
+          "Caregiver",
+          "Health assistant"
+        ],
+        "howTo": {
+          "name": "How to use the Nurse template",
+          "description": "Build a nursing CV with registration and certifications first, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the nursing sample."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your nursing-council number and current status in the header field."
+            },
+            {
+              "name": "Show clinical evidence",
+              "text": "Replace sample bullets with patients per shift, wards and protocols."
+            },
+            {
+              "name": "Download",
+              "text": "Check training dates, then download the PDF for hospital portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Muuguzi",
+        "title": "Kiolezo cha CV — Muuguzi (Kimataifa)",
+        "description": "CV ya uuguzi yenye namba ya usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi. Pakua PDF bure kwa maombi ya Kimataifa.",
+        "intro": "CV ya uuguzi inayoweka usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi.",
+        "overview": [
+          "Kiolezo cha Muuguzi huweka Vyeti na Leseni mara tu baada ya muhtasari, ili mwajiri aone hali yako ya usajili na mafunzo ya msaada wa uhai kabla ya historia yoyote ya kazi. Kwa nafasi za kliniki mpangilio huo ni wa kuamua: hospitali huorodhesha kwa usajili wa sasa na mafunzo ya lazima kwanza, kisha uzoefu wa wodi na uwiano wa wagonjwa.",
+          "Vipengele vya uzoefu vimejengwa kwa ushahidi wa kliniki — wagonjwa kwa zamu, idara zilizozungukwa, itifaki zilizofuatwa. Muundo unabaki safu wima moja na familia moja ya fonti na maandishi halisi, ikimaanisha hupakiwa vizuri kwenye mifumo ya ajira ya hospitali na kuchapishwa kwa usomekaji kwa jopo la mahojiano. Sehemu ya namba ya usajili kwenye kichwa inafaa namba za mabaraza ya uuguzi katika nchi zote zinazoungwa mkono.",
+          "Weka rekodi ya kliniki iweze kuthibitishwa: namba za usajili, tarehe za mafunzo na majina ya wodi yanapaswa kulingana kabisa na vyeti na barua za ajira. Kamati za hospitali za umma na binafsi huangalia maelezo haya kabla ya mahojiano, na CV inayokubaliana na nyaraka zako huokoa muda wa kila mtu na kujenga imani kuanzia ukurasa wa kwanza."
+        ],
+        "countryNote": [
+          "Kwa maombi ya kimataifa, chagua hati salama kwa ATS: safu wima moja, vichwa vya kawaida vya Kiingereza, bila picha, tarehe ya kuzaliwa au hali ya ndoa. A4 inafaa sehemu nyingi za dunia; badilisha hadi US Letter kwa Marekani na Kanada. Weka tarehe sawa na jina la faili la kitaaluma.",
+          "Mifumo ya kimataifa huchanganua PDF yako kuwa sehemu kabla mtu hajaisoma, hivyo epuka jedwali, picha za mapambo na vichwa vya ubunifu. Rekebisha muhtasari na ujuzi kwa kila tangazo, na weka CV kuu ambayo hukata toleo la kurasa mbili kwa kila ombi."
+        ],
+        "suits": [
+          "Wauguzi waliosajiliwa wanaoomba hospitali na vituo vya afya",
+          "Wauguzi wanafunzi wanaojenga CV yao ya kwanza ya kitaaluma",
+          "Maafisa kliniki na walezi wanaorekodi leseni na mafunzo"
+        ],
+        "tips": [
+          "Taja namba yako ya usajili wa baraza la uuguzi na hali yake kwenye sehemu ya kichwa.",
+          "Orodhesha mafunzo ya lazima na tarehe: BLS, kuzuia maambukizi, huduma ya kwanza.",
+          "Weka namba za huduma: wagonjwa kwa zamu, uwezo wa vitanda, idara zilizozungukwa.",
+          "Taja unyumbufu wa zamu na wodi mahususi — waajiri hulinganisha ratiba na uzoefu.",
+          "Linganisha ukubwa wa karatasi na desturi za nchi unayotuma kabla ya kupakua."
+        ],
+        "mistakes": [
+          "Kuiacha hali ya usajili kuwa na utata wakati tangazo linahitaji usajili wa sasa.",
+          "Kuorodhesha ujuzi wa tabia (“mwenye huruma”) bila umahiri wa kliniki kuusaidia.",
+          "Kusahau tarehe za mwisho za leseni zinazopaswa kuwa halali."
+        ],
+        "atsNotes": "Maandishi yanayofaa ATS ya safu wima moja; majina ya vyeti huchapishwa kama yalivyoandikwa, hivyo tumia vifupisho vya kawaida (BLS, ACLS).",
+        "roles": [
+          "Muuguzi",
+          "Afisa kliniki",
+          "Mlezi",
+          "Msaidizi wa afya"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Muuguzi",
+          "description": "Tengeneza CV ya uuguzi yenye usajili na vyeti kwanza, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa uuguzi."
+            },
+            {
+              "name": "Ongeza usajili",
+              "text": "Weka namba yako ya baraza la uuguzi na hali ya sasa kwenye sehemu ya kichwa."
+            },
+            {
+              "name": "Onyesha ushahidi wa kliniki",
+              "text": "Badilisha mistari ya mfano na wagonjwa kwa zamu, wodi na itifaki."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua tarehe za mafunzo, kisha pakua PDF kwa mifumo ya hospitali."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      },
+      "fr": {
+        "name": "Infirmier",
+        "title": "Modèle de CV Infirmier — International",
+        "description": "Un CV infirmier avec numéro d’enregistrement, licences et certifications cliniques en tête, suivis de l’expérience en service. Téléchargement PDF gratuit pour les candidatures : International.",
+        "intro": "Un CV infirmier qui place l’enregistrement, les licences et les certifications cliniques en tête, avant l’expérience en service.",
+        "overview": [
+          "Le modèle Infirmier place Certifications et permis juste après le profil : le recruteur voit votre statut d’enregistrement et vos formations de réanimation avant tout historique. Pour les postes cliniques, cet ordre est décisif : les hôpitaux présélectionnent d’abord sur l’enregistrement valide et les formations obligatoires, ensuite sur l’expérience en service et les ratios de patients.",
+          "Les entrées d’expérience sont construites pour la preuve clinique — patients par garde, services de rotation, protocoles suivis. La mise en page reste en une colonne, une police, texte réel : elle se dépose proprement sur les portails hospitaliers et s’imprime lisiblement pour le jury d’entretien. Le champ d’enregistrement de l’en-tête convient aux numéros d’ordres infirmiers de tous les pays pris en charge.",
+          "Gardez un dossier clinique vérifiable : numéros d’enregistrement, dates de formation et noms de services doivent correspondre exactement à vos certificats et attestations d’emploi. Les jurys des hôpitaux publics et privés vérifient ces détails avant l’entretien, et un CV cohérent avec vos documents fait gagner du temps et inspire confiance dès la première page."
+        ],
+        "countryNote": [
+          "Pour les candidatures internationales, privilégiez un document compatible ATS : une colonne, des titres standards en anglais, sans photo ni date de naissance ni état civil. L’A4 convient à la plupart des pays ; passez au format US Letter pour l’Amérique du Nord. Gardez des dates cohérentes et un nom de fichier professionnel.",
+          "Les portails multinationaux analysent votre PDF en champs avant toute lecture humaine : évitez tableaux, graphismes et titres fantaisie. Adaptez le profil et les compétences à chaque offre, et gardez un CV maître dont vous tirez une version ciblée de deux pages par candidature."
+        ],
+        "suits": [
+          "Les infirmiers diplômés postulant dans des hôpitaux et centres de santé",
+          "Les stagiaires et étudiants en soins infirmiers construisant leur premier CV",
+          "Les agents cliniques et aidants documentant licences et formations"
+        ],
+        "tips": [
+          "Indiquez votre numéro d’ordre infirmier et son statut dans le champ d’en-tête.",
+          "Listez les formations obligatoires avec dates : BLS, prévention des infections, premiers secours.",
+          "Chiffrez les soins : patients par garde, capacité en lits, services de rotation.",
+          "Mentionnez la flexibilité des gardes et les services précis — les recruteurs ajustent les plannings à l’expérience.",
+          "Adaptez le format du papier et les conventions au pays de destination avant de télécharger."
+        ],
+        "mistakes": [
+          "Laisser le statut d’enregistrement ambigu quand l’annonce exige un enregistrement valide.",
+          "Lister des qualités humaines (« bienveillant ») sans compétences cliniques pour les appuyer.",
+          "Oublier les dates d’expiration des licences qui doivent être valides."
+        ],
+        "atsNotes": "Texte compatible ATS en une colonne ; les noms de certifications s’impriment tels quels : utilisez les abréviations standards (BLS, ACLS).",
+        "roles": [
+          "Infirmier",
+          "Agent clinique",
+          "Aidant",
+          "Assistant de santé"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle Infirmier",
+          "description": "Créez un CV infirmier avec enregistrement et certifications en tête, puis téléchargez-le.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple infirmier."
+            },
+            {
+              "name": "Ajoutez l’enregistrement",
+              "text": "Saisissez votre numéro d’ordre et son statut actuel dans le champ d’en-tête."
+            },
+            {
+              "name": "Montrez la preuve clinique",
+              "text": "Remplacez les lignes d’exemple par patients par garde, services et protocoles."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Vérifiez les dates de formation, puis téléchargez le PDF pour les portails hospitaliers."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "ke": {
+      "en": {
+        "name": "Nurse",
+        "title": "Nurse CV Template — Kenya",
+        "description": "A nursing CV with registration number, licences and clinical certifications up front, followed by ward experience. Free PDF download for Kenya applications.",
+        "intro": "A nursing CV that puts registration, licences and clinical certifications up front, followed by ward experience.",
+        "overview": [
+          "The Nurse template places Certifications & Licences immediately after the summary, so a recruiter sees your registration status and life-support training before any work history. For clinical roles that ordering is decisive: hospitals shortlist on current registration and mandatory training first, then on ward experience and patient ratios.",
+          "Experience entries are built for clinical evidence — patients per shift, departments rotated, protocols followed. The layout stays single-column with one font family and real text, which means it uploads cleanly to hospital career portals and prints legibly for the interview panel. The registration number field in the header suits nursing-council numbers in any of the supported countries.",
+          "Keep the clinical record verifiable: registration numbers, training dates and ward names should match your certificates and employment letters exactly. Panels in both public and private hospitals check these details before the interview, and a CV that agrees with your documents saves everyone time and builds trust from the first page."
+        ],
+        "countryNote": [
+          "Kenyan applications run through the Public Service Commission and, for teachers, the Teachers Service Commission — always quote your TSC number where relevant. Referees are expected (three is common), dates follow DD/MM/YYYY, and A4 is the standard paper. A photo is optional for most private-sector roles.",
+          "Nairobi’s private market moves fast: recruiters often skim for role titles, employers and dates before anything else. Keep the CV to two pages, quantify achievements, and carry printed copies to interviews — panels frequently ask for a hard copy even after an online upload."
+        ],
+        "suits": [
+          "Registered nurses applying to hospitals and health centres",
+          "Nursing interns and students building their first professional CV",
+          "Clinical officers and caregivers documenting licences and training"
+        ],
+        "tips": [
+          "State your nursing-council registration number and its status in the header field.",
+          "List mandatory training with dates: BLS, infection prevention, first aid.",
+          "Quantify care: patients per shift, bed capacity, departments rotated.",
+          "Mention shift flexibility and specific wards — recruiters match rosters to experience.",
+          "For TSC applications, make sure the registration number on the CV matches your TSC certificate exactly."
+        ],
+        "mistakes": [
+          "Leaving registration status ambiguous when the advert requires current registration.",
+          "Listing soft skills (“caring”) without clinical competencies to back them.",
+          "Forgetting expiry dates on licences that must be current."
+        ],
+        "atsNotes": "ATS-friendly single-column text; certification names print exactly as typed, so use the standard abbreviations (BLS, ACLS).",
+        "roles": [
+          "Nurse",
+          "Clinical officer",
+          "Caregiver",
+          "Health assistant"
+        ],
+        "howTo": {
+          "name": "How to use the Nurse template",
+          "description": "Build a nursing CV with registration and certifications first, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the nursing sample."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your nursing-council number and current status in the header field."
+            },
+            {
+              "name": "Show clinical evidence",
+              "text": "Replace sample bullets with patients per shift, wards and protocols."
+            },
+            {
+              "name": "Download",
+              "text": "Check training dates, then download the PDF for hospital portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Muuguzi",
+        "title": "Kiolezo cha CV — Muuguzi (Kenya)",
+        "description": "CV ya uuguzi yenye namba ya usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi. Pakua PDF bure kwa maombi ya Kenya.",
+        "intro": "CV ya uuguzi inayoweka usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi.",
+        "overview": [
+          "Kiolezo cha Muuguzi huweka Vyeti na Leseni mara tu baada ya muhtasari, ili mwajiri aone hali yako ya usajili na mafunzo ya msaada wa uhai kabla ya historia yoyote ya kazi. Kwa nafasi za kliniki mpangilio huo ni wa kuamua: hospitali huorodhesha kwa usajili wa sasa na mafunzo ya lazima kwanza, kisha uzoefu wa wodi na uwiano wa wagonjwa.",
+          "Vipengele vya uzoefu vimejengwa kwa ushahidi wa kliniki — wagonjwa kwa zamu, idara zilizozungukwa, itifaki zilizofuatwa. Muundo unabaki safu wima moja na familia moja ya fonti na maandishi halisi, ikimaanisha hupakiwa vizuri kwenye mifumo ya ajira ya hospitali na kuchapishwa kwa usomekaji kwa jopo la mahojiano. Sehemu ya namba ya usajili kwenye kichwa inafaa namba za mabaraza ya uuguzi katika nchi zote zinazoungwa mkono.",
+          "Weka rekodi ya kliniki iweze kuthibitishwa: namba za usajili, tarehe za mafunzo na majina ya wodi yanapaswa kulingana kabisa na vyeti na barua za ajira. Kamati za hospitali za umma na binafsi huangalia maelezo haya kabla ya mahojiano, na CV inayokubaliana na nyaraka zako huokoa muda wa kila mtu na kujenga imani kuanzia ukurasa wa kwanza."
+        ],
+        "countryNote": [
+          "Maombi ya Kenya hupitia Tume ya Utumishi wa Umma na, kwa walimu, Tume ya Huduma kwa Walimu (TSC) — taja namba yako ya TSC pale inapohusika. Wadhamini wanatarajiwa (watatu ni kawaida), tarehe hufuata DD/MM/YYYY, na A4 ndiyo karatasi ya kawaida. Picha ni hiari kwa nafasi nyingi za sekta binafsi.",
+          "Soko la sekta binafsi Nairobi linakwenda kasi: waajiri mara nyingi huangalia vyeo, waajiri na tarehe kwanza. Weka CV kuwa kurasa mbili, weka namba kwenye mafanikio, na bebe nakala zilizochapishwa kwenye mahojiano — kamati mara nyingi huomba nakala ngumu hata baada ya upakiaji wa mtandaoni."
+        ],
+        "suits": [
+          "Wauguzi waliosajiliwa wanaoomba hospitali na vituo vya afya",
+          "Wauguzi wanafunzi wanaojenga CV yao ya kwanza ya kitaaluma",
+          "Maafisa kliniki na walezi wanaorekodi leseni na mafunzo"
+        ],
+        "tips": [
+          "Taja namba yako ya usajili wa baraza la uuguzi na hali yake kwenye sehemu ya kichwa.",
+          "Orodhesha mafunzo ya lazima na tarehe: BLS, kuzuia maambukizi, huduma ya kwanza.",
+          "Weka namba za huduma: wagonjwa kwa zamu, uwezo wa vitanda, idara zilizozungukwa.",
+          "Taja unyumbufu wa zamu na wodi mahususi — waajiri hulinganisha ratiba na uzoefu.",
+          "Kwa maombi ya TSC, hakikisha namba ya usajili kwenye CV inafanana kabisa na cheti chako cha TSC."
+        ],
+        "mistakes": [
+          "Kuiacha hali ya usajili kuwa na utata wakati tangazo linahitaji usajili wa sasa.",
+          "Kuorodhesha ujuzi wa tabia (“mwenye huruma”) bila umahiri wa kliniki kuusaidia.",
+          "Kusahau tarehe za mwisho za leseni zinazopaswa kuwa halali."
+        ],
+        "atsNotes": "Maandishi yanayofaa ATS ya safu wima moja; majina ya vyeti huchapishwa kama yalivyoandikwa, hivyo tumia vifupisho vya kawaida (BLS, ACLS).",
+        "roles": [
+          "Muuguzi",
+          "Afisa kliniki",
+          "Mlezi",
+          "Msaidizi wa afya"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Muuguzi",
+          "description": "Tengeneza CV ya uuguzi yenye usajili na vyeti kwanza, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa uuguzi."
+            },
+            {
+              "name": "Ongeza usajili",
+              "text": "Weka namba yako ya baraza la uuguzi na hali ya sasa kwenye sehemu ya kichwa."
+            },
+            {
+              "name": "Onyesha ushahidi wa kliniki",
+              "text": "Badilisha mistari ya mfano na wagonjwa kwa zamu, wodi na itifaki."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua tarehe za mafunzo, kisha pakua PDF kwa mifumo ya hospitali."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ng": {
+      "en": {
+        "name": "Nurse",
+        "title": "Nurse CV Template — Nigeria",
+        "description": "A nursing CV with registration number, licences and clinical certifications up front, followed by ward experience. Free PDF download for Nigeria applications.",
+        "intro": "A nursing CV that puts registration, licences and clinical certifications up front, followed by ward experience.",
+        "overview": [
+          "The Nurse template places Certifications & Licences immediately after the summary, so a recruiter sees your registration status and life-support training before any work history. For clinical roles that ordering is decisive: hospitals shortlist on current registration and mandatory training first, then on ward experience and patient ratios.",
+          "Experience entries are built for clinical evidence — patients per shift, departments rotated, protocols followed. The layout stays single-column with one font family and real text, which means it uploads cleanly to hospital career portals and prints legibly for the interview panel. The registration number field in the header suits nursing-council numbers in any of the supported countries.",
+          "Keep the clinical record verifiable: registration numbers, training dates and ward names should match your certificates and employment letters exactly. Panels in both public and private hospitals check these details before the interview, and a CV that agrees with your documents saves everyone time and builds trust from the first page."
+        ],
+        "countryNote": [
+          "Nigerian applications commonly include NYSC discharge or exemption details — state your service year and status where relevant. Private-sector employers in Lagos and Abuja generally prefer CVs without photo, date of birth or marital status; A4 and DD/MM/YYYY are standard.",
+          "Recruiters skim for role titles, employers and measurable results, and many portals parse the PDF into fields. Keep one column, standard headings and a professional file name. Referees are usually “available on request” unless the advert asks for them upfront."
+        ],
+        "suits": [
+          "Registered nurses applying to hospitals and health centres",
+          "Nursing interns and students building their first professional CV",
+          "Clinical officers and caregivers documenting licences and training"
+        ],
+        "tips": [
+          "State your nursing-council registration number and its status in the header field.",
+          "List mandatory training with dates: BLS, infection prevention, first aid.",
+          "Quantify care: patients per shift, bed capacity, departments rotated.",
+          "Mention shift flexibility and specific wards — recruiters match rosters to experience.",
+          "Quote your NYSC status clearly — many graduate schemes filter on it before reading anything else."
+        ],
+        "mistakes": [
+          "Leaving registration status ambiguous when the advert requires current registration.",
+          "Listing soft skills (“caring”) without clinical competencies to back them.",
+          "Forgetting expiry dates on licences that must be current."
+        ],
+        "atsNotes": "ATS-friendly single-column text; certification names print exactly as typed, so use the standard abbreviations (BLS, ACLS).",
+        "roles": [
+          "Nurse",
+          "Clinical officer",
+          "Caregiver",
+          "Health assistant"
+        ],
+        "howTo": {
+          "name": "How to use the Nurse template",
+          "description": "Build a nursing CV with registration and certifications first, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the nursing sample."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your nursing-council number and current status in the header field."
+            },
+            {
+              "name": "Show clinical evidence",
+              "text": "Replace sample bullets with patients per shift, wards and protocols."
+            },
+            {
+              "name": "Download",
+              "text": "Check training dates, then download the PDF for hospital portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    },
+    "rw": {
+      "en": {
+        "name": "Nurse",
+        "title": "Nurse CV Template — Rwanda",
+        "description": "A nursing CV with registration number, licences and clinical certifications up front, followed by ward experience. Free PDF download for Rwanda applications.",
+        "intro": "A nursing CV that puts registration, licences and clinical certifications up front, followed by ward experience.",
+        "overview": [
+          "The Nurse template places Certifications & Licences immediately after the summary, so a recruiter sees your registration status and life-support training before any work history. For clinical roles that ordering is decisive: hospitals shortlist on current registration and mandatory training first, then on ward experience and patient ratios.",
+          "Experience entries are built for clinical evidence — patients per shift, departments rotated, protocols followed. The layout stays single-column with one font family and real text, which means it uploads cleanly to hospital career portals and prints legibly for the interview panel. The registration number field in the header suits nursing-council numbers in any of the supported countries.",
+          "Keep the clinical record verifiable: registration numbers, training dates and ward names should match your certificates and employment letters exactly. Panels in both public and private hospitals check these details before the interview, and a CV that agrees with your documents saves everyone time and builds trust from the first page."
+        ],
+        "countryNote": [
+          "Rwandan public applications go through MIFOTRA and service commissions, and French is often the working language of the file — but many Kigali employers accept English. Match the CV language to the advert, keep A4 and DD/MM/YYYY, and include reachable referees. A photo is frequently requested.",
+          "The NGO and private sectors in Kigali skim quickly: lead with the most relevant role, quantify results and keep to two pages. Check the portal’s stated upload limit before attaching diplomas and certificates to the same PDF."
+        ],
+        "suits": [
+          "Registered nurses applying to hospitals and health centres",
+          "Nursing interns and students building their first professional CV",
+          "Clinical officers and caregivers documenting licences and training"
+        ],
+        "tips": [
+          "State your nursing-council registration number and its status in the header field.",
+          "List mandatory training with dates: BLS, infection prevention, first aid.",
+          "Quantify care: patients per shift, bed capacity, departments rotated.",
+          "Mention shift flexibility and specific wards — recruiters match rosters to experience.",
+          "For MIFOTRA files, repeat the exact job title and recruitment reference from the advert."
+        ],
+        "mistakes": [
+          "Leaving registration status ambiguous when the advert requires current registration.",
+          "Listing soft skills (“caring”) without clinical competencies to back them.",
+          "Forgetting expiry dates on licences that must be current."
+        ],
+        "atsNotes": "ATS-friendly single-column text; certification names print exactly as typed, so use the standard abbreviations (BLS, ACLS).",
+        "roles": [
+          "Nurse",
+          "Clinical officer",
+          "Caregiver",
+          "Health assistant"
+        ],
+        "howTo": {
+          "name": "How to use the Nurse template",
+          "description": "Build a nursing CV with registration and certifications first, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the nursing sample."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your nursing-council number and current status in the header field."
+            },
+            {
+              "name": "Show clinical evidence",
+              "text": "Replace sample bullets with patients per shift, wards and protocols."
+            },
+            {
+              "name": "Download",
+              "text": "Check training dates, then download the PDF for hospital portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "fr": {
+        "name": "Infirmier",
+        "title": "Modèle de CV Infirmier — Rwanda",
+        "description": "Un CV infirmier avec numéro d’enregistrement, licences et certifications cliniques en tête, suivis de l’expérience en service. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+        "intro": "Un CV infirmier qui place l’enregistrement, les licences et les certifications cliniques en tête, avant l’expérience en service.",
+        "overview": [
+          "Le modèle Infirmier place Certifications et permis juste après le profil : le recruteur voit votre statut d’enregistrement et vos formations de réanimation avant tout historique. Pour les postes cliniques, cet ordre est décisif : les hôpitaux présélectionnent d’abord sur l’enregistrement valide et les formations obligatoires, ensuite sur l’expérience en service et les ratios de patients.",
+          "Les entrées d’expérience sont construites pour la preuve clinique — patients par garde, services de rotation, protocoles suivis. La mise en page reste en une colonne, une police, texte réel : elle se dépose proprement sur les portails hospitaliers et s’imprime lisiblement pour le jury d’entretien. Le champ d’enregistrement de l’en-tête convient aux numéros d’ordres infirmiers de tous les pays pris en charge.",
+          "Gardez un dossier clinique vérifiable : numéros d’enregistrement, dates de formation et noms de services doivent correspondre exactement à vos certificats et attestations d’emploi. Les jurys des hôpitaux publics et privés vérifient ces détails avant l’entretien, et un CV cohérent avec vos documents fait gagner du temps et inspire confiance dès la première page."
+        ],
+        "countryNote": [
+          "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+          "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+        ],
+        "suits": [
+          "Les infirmiers diplômés postulant dans des hôpitaux et centres de santé",
+          "Les stagiaires et étudiants en soins infirmiers construisant leur premier CV",
+          "Les agents cliniques et aidants documentant licences et formations"
+        ],
+        "tips": [
+          "Indiquez votre numéro d’ordre infirmier et son statut dans le champ d’en-tête.",
+          "Listez les formations obligatoires avec dates : BLS, prévention des infections, premiers secours.",
+          "Chiffrez les soins : patients par garde, capacité en lits, services de rotation.",
+          "Mentionnez la flexibilité des gardes et les services précis — les recruteurs ajustent les plannings à l’expérience.",
+          "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+        ],
+        "mistakes": [
+          "Laisser le statut d’enregistrement ambigu quand l’annonce exige un enregistrement valide.",
+          "Lister des qualités humaines (« bienveillant ») sans compétences cliniques pour les appuyer.",
+          "Oublier les dates d’expiration des licences qui doivent être valides."
+        ],
+        "atsNotes": "Texte compatible ATS en une colonne ; les noms de certifications s’impriment tels quels : utilisez les abréviations standards (BLS, ACLS).",
+        "roles": [
+          "Infirmier",
+          "Agent clinique",
+          "Aidant",
+          "Assistant de santé"
+        ],
+        "howTo": {
+          "name": "Comment utiliser le modèle Infirmier",
+          "description": "Créez un CV infirmier avec enregistrement et certifications en tête, puis téléchargez-le.",
+          "steps": [
+            {
+              "name": "Ouvrez le créateur",
+              "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple infirmier."
+            },
+            {
+              "name": "Ajoutez l’enregistrement",
+              "text": "Saisissez votre numéro d’ordre et son statut actuel dans le champ d’en-tête."
+            },
+            {
+              "name": "Montrez la preuve clinique",
+              "text": "Remplacez les lignes d’exemple par patients par garde, services et protocoles."
+            },
+            {
+              "name": "Téléchargez",
+              "text": "Vérifiez les dates de formation, puis téléchargez le PDF pour les portails hospitaliers."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Utiliser ce modèle",
+          "overview": "Présentation",
+          "suits": "À qui convient ce modèle",
+          "tips": "Conseils pour un CV solide",
+          "mistakes": "Erreurs courantes à éviter",
+          "atsNotes": "Notes ATS",
+          "related": "Modèles associés",
+          "sample": "Aperçu d’exemple",
+          "roles": "Postes adaptés"
+        }
+      }
+    },
+    "tz": {
+      "en": {
+        "name": "Nurse",
+        "title": "Nurse CV Template — Tanzania",
+        "description": "A nursing CV with registration number, licences and clinical certifications up front, followed by ward experience. Free PDF download for Tanzania applications.",
+        "intro": "A nursing CV that puts registration, licences and clinical certifications up front, followed by ward experience.",
+        "overview": [
+          "The Nurse template places Certifications & Licences immediately after the summary, so a recruiter sees your registration status and life-support training before any work history. For clinical roles that ordering is decisive: hospitals shortlist on current registration and mandatory training first, then on ward experience and patient ratios.",
+          "Experience entries are built for clinical evidence — patients per shift, departments rotated, protocols followed. The layout stays single-column with one font family and real text, which means it uploads cleanly to hospital career portals and prints legibly for the interview panel. The registration number field in the header suits nursing-council numbers in any of the supported countries.",
+          "Keep the clinical record verifiable: registration numbers, training dates and ward names should match your certificates and employment letters exactly. Panels in both public and private hospitals check these details before the interview, and a CV that agrees with your documents saves everyone time and builds trust from the first page."
+        ],
+        "countryNote": [
+          "In Tanzania, public-sector applications through Ajira and the Teachers Service Commission commonly expect a photo, date of birth, marital status and referees on the CV itself. Keep dates in DD/MM/YYYY and match the spelling of names to your certificates, because panels verify documents against the CV line by line.",
+          "Private-sector employers in Dar es Salaam and the regions increasingly use online portals, so keep an ATS-friendly version of the same CV for those uploads. Check the upload limit stated on the portal before you attach certificates, and name the file clearly: your-name-cv.pdf."
+        ],
+        "suits": [
+          "Registered nurses applying to hospitals and health centres",
+          "Nursing interns and students building their first professional CV",
+          "Clinical officers and caregivers documenting licences and training"
+        ],
+        "tips": [
+          "State your nursing-council registration number and its status in the header field.",
+          "List mandatory training with dates: BLS, infection prevention, first aid.",
+          "Quantify care: patients per shift, bed capacity, departments rotated.",
+          "Mention shift flexibility and specific wards — recruiters match rosters to experience.",
+          "For Ajira/TSC applications, carry the same information on the form and the CV — mismatches are a common rejection reason."
+        ],
+        "mistakes": [
+          "Leaving registration status ambiguous when the advert requires current registration.",
+          "Listing soft skills (“caring”) without clinical competencies to back them.",
+          "Forgetting expiry dates on licences that must be current."
+        ],
+        "atsNotes": "ATS-friendly single-column text; certification names print exactly as typed, so use the standard abbreviations (BLS, ACLS).",
+        "roles": [
+          "Nurse",
+          "Clinical officer",
+          "Caregiver",
+          "Health assistant"
+        ],
+        "howTo": {
+          "name": "How to use the Nurse template",
+          "description": "Build a nursing CV with registration and certifications first, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the nursing sample."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your nursing-council number and current status in the header field."
+            },
+            {
+              "name": "Show clinical evidence",
+              "text": "Replace sample bullets with patients per shift, wards and protocols."
+            },
+            {
+              "name": "Download",
+              "text": "Check training dates, then download the PDF for hospital portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Muuguzi",
+        "title": "Kiolezo cha CV — Muuguzi (Tanzania)",
+        "description": "CV ya uuguzi yenye namba ya usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi. Pakua PDF bure kwa maombi ya Tanzania.",
+        "intro": "CV ya uuguzi inayoweka usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi.",
+        "overview": [
+          "Kiolezo cha Muuguzi huweka Vyeti na Leseni mara tu baada ya muhtasari, ili mwajiri aone hali yako ya usajili na mafunzo ya msaada wa uhai kabla ya historia yoyote ya kazi. Kwa nafasi za kliniki mpangilio huo ni wa kuamua: hospitali huorodhesha kwa usajili wa sasa na mafunzo ya lazima kwanza, kisha uzoefu wa wodi na uwiano wa wagonjwa.",
+          "Vipengele vya uzoefu vimejengwa kwa ushahidi wa kliniki — wagonjwa kwa zamu, idara zilizozungukwa, itifaki zilizofuatwa. Muundo unabaki safu wima moja na familia moja ya fonti na maandishi halisi, ikimaanisha hupakiwa vizuri kwenye mifumo ya ajira ya hospitali na kuchapishwa kwa usomekaji kwa jopo la mahojiano. Sehemu ya namba ya usajili kwenye kichwa inafaa namba za mabaraza ya uuguzi katika nchi zote zinazoungwa mkono.",
+          "Weka rekodi ya kliniki iweze kuthibitishwa: namba za usajili, tarehe za mafunzo na majina ya wodi yanapaswa kulingana kabisa na vyeti na barua za ajira. Kamati za hospitali za umma na binafsi huangalia maelezo haya kabla ya mahojiano, na CV inayokubaliana na nyaraka zako huokoa muda wa kila mtu na kujenga imani kuanzia ukurasa wa kwanza."
+        ],
+        "countryNote": [
+          "Tanzania, maombi ya sekta ya umma kupitia Ajira na TSC mara nyingi yanatarajia picha, tarehe ya kuzaliwa, hali ya ndoa na wadhamini kwenye CV yenyewe. Tumia tarehe katika muundo wa DD/MM/YYYY na uhakikishe majina yanafanana na vyeti vyako, kwa sababu kamati hulinganisha nyaraka na CV mstari kwa mstari.",
+          "Waajiri wa sekta binafsi Dar es Salaam na mikoani wanazidi kutumia mifumo ya mtandaoni, hivyo weka toleo la CV linalofaa ATS kwa maombi hayo. Angalia ukomo wa upakiaji ulioainishwa kwenye mfumo kabla ya kuambatanisha vyeti, na upe faili jina wazi: jina-lako-cv.pdf."
+        ],
+        "suits": [
+          "Wauguzi waliosajiliwa wanaoomba hospitali na vituo vya afya",
+          "Wauguzi wanafunzi wanaojenga CV yao ya kwanza ya kitaaluma",
+          "Maafisa kliniki na walezi wanaorekodi leseni na mafunzo"
+        ],
+        "tips": [
+          "Taja namba yako ya usajili wa baraza la uuguzi na hali yake kwenye sehemu ya kichwa.",
+          "Orodhesha mafunzo ya lazima na tarehe: BLS, kuzuia maambukizi, huduma ya kwanza.",
+          "Weka namba za huduma: wagonjwa kwa zamu, uwezo wa vitanda, idara zilizozungukwa.",
+          "Taja unyumbufu wa zamu na wodi mahususi — waajiri hulinganisha ratiba na uzoefu.",
+          "Kwa maombi ya Ajira/TSC, hakikisha taarifa kwenye fomu na CV zinafanana — kutofanana ni sababu ya kawaida ya kukataliwa."
+        ],
+        "mistakes": [
+          "Kuiacha hali ya usajili kuwa na utata wakati tangazo linahitaji usajili wa sasa.",
+          "Kuorodhesha ujuzi wa tabia (“mwenye huruma”) bila umahiri wa kliniki kuusaidia.",
+          "Kusahau tarehe za mwisho za leseni zinazopaswa kuwa halali."
+        ],
+        "atsNotes": "Maandishi yanayofaa ATS ya safu wima moja; majina ya vyeti huchapishwa kama yalivyoandikwa, hivyo tumia vifupisho vya kawaida (BLS, ACLS).",
+        "roles": [
+          "Muuguzi",
+          "Afisa kliniki",
+          "Mlezi",
+          "Msaidizi wa afya"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Muuguzi",
+          "description": "Tengeneza CV ya uuguzi yenye usajili na vyeti kwanza, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa uuguzi."
+            },
+            {
+              "name": "Ongeza usajili",
+              "text": "Weka namba yako ya baraza la uuguzi na hali ya sasa kwenye sehemu ya kichwa."
+            },
+            {
+              "name": "Onyesha ushahidi wa kliniki",
+              "text": "Badilisha mistari ya mfano na wagonjwa kwa zamu, wodi na itifaki."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua tarehe za mafunzo, kisha pakua PDF kwa mifumo ya hospitali."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "ug": {
+      "en": {
+        "name": "Nurse",
+        "title": "Nurse CV Template — Uganda",
+        "description": "A nursing CV with registration number, licences and clinical certifications up front, followed by ward experience. Free PDF download for Uganda applications.",
+        "intro": "A nursing CV that puts registration, licences and clinical certifications up front, followed by ward experience.",
+        "overview": [
+          "The Nurse template places Certifications & Licences immediately after the summary, so a recruiter sees your registration status and life-support training before any work history. For clinical roles that ordering is decisive: hospitals shortlist on current registration and mandatory training first, then on ward experience and patient ratios.",
+          "Experience entries are built for clinical evidence — patients per shift, departments rotated, protocols followed. The layout stays single-column with one font family and real text, which means it uploads cleanly to hospital career portals and prints legibly for the interview panel. The registration number field in the header suits nursing-council numbers in any of the supported countries.",
+          "Keep the clinical record verifiable: registration numbers, training dates and ward names should match your certificates and employment letters exactly. Panels in both public and private hospitals check these details before the interview, and a CV that agrees with your documents saves everyone time and builds trust from the first page."
+        ],
+        "countryNote": [
+          "Ugandan public-service applications go through the Public Service Commission and district service boards; referees with reachable phone numbers carry real weight. A4 and DD/MM/YYYY are standard, and a photo is optional unless the advert asks for one.",
+          "Kampala’s NGO and private sectors both skim quickly, so lead with the most relevant role and keep the CV to two pages. Attachments and internships count as experience for graduate schemes — list them with dates and tasks, not as a footnote."
+        ],
+        "suits": [
+          "Registered nurses applying to hospitals and health centres",
+          "Nursing interns and students building their first professional CV",
+          "Clinical officers and caregivers documenting licences and training"
+        ],
+        "tips": [
+          "State your nursing-council registration number and its status in the header field.",
+          "List mandatory training with dates: BLS, infection prevention, first aid.",
+          "Quantify care: patients per shift, bed capacity, departments rotated.",
+          "Mention shift flexibility and specific wards — recruiters match rosters to experience.",
+          "For PSC forms, mirror the exact job title and reference number from the advert on your CV header."
+        ],
+        "mistakes": [
+          "Leaving registration status ambiguous when the advert requires current registration.",
+          "Listing soft skills (“caring”) without clinical competencies to back them.",
+          "Forgetting expiry dates on licences that must be current."
+        ],
+        "atsNotes": "ATS-friendly single-column text; certification names print exactly as typed, so use the standard abbreviations (BLS, ACLS).",
+        "roles": [
+          "Nurse",
+          "Clinical officer",
+          "Caregiver",
+          "Health assistant"
+        ],
+        "howTo": {
+          "name": "How to use the Nurse template",
+          "description": "Build a nursing CV with registration and certifications first, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the nursing sample."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your nursing-council number and current status in the header field."
+            },
+            {
+              "name": "Show clinical evidence",
+              "text": "Replace sample bullets with patients per shift, wards and protocols."
+            },
+            {
+              "name": "Download",
+              "text": "Check training dates, then download the PDF for hospital portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      },
+      "sw": {
+        "name": "Muuguzi",
+        "title": "Kiolezo cha CV — Muuguzi (Uganda)",
+        "description": "CV ya uuguzi yenye namba ya usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi. Pakua PDF bure kwa maombi ya Uganda.",
+        "intro": "CV ya uuguzi inayoweka usajili, leseni na vyeti vya kliniki mbele, ikifuatiwa na uzoefu wa wodi.",
+        "overview": [
+          "Kiolezo cha Muuguzi huweka Vyeti na Leseni mara tu baada ya muhtasari, ili mwajiri aone hali yako ya usajili na mafunzo ya msaada wa uhai kabla ya historia yoyote ya kazi. Kwa nafasi za kliniki mpangilio huo ni wa kuamua: hospitali huorodhesha kwa usajili wa sasa na mafunzo ya lazima kwanza, kisha uzoefu wa wodi na uwiano wa wagonjwa.",
+          "Vipengele vya uzoefu vimejengwa kwa ushahidi wa kliniki — wagonjwa kwa zamu, idara zilizozungukwa, itifaki zilizofuatwa. Muundo unabaki safu wima moja na familia moja ya fonti na maandishi halisi, ikimaanisha hupakiwa vizuri kwenye mifumo ya ajira ya hospitali na kuchapishwa kwa usomekaji kwa jopo la mahojiano. Sehemu ya namba ya usajili kwenye kichwa inafaa namba za mabaraza ya uuguzi katika nchi zote zinazoungwa mkono.",
+          "Weka rekodi ya kliniki iweze kuthibitishwa: namba za usajili, tarehe za mafunzo na majina ya wodi yanapaswa kulingana kabisa na vyeti na barua za ajira. Kamati za hospitali za umma na binafsi huangalia maelezo haya kabla ya mahojiano, na CV inayokubaliana na nyaraka zako huokoa muda wa kila mtu na kujenga imani kuanzia ukurasa wa kwanza."
+        ],
+        "countryNote": [
+          "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+          "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+        ],
+        "suits": [
+          "Wauguzi waliosajiliwa wanaoomba hospitali na vituo vya afya",
+          "Wauguzi wanafunzi wanaojenga CV yao ya kwanza ya kitaaluma",
+          "Maafisa kliniki na walezi wanaorekodi leseni na mafunzo"
+        ],
+        "tips": [
+          "Taja namba yako ya usajili wa baraza la uuguzi na hali yake kwenye sehemu ya kichwa.",
+          "Orodhesha mafunzo ya lazima na tarehe: BLS, kuzuia maambukizi, huduma ya kwanza.",
+          "Weka namba za huduma: wagonjwa kwa zamu, uwezo wa vitanda, idara zilizozungukwa.",
+          "Taja unyumbufu wa zamu na wodi mahususi — waajiri hulinganisha ratiba na uzoefu.",
+          "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+        ],
+        "mistakes": [
+          "Kuiacha hali ya usajili kuwa na utata wakati tangazo linahitaji usajili wa sasa.",
+          "Kuorodhesha ujuzi wa tabia (“mwenye huruma”) bila umahiri wa kliniki kuusaidia.",
+          "Kusahau tarehe za mwisho za leseni zinazopaswa kuwa halali."
+        ],
+        "atsNotes": "Maandishi yanayofaa ATS ya safu wima moja; majina ya vyeti huchapishwa kama yalivyoandikwa, hivyo tumia vifupisho vya kawaida (BLS, ACLS).",
+        "roles": [
+          "Muuguzi",
+          "Afisa kliniki",
+          "Mlezi",
+          "Msaidizi wa afya"
+        ],
+        "howTo": {
+          "name": "Jinsi ya kutumia kiolezo cha Muuguzi",
+          "description": "Tengeneza CV ya uuguzi yenye usajili na vyeti kwanza, kisha uipakue.",
+          "steps": [
+            {
+              "name": "Fungua mtengenezaji",
+              "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa uuguzi."
+            },
+            {
+              "name": "Ongeza usajili",
+              "text": "Weka namba yako ya baraza la uuguzi na hali ya sasa kwenye sehemu ya kichwa."
+            },
+            {
+              "name": "Onyesha ushahidi wa kliniki",
+              "text": "Badilisha mistari ya mfano na wagonjwa kwa zamu, wodi na itifaki."
+            },
+            {
+              "name": "Pakua",
+              "text": "Kagua tarehe za mafunzo, kisha pakua PDF kwa mifumo ya hospitali."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Tumia kiolezo hiki",
+          "overview": "Muhtasari",
+          "suits": "Kiolezo hiki kinafaa nani",
+          "tips": "Vidokezo vya CV bora",
+          "mistakes": "Makosa ya kawaida ya kuepuka",
+          "atsNotes": "Maelezo ya ATS",
+          "related": "Violezo vinavyohusiana",
+          "sample": "Onyesho la mfano",
+          "roles": "Nafasi zinazofaa"
+        }
+      }
+    },
+    "za": {
+      "en": {
+        "name": "Nurse",
+        "title": "Nurse CV Template — South Africa",
+        "description": "A nursing CV with registration number, licences and clinical certifications up front, followed by ward experience. Free PDF download for South Africa applications.",
+        "intro": "A nursing CV that puts registration, licences and clinical certifications up front, followed by ward experience.",
+        "overview": [
+          "The Nurse template places Certifications & Licences immediately after the summary, so a recruiter sees your registration status and life-support training before any work history. For clinical roles that ordering is decisive: hospitals shortlist on current registration and mandatory training first, then on ward experience and patient ratios.",
+          "Experience entries are built for clinical evidence — patients per shift, departments rotated, protocols followed. The layout stays single-column with one font family and real text, which means it uploads cleanly to hospital career portals and prints legibly for the interview panel. The registration number field in the header suits nursing-council numbers in any of the supported countries.",
+          "Keep the clinical record verifiable: registration numbers, training dates and ward names should match your certificates and employment letters exactly. Panels in both public and private hospitals check these details before the interview, and a CV that agrees with your documents saves everyone time and builds trust from the first page."
+        ],
+        "countryNote": [
+          "South African practice, shaped by the Employment Equity Act, discourages photos, date of birth, marital status and ID numbers on CVs — leave them out unless explicitly required. A4 is standard; dates may be DD/MM/YYYY or YYYY-MM-DD, but stay consistent. Referees are often listed as “available on request”.",
+          "Recruiters and ATS portals both expect clean, single-column documents with standard headings. Keep to two pages, quantify achievements, and use the paper size the advert implies. For roles targeting North America, switch the builder to US Letter."
+        ],
+        "suits": [
+          "Registered nurses applying to hospitals and health centres",
+          "Nursing interns and students building their first professional CV",
+          "Clinical officers and caregivers documenting licences and training"
+        ],
+        "tips": [
+          "State your nursing-council registration number and its status in the header field.",
+          "List mandatory training with dates: BLS, infection prevention, first aid.",
+          "Quantify care: patients per shift, bed capacity, departments rotated.",
+          "Mention shift flexibility and specific wards — recruiters match rosters to experience.",
+          "Omit personal details that could enable discrimination — use the space for skills and results instead."
+        ],
+        "mistakes": [
+          "Leaving registration status ambiguous when the advert requires current registration.",
+          "Listing soft skills (“caring”) without clinical competencies to back them.",
+          "Forgetting expiry dates on licences that must be current."
+        ],
+        "atsNotes": "ATS-friendly single-column text; certification names print exactly as typed, so use the standard abbreviations (BLS, ACLS).",
+        "roles": [
+          "Nurse",
+          "Clinical officer",
+          "Caregiver",
+          "Health assistant"
+        ],
+        "howTo": {
+          "name": "How to use the Nurse template",
+          "description": "Build a nursing CV with registration and certifications first, then download it.",
+          "steps": [
+            {
+              "name": "Open the builder",
+              "text": "Click “Use this template” to load the nursing sample."
+            },
+            {
+              "name": "Add registration",
+              "text": "Enter your nursing-council number and current status in the header field."
+            },
+            {
+              "name": "Show clinical evidence",
+              "text": "Replace sample bullets with patients per shift, wards and protocols."
+            },
+            {
+              "name": "Download",
+              "text": "Check training dates, then download the PDF for hospital portals."
+            }
+          ]
+        },
+        "ui": {
+          "useTemplate": "Use this template",
+          "overview": "Overview",
+          "suits": "Who this template suits",
+          "tips": "Tips for a strong CV",
+          "mistakes": "Common mistakes to avoid",
+          "atsNotes": "ATS notes",
+          "related": "Related templates",
+          "sample": "Sample preview",
+          "roles": "Suitable roles"
+        }
+      }
+    }
+  }
+}

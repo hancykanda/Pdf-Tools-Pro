@@ -1,0 +1,71 @@
+{
+  "name": "Mhitimu",
+  "title": "Kiolezo cha CV — Mhitimu (Uganda)",
+  "description": "CV inayoanza na elimu kwa wahitimu na wanafunzi wa kazi — mafunzo, attachments na kujitolea huhesabiwa kama uzoefu halisi. Pakua PDF bure kwa maombi ya Uganda.",
+  "intro": "CV inayoanza na elimu kwa wahitimu na wanafunzi wa kazi — mafunzo, attachments na kujitolea huhesabiwa kama uzoefu halisi.",
+  "overview": [
+    "Kiolezo cha Mhitimu huanza na Elimu, kisha huchukua mafunzo ya kazi (internships), attachments za viwandani na kujitolea kama vipengele kamili vya uzoefu vyenye mistari na tarehe. Kwa kazi ya kwanza, mpangilio huo ni wa kweli na wa kimkakati: shahada yako ndiyo mali yako kuu, na mafunzo yaliyopangwa yanaonyesha unaweza tayari kufanya kazi katika timu, kukidhi tarehe za mwisho na kushughulikia majukumu halisi.",
+    "Muhtasari umeandikwa kama ofa, si ombi la msamaha — unasema ulisoma nini, unaweza kufanya nini na unatafuta nini. Ujuzi unabaki wa kushikika (programu, utafiti, ripoti) badala ya vivumishi vya tabia. Muundo ni maandishi salama kwa ATS ya safu wima moja kwenye A4 au Letter, hivyo unafaa kwa mifumo ya wahitimu, fomu za ajira za benki na maombi ya barua pepe."
+  ],
+  "countryNote": [
+    "Maombi ya utumishi wa umma Uganda hupitia Tume ya Utumishi wa Umma na bodi za huduma za wilaya; wadhamini wenye namba za simu zinazopatikana wana uzito wa kweli. A4 na DD/MM/YYYY ni kawaida, na picha ni hiari isipokuwa tangazo liitake.",
+    "Sekta za NGO na binafsi za Kampala husoma haraka, hivyo anza na nafasi inayohusika zaidi na weka CV kuwa kurasa mbili. Mafunzo ya kazi (attachments) na internships huhesabiwa kama uzoefu kwa mipango ya wahitimu — orodhesha na tarehe na majukumu, si kama maelezo ya chini."
+  ],
+  "suits": [
+    "Wahitimu wapya wanaoomba nafasi za mafunzo na za ngazi ya kuingia",
+    "Wanafunzi wanaotafuta mafunzo ya kazi na attachments za viwandani",
+    "Wabadilishaji wa kazi wenye sifa za hivi karibuni na uzoefu rasmi mdogo"
+  ],
+  "tips": [
+    "Jumuisha mwaka wa kuhitimu na daraja pale panaposaidia; acha kama panadhoofisha ombi.",
+    "Weka mafunzo ya kazi mistari halisi yenye majukumu na matokeo, si “nilisaidia timu” tu.",
+    "Ongeza miradi, kujitolea na nafasi za uongozi — vinahesabika historia ya kazi ikiwa fupi.",
+    "Rekebisha muhtasari kwa kila tangazo; orodha fupi za wahitimu huchuja kwa nia iliyoonyeshwa na maneno muhimu.",
+    "Kwa fomu za PSC, tumia cheo kamili cha kazi na namba ya rejea kutoka kwenye tangazo kwenye kichwa cha CV yako."
+  ],
+  "mistakes": [
+    "Kuandika “sina uzoefu” badala ya kuwasilisha attachments na kujitolea kama uzoefu.",
+    "CV ya kurasa nne kwa kazi ya kwanza — ukurasa mmoja ndiyo sahihi kawaida.",
+    "Kuorodhesha kila moduli ya kozi badala ya ujuzi ambao tangazo linaomba."
+  ],
+  "atsNotes": "Muundo unaofaa ATS wa safu wima moja; mpangilio wa elimu-kwanza bado huchanganuliwa kwa usahihi kwa sababu vichwa ni vya kawaida.",
+  "roles": [
+    "Mhitimu mwanafunzi",
+    "Mwanafunzi wa kazi",
+    "Ngazi ya kuingia",
+    "Mwanafunzi wa attachment"
+  ],
+  "howTo": {
+    "name": "Jinsi ya kutumia kiolezo cha Mhitimu",
+    "description": "Tengeneza CV ya mhitimu inayoanza na elimu kwa hatua nne na uipakue kama PDF.",
+    "steps": [
+      {
+        "name": "Fungua mtengenezaji",
+        "text": "Bofya “Tumia kiolezo hiki” kupakia mfano wa mhitimu."
+      },
+      {
+        "name": "Anza na elimu",
+        "text": "Weka shahada, taasisi, tarehe na daraja pale panaposaidia."
+      },
+      {
+        "name": "Hesabu mafunzo",
+        "text": "Ongeza attachments na kujitolea kama vipengele vya uzoefu vyenye majukumu na matokeo."
+      },
+      {
+        "name": "Pakua",
+        "text": "Weka ukurasa mmoja, rekebisha muhtasari, kisha pakua PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Tumia kiolezo hiki",
+    "overview": "Muhtasari",
+    "suits": "Kiolezo hiki kinafaa nani",
+    "tips": "Vidokezo vya CV bora",
+    "mistakes": "Makosa ya kawaida ya kuepuka",
+    "atsNotes": "Maelezo ya ATS",
+    "related": "Violezo vinavyohusiana",
+    "sample": "Onyesho la mfano",
+    "roles": "Nafasi zinazofaa"
+  }
+}

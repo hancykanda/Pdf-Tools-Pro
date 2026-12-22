@@ -1,0 +1,73 @@
+{
+  "name": "Comptable",
+  "title": "Modèle de CV Comptable — Rwanda",
+  "description": "Un CV de comptable axé sur l’expérience, avec un bloc certifications pour l’avancement CPA/ACCA et des résultats chiffrés. Téléchargement PDF gratuit pour les candidatures : Rwanda.",
+  "intro": "Un CV de comptable axé sur l’expérience, avec un bloc certifications dédié à l’avancement CPA/ACCA et des résultats chiffrés.",
+  "overview": [
+    "Le modèle Comptable ouvre sur un profil serré, puis enchaîne directement avec l’expérience, la formation, les certifications et les compétences. Les recruteurs finance embauchent sur la précision démontrée : rapprochements terminés, audits soutenus, déclarations déposées à temps. La mise en page laisse à chaque poste deux ou trois résultats chiffrés tout en gardant le CV sur une ou deux pages A4.",
+    "La section certifications se place entre formation et compétences pour que le statut partiellement qualifié (sections CPA, épreuves ACCA) soit visible sans dominer la page. Les compétences s’impriment en liste compacte de texte réel — logiciels, types de taxes, normes de reporting — ce qui garde la correspondance des mots-clés honnête pour les ATS comme pour les lecteurs.",
+    "Une note d’honnêteté : les présélections comptables vérifient les qualifications et le statut d’examen, le modèle sépare donc les affirmations des preuves. Listez les rapprochements réellement terminés, les déclarations réellement déposées et les systèmes que vous pouvez démontrer en test. Cette rigueur se lit comme du professionnalisme et vous protège en entretien."
+  ],
+  "countryNote": [
+    "Au Rwanda, les candidatures publiques passent par le MIFOTRA et les commissions de service ; le français est souvent la langue de travail des dossiers. Un CV en français, sur A4, avec dates au format JJ/MM/AAAA et références joignables, correspond aux attentes. La photo est fréquemment demandée.",
+    "Le secteur privé et les ONG à Kigali acceptent aussi l’anglais ; adaptez la langue du CV à l’offre, pas à votre préférence. Gardez deux pages maximum, chiffrez vos résultats et vérifiez la limite de taille indiquée sur le portail avant de joindre vos diplômes."
+  ],
+  "suits": [
+    "Les comptables, auditeurs et responsables financiers en cabinet ou en entreprise",
+    "Les candidats CPA/ACCA partiellement qualifiés montrant leur avancement",
+    "Les teneurs de livres évoluant vers des postes comptables complets"
+  ],
+  "tips": [
+    "Nommez les systèmes que vous utilisez vraiment : QuickBooks, Sage, SAP, Excel — orthographiés comme dans l’annonce.",
+    "Chiffrez : valeur des budgets rapprochés, nombre d’agences, taille des échantillons d’audit.",
+    "Montrez l’avancement honnêtement (« CPA partie II terminée ») sans laisser croire à une qualification complète.",
+    "Gardez les types de taxes explicites (TVA, PAYE, impôt sur les sociétés) — ce sont des mots-clés de présélection.",
+    "Pour les dossiers MIFOTRA, reprenez l’intitulé exact du poste et la référence de l’avis de recrutement."
+  ],
+  "mistakes": [
+    "Écrire « à l’aise avec les chiffres » au lieu de logiciels et normes nommés.",
+    "Enterrer les certifications sous les références, là où la présélection ne descend jamais.",
+    "Arrondir les résultats en flou (« gestion de budgets ») au lieu de chiffres."
+  ],
+  "atsNotes": "Compatible ATS : une colonne, texte réel, titres standards. Gardez les noms de logiciels en texte brut, pas en logos.",
+  "roles": [
+    "Comptable",
+    "Auditeur",
+    "Responsable financier",
+    "Teneur de livres",
+    "Assistant fiscal"
+  ],
+  "howTo": {
+    "name": "Comment utiliser le modèle Comptable",
+    "description": "Créez un CV comptable axé sur l’expérience et les certifications, puis téléchargez-le en PDF.",
+    "steps": [
+      {
+        "name": "Ouvrez le créateur",
+        "text": "Cliquez sur « Utiliser ce modèle » pour charger l’exemple comptable."
+      },
+      {
+        "name": "Chiffrez l’expérience",
+        "text": "Ajoutez budgets rapprochés, déclarations déposées et audits soutenus avec des chiffres."
+      },
+      {
+        "name": "Montrez l’avancement",
+        "text": "Listez honnêtement les sections CPA/ACCA terminées dans le bloc certifications."
+      },
+      {
+        "name": "Téléchargez",
+        "text": "Vérifiez les mots-clés logiciels contre l’annonce, puis téléchargez le PDF."
+      }
+    ]
+  },
+  "ui": {
+    "useTemplate": "Utiliser ce modèle",
+    "overview": "Présentation",
+    "suits": "À qui convient ce modèle",
+    "tips": "Conseils pour un CV solide",
+    "mistakes": "Erreurs courantes à éviter",
+    "atsNotes": "Notes ATS",
+    "related": "Modèles associés",
+    "sample": "Aperçu d’exemple",
+    "roles": "Postes adaptés"
+  }
+}

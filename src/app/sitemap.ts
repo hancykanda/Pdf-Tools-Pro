@@ -1,4 +1,7 @@
 import type { MetadataRoute } from 'next';
+import { promises as fs } from 'node:fs';
+import path from 'node:path';
+import { CV_COUNTRIES, CV_LOCALES, COUNTRY_CONFIG, isCvCountry, isCvLocale, type CvCountry, type CvLocale } from '@/lib/cv/countries';
 import { prisma } from '@/lib/prisma';
 import { blogPosts } from '@/lib/blogPosts';
 import { SITE_URL } from '@/lib/seo';
@@ -24,6 +27,156 @@ const STATIC_LASTMOD = new Date();
 
 function entry(path: string, lastModified: Date, changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'], priority: number): MetadataRoute.Sitemap[number] {
   return { url: `${SITE_URL}${path}`, lastModified, changeFrequency, priority };
+}
+
+function cvEntry(
+  urlPath: string,
+  changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'],
+  priority: number,
+  languages?: Record<string, string>,
+): MetadataRoute.Sitemap[number] {
+  const alternates = languages
+    ? {
+        languages: Object.fromEntries(
+          Object.entries(languages).map(([code, p]) => [code, `${SITE_URL}${p}`]),
+        ),
+      }
+    : undefined;
+  return {
+    url: `${SITE_URL}${urlPath}`,
+    lastModified: STATIC_LASTMOD,
+    changeFrequency,
+    priority,
+    ...(alternates ? { alternates } : {}),
+  };
+}
+
+const CV_CONTENT_ROOT = path.resolve(process.cwd(), 'content', 'cv');
+
+async function readDirNames(dir: string): Promise<string[]> {
+  try {
+    return await fs.readdir(dir);
+  } catch {
+    return [];
+  }
+}
+
+async function buildCvSitemapEntries(): Promise<MetadataRoute.Sitemap> {
+  const entries: MetadataRoute.Sitemap = [];
+
+  // Hub and credits page.
+  entries.push(
+    cvEntry(
+      '/cv',
+      'weekly',
+      0.8,
+      Object.fromEntries(
+        CV_LOCALES.map((locale: CvLocale) => [locale, locale === 'en' ? '/cv' : `/cv?lang=${locale}`]),
+      ),
+    ),
+  );
+  entries.push(cvEntry('/cv/about/credits', 'yearly', 0.3));
+
+  // Country landing guides.
+  for (const country of CV_COUNTRIES) {
+    const guideLocales: CvLocale[] = [];
+    const guideFiles = await readDirNames(path.join(CV_CONTENT_ROOT, 'questions', 'guides', country));
+    for (const file of guideFiles) {
+      if (!file.endsWith('.json')) continue;
+      const code = file.slice(0, -'.json'.length);
+      if (isCvLocale(code)) guideLocales.push(code);
+    }
+    const orderedLocales = guideLocales.length > 0 ? guideLocales : [COUNTRY_CONFIG[country].defaultLocale];
+    const defaultLocale = COUNTRY_CONFIG[country].defaultLocale;
+    const languages = Object.fromEntries(
+      orderedLocales.map((locale: CvLocale) => [
+        locale,
+        locale === defaultLocale ? `/cv/${country}` : `/cv/${country}?lang=${locale}`,
+      ]),
+    );
+    entries.push(cvEntry(`/cv/${country}`, 'monthly', 0.7, languages));
+  }
+
+  // Interview question index and job pages derived from JSON files on disk.
+  const interviewJobs = new Map<string, { country: CvCountry; job: string; locales: Set<CvLocale> }>();
+  const interviewIndexLocales = new Map<CvCountry, Set<CvLocale>>();
+  for (const country of CV_COUNTRIES) {
+    for (const locale of COUNTRY_CONFIG[country].locales) {
+      const dir = path.join(CV_CONTENT_ROOT, 'questions', country, locale);
+      const names = await readDirNames(dir);
+      for (const name of names) {
+        if (!name.endsWith('.json')) continue;
+        const job = name.slice(0, -'.json'.length);
+        if (!/^[a-z0-9][a-z0-9-]*$/.test(job)) continue;
+        const key = `${country}/${job}`;
+        const existing = interviewJobs.get(key) ?? { country, job, locales: new Set<CvLocale>() };
+        existing.locales.add(locale);
+        interviewJobs.set(key, existing);
+        const idx = interviewIndexLocales.get(country) ?? new Set<CvLocale>();
+        idx.add(locale);
+        interviewIndexLocales.set(country, idx);
+      }
+    }
+  }
+  for (const [country, locales] of interviewIndexLocales) {
+    const defaultLocale = COUNTRY_CONFIG[country].defaultLocale;
+    const ordered = CV_LOCALES.filter((locale) => locales.has(locale));
+    const languages = Object.fromEntries(
+      ordered.map((locale) => [
+        locale,
+        locale === defaultLocale
+          ? `/cv/${country}/interview-questions`
+          : `/cv/${country}/interview-questions?lang=${locale}`,
+      ]),
+    );
+    entries.push(cvEntry(`/cv/${country}/interview-questions`, 'monthly', 0.65, languages));
+  }
+  for (const { country, job, locales } of interviewJobs.values()) {
+    const defaultLocale = COUNTRY_CONFIG[country].defaultLocale;
+    const ordered = CV_LOCALES.filter((locale) => locales.has(locale));
+    const languages = Object.fromEntries(
+      ordered.map((locale) => [
+        locale,
+        locale === defaultLocale
+          ? `/cv/${country}/interview-questions/${job}`
+          : `/cv/${country}/interview-questions/${job}?lang=${locale}`,
+      ]),
+    );
+    entries.push(cvEntry(`/cv/${country}/interview-questions/${job}`, 'monthly', 0.6, languages));
+  }
+
+  // Template detail pages: only countries/locales present in each template JSON.
+  const templateFiles = await readDirNames(path.join(CV_CONTENT_ROOT, 'templates'));
+  for (const file of templateFiles) {
+    if (!file.endsWith('.json')) continue;
+    const slug = file.slice(0, -'.json'.length);
+    if (!/^[a-z0-9][a-z0-9-]*$/.test(slug)) continue;
+    try {
+      const raw = await fs.readFile(path.join(CV_CONTENT_ROOT, 'templates', file), 'utf8');
+      const parsed = JSON.parse(raw) as { localized?: Record<string, Record<string, unknown>> };
+      const localized = parsed.localized;
+      if (!localized || typeof localized !== 'object') continue;
+      for (const [countryKey, byLocale] of Object.entries(localized)) {
+        if (!isCvCountry(countryKey) || !byLocale || typeof byLocale !== 'object') continue;
+        const availableLocales = CV_LOCALES.filter((locale) => Boolean(byLocale[locale]));
+        if (availableLocales.length === 0) continue;
+        const defaultLocale = COUNTRY_CONFIG[countryKey].defaultLocale;
+        const languages = Object.fromEntries(
+          availableLocales.map((locale) => [
+            locale,
+            locale === defaultLocale
+              ? `/cv/${countryKey}/templates/${slug}`
+              : `/cv/${countryKey}/templates/${slug}?lang=${locale}`,
+          ]),
+        );
+        entries.push(cvEntry(`/cv/${countryKey}/templates/${slug}`, 'monthly', 0.65, languages));
+      }
+    } catch {
+      // Ignore malformed or unreadable template files so the sitemap still renders.
+    }
+  }
+
+  return entries;
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -78,9 +231,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     take: 500,
   }).catch(() => []);
 
-  const [locationPaths, resultYears] = await Promise.all([
+  const [locationPaths, resultYears, cvEntries] = await Promise.all([
     getLocationPaths().catch(() => []),
     getResultYears().catch(() => []),
+    buildCvSitemapEntries().catch((err) => {
+      console.error('[sitemap] failed to build CV entries', err);
+      return [] as MetadataRoute.Sitemap;
+    }),
   ]);
   const perSchoolResultPages: MetadataRoute.Sitemap = [];
   const regionResultPaths = new Set<string>();
@@ -152,5 +309,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       return rows;
     }),
     ...jobs.map((j) => entry(`/jobs/${j.slug}`, j.postedAt, 'monthly', 0.5)),
+    ...cvEntries,
   ];
 }
