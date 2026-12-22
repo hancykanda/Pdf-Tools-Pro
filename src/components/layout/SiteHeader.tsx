@@ -3,8 +3,14 @@
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-
-import { Menu as MenuIcon, X as XIcon, LayoutDashboard, Search, ChevronDown } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
+import {
+  Menu as MenuIcon, X as XIcon, LayoutDashboard, Search, ChevronDown,
+  GraduationCap, Wrench, BarChart3, Briefcase,
+  School, FileText, NotebookPen, BookOpen, BookMarked, Trophy,
+  LayoutGrid, Layers, Scissors, Minimize2, FileType, Image as ImageIcon, Table,
+  Award, Medal, Landmark, Mail, Send, ClipboardCheck,
+} from 'lucide-react';
 import { authClient } from '@/lib/auth-client';
 import { useBranding } from '@/components/layout/Branding';
 import { Logo } from '@/components/layout/Logo';
@@ -14,59 +20,69 @@ import { LanguageSwitcher, useLang } from '@/components/layout/LanguageSwitcher'
 
 import { Button } from '@/components/ui/button';
 
-type NavLink = { name: string; href: string; key?: string };
-type NavGroup = { id: string; label: string; key: string; items: NavLink[]; more?: NavLink };
+type NavLink = { name: string; href: string; key?: string; icon: LucideIcon };
+type NavGroup = { id: string; label: string; key: string; icon: LucideIcon; items: NavLink[]; more?: NavLink };
 
 const GROUPS: NavGroup[] = [
   {
-    id: 'education', label: 'Education', key: 'nav.education',
+    id: 'education', label: 'Education', key: 'nav.education', icon: GraduationCap,
     items: [
-      { name: 'Schools', href: '/schools', key: 'nav.schools' },
-      { name: 'Past Papers', href: '/past-papers', key: 'nav.papers' },
-      { name: 'Study Notes', href: '/notes', key: 'nav.notes' },
-      { name: 'TIE Books', href: '/books', key: 'nav.books' },
-      { name: 'Book Analysis', href: '/books-analysis', key: 'nav.analysis' },
-      { name: 'Study Guides', href: '/learn' },
+      { name: 'Schools', href: '/schools', key: 'nav.schools', icon: School },
+      { name: 'Past Papers', href: '/past-papers', key: 'nav.papers', icon: FileText },
+      { name: 'Study Notes', href: '/notes', key: 'nav.notes', icon: NotebookPen },
+      { name: 'TIE Books', href: '/books', key: 'nav.books', icon: BookOpen },
+      { name: 'Book Analysis', href: '/books-analysis', key: 'nav.analysis', icon: BookMarked },
+      { name: 'Study Guides', href: '/learn', icon: GraduationCap },
     ],
-    more: { name: 'School Rankings →', href: '/schools/rankings' },
+    more: { name: 'School Rankings', href: '/schools/rankings', icon: Trophy },
   },
   {
-    id: 'tools', label: 'PDF Tools', key: 'nav.tools',
+    id: 'tools', label: 'PDF Tools', key: 'nav.tools', icon: Wrench,
     items: [
-      { name: 'All PDF Tools', href: '/tools' },
-      { name: 'Merge PDF', href: '/tools/merge' },
-      { name: 'Split PDF', href: '/tools/split' },
-      { name: 'Compress PDF', href: '/tools/compress' },
-      { name: 'PDF to Word', href: '/tools/pdf-to-word' },
-      { name: 'Word to PDF', href: '/tools/word-to-pdf' },
-      { name: 'JPG to PDF', href: '/tools/jpg-to-pdf' },
-      { name: 'PDF to Excel', href: '/tools/pdf-to-excel' },
-    ],
-  },
-  {
-    id: 'results', label: 'Results', key: 'nav.results',
-    items: [
-      { name: 'NECTA Results 2025', href: '/results' },
-      { name: 'Standard 4 (SFNA)', href: '/results/standard-4' },
-      { name: 'Form 2 (FTNA)', href: '/results/form-2' },
-      { name: 'School Results', href: '/schools/results' },
-      { name: 'HESLB Loan Guide', href: '/learn/jinsi-ya-kuangalia-hali-ya-mkopo-wa-heslb-olams' },
+      { name: 'All PDF Tools', href: '/tools', icon: LayoutGrid },
+      { name: 'Merge PDF', href: '/tools/merge', icon: Layers },
+      { name: 'Split PDF', href: '/tools/split', icon: Scissors },
+      { name: 'Compress PDF', href: '/tools/compress', icon: Minimize2 },
+      { name: 'PDF to Word', href: '/tools/pdf-to-word', icon: FileText },
+      { name: 'Word to PDF', href: '/tools/word-to-pdf', icon: FileType },
+      { name: 'JPG to PDF', href: '/tools/jpg-to-pdf', icon: ImageIcon },
+      { name: 'PDF to Excel', href: '/tools/pdf-to-excel', icon: Table },
     ],
   },
   {
-    id: 'careers', label: 'Careers', key: 'nav.careers',
+    id: 'results', label: 'Results', key: 'nav.results', icon: BarChart3,
     items: [
-      { name: 'Daily Jobs', href: '/jobs', key: 'nav.jobs' },
-      { name: 'CV Suite', href: '/cv' },
-      { name: 'Formal Letters', href: '/cv/tz/letters' },
-      { name: 'Application Emails', href: '/cv/tz/application-emails' },
-      { name: 'Portal Checklists', href: '/cv/tz/checklists' },
+      { name: 'NECTA Results 2025', href: '/results', icon: BarChart3 },
+      { name: 'Standard 4 (SFNA)', href: '/results/standard-4', icon: Award },
+      { name: 'Form 2 (FTNA)', href: '/results/form-2', icon: Medal },
+      { name: 'School Results', href: '/schools/results', icon: Trophy },
+      { name: 'HESLB Loan Guide', href: '/learn/jinsi-ya-kuangalia-hali-ya-mkopo-wa-heslb-olams', icon: Landmark },
+    ],
+  },
+  {
+    id: 'careers', label: 'Careers', key: 'nav.careers', icon: Briefcase,
+    items: [
+      { name: 'Daily Jobs', href: '/jobs', key: 'nav.jobs', icon: Briefcase },
+      { name: 'CV Suite', href: '/cv', icon: FileText },
+      { name: 'Formal Letters', href: '/cv/tz/letters', icon: Mail },
+      { name: 'Application Emails', href: '/cv/tz/application-emails', icon: Send },
+      { name: 'Portal Checklists', href: '/cv/tz/checklists', icon: ClipboardCheck },
     ],
   },
 ];
 
 const navBtn = 'px-3 text-sm font-semibold text-[#3a2030] hover:text-[#5c0632] hover:bg-[#fbf2f5]';
-const linkCls = 'block rounded-lg px-3 py-2 text-sm font-medium text-[#3a2030] hover:bg-[#fbf2f5] hover:text-[#5c0632]';
+const linkCls = 'flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-[#3a2030] hover:bg-[#fbf2f5] hover:text-[#5c0632]';
+
+
+function NavItemLink({ item, text, onClick }: { item: NavLink; text: string; onClick: () => void }) {
+  return (
+    <Link href={item.href} className={linkCls} onClick={onClick}>
+      <item.icon className="h-4 w-4 shrink-0 text-[#b08d9e]" aria-hidden="true" />
+      <span>{text}</span>
+    </Link>
+  );
+}
 
 export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -110,8 +126,9 @@ export default function SiteHeader() {
               variant="ghost"
               aria-expanded={openGroup === group.id}
               onClick={() => setOpenGroup(openGroup === group.id ? null : group.id)}
-              className={`${navBtn} gap-1 ${openGroup === group.id ? 'bg-[#fbf2f5] text-[#5c0632]' : ''}`}
+              className={`${navBtn} gap-1.5 ${openGroup === group.id ? 'bg-[#fbf2f5] text-[#5c0632]' : ''}`}
             >
+              <group.icon className="h-4 w-4 text-[#8a6b7b]" aria-hidden="true" />
               {t(group.key)}
               <ChevronDown className={`h-3.5 w-3.5 transition-transform ${openGroup === group.id ? 'rotate-180' : ''}`} />
             </Button>
@@ -165,22 +182,16 @@ export default function SiteHeader() {
         <div className="hidden border-t border-[#ecd8e1] bg-white shadow-sm lg:block">
           <div className="mx-auto max-w-7xl px-4 py-5 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between mb-3">
-              <h2 className="text-xs font-extrabold uppercase tracking-wide text-[#b08d9e]">{t(active.key)}</h2>
+              <h2 className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wide text-[#b08d9e]">
+                <active.icon className="h-4 w-4" aria-hidden="true" /> {t(active.key)}
+              </h2>
               <button type="button" onClick={() => setOpenGroup(null)} className="text-xs font-semibold text-[#5c0632] hover:underline">
                 Close ✕
               </button>
             </div>
             <div className="grid grid-cols-3 gap-1 sm:grid-cols-4">
-              {active.items.map((item) => (
-                <Link key={item.href} href={item.href} className={linkCls} onClick={() => setOpenGroup(null)}>
-                  {label(item)}
-                </Link>
-              ))}
-              {active.more && (
-                <Link href={active.more.href} className={`${linkCls} text-[#5c0632] font-semibold`} onClick={() => setOpenGroup(null)}>
-                  {active.more.name}
-                </Link>
-              )}
+              {active.items.map((item) => <NavItemLink key={item.href} item={item} text={label(item)} onClick={() => setOpenGroup(null)} />)}
+              {active.more && <NavItemLink item={active.more} text={label(active.more)} onClick={() => setOpenGroup(null)} />}
             </div>
           </div>
         </div>
@@ -198,21 +209,16 @@ export default function SiteHeader() {
                   aria-expanded={mobileGroup === group.id}
                   className="flex w-full items-center justify-between py-3 text-sm font-bold text-[#450425]"
                 >
-                  {t(group.key)}
+                  <span className="flex items-center gap-2">
+                    <group.icon className="h-4 w-4 text-[#8a6b7b]" aria-hidden="true" />
+                    {t(group.key)}
+                  </span>
                   <ChevronDown className={`h-4 w-4 transition-transform ${mobileGroup === group.id ? 'rotate-180' : ''}`} />
                 </button>
                 {mobileGroup === group.id && (
                   <div className="grid grid-cols-2 gap-1 pb-3">
-                    {group.items.map((item) => (
-                      <Link key={item.href} href={item.href} className={linkCls} onClick={() => setMobileOpen(false)}>
-                        {label(item)}
-                      </Link>
-                    ))}
-                    {group.more && (
-                      <Link href={group.more.href} className={`${linkCls} font-semibold text-[#5c0632]`} onClick={() => setMobileOpen(false)}>
-                        {group.more.name}
-                      </Link>
-                    )}
+                    {group.items.map((item) => <NavItemLink key={item.href} item={item} text={label(item)} onClick={() => setMobileOpen(false)} />)}
+                    {group.more && <NavItemLink item={group.more} text={label(group.more)} onClick={() => setMobileOpen(false)} />}
                   </div>
                 )}
               </div>
