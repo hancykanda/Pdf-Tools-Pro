@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
@@ -7,11 +8,14 @@ import { CvToolNav } from '@/components/cv/CvToolNav';
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { Card, CardContent } from '@/components/ui/card';
 import { BookOpen, Users } from 'lucide-react';
+import { JsonLd, faqJsonLd } from '@/components/seo/JsonLd';
 
-export const metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'NECTA Standard 4 & Form 2 Results 2025',
-  description: 'Check NECTA Standard 4 and Form 2 results for 2025. Search by region, district, and school. Free, fast, and official data from NECTA.',
-};
+  description: 'Check NECTA Standard 4 and Form 2 results for 2025. Search by region, district, and school.',
+  path: '/results',
+  languages: { en: '/results?lang=en', sw: '/results?lang=sw', 'x-default': '/results' },
+});
 
 const EXAM_YEAR = 2025;
 
@@ -35,6 +39,11 @@ export default async function ResultsPage() {
 
   return (
     <div className="mx-auto max-w-6xl space-y-10 px-4 py-8 sm:px-6 lg:px-8">
+      <JsonLd data={faqJsonLd([
+        { question: 'What are NECTA Standard 4 and Form 2 results?', answer: 'Standard 4 (Darasa la Nne / SFNA) and Form 2 (Kidato cha Pili / FTNA) are national assessments published by NECTA in Tanzania. This section organises published centre results by region, district and school.' },
+        { question: 'How do I find my school results on ZevPdf?', answer: 'Choose either Standard 4 or Form 2, then select your region, district and school. Results are shown only when the published NECTA data has been ingested.' },
+        { question: 'Does ZevPdf publish individual student scores?', answer: 'Results shown here come from published NECTA centre results. Always verify official documents with your school or NECTA.' },
+      ])} />
       <header className="space-y-3">
         <h1 className="text-3xl font-bold text-brand-dark">NECTA Results 2025</h1>
         <p className="text-gray-600 max-w-2xl">
