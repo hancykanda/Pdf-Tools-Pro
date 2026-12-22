@@ -6,7 +6,7 @@ import { Card } from '@/components/ui/card';
 
 export const revalidate = 60;
 const EXAM_YEAR = 2025;
-type Props = { params: Promise<{ regionSlug: string; districtSlug: string; schoolSlug: string }> };
+type Props = { params: Promise<{ regionSlug: string; districtSlug: string; schoolSlug: string }>; searchParams: Promise<{ division?: string; gender?: string }> };
 
 export async function generateStaticParams() {
   const schools = await prisma.nectaResultStandard4.groupBy({ by: ['regionCode', 'districtCode', 'schoolCode'], where: { examYear: EXAM_YEAR } });
@@ -29,8 +29,9 @@ export async function generateMetadata({ params }: Props) {
   });
 }
 
-export default async function SchoolPage({ params }: Props) {
+export default async function SchoolPage({ params, searchParams }: Props) {
   const { regionSlug, districtSlug, schoolSlug } = await params;
+  const { division, gender } = await searchParams;
   const school = await prisma.nectaResultStandard4.findFirst({
     where: { examYear: EXAM_YEAR, regionCode: regionSlug.toUpperCase(), districtCode: districtSlug.toUpperCase(), schoolCode: schoolSlug.toUpperCase() },
   });
@@ -43,8 +44,11 @@ export default async function SchoolPage({ params }: Props) {
     _avg: { points: true },
   });
 
+  const studentWhere: Record<string, unknown> = { examYear: EXAM_YEAR, schoolCode: schoolSlug.toUpperCase() };
+  if (division && ['I','II','III','IV','0'].includes(division)) studentWhere.division = division;
+  if (gender && ['M','F'].includes(gender.toUpperCase())) studentWhere.gender = gender.toUpperCase();
   const students = await prisma.nectaResultStandard4.findMany({
-    where: { examYear: EXAM_YEAR, schoolCode: schoolSlug.toUpperCase() },
+    where: studentWhere,
     orderBy: { points: 'desc' },
     take: 100,
     select: { studentName: true, gender: true, division: true, points: true, subjects: true, candidateNumber: true },
@@ -98,6 +102,20 @@ export default async function SchoolPage({ params }: Props) {
           ))}
         </div>
       </div>
+
+      <form method="get" className="flex flex-wrap items-center gap-2 text-sm">
+        <label className="text-gray-600">Filter:</label>
+        <select name="division" defaultValue={division || ''} className="rounded-lg border border-gray-200 bg-white px-3 py-1.5">
+          <option value="">All divisions</option>
+          {['I','II','III','IV','0'].map((d) => <option key={d} value={d}>Division {d === '0' ? 'Fail' : d}</option>)}
+        </select>
+        <select name="gender" defaultValue={gender || ''} className="rounded-lg border border-gray-200 bg-white px-3 py-1.5">
+          <option value="">All genders</option>
+          <option value="M">Male</option>
+          <option value="F">Female</option>
+        </select>
+        <button className="rounded-lg bg-[#5c0632] px-3 py-1.5 font-semibold text-white">Apply</button>
+      </form>
 
       <div>
         <h2 className="text-xl font-semibold mb-3">Top Students</h2>
