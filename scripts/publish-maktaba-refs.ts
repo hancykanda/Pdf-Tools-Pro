@@ -68,6 +68,29 @@ async function main() {
   }
   const count = await copyTree(REF, OUT);
   console.log('published HTM pages:', count);
+
+  // Official NECTA 2025 entry pages (sfna.htm / ftna.htm) link to results/<file>.htm,
+  // while all subsequent stages link to flat <file>.htm. Provide the results/
+  // subdirectory as hardlinks so all original relative links resolve unedited.
+  for (const year of ['SFNA2025', 'FTNA2025']) {
+    const dir = path.join(OUT, year);
+    const sub = path.join(dir, 'results');
+    await fs.mkdir(sub, { recursive: true });
+    let linked = 0;
+    for (const f of await fs.readdir(dir)) {
+      if (!/\.(htm|html)$/i.test(f)) continue;
+      const src = path.join(dir, f);
+      const dst = path.join(sub, f);
+      try { await fs.link(src, dst); linked++; }
+      catch (e: unknown) {
+        if ((e as NodeJS.ErrnoException).code !== 'EEXIST') {
+          await fs.copyFile(src, dst);
+          linked++;
+        }
+      }
+    }
+    console.log(year, 'results/ hardlinks:', linked);
+  }
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
