@@ -8,7 +8,7 @@ module.exports = {
   apps: [
     {
       name: 'zevpdf',
-      cwd: '/www/wwwroot/zevpdf.com/.next/standalone',
+      cwd: '/www/wwwroot/zevpdf-prod-live',
       script: 'server.js',
       exec_mode: 'fork',
       instances: 1,

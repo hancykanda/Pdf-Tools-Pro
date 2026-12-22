@@ -52,7 +52,7 @@ async function run() {
       const code = schoolUrls[i + j].split('/').pop()!.replace(/\.htm$/i, '').toUpperCase();
       const name = bodyText(docs[j]).match(/([A-Z][A-Z0-9 &'./-]{2,100}?)\s*-\s*PS\d{7}\b/i)?.[1]?.trim();
       if (!name) continue;
-      const r = await p.nectaResultStandard4.updateMany({ where: { schoolCode: code, schoolName: '' }, data: { schoolName: name } });
+      const r = await p.nectaResultStandard4.updateMany({ where: { examYear: 2025, regionCode: code.slice(2, 4), districtCode: code.slice(2, 6), schoolCode: code, schoolName: '' }, data: { schoolName: name } });
       fixed4 += r.count;
     }
     if (i % 800 === 0) console.log(`[repair] SFNA ${i}/${schoolUrls.length}, updated ${fixed4}`);
@@ -72,7 +72,7 @@ async function run() {
       const code = centres[i + j].replace(/\.htm$/i, '').toUpperCase();
       const name = bodyText(docs[j]).match(/P\d{4}\s*-\s*([A-Z][A-Z0-9 &'./-]{2,100}?)\s*CENTRE\b/i)?.[1]?.trim();
       if (!name) continue;
-      const r = await p.nectaResultForm2.updateMany({ where: { schoolCode: code }, data: { schoolName: name } });
+      const r = await p.nectaResultForm2.updateMany({ where: { examYear: 2025, regionCode: { in: ['TZ', 'ZZ'] }, schoolCode: code }, data: { schoolName: name } });
       fixed2 += r.count;
     }
     await new Promise((r) => setTimeout(r, 80));

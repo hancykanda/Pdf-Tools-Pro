@@ -54,3 +54,6 @@ next-env.d.ts
 !/public/uploads/.gitkeep
 # clerk configuration (can include secrets)
 /.clerk/
+
+# Generated NECTA HTM mirror (regenerate via scripts/mirror-necta-2025.ts)
+/public/exam-results/

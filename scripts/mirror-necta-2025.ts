@@ -32,10 +32,13 @@ const basenames = (doc: string, re: RegExp) =>
   [...new Set([...doc.matchAll(/href=["']([^"']+\.htm)["']/gi)].map((m) => m[1].split('/').pop() || '').filter((f) => re.test(f)))];
 
 async function save(dir: string, file: string, html: string) {
+  const dest = path.join(dir, file);
+  try { await fs.access(dest); return; } catch { /* download */ }
   const withChrome = /<body[^>]*>/i.test(html)
     ? html.replace(/<body[^>]*>/i, (m) => `${m}${BANNER}`)
     : `${BANNER}${html}`;
-  await fs.writeFile(path.join(dir, file), withChrome, 'utf8');
+  await fs.mkdir(dir, { recursive: true });
+  await fs.writeFile(dest, withChrome, 'utf8');
 }
 
 async function batchFetch(urls: string[]) {
