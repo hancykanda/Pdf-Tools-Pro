@@ -9,7 +9,7 @@ const EXAM_YEAR = 2025;
 type Props = { params: Promise<{ regionSlug: string; districtSlug: string; schoolSlug: string }>; searchParams: Promise<{ division?: string; gender?: string }> };
 
 export async function generateStaticParams() {
-  const schools = await prisma.nectaResultStandard4.groupBy({ by: ['regionCode', 'districtCode', 'schoolCode'], where: { examYear: EXAM_YEAR } });
+  const schools = await prisma.nectaResultStandard4.groupBy({ by: ['regionCode', 'districtCode', 'schoolCode'], where: { examYear: EXAM_YEAR }, orderBy: { schoolCode: 'asc' }, take: 300 });
   return schools.map((s) => ({ regionSlug: s.regionCode.toLowerCase(), districtSlug: s.districtCode.toLowerCase(), schoolSlug: s.schoolCode.toLowerCase() }));
 }
 
@@ -45,20 +45,20 @@ export default async function SchoolPage({ params, searchParams }: Props) {
   });
 
   const studentWhere: Record<string, unknown> = { examYear: EXAM_YEAR, schoolCode: schoolSlug.toUpperCase() };
-  if (division && ['I','II','III','IV','0'].includes(division)) studentWhere.division = division;
+  if (division && ['A','B','C','D','F'].includes(division)) studentWhere.grade = division;
   if (gender && ['M','F'].includes(gender.toUpperCase())) studentWhere.gender = gender.toUpperCase();
   const students = await prisma.nectaResultStandard4.findMany({
     where: studentWhere,
     orderBy: { points: 'desc' },
     take: 100,
-    select: { studentName: true, gender: true, division: true, points: true, subjects: true, candidateNumber: true },
+    select: { studentName: true, gender: true, division: true, grade: true, points: true, subjects: true, candidateNumber: true },
   });
 
   const avgPoints = agg._avg.points ? Math.round(agg._avg.points) : '—';
-  const passCount = students.filter((s) => ['I', 'II', 'III', 'IV'].includes(s.division)).length;
+  const passCount = students.filter((s) => ['I', 'II', 'III', 'IV'].includes(s.division ?? '')).length;
   const passRate = total ? Math.round((passCount / total) * 100) : 0;
   const topStudent = students[0];
-  const divCounts = students.reduce((acc, s) => { acc[s.division] = (acc[s.division] || 0) + 1; return acc; }, {} as Record<string, number>);
+  const divCounts = students.reduce((acc, s) => { const k = s.division || s.grade || '—'; acc[k] = (acc[k] || 0) + 1; return acc; }, {} as Record<string, number>);
 
   return (
     <div className="mx-auto max-w-6xl space-y-8 px-4 py-8 sm:px-6 lg:px-8">
@@ -88,7 +88,7 @@ export default async function SchoolPage({ params, searchParams }: Props) {
         <Card className="p-4"><p className="text-sm text-gray-500">Students</p><p className="text-2xl font-bold">{total}</p></Card>
         <Card className="p-4"><p className="text-sm text-gray-500">Pass Rate</p><p className="text-2xl font-bold text-emerald-600">{passRate}%</p></Card>
         <Card className="p-4"><p className="text-sm text-gray-500">Avg Points</p><p className="text-2xl font-bold">{avgPoints}</p></Card>
-        <Card className="p-4"><p className="text-sm text-gray-500">Top Student</p><p className="text-xl font-bold">{topStudent?.studentName || '—'}</p></Card>
+        <Card className="p-4"><p className="text-sm text-gray-500">Top Candidate No.</p><p className="text-sm font-bold">{topStudent?.candidateNumber || '—'}</p></Card>
       </div>
 
       <div>
@@ -107,7 +107,7 @@ export default async function SchoolPage({ params, searchParams }: Props) {
         <label className="text-gray-600">Filter:</label>
         <select name="division" defaultValue={division || ''} className="rounded-lg border border-gray-200 bg-white px-3 py-1.5">
           <option value="">All divisions</option>
-          {['I','II','III','IV','0'].map((d) => <option key={d} value={d}>Division {d === '0' ? 'Fail' : d}</option>)}
+          {['A','B','C','D','F'].map((d) => <option key={d} value={d}>{d === '0' ? 'Division 0 (Fail)' : 'Grade / Division ' + d}</option>)}
         </select>
         <select name="gender" defaultValue={gender || ''} className="rounded-lg border border-gray-200 bg-white px-3 py-1.5">
           <option value="">All genders</option>
@@ -130,10 +130,10 @@ export default async function SchoolPage({ params, searchParams }: Props) {
               {students.slice(0, 50).map((s, i) => (
                 <tr key={s.candidateNumber} className="hover:bg-gray-50">
                   <td className="p-2">{i + 1}</td>
-                  <td className="p-2 font-medium">{s.studentName}</td>
+                  <td className="p-2 font-medium">{s.studentName || "Jina halijachapishwa"}</td>
                   <td className="p-2">{s.gender}</td>
-                  <td className="p-2 font-semibold">{s.division}</td>
-                  <td className="p-2">{s.points}</td>
+                  <td className="p-2 font-semibold">{s.division ?? s.grade ?? "—"}</td>
+                  <td className="p-2">{s.points ?? "—"}</td>
                 </tr>
               ))}
               {students.length > 50 && (

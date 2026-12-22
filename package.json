@@ -25,7 +25,8 @@
     "jobs:nmb": "npx --yes tsx scripts/jobs/ingest-nmb.ts",
     "jobs:kenya": "npx --yes tsx scripts/jobs/ingest-myjobmag.ts",
     "results:ingest": "npx --yes tsx scripts/ingest-necta-results.ts",
-    "seo:results-hourly": "npx --yes tsx scripts/seo/results-hourly.ts"
+    "seo:results-hourly": "npx --yes tsx scripts/seo/results-hourly.ts",
+    "results:ingest:2025": "npx --yes tsx scripts/ingest-necta-2025.ts --exam=both"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1184.0",

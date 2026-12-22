@@ -746,11 +746,12 @@ model NectaResultStandard4 {
   schoolCode      String
   schoolName      String
   candidateNumber String
-  studentName     String
+  studentName     String  @default("") // NECTA does not publish candidate names here
   gender          String
-  division        String
-  points          Int
+  division        String? // null when NECTA publishes grades instead of divisions
+  points          Int? // null when no aggregate points are published
   subjects        Json
+  grade           String? // overall school/grade label where published
   createdAt       DateTime @default(now())
   updatedAt       DateTime @updatedAt
 
@@ -769,11 +770,12 @@ model NectaResultForm2 {
   schoolCode      String
   schoolName      String
   candidateNumber String
-  studentName     String
+  studentName     String  @default("") // NECTA does not publish candidate names here
   gender          String
-  division        String
-  points          Int
+  division        String? // null when NECTA publishes grades instead of divisions
+  points          Int? // null when no aggregate points are published
   subjects        Json
+  grade           String? // overall school/grade label where published
   createdAt       DateTime @default(now())
   updatedAt       DateTime @updatedAt
 
