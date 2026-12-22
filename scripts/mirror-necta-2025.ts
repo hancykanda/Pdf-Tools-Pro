@@ -1,11 +1,12 @@
 /**
- * Mirror NECTA 2025 SFNA & FTNA result HTM files locally (Maktaba-style flat
- * directory mirror), with our own banner + stylesheet. Result facts are
- * byte-for-byte from the official NECTA HTML; we only add attribution chrome.
+ * Mirror NECTA 2025 SFNA & FTNA result HTM files locally, byte-for-byte
+ * identical to the official NECTA source (no banner, no edits).
  *
- * Output (flat, so NECTA's relative links work unchanged):
- *   public/exam-results/SFNA2025/{sfna.htm,reg_psXX.htm,distr_psXXXX.htm,psXXXXXXX.htm}
- *   public/exam-results/FTNA2025/{ftna.htm,PXXXX.htm}
+ * Output:
+ *   public/exam-results/SFNA2025/{sfna.htm,results/{reg_psXX,distr_psXXXX,psXXXXXXX}.htm}
+ *   public/exam-results/FTNA2025/{ftna.htm,results/{PXXXX}.htm}
+ * The results/ subdirectory holds hardlinks of the flat files so NECTA's
+ * original relative links resolve without editing any HTML.
  *
  * Usage: npx tsx scripts/mirror-necta-2025.ts
  */
@@ -14,7 +15,6 @@ import path from 'node:path';
 
 const BASE = 'https://onlinesys.necta.go.tz/results/2025';
 const OUT = path.resolve(process.cwd(), 'public', 'exam-results');
-const BANNER = `<div class="zev-results-banner"><a href="/results">← All NECTA Results</a><span>Official NECTA results, mirrored from onlinesys.necta.go.tz for reliable access.</span></div><link rel="stylesheet" href="/results-mirror.css">`;
 const CONCURRENCY = 8;
 
 async function get(url: string): Promise<string> {
@@ -22,7 +22,7 @@ async function get(url: string): Promise<string> {
     try {
       const res = await fetch(url, { signal: AbortSignal.timeout(25_000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ZevPdfResultsMirror/1.0)' } });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return new TextDecoder('windows-1252').decode(Buffer.from(await res.arrayBuffer()));
+      return new TextDecoder('utf-8').decode(Buffer.from(await res.arrayBuffer()));
     } catch (e) { if (i === 1) throw e; await new Promise((r) => setTimeout(r, 400)); }
   }
   return '';
@@ -34,11 +34,8 @@ const basenames = (doc: string, re: RegExp) =>
 async function save(dir: string, file: string, html: string) {
   const dest = path.join(dir, file);
   try { await fs.access(dest); return; } catch { /* download */ }
-  const withChrome = /<body[^>]*>/i.test(html)
-    ? html.replace(/<body[^>]*>/i, (m) => `${m}${BANNER}`)
-    : `${BANNER}${html}`;
   await fs.mkdir(dir, { recursive: true });
-  await fs.writeFile(dest, withChrome, 'utf8');
+  await fs.writeFile(dest, html, 'utf8');
 }
 
 async function batchFetch(urls: string[]) {
@@ -104,6 +101,16 @@ async function mirrorFtna() {
 async function main() {
   await mirrorSfna();
   await mirrorFtna();
+  for (const year of ['SFNA2025', 'FTNA2025']) {
+    const dir = path.join(OUT, year);
+    const sub = path.join(dir, 'results');
+    await fs.mkdir(sub, { recursive: true });
+    for (const f of await fs.readdir(dir)) {
+      if (!/\.htm$/i.test(f)) continue;
+      try { await fs.link(path.join(dir, f), path.join(sub, f)); }
+      catch (e: unknown) { if ((e as NodeJS.ErrnoException).code !== 'EEXIST') throw e; }
+    }
+  }
   const a = await fs.readdir(path.join(OUT, 'SFNA2025')).catch(() => []);
   const b = await fs.readdir(path.join(OUT, 'FTNA2025')).catch(() => []);
   console.log('[mirror] final:', a.length, 'SFNA files,', b.length, 'FTNA files');
