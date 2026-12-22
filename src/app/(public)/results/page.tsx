@@ -52,46 +52,70 @@ export default async function ResultsPage() {
         </p>
       </header>
 
+      <section className="rounded-2xl border border-[#ecd8e1] bg-white p-6">
+        <h2 className="text-lg font-bold text-brand-dark">Jinsi ya kupata matokeo / How to find results</h2>
+        <ol className="mt-3 list-decimal space-y-1 pl-5 text-sm text-gray-700">
+          <li>Chagua aina ya mtihani: <strong>Standard 4 (Darasa la Nne)</strong> au <strong>Form 2 (Kidato cha Pili)</strong>.</li>
+          <li>Chagua <strong>Mkoa → Wilaya → Shule</strong> kutoka kwenye orodha iliyo hapa chini.</li>
+          <li>Ukikosekana, angalia matokeo rasmi kwenye <a href="https://onlinesys.necta.go.tz/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#5c0632] underline">NECTA Results Portal ↗</a> au soma <a href="/learn" className="font-semibold text-[#5c0632] underline">miongozo yetu ↗</a>.</li>
+        </ol>
+        <p className="mt-3 text-xs text-gray-500">
+          Data inaonyeshwa tu baada ya kuingizwa kutoka chanzo kilichochapishwa na NECTA. Hatuchapishi matokeo ya kukisia.
+        </p>
+      </section>
+
       <CvAdSlot format="responsive" />
 
       <section aria-labelledby="std4-heading">
         <h2 id="std4-heading" className="text-2xl font-bold text-brand-dark mb-4 flex items-center gap-2">
           <BookOpen className="h-6 w-6" /> Standard 4 (Darasa la Nne) Results
         </h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {std4Regions.map((r) => (
-            <Link
-              key={r.regionCode}
-              href={`/results/standard-4/${r.regionCode.toLowerCase()}`}
-              className="Card group hover:shadow-lg transition-shadow"
-            >
-              <div className="p-5">
-                <h3 className="font-semibold text-lg">{r.regionName}</h3>
-                <p className="mt-1 text-sm text-gray-500">{r._count.regionCode} schools</p>
-              </div>
-            </Link>
-          ))}
-        </div>
+        {std4Regions.length === 0 ? (
+          <p className="rounded-xl border border-dashed border-[#dcc3cf] bg-white p-8 text-center text-sm text-gray-500">
+            Matokeo ya Standard 4 (SFNA) 2025 bado hayajaingizwa. Tazama <a href="https://onlinesys.necta.go.tz/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#5c0632] underline">NECTA Portal ↗</a> hadi yatakapochapishwa.
+          </p>
+        ) : (
+          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {std4Regions.map((r) => (
+              <Link
+                key={r.regionCode}
+                href={`/results/standard-4/${r.regionCode.toLowerCase()}`}
+                className="Card group hover:shadow-lg transition-shadow"
+              >
+                <div className="p-5">
+                  <h3 className="font-semibold text-lg">{r.regionName}</h3>
+                  <p className="mt-1 text-sm text-gray-500">{r._count.regionCode} schools</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        )}
       </section>
 
       <section aria-labelledby="form2-heading" className="mt-10">
         <h2 id="form2-heading" className="text-2xl font-bold text-brand-dark mb-4 flex items-center gap-2">
           <Users className="h-6 w-6" /> Form 2 (Kidato cha Pili) Results
         </h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {form2Regions.map((r) => (
-            <Link
-              key={r.regionCode}
-              href={`/results/form-2/${r.regionCode.toLowerCase()}`}
-              className="Card group hover:shadow-lg transition-shadow"
-            >
-              <div className="p-5">
-                <h3 className="font-semibold text-lg">{r.regionName}</h3>
-                <p className="mt-1 text-sm text-gray-500">{r._count.regionCode} schools</p>
-              </div>
-            </Link>
-          ))}
-        </div>
+        {form2Regions.length === 0 ? (
+          <p className="rounded-xl border border-dashed border-[#dcc3cf] bg-white p-8 text-center text-sm text-gray-500">
+            Matokeo ya Form 2 (FTNA) 2025 bado hayajaingizwa. Tazama <a href="https://onlinesys.necta.go.tz/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#5c0632] underline">NECTA Portal ↗</a> hadi yatakapochapishwa.
+          </p>
+        ) : (
+          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {form2Regions.map((r) => (
+              <Link
+                key={r.regionCode}
+                href={`/results/form-2/${r.regionCode.toLowerCase()}`}
+                className="Card group hover:shadow-lg transition-shadow"
+              >
+                <div className="p-5">
+                  <h3 className="font-semibold text-lg">{r.regionName}</h3>
+                  <p className="mt-1 text-sm text-gray-500">{r._count.regionCode} schools</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        )}
       </section>
     </div>
   );
