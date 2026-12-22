@@ -57,3 +57,6 @@ next-env.d.ts
 
 # Generated NECTA HTM mirror (regenerate via scripts/mirror-necta-2025.ts)
 /public/exam-results/
+
+# Maktaba HTML reference archive (research only, never publish)
+/data/maktaba-ref/
