@@ -7,17 +7,37 @@
 
   var style = document.createElement('style');
   style.textContent =
-    '#zev-pdf-btn{position:fixed;right:18px;bottom:18px;z-index:2147483000;' +
+    '#zev-actions{position:fixed;right:18px;bottom:18px;z-index:2147483000;' +
+    'display:flex;align-items:center;gap:10px}' +
+    '#zev-pdf-btn,#zev-home-btn{' +
     'display:inline-flex;align-items:center;gap:8px;padding:12px 18px;' +
-    'background:#5c0632;color:#fff;border:2px solid #c8a45c;border-radius:999px;' +
-    'box-shadow:0 8px 24px rgba(92,6,50,.35);font:700 14px/1.2 Inter,Arial,sans-serif;' +
-    'cursor:pointer;transition:transform .15s ease,background .15s ease}' +
+    'border-radius:999px;box-shadow:0 8px 24px rgba(92,6,50,.35);' +
+    'font:700 14px/1.2 Inter,Arial,sans-serif;cursor:pointer;text-decoration:none;' +
+    'transition:transform .15s ease,background .15s ease,border-color .15s ease}' +
+    '#zev-pdf-btn{background:#5c0632;color:#fff;border:2px solid #c8a45c}' +
     '#zev-pdf-btn:hover{background:#450425;transform:translateY(-2px)}' +
     '#zev-pdf-btn:disabled{opacity:.7;cursor:wait;transform:none}' +
-    '#zev-pdf-btn svg{width:17px;height:17px;fill:none;stroke:#f3d9a4;stroke-width:2;' +
+    '#zev-home-btn{background:#fff;color:#5c0632;border:2px solid #c8a45c}' +
+    '#zev-home-btn:hover{background:#fbf2f5;transform:translateY(-2px)}' +
+    '#zev-pdf-btn svg,#zev-home-btn svg{width:17px;height:17px;fill:none;stroke-width:2;' +
     'stroke-linecap:round;stroke-linejoin:round}' +
-    '@media print{#zev-pdf-btn{display:none!important}}';
+    '#zev-pdf-btn svg{stroke:#f3d9a4}' +
+    '#zev-home-btn svg{stroke:#5c0632}' +
+    '@media print{#zev-actions,#zev-pdf-btn,#zev-home-btn{display:none!important}}';
   document.head.appendChild(style);
+
+  var wrap = document.createElement('div');
+  wrap.id = 'zev-actions';
+
+  var homeBtn = document.createElement('a');
+  homeBtn.id = 'zev-home-btn';
+  homeBtn.href = '/';
+  homeBtn.setAttribute('aria-label', 'Back to ZevPdf home page');
+  homeBtn.innerHTML =
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5L12 4l9 7.5"/>' +
+    '<path d="M5 10v10h14V10"/><path d="M9.5 20v-6h5v6"/></svg>' +
+    '<span>Home</span>';
+  wrap.appendChild(homeBtn);
 
   var btn = document.createElement('button');
   btn.id = 'zev-pdf-btn';
@@ -27,7 +47,8 @@
     '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/>' +
     '<path d="M4 17v3a1 1 0 001 1h14a1 1 0 001-1v-3"/></svg>' +
     '<span>Download PDF</span>';
-  document.body.appendChild(btn);
+  wrap.appendChild(btn);
+  document.body.appendChild(wrap);
 
   // Funnel telemetry: view -> pdf_start -> pdf_download / pdf_error
   var sid = 'anon';
@@ -91,6 +112,7 @@
       label.textContent = 'Converting…';
 
       btn.style.display = 'none';
+      homeBtn.style.display = 'none';
       var target = document.querySelector('.zv-result-main') || document.body;
       var canvas = await window.html2canvas(target, {
         scale: Math.min(1.6, 16000 / Math.max(1, target.scrollHeight)),
@@ -100,6 +122,7 @@
         windowWidth: document.documentElement.scrollWidth
       });
       btn.style.display = '';
+      homeBtn.style.display = '';
 
       var jsPDF = window.jspdf.jsPDF;
       var pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
@@ -131,6 +154,7 @@
     } catch (err) {
       event('pdf_error');
       btn.style.display = '';
+      homeBtn.style.display = '';
       label.textContent = 'Retry PDF';
       console.error('ZevPdf result PDF error:', err);
       setTimeout(function () { label.textContent = original; }, 4000);

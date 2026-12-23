@@ -16,7 +16,7 @@ const PORT = 3010;
 const INJECT = `<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q31ZXPPEC1"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Q31ZXPPEC1',{page_title:document.title});</script>
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PCCH4TVG');</script>
-<script src="/js/results-pdf.js?v=4" defer></script>`;
+<script src="/js/results-pdf.js?v=5" defer></script>`;
 
 function esc(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\s+/g, ' ').trim().slice(0, 90);
