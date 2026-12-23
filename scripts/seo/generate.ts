@@ -69,6 +69,9 @@ const INTERNAL_LINKS = [
   ['/books', 'TIE books'],
   ['/books-analysis', 'book analysis (uchambuzi wa vitabu)'],
   ['/tools', 'free PDF tools'],
+  ['/results', 'NECTA exam results by exam and year (SFNA, PSLE, FTNA, CSEE, ACSEE)'],
+  ['/results/standard-4', 'Standard 4 (SFNA) results browser by region and district'],
+  ['/results/form-2', 'Form 2 (FTNA) results browser by region and district'],
   ['/schools', 'Tanzania schools directory'],
   ['/blog', 'education guides'],
   ['/past-papers/form-four', 'Form Four past papers'],
@@ -148,6 +151,7 @@ function factsBlock(facts: Awaited<ReturnType<typeof siteFacts>>) {
 - ${facts.books.toLocaleString()} TIE books
 - ${facts.schools.toLocaleString()} schools listed
 - levels: ${facts.levels}
+- NECTA results hub: /results lists mirrored official result pages by exam and year (2020-2026). Do not claim any 2026 results are already released; point readers to /results for current availability.
 
 Allowed internal links (path — description):
 ${INTERNAL_LINKS.map(([p, d]) => `- ${p} — ${d}`).join('\n')}`;
@@ -309,7 +313,7 @@ export async function generateArticles(): Promise<{ published: number; slugs: st
 
   const facts = await siteFacts();
 
-  const candidates = await prisma.seoKeyword.findMany({
+  const allCandidates = await prisma.seoKeyword.findMany({
     where: {
       status: 'TARGETED',
       score: { gte: 50 },
@@ -320,6 +324,14 @@ export async function generateArticles(): Promise<{ published: number; slugs: st
     take: 2500,
     select: { id: true, term: true, score: true },
   });
+  // Optional deterministic sharding so multiple generator workers run in parallel
+  // without ever competing for the same keyword.
+  const shards = Math.max(1, Number(process.env.SEO_SHARDS ?? 1));
+  const shard = Math.max(0, Number(process.env.SEO_SHARD ?? 0));
+  const hashTerm = (s: string) => [...s].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) >>> 0, 7);
+  const candidates = shards === 1
+    ? allCandidates
+    : allCandidates.filter((k) => hashTerm(k.term) % shards === shard);
 
   // Near-duplicate protection: never publish two pages that chase the same idea.
   const existing = await prisma.seoArticle.findMany({
