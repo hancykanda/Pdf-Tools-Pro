@@ -12,7 +12,7 @@ async function loadEnv() {
   }
 }
 const DIR = process.argv[2] || 'FTNA2026';
-const CONC = 60;
+const CONC = 300;
 const s3 = new S3Client({
   region: process.env.S3_REGION || 'auto', endpoint: process.env.S3_ENDPOINT,
   forcePathStyle: process.env.S3_FORCE_PATH_STYLE === 'true',

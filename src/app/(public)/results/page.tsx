@@ -87,9 +87,9 @@ export default async function ResultsPage() {
                 {section.rows.map((r) => (
                   <tr key={r.dir}>
                     <td>
-                      <a href={`${r.r2BaseUrl}${r.entry}`} target="_blank" rel="noopener noreferrer">
+                      <Link href={`/exam-results/${r.dir}/${r.entry}`}>
                         {r.year} Results
-                      </a>
+                      </Link>
                       <span className="mk-local">{r.origin}</span>
                     </td>
                   </tr>
