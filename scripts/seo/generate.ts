@@ -202,6 +202,30 @@ async function callGroq(prompt: string): Promise<string> {
   return text;
 }
 
+async function callOpencodeGo(prompt: string): Promise<string> {
+  const key = process.env.OPENCODE_GO_API_KEY;
+  if (!key) throw new Error('OPENCODE_GO_API_KEY not set');
+  const base = (process.env.OPENCODE_GO_BASE_URL || 'https://opencode.ai/inference/go/openai/v1').replace(/\/+$/, '');
+  const model = process.env.OPENCODE_GO_MODEL || 'muse-ember-1.1';
+  const res = await fetch(`${base}/chat/completions`, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${key}`, 'Content-Type': 'application/json',
+      'x-opencode-session': 'zevpdf-seo-en', 'User-Agent': 'zevpdf-seo-writer/1.0',
+    },
+    body: JSON.stringify({
+      model, temperature: 0.4, response_format: { type: 'json_object' },
+      messages: [{ role: 'system', content: SYSTEM_RULES }, { role: 'user', content: prompt }],
+    }),
+    signal: AbortSignal.timeout(120_000),
+  });
+  if (!res.ok) throw new Error(`OpencodeGo ${res.status}: ${(await res.text()).slice(0, 160)}`);
+  const json = (await res.json()) as { choices?: { message?: { content?: string } }[] };
+  const text = json.choices?.[0]?.message?.content;
+  if (!text) throw new Error('OpencodeGo returned no content');
+  return text;
+}
+
 async function callGemini(prompt: string): Promise<string> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error('GEMINI_API_KEY not set');
@@ -218,6 +242,7 @@ async function callGemini(prompt: string): Promise<string> {
       signal: AbortSignal.timeout(60_000),
     },
   );
+  if (res.status === 429) throw new Error('Gemini 429');
   if (!res.ok) throw new Error(`Gemini ${res.status}: ${await res.text()}`);
   const json = (await res.json()) as {
     candidates?: { content?: { parts?: { text?: string }[] } }[];
@@ -252,7 +277,11 @@ async function callDeepSeek(prompt: string): Promise<string> {
 }
 
 async function generateJson(prompt: string): Promise<Draft> {
-  const providers = [callDeepSeek, callGroq, callGemini];
+  const providers = process.env.OPENCODE_GO_API_KEY
+    ? [callOpencodeGo, callGemini, callDeepSeek, callGroq]
+    : process.env.SEO_PROVIDER === 'gemini'
+      ? [callGemini, callDeepSeek, callGroq]
+      : [callDeepSeek, callGroq, callGemini];
   let lastErr: unknown = null;
   for (const provider of providers) {
     try {
@@ -306,8 +335,8 @@ function jaccard(a: Set<string>, b: Set<string>): number {
 }
 
 export async function generateArticles(): Promise<{ published: number; slugs: string[] }> {
-  if (!process.env.DEEPSEEK_API_KEY && !process.env.TOKENHARBOR_API_KEY && !process.env.GROQ_API_KEY && !process.env.GEMINI_API_KEY) {
-    log('generation skipped: no AI provider configured (DEEPSEEK/GROQ/GEMINI keys all empty)');
+  if (!process.env.OPENCODE_GO_API_KEY && !process.env.DEEPSEEK_API_KEY && !process.env.TOKENHARBOR_API_KEY && !process.env.GROQ_API_KEY && !process.env.GEMINI_API_KEY) {
+    log('generation skipped: no AI provider configured');
     return { published: 0, slugs: [] };
   }
 
@@ -419,6 +448,11 @@ export async function generateArticles(): Promise<{ published: number; slugs: st
       : [];
     const secondary = Array.isArray(draft.secondaryKeywords) ? draft.secondaryKeywords.slice(0, 8) : [];
 
+    // Every published article must link to the NECTA results hub.
+    const body = check.body.includes('href="/results"')
+      ? check.body
+      : `${check.body}<p>For official NECTA result pages by examination and year, visit the <a href="/results">NECTA exam results hub</a>.</p>`;
+
     await prisma.seoArticle.create({
       data: {
         slug,
@@ -427,7 +461,7 @@ export async function generateArticles(): Promise<{ published: number; slugs: st
         metaDescription: draft.metaDescription.trim().slice(0, 180),
         h1: draft.h1.trim().slice(0, 140),
         excerpt: draft.excerpt.trim().slice(0, 400),
-        body: check.body,
+        body,
         faq: JSON.stringify(faqs),
         primaryKeywordId: kw.id,
         primaryKeyword: kw.term,
