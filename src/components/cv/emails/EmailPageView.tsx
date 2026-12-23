@@ -4,7 +4,6 @@ import {
   CheckCircle2,
   Copy,
   ListChecks,
-  Mail,
   Paperclip,
   Send,
   Timer,
@@ -12,6 +11,7 @@ import {
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero } from '@/components/cv/CvShell';
 import { LOCALE_CONFIG, type CvCountry, type CvLocale } from '@/lib/cv/countries';
 import { cvFaqSchema, cvJsonLd } from '@/lib/cv/schema';
 import { emailPath } from '@/lib/cv-emails/content';
@@ -60,7 +60,6 @@ export default function EmailPageView({
   relatedJobs,
 }: EmailPageViewProps) {
   const ui = emailUi(locale);
-  const basePath = `/cv/${country}/application-emails/${job}`;
   const faqs = content.faq.map((item) => ({ question: item.q, answer: item.a }));
 
   return (
@@ -73,19 +72,14 @@ export default function EmailPageView({
       <CvBreadcrumbs items={breadcrumbs} />
       <CvToolNav country={country} locale={locale} />
 
-      <header className="space-y-3">
-        <span className="inline-flex items-center gap-2 rounded-full bg-[#450425]/5 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[#5c0632]">
-          <Mail className="h-3.5 w-3.5" />
-          {ui.job.badge}
-        </span>
-        <h1 className="text-3xl font-bold text-brand-dark">{content.title}</h1>
+      <CvHero eyebrow={ui.job.badge} title={content.title}>
         {content.description.map((paragraph, index) => (
-          <p key={index} className="text-gray-700">
+          <p key={index} className="mt-3 max-w-3xl text-sm leading-relaxed text-[#f5e3ec] sm:text-base first:mt-0">
             {paragraph}
           </p>
         ))}
         {available.length > 1 && (
-          <p className="flex flex-wrap items-center gap-2 text-sm text-gray-600">
+          <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-[#f5e3ec]">
             <span>{ui.job.viewIn}</span>
             {available.map((loc) => (
               <Link
@@ -104,7 +98,7 @@ export default function EmailPageView({
             ))}
           </p>
         )}
-      </header>
+      </CvHero>
 
       {/* Tool surface — no ads inside or around the composer */}
       <section aria-labelledby="cv-email-composer-heading">

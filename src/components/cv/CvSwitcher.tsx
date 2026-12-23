@@ -119,7 +119,7 @@ export function CvSwitcher({ className = '' }: { className?: string }) {
 
   return (
     <div className={`flex flex-wrap items-center gap-2 text-sm ${className}`}>
-      <Globe className="size-4 text-gray-500" aria-hidden="true" />
+      <Globe className="size-4 text-[#e8c88a]" aria-hidden="true" />
       <select
         aria-label={ui.switcher.country}
         title={ui.switcher.country}

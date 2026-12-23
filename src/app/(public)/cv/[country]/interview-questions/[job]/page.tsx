@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero } from '@/components/cv/CvShell';
 import { COUNTRY_CONFIG, LOCALE_CONFIG, countryFromSlug, type CvCountry } from '@/lib/cv/countries';
 import { detectCvContext } from '@/lib/cv/detect';
 import { cvUi } from '@/lib/cv/locales';
@@ -132,12 +133,11 @@ export default async function InterviewJobPage({ params, searchParams }: Props) 
       <CvBreadcrumbs items={breadcrumbs} />
       <CvToolNav country={country} locale={locale} current="interview-questions" />
 
-      <header className="space-y-3">
-        <h1 className="text-3xl font-bold text-brand-dark">{data.title}</h1>
-        <p className="whitespace-pre-line text-gray-700">{data.intro}</p>
-        <p className="text-sm text-gray-600">{ui.job.answerNote}</p>
+      <CvHero eyebrow={`${chrome.sectionTitle} · ${countryName}`} title={data.title}>
+        <p className="whitespace-pre-line text-sm leading-relaxed text-[#f5e3ec] sm:text-base">{data.intro}</p>
+        <p className="mt-3 text-sm text-[#e8c8d8]">{ui.job.answerNote}</p>
         {available.length > 1 && (
-          <p className="flex flex-wrap items-center gap-2 text-sm text-gray-600">
+          <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-[#f5e3ec]">
             <span>{ui.landing.viewIn}</span>
             {available.map((loc) => {
               const target = jobPath(country, job, loc, config.defaultLocale);
@@ -159,7 +159,7 @@ export default async function InterviewJobPage({ params, searchParams }: Props) 
             })}
           </p>
         )}
-      </header>
+      </CvHero>
 
       <CvAdSlot format="responsive" />
 

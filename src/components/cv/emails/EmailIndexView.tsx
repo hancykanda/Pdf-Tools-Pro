@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { ArrowRight, Mail } from 'lucide-react';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero } from '@/components/cv/CvShell';
 import { LOCALE_CONFIG, type CvCountry, type CvLocale } from '@/lib/cv/countries';
 import { emailPath } from '@/lib/cv-emails/content';
 import { jobDescription, jobLabel, localizedCountryName } from '@/lib/cv-emails/jobs';
@@ -35,18 +36,14 @@ export default function EmailIndexView({
       <CvBreadcrumbs items={breadcrumbs} />
       <CvToolNav country={country} locale={locale} />
 
-      <header className="space-y-3">
-        <span className="inline-flex items-center gap-2 rounded-full bg-[#450425]/5 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[#5c0632]">
-          <Mail className="h-3.5 w-3.5" />
-          {ui.breadcrumbEmails}
-        </span>
-        <h1 className="text-3xl font-bold text-brand-dark">
-          {fillCopy(ui.indexTitle, { country: localizedCountryName(country, locale) })}
-        </h1>
-        <p className="text-gray-700">
+      <CvHero
+        eyebrow={ui.breadcrumbEmails}
+        title={fillCopy(ui.indexTitle, { country: localizedCountryName(country, locale) })}
+      >
+        <p className="max-w-3xl text-sm leading-relaxed text-[#f5e3ec] sm:text-base">
           {fillCopy(ui.indexIntro, { country: localizedCountryName(country, locale) })}
         </p>
-        <p className="text-sm text-gray-600">
+        <p className="mt-3 text-sm text-[#e8c8d8]">
           {fillCopy(ui.jobsAvailable, {
             count: jobs.length,
             language: LOCALE_CONFIG[locale].nativeLabel,
@@ -54,7 +51,7 @@ export default function EmailIndexView({
           })}
         </p>
         {locales.length > 1 && (
-          <p className="flex flex-wrap items-center gap-2 text-sm text-gray-600">
+          <p className="flex flex-wrap items-center gap-2 text-sm text-[#f5e3ec]">
             <span>{ui.job.viewIn}</span>
             {locales.map((loc) => (
               <Link
@@ -73,7 +70,7 @@ export default function EmailIndexView({
             ))}
           </p>
         )}
-      </header>
+      </CvHero>
 
       <section aria-labelledby="cv-email-jobs-heading" className="space-y-4">
         <h2 id="cv-email-jobs-heading" className="text-2xl font-semibold text-brand-dark">

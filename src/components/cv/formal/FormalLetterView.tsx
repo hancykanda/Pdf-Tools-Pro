@@ -1,9 +1,10 @@
 import * as React from 'react';
 import Link from 'next/link';
-import { ArrowRight, BookOpen, CheckCircle2, FileSignature, ListChecks, Sparkles } from 'lucide-react';
+import { ArrowRight, BookOpen, CheckCircle2, ListChecks, Sparkles } from 'lucide-react';
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero } from '@/components/cv/CvShell';
 import { LOCALE_CONFIG, type CvCountry, type CvLocale } from '@/lib/cv/countries';
 import { cvUi } from '@/lib/cv/locales';
 import { cvFaqSchema, cvJsonLd } from '@/lib/cv/schema';
@@ -91,18 +92,12 @@ export default function FormalLetterView({
         <Breadcrumb items={breadcrumbs} />
         <ToolNav country={country} locale={locale} />
 
-        <header className="mb-8 mt-6">
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-[#450425]/5 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[#5c0632]">
-            <FileSignature className="h-3.5 w-3.5" />
-            {ui.badge}
-          </div>
-          <h1 className="font-display text-3xl font-extrabold text-brand-dark sm:text-4xl">
-            {entry.title}
-          </h1>
-          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-gray-600">{entry.description}</p>
+        <div className="mb-8 mt-6">
+          <CvHero eyebrow={ui.badge} title={entry.title}>
+          <p className="max-w-3xl text-base leading-relaxed text-[#f5e3ec] sm:text-lg">{entry.description}</p>
 
           {available.length > 1 && (
-            <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-gray-600">
+            <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-[#f5e3ec]">
               <span>{ui.labels.availableIn}</span>
               {available.map((loc) => (
                 <Link
@@ -121,7 +116,8 @@ export default function FormalLetterView({
               ))}
             </p>
           )}
-        </header>
+          </CvHero>
+        </div>
 
         {/* ---- Guide content section: the ONLY place ads are allowed ---- */}
         <section aria-labelledby="cv-formal-guide" className="space-y-6">

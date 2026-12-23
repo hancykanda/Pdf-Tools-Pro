@@ -25,6 +25,7 @@ import { pageMetadata } from '@/lib/seo';
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero } from '@/components/cv/CvShell';
 import {
   publishedPortalsForCountry,
   resolveChecklistIndexCopy,
@@ -200,11 +201,10 @@ export default async function ChecklistsIndexPage({ params, searchParams }: Prop
       <CvBreadcrumbs items={breadcrumbs} />
       <CvToolNav country={country} locale={locale} />
 
-      <header className="space-y-3">
-        <h1 className="text-3xl font-bold text-brand-dark">{copy.title}</h1>
-        <p className="whitespace-pre-line text-gray-700">{copy.intro}</p>
+      <CvHero eyebrow={chrome.sectionTitle} title={copy.title}>
+        <p className="whitespace-pre-line text-sm leading-relaxed text-[#f5e3ec] sm:text-base">{copy.intro}</p>
         {available.length > 1 && (
-          <p className="flex flex-wrap items-center gap-2 text-sm text-gray-600">
+          <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-[#f5e3ec]">
             <span>{chrome.switcher.language}:</span>
             {available.map((loc) => (
               <Link
@@ -223,7 +223,7 @@ export default async function ChecklistsIndexPage({ params, searchParams }: Prop
             ))}
           </p>
         )}
-      </header>
+      </CvHero>
 
       <section aria-labelledby="portals-heading" className="space-y-4">
         <h2 id="portals-heading" className="text-2xl font-semibold text-brand-dark">

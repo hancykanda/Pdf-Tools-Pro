@@ -11,6 +11,8 @@ import { cvHowToSchema, cvJsonLd } from '@/lib/cv/schema';
 import { availableLocalesFor } from '@/lib/cv/content';
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
+import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero } from '@/components/cv/CvShell';
 import { CvPremiumBadge } from '@/components/cv/CvPremiumBadge';
 import {
   CV_TEMPLATES,
@@ -142,22 +144,23 @@ export default async function CvTemplatePage(route: RouteParams) {
         ]}
       />
 
-      <header className="mt-4">
-        <div className="flex flex-wrap items-center gap-2">
-          <h1 className="font-display text-3xl font-extrabold sm:text-4xl">{content.name}</h1>
-          {template.premium ? <CvPremiumBadge locale={locale} /> : null}
-        </div>
-        <div className="mt-3 flex flex-wrap gap-2">
-          {template.atsFriendly ? <Badge variant="success">ATS-friendly</Badge> : null}
-          {template.photo ? <Badge variant="info">Photo</Badge> : null}
-          {template.twoColumn ? <Badge variant="secondary">2-column</Badge> : null}
-          <Badge variant="outline">{paperFor(country) === 'letter' ? 'US Letter' : 'A4'}</Badge>
-        </div>
-        <p className="mt-4 max-w-3xl text-lg text-muted-foreground">{content.intro}</p>
-        <Link href={useHref} className={`${buttonVariants({ size: 'lg' })} mt-6`}>
-          {content.ui.useTemplate} <ArrowRight className="h-4 w-4" />
-        </Link>
-      </header>
+      <CvToolNav country={country} locale={locale} />
+
+      <div className="mt-4">
+        <CvHero eyebrow={config.name} title={content.name}>
+          <div className="flex flex-wrap items-center gap-2">
+            {template.premium ? <CvPremiumBadge locale={locale} /> : null}
+            {template.atsFriendly ? <Badge variant="success">ATS-friendly</Badge> : null}
+            {template.photo ? <Badge variant="info">Photo</Badge> : null}
+            {template.twoColumn ? <Badge variant="secondary">2-column</Badge> : null}
+            <Badge variant="outline">{paperFor(country) === 'letter' ? 'US Letter' : 'A4'}</Badge>
+          </div>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#f5e3ec] sm:text-lg">{content.intro}</p>
+          <Link href={useHref} className={`${buttonVariants({ size: 'lg' })} mt-6`}>
+            {content.ui.useTemplate} <ArrowRight className="h-4 w-4" />
+          </Link>
+        </CvHero>
+      </div>
 
       <section className="mt-8">
         <h2 className="mb-3 font-display text-xl font-bold">{content.ui.sample}</h2>

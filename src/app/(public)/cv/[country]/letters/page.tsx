@@ -2,10 +2,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { cookies, headers } from 'next/headers';
 import { notFound } from 'next/navigation';
-import { ArrowRight, FileSignature } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero } from '@/components/cv/CvShell';
 import { COUNTRY_CONFIG, CV_COUNTRIES, LOCALE_CONFIG, countryFromSlug, type CvLocale } from '@/lib/cv/countries';
 import { detectCvContext } from '@/lib/cv/detect';
 import { cvUi } from '@/lib/cv/locales';
@@ -115,20 +116,14 @@ export default async function LettersIndexPage({ params, searchParams }: Props) 
         <CvBreadcrumbs items={breadcrumbs} />
         <CvToolNav country={country} locale={locale} />
 
-        <header className="mb-8 mt-6">
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-[#450425]/5 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[#5c0632]">
-            <FileSignature className="h-3.5 w-3.5" />
-            {ui.badge}
-          </div>
-          <h1 className="font-display text-3xl font-extrabold text-brand-dark sm:text-4xl">
-            {fillIndexCopy(ui.index.title, { country: countryName })}
-          </h1>
-          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-gray-600">
-            {fillIndexCopy(ui.index.description, { country: countryName })}
-          </p>
+        <div className="mt-6">
+          <CvHero eyebrow={ui.badge} title={fillIndexCopy(ui.index.title, { country: countryName })}>
+            <p className="max-w-3xl text-base leading-relaxed text-[#f5e3ec] sm:text-lg">
+              {fillIndexCopy(ui.index.description, { country: countryName })}
+            </p>
 
           {available.length > 1 && (
-            <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-gray-600">
+            <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-[#f5e3ec]">
               <span>{ui.labels.availableIn}</span>
               {available.map((loc) => (
                 <Link
@@ -147,7 +142,8 @@ export default async function LettersIndexPage({ params, searchParams }: Props) 
               ))}
             </p>
           )}
-        </header>
+          </CvHero>
+        </div>
 
         <CvAdSlot format="responsive" />
 

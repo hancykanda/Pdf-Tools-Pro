@@ -5,6 +5,7 @@ import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
 import { CvUpgradeNote } from '@/components/cv/CvUpgradeNote';
+import { CvHero, CvSectionHeading, CvToolGrid } from '@/components/cv/CvShell';
 import { CV_COUNTRIES, COUNTRY_CONFIG, CV_LOCALES, LOCALE_CONFIG } from '@/lib/cv/countries';
 import { detectCvContext } from '@/lib/cv/detect';
 import { cvUi, fillTemplate } from '@/lib/cv/locales';
@@ -43,14 +44,13 @@ export default async function CvHubPage({ searchParams }: { searchParams: Promis
   ];
 
   return (
-    <div className="mx-auto max-w-6xl space-y-10 px-4 py-8">
+    <div className="mx-auto max-w-6xl space-y-10 px-4 pb-14 pt-6 sm:px-6 lg:px-8">
       <CvBreadcrumbs items={breadcrumbs} />
       <CvToolNav />
 
-      <header className="max-w-3xl space-y-3">
-        <h1 className="text-3xl font-bold text-brand-dark">{ui.hub.title}</h1>
-        <p className="text-gray-700">{ui.hub.intro}</p>
-        <p className="text-sm text-gray-600">
+      <CvHero eyebrow={ui.sectionTitle} title={ui.hub.title}>
+        <p className="max-w-3xl text-sm leading-relaxed text-[#f5e3ec] sm:text-base">{ui.hub.intro}</p>
+        <p className="mt-3 max-w-3xl text-xs leading-relaxed text-[#e8c8d8] sm:text-sm">
           {ctx.detected
             ? fillTemplate(ui.hub.detected, {
                 country: countryName,
@@ -58,23 +58,22 @@ export default async function CvHubPage({ searchParams }: { searchParams: Promis
               })
             : ui.hub.defaultNote}
         </p>
-      </header>
+      </CvHero>
 
-      <section aria-labelledby="cv-hub-countries" className="space-y-3">
-        <h2 id="cv-hub-countries" className="text-xl font-semibold text-brand-dark">
-          {ui.hub.countriesHeading}
-        </h2>
-        <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-7">
+      <section aria-labelledby="cv-hub-countries" className="space-y-4">
+        <CvSectionHeading id="cv-hub-countries" title={ui.hub.countriesHeading} />
+        <ul className="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:grid-cols-7">
           {CV_COUNTRIES.map((code) => {
             const active = code === ctx.country;
             return (
               <li key={code}>
                 <Link
                   href={cvCountryUrl(code, COUNTRY_CONFIG[code].defaultLocale)}
-                  className={`flex h-full items-center justify-center rounded-lg border px-3 py-2 text-center text-sm font-medium transition-colors ${
+                  aria-current={active ? 'page' : undefined}
+                  className={`flex h-full items-center justify-center rounded-xl border px-3 py-2.5 text-center text-sm font-bold shadow-sm transition ${
                     active
-                      ? 'border-primary bg-primary text-primary-foreground'
-                      : 'border-gray-300 bg-white text-gray-800 hover:border-primary hover:text-primary'
+                      ? 'border-[#5c0632] bg-[#5c0632] text-white ring-2 ring-[#c8a45c]/70'
+                      : 'border-[#ecd8e1] bg-white text-[#450425] hover:border-[#c8a45c] hover:bg-[#fbf2f5]'
                   }`}
                 >
                   {COUNTRY_CONFIG[code].name}
@@ -85,47 +84,30 @@ export default async function CvHubPage({ searchParams }: { searchParams: Promis
         </ul>
       </section>
 
-      <section aria-labelledby="cv-hub-tools" className="space-y-4">
-        <h2 id="cv-hub-tools" className="text-xl font-semibold text-brand-dark">
-          {ui.hub.toolsHeading}
-        </h2>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {CV_TOOLS.map((tool) => (
-            <li key={tool}>
-              <Link
-                href={cvToolUrl(ctx.country, tool, ctx.locale)}
-                className="flex h-full flex-col rounded-xl border border-gray-200 bg-white p-5 transition-colors hover:border-primary hover:shadow-sm"
-              >
-                <h3 className="font-semibold text-brand-dark">{ui.tools[tool].name}</h3>
-                <p className="mt-2 text-sm text-gray-600">{ui.tools[tool].description}</p>
-                <span className="mt-auto pt-4 text-sm font-medium text-primary">{ui.buttons.openTool} →</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+      <section aria-labelledby="cv-hub-tools">
+        <CvSectionHeading id="cv-hub-tools" title={ui.hub.toolsHeading} />
+        <CvToolGrid tools={[...CV_TOOLS]} country={countryName} locale={ctx.locale} ui={ui} hrefFor={(tool) => cvToolUrl(ctx.country, tool, ctx.locale)} />
       </section>
 
       <CvUpgradeNote locale={ctx.locale} />
 
       <CvAdSlot format="responsive" />
 
-      <section aria-labelledby="cv-hub-more" className="space-y-3">
-        <h2 id="cv-hub-more" className="text-xl font-semibold text-brand-dark">
-          {ui.hub.resourcesHeading}
-        </h2>
-        <ul className="flex flex-wrap gap-3 text-sm">
+      <section aria-labelledby="cv-hub-more" className="rounded-2xl border border-[#ecd8e1] bg-white p-5 shadow-sm sm:p-6">
+        <CvSectionHeading id="cv-hub-more" title={ui.hub.resourcesHeading} />
+        <ul className="flex flex-wrap gap-2.5">
           <li>
-            <Link href="/jobs" className="font-medium text-primary hover:underline">
+            <Link href="/jobs" className="inline-flex items-center rounded-full border border-[#dcc3cf] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]">
               {ui.hub.jobsLink}
             </Link>
           </li>
           <li>
-            <Link href="/tools" className="font-medium text-primary hover:underline">
+            <Link href="/tools" className="inline-flex items-center rounded-full border border-[#dcc3cf] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]">
               {ui.hub.toolsLink}
             </Link>
           </li>
           <li>
-            <Link href={cvCreditsUrl()} className="font-medium text-primary hover:underline">
+            <Link href={cvCreditsUrl()} className="inline-flex items-center rounded-full border border-[#dcc3cf] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]">
               {ui.hub.creditsLink}
             </Link>
           </li>

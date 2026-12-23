@@ -35,6 +35,7 @@ import { pageMetadata } from '@/lib/seo';
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero } from '@/components/cv/CvShell';
 import { PortalChecklist } from '@/components/cv/checklists/PortalChecklist';
 import { listPortalChecklistCombos, resolvePortalChecklist } from '@/lib/cv-checklists/content';
 import { PORTAL_META, portalMeta, type PortalSlug } from '@/lib/cv-checklists/portals';
@@ -241,18 +242,13 @@ export default async function PortalChecklistPage({ params, searchParams }: Prop
       <CvBreadcrumbs items={breadcrumbs} />
       <CvToolNav country={country} locale={locale} />
 
-      <header className="space-y-3">
-        <p className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
-          <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-          {file.name} · {config.name}
-        </p>
-        <h1 className="text-3xl font-bold text-brand-dark">{copy.title}</h1>
-        <p className="whitespace-pre-line text-gray-700">{copy.intro}</p>
-        <p className="rounded-lg border border-primary/20 bg-primary/5 p-3 text-sm text-gray-700">
+      <CvHero eyebrow={`${file.name} · ${config.name}`} title={copy.title}>
+        <p className="whitespace-pre-line text-sm leading-relaxed text-[#f5e3ec] sm:text-base">{copy.intro}</p>
+        <p className="mt-4 rounded-lg border border-white/25 bg-white/95 p-3 text-sm text-gray-700">
           {copy.accuracyNote}
         </p>
         {available.length > 1 && (
-          <p className="flex flex-wrap items-center gap-2 text-sm text-gray-600">
+          <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-[#f5e3ec]">
             <span>{chrome.switcher.language}:</span>
             {available.map((loc) => {
               const target = pagePath(country, portalSlug, loc, defaultLocale);
@@ -274,7 +270,7 @@ export default async function PortalChecklistPage({ params, searchParams }: Prop
             })}
           </p>
         )}
-      </header>
+      </CvHero>
 
       {/* Interactive checklist = tool: never render an ad inside this block. */}
       <PortalChecklist

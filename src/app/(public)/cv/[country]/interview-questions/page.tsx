@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero } from '@/components/cv/CvShell';
 import { COUNTRY_CONFIG, LOCALE_CONFIG, countryFromSlug, type CvCountry } from '@/lib/cv/countries';
 import { detectCvContext } from '@/lib/cv/detect';
 import { cvUi } from '@/lib/cv/locales';
@@ -110,18 +111,18 @@ export default async function InterviewIndexPage({ params, searchParams }: Props
       <CvBreadcrumbs items={breadcrumbs} />
       <CvToolNav country={country} locale={locale} current="interview-questions" />
 
-      <header className="max-w-3xl space-y-3">
-        <h1 className="text-3xl font-bold text-brand-dark">
-          {fillCopy(ui.indexTitle, { country: countryName })}
-        </h1>
-        <p className="text-gray-700">{fillCopy(ui.indexIntro, { country: countryName })}</p>
-        <p className="text-sm text-gray-600">
+      <CvHero
+        eyebrow={`${chrome.sectionTitle} · ${countryName}`}
+        title={fillCopy(ui.indexTitle, { country: countryName })}
+      >
+        <p className="max-w-3xl text-sm leading-relaxed text-[#f5e3ec] sm:text-base">{fillCopy(ui.indexIntro, { country: countryName })}</p>
+        <p className="mt-3 text-sm text-[#e8c8d8]">
           {fillCopy(ui.jobsAvailable, {
             count: index.jobs.length,
             language: LOCALE_CONFIG[locale].nativeLabel,
           })}
         </p>
-      </header>
+      </CvHero>
 
       <CvAdSlot format="responsive" />
 

@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero, CvSectionHeading, CvToolGrid } from '@/components/cv/CvShell';
 import { COUNTRY_CONFIG, LOCALE_CONFIG, countryFromSlug } from '@/lib/cv/countries';
 import { listTemplateSlugs } from '@/lib/cv/content';
 import { detectCvContext } from '@/lib/cv/detect';
@@ -156,9 +157,8 @@ export default async function CvCountryGuidePage({ params, searchParams }: Props
       <CvBreadcrumbs items={breadcrumbs} />
       <CvToolNav country={country} locale={locale} />
 
-      <header className="max-w-3xl space-y-3">
-        <h1 className="text-3xl font-bold text-brand-dark">{guide.title}</h1>
-        <p className="whitespace-pre-line text-gray-700">{guide.intro}</p>
+      <CvHero eyebrow={`${chrome.sectionTitle} · ${countryName}`} title={guide.title}>
+        <p className="whitespace-pre-line text-sm leading-relaxed text-[#f5e3ec] sm:text-base">{guide.intro}</p>
         {resolved.locale !== requested && (
           <p className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-900">
             {fillCopy(ui.landing.langNotice, {
@@ -186,17 +186,15 @@ export default async function CvCountryGuidePage({ params, searchParams }: Props
             ))}
           </p>
         )}
-      </header>
+      </CvHero>
 
       <section aria-labelledby="cv-conventions-heading" className="space-y-4">
-        <h2 id="cv-conventions-heading" className="text-2xl font-semibold text-brand-dark">
-          {fillCopy(ui.landing.conventionsHeading, { country: countryName })}
-        </h2>
+        <CvSectionHeading id="cv-conventions-heading" title={fillCopy(ui.landing.conventionsHeading, { country: countryName })} />
         <dl className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {conventionRows.map((row) => (
-            <div key={row.label} className="rounded-xl border border-gray-200 bg-white p-4">
-              <dt className="text-xs font-semibold uppercase tracking-wide text-gray-500">{row.label}</dt>
-              <dd className="mt-1 text-sm font-medium text-gray-900">{row.value}</dd>
+            <div key={row.label} className="rounded-2xl border border-[#ecd8e1] bg-white p-4 shadow-sm">
+              <dt className="text-xs font-bold uppercase tracking-wide text-[#8a6b7b]">{row.label}</dt>
+              <dd className="mt-1 text-sm font-semibold text-[#450425]">{row.value}</dd>
             </div>
           ))}
         </dl>
@@ -207,33 +205,16 @@ export default async function CvCountryGuidePage({ params, searchParams }: Props
 
       <div className="space-y-6">
         {guide.sections.map((section) => (
-          <section key={section.heading} className="rounded-xl border border-gray-200 bg-white p-6">
-            <h2 className="text-xl font-semibold text-brand-dark">{section.heading}</h2>
+          <section key={section.heading} className="rounded-2xl border border-[#ecd8e1] bg-white p-6 shadow-sm">
+            <h2 className="font-display text-xl font-extrabold text-[#450425]">{section.heading}</h2>
             <p className="mt-3 whitespace-pre-line leading-relaxed text-gray-700">{section.body}</p>
           </section>
         ))}
       </div>
 
-      <section aria-labelledby="cv-tools-heading" className="space-y-4">
-        <h2 id="cv-tools-heading" className="text-2xl font-semibold text-brand-dark">
-          {fillCopy(ui.landing.toolsHeading, { country: countryName })}
-        </h2>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {CV_TOOLS.map((tool) => (
-            <li key={tool}>
-              <Link
-                href={cvToolUrl(country, tool, locale)}
-                className="flex h-full flex-col rounded-xl border border-gray-200 bg-white p-5 transition-colors hover:border-primary hover:shadow-sm"
-              >
-                <h3 className="font-semibold text-brand-dark">{chrome.tools[tool].name}</h3>
-                <p className="mt-2 text-sm text-gray-600">{chrome.tools[tool].description}</p>
-                <span className="mt-auto pt-4 text-sm font-medium text-primary">
-                  {chrome.buttons.openTool} →
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+      <section aria-labelledby="cv-tools-heading">
+        <CvSectionHeading id="cv-tools-heading" title={fillCopy(ui.landing.toolsHeading, { country: countryName })} />
+        <CvToolGrid tools={[...CV_TOOLS]} country={countryName} locale={locale} ui={chrome} hrefFor={(tool) => cvToolUrl(country, tool, locale)} />
       </section>
 
       <div className="grid gap-8 lg:grid-cols-2">

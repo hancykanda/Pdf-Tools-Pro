@@ -1,9 +1,10 @@
 import * as React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Building2, CheckCircle2, FileText } from 'lucide-react';
+import { ArrowRight, Building2, CheckCircle2 } from 'lucide-react';
 import { JsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/seo/JsonLd';
 import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
+import { CvHero } from '@/components/cv/CvShell';
 import LetterGenerator from './LetterGenerator';
 import { letterTypeMap } from '@/lib/cv-letters/types';
 import type { LetterContent, LetterKind } from '@/lib/cv-letters/types';
@@ -67,21 +68,15 @@ export default function LetterPageView({
 
         <ToolNav country={country} locale={locale} current={kind === 'application' ? 'application-letter' : 'reference-letter'} />
 
-        <header className="mb-8 mt-6">
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-[#450425]/5 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[#5c0632]">
-            <FileText className="h-3.5 w-3.5" />
-            {kind === 'application' ? ui.headings.type : ui.headings.type}
-          </div>
-          <h1 className="font-display text-3xl font-extrabold text-brand-dark sm:text-4xl">
-            {content.title}
-          </h1>
+        <div className="mb-8 mt-6">
+          <CvHero eyebrow={ui.headings.type} title={content.title}>
           {content.intro.map((p, i) => (
             <p
               key={i}
               className={
                 i === 0
-                  ? 'mt-4 max-w-3xl text-lg leading-relaxed text-gray-500'
-                  : 'mt-4 max-w-3xl leading-relaxed text-gray-600'
+                  ? 'max-w-3xl text-base leading-relaxed text-[#f5e3ec] sm:text-lg'
+                  : 'mt-4 max-w-3xl leading-relaxed text-[#f5e3ec]'
               }
             >
               {p}
@@ -89,7 +84,7 @@ export default function LetterPageView({
           ))}
           {content.authorities.length > 0 && (
             <div className="mt-5 flex flex-wrap items-center gap-2">
-              <span className="text-sm font-semibold text-gray-500">
+              <span className="text-sm font-semibold text-[#f5e3ec]">
                 {ui.headings.recipient}
               </span>
               {content.authorities.map((a) => (
@@ -103,7 +98,8 @@ export default function LetterPageView({
               ))}
             </div>
           )}
-        </header>
+          </CvHero>
+        </div>
 
         <LetterGenerator
           kind={kind}

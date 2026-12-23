@@ -21,6 +21,7 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { Separator } from '@/components/ui/separator';
+import { CvHero } from '@/components/cv/CvShell';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Textarea } from '@/components/ui/textarea';
 import { builderStrings } from '@/lib/cv-templates/builder-strings';
@@ -306,10 +307,7 @@ export default function CvBuilderClient({
   return (
     <div className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
       <div className="mb-6">
-        <h1 className="font-display text-2xl font-bold sm:text-3xl">
-          {s.title} — {countryName}
-        </h1>
-        <p className="mt-1 max-w-3xl text-sm text-muted-foreground">{s.subtitle}</p>
+        <CvHero eyebrow={countryName} title={s.title} intro={s.subtitle} />
       </div>
 
       <div className="grid gap-6 lg:grid-cols-2">

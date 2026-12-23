@@ -20,15 +20,17 @@ export function ToolHeader({
   intro: string;
 }) {
   return (
-    <header className="mt-5">
-      <p className="inline-flex items-center gap-1.5 rounded-full bg-[#fbf2f5] px-3 py-1 text-xs font-semibold text-[#5c0632]">
-        {BadgeIcon && <BadgeIcon className="h-3.5 w-3.5" aria-hidden="true" />}
-        {badge}
-      </p>
-      <h1 className="mt-3 font-display text-3xl font-extrabold leading-tight text-[#2a0a1a] sm:text-4xl">
-        {heading}
-      </h1>
-      <p className="mt-4 max-w-3xl text-sm leading-relaxed text-[#6d4b5c] sm:text-base">{intro}</p>
+    <header className="mt-5 overflow-hidden rounded-3xl bg-[#5c0632] text-white shadow-lg ring-1 ring-[#450425]">
+      <div className="border-b-[3px] border-[#c8a45c] px-5 py-8 sm:px-8 sm:py-10">
+        <p className="mb-3 inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.22em] text-[#e8c88a]">
+          {BadgeIcon && <BadgeIcon className="h-3.5 w-3.5" aria-hidden="true" />}
+          {badge}
+        </p>
+        <h1 className="max-w-3xl font-display text-3xl font-extrabold leading-tight sm:text-4xl">
+          {heading}
+        </h1>
+        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-[#f5e3ec] sm:text-base">{intro}</p>
+      </div>
     </header>
   );
 }
