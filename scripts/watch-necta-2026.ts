@@ -60,7 +60,19 @@ function candidates(exam: 'SFNA' | 'FTNA'): string[] {
   return out;
 }
 
-async function probe(url: string): Promise<{ html: string; buf: Buffer } | null> {
+/** Strict detection: the page's own <h3> heading must name the exam AND 2026.
+ *  Loose body matching falsely accepted stale 2023 result pages containing
+ *  "2026" in centre codes or links. */
+function valid2026Heading(html: string, exam: 'SFNA' | 'FTNA'): boolean {
+  const h3 = (html.match(/<h3[^>]*>([\s\S]*?)<\/h3>/gi) || []).join(' ');
+  const head = h3.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toUpperCase();
+  const examOk = exam === 'SFNA'
+    ? /STANDARD FOUR NATIONAL ASSESSMENT|\bSFNA\b/.test(head)
+    : /FORM TWO NATIONAL ASSESSMENT|\bFTNA\b/.test(head);
+  return examOk && /\b2026\b/.test(head) && /RESULTS/.test(head);
+}
+
+async function probe(url: string, exam?: 'SFNA' | 'FTNA'): Promise<{ html: string; buf: Buffer } | null> {
   try {
     const r = await fetch(url, { signal: AbortSignal.timeout(15000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ZevPdfResultsWatch/1.0)' } });
     if (!r.ok) return null;
@@ -69,8 +81,8 @@ async function probe(url: string): Promise<{ html: string; buf: Buffer } | null>
     const up = html.toUpperCase();
     if (buf.length < 500) return null;
     if (!up.includes('NATIONAL EXAMINATIONS COUNCIL OF TANZANIA')) return null;
-    if (!up.includes('2026')) return null;
     if (!/\.htm(l)?/i.test(html)) return null;
+    if (exam && !valid2026Heading(html, exam)) return null;
     return { html, buf };
   } catch { return null; }
 }
@@ -100,6 +112,18 @@ async function mirrorAndPublish(exam: 'SFNA' | 'FTNA', detectedUrl: string, firs
   const isResultsSubdir = /\/results\/$/i.test(u.pathname) || u.pathname.toLowerCase().includes('/results/');
   const sub = isResultsSubdir ? 'results' : '';
   const prefix = `${u.origin}${u.pathname.slice(0, u.pathname.lastIndexOf('/') + 1)}`;
+  // Preflight: entry AND at least one child result page must carry a 2026 heading.
+  if (!valid2026Heading(firstHtml, exam)) {
+    log(`${dirName} REJECTED: entry heading is not 2026 ${exam}`);
+    return false;
+  }
+  for (const child of links(firstHtml, detectedUrl, prefix).slice(0, 3)) {
+    const got = await probe(child, exam);
+    if (!got) {
+      log(`${dirName} REJECTED: child ${child} is not 2026 ${exam}`);
+      return false;
+    }
+  }
   const outDir = path.join(LOCAL, dirName, sub);
   await fs.mkdir(outDir, { recursive: true });
 
@@ -177,8 +201,15 @@ async function mirrorAndPublish(exam: 'SFNA' | 'FTNA', detectedUrl: string, firs
     }
   }
 
-  if (downloaded < 50) {
-    log(`${dirName} INCOMPLETE (${downloaded} pages) — will retry on next poll`);
+  // Verify real 2026 result pages among downloaded children before publishing.
+  let verifiedChildren = 0;
+  const samples = (await fs.readdir(outDir)).filter((f) => /\.htm(l)?\.gz$/i.test(f)).slice(0, 5);
+  for (const f of samples) {
+    const txt = zlib.gunzipSync(await fs.readFile(path.join(outDir, f))).toString('utf8');
+    if (valid2026Heading(txt, exam)) verifiedChildren++;
+  }
+  if (downloaded < 50 || verifiedChildren === 0) {
+    log(`${dirName} INCOMPLETE (${downloaded} pages, ${verifiedChildren} verified 2026 children) — will retry on next poll`);
     return false;
   }
 
@@ -225,7 +256,7 @@ async function main() {
     for (const exam of ['SFNA', 'FTNA'] as const) {
       if (done.has(exam) || running.has(exam)) continue;
       for (const url of candidates(exam)) {
-        const hit = await probe(url);
+        const hit = await probe(url, exam);
         if (hit) {
           let entryUrl = url;
           let entryHtml = hit.html;
@@ -234,7 +265,7 @@ async function main() {
             const first = links(hit.html, url, new URL(url).toString());
             const pick = first.find((x) => /sfna|ftna|index|reg_/i.test(x)) || first[0];
             if (!pick) continue;
-            const got = await probe(pick);
+            const got = await probe(pick, exam);
             if (!got) continue;
             entryUrl = pick; entryHtml = got.html; entryBuf = got.buf;
           }
