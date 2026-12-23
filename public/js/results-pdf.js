@@ -72,8 +72,9 @@
       label.textContent = 'Converting…';
 
       btn.style.display = 'none';
-      var canvas = await window.html2canvas(document.body, {
-        scale: Math.min(1.6, 16000 / Math.max(1, document.body.scrollHeight)),
+      var target = document.querySelector('.zv-result-main') || document.body;
+      var canvas = await window.html2canvas(target, {
+        scale: Math.min(1.6, 16000 / Math.max(1, target.scrollHeight)),
         useCORS: true,
         backgroundColor: '#ffffff',
         logging: false,
