@@ -1,26 +1,27 @@
 /* Layout and styling for /results, following maktaba.tetea.org/results
-   (Twenty Fifteen child theme: green header band, light-green page canvas,
-    white content box, dark-blue-grey text, simple bordered year tables). */
+   (header band, page canvas, white content box, bordered year tables)
+   recoloured to ZevPdf's burgundy #5c0632 / gold #c8a45c palette. */
 .mk-page {
-  background: #88aa88;
+  background: #f5ecf0;
   padding: 0 0 40px;
-  color: #22313f;
+  color: #3a2030;
   font-family: "Noto Sans", "Noto Serif", Arial, Helvetica, sans-serif;
   font-size: 15px;
   line-height: 1.7;
 }
 .mk-page a {
-  color: #22313f;
+  color: #5c0632;
   text-decoration: none;
-  border-bottom: 1px solid rgba(34, 49, 63, 0.35);
+  border-bottom: 1px solid rgba(92, 6, 50, 0.35);
 }
 .mk-page a:hover,
 .mk-page a:focus {
-  color: rgba(34, 49, 63, 0.7);
-  border-bottom-color: rgba(34, 49, 63, 0.7);
+  color: #8a124c;
+  border-bottom-color: #8a124c;
 }
 .mk-header {
-  background: #005b1e;
+  background: #5c0632;
+  border-bottom: 3px solid #c8a45c;
   color: #fff;
   padding: 18px 16px;
   text-align: left;
@@ -88,9 +89,9 @@
   margin-left: 8px;
   font-size: 11px;
   font-weight: 700;
-  color: #005b1e;
-  background: #e9f2f9;
-  border: 0;
+  color: #5c0632;
+  background: #fbf2f5;
+  border: 1px solid #c8a45c;
   border-radius: 3px;
   padding: 1px 6px;
 }

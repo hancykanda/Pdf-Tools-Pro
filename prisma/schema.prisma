@@ -736,6 +736,20 @@ model SchoolSponsorship {
   @@index([status, createdAt])
 }
 
+/// Mirrored NECTA result archive entry (local verbatim HTM + R2 copy).
+model ExamResultArchive {
+  id        String   @id @default(cuid())
+  dir       String   @unique
+  exam      String
+  year      Int
+  entry     String
+  r2BaseUrl String
+  sourceUrl String
+  origin    String   @default("NECTA")
+  fileCount Int      @default(0)
+  updatedAt DateTime @updatedAt
+}
+
 model NectaResultStandard4 {
   id              String   @id @default(cuid())
   examYear        Int
