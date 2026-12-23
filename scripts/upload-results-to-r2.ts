@@ -10,14 +10,14 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {
-  S3Client, PutObjectCommand, HeadObjectCommand,
+  S3Client, PutObjectCommand, ListObjectsV2Command,
 } from '@aws-sdk/client-s3';
 import { PrismaClient } from '@prisma/client';
 
 const ROOT = process.cwd();
 const LOCAL = path.join(ROOT, 'public', 'exam-results');
 const FORCE = process.argv.includes('--force');
-const CONCURRENCY = 20;
+const CONCURRENCY = 30;
 const R2_BASE = process.env.S3_PUBLIC_BASE_URL || '';
 if (!R2_BASE) throw new Error('S3_PUBLIC_BASE_URL missing');
 
@@ -91,43 +91,67 @@ async function collect(dir: string): Promise<string[]> {
 
 let uploaded = 0;
 let skipped = 0;
+let failed = 0;
+const existing = new Set<string>();
+
 async function worker(files: string[]) {
   while (files.length) {
     const p = files.pop()!;
     const rel = path.relative(LOCAL, p).replace(/\\/g, '/');
     const key = `exam-results/${rel.replace(/\.gz$/i, '')}`;
-    if (!FORCE) {
-      try {
-        await s3.send(new HeadObjectCommand({ Bucket: process.env.S3_BUCKET, Key: key }));
-        skipped++;
-        continue;
-      } catch { /* upload */ }
-    }
+    if (!FORCE && existing.has(key)) { skipped++; continue; }
     const isGzip = p.endsWith('.gz');
     const type = /\.jpg$/i.test(p) ? 'image/jpeg'
       : /\.png$/i.test(p) ? 'image/png'
       : /\.css$/i.test(p) ? 'text/css'
       : /\.js$/i.test(p) ? 'application/javascript'
       : 'text/html; charset=utf-8';
-    await s3.send(new PutObjectCommand({
-      Bucket: process.env.S3_BUCKET,
-      Key: key,
-      Body: await fs.readFile(p),
-      ContentType: type,
-      ...(isGzip ? { ContentEncoding: 'gzip' } : {}),
-      CacheControl: 'public, max-age=3600',
-    }));
-    uploaded++;
-    if (uploaded % 500 === 0) console.log('[r2] uploaded', uploaded, 'skipped', skipped);
+    const body = await fs.readFile(p);
+    let ok = false;
+    for (let attempt = 0; attempt < 3 && !ok; attempt++) {
+      try {
+        await s3.send(new PutObjectCommand({
+          Bucket: process.env.S3_BUCKET,
+          Key: key,
+          Body: body,
+          ContentType: type,
+          ...(isGzip ? { ContentEncoding: 'gzip' } : {}),
+          CacheControl: 'public, max-age=3600',
+        }));
+        ok = true;
+      } catch (e: unknown) {
+        if (attempt === 2) { failed++; console.log('[r2] FAILED', key, String(e).slice(0, 120)); }
+        else await new Promise((r) => setTimeout(r, 500 * (attempt + 1)));
+      }
+    }
+    if (ok) uploaded++;
+    if ((uploaded + skipped) % 2000 === 0) console.log('[r2] uploaded', uploaded, 'skipped', skipped, 'failed', failed);
   }
 }
 
 async function main() {
   const all = await collect(LOCAL);
   console.log('[r2] local files:', all.length);
-  const files = [...all];
+  // Deduplicate hardlinks (same inode) before uploading.
+  const inodes = new Set<number>();
+  const files: string[] = [];
+  for (const p of all) {
+    const st = await fs.stat(p);
+    if (!inodes.has(st.ino)) { inodes.add(st.ino); files.push(p); }
+  }
+  console.log('[r2] unique uploads:', files.length);
+  // Load already-uploaded keys so resume skips them in one listing pass.
+  let token: string | undefined;
+  do {
+    const list = await s3.send(new ListObjectsV2Command({
+      Bucket: process.env.S3_BUCKET, Prefix: 'exam-results/', ContinuationToken: token,
+    }));
+    for (const o of list.Contents || []) if (o.Key) existing.add(o.Key);
+    token = list.IsTruncated ? list.NextContinuationToken : undefined;
+  } while (token);
+  console.log('[r2] already on R2:', existing.size);
   await Promise.all(Array.from({ length: CONCURRENCY }, () => worker(files)));
-  console.log('[r2] DONE uploaded', uploaded, 'skipped', skipped);
+  console.log('[r2] DONE uploaded', uploaded, 'skipped', skipped, 'failed', failed);
 
   // Count files per archive dir and relink in DB
   const counts = new Map<string, number>();
