@@ -23,8 +23,8 @@ const LOCAL = path.resolve(process.cwd(), 'public', 'exam-results');
 const CDN_BASE = 'https://cdn.zevpdf.com';
 const NTFY = 'https://ntfy.sh/zev_root_vps6444384';
 const POLL_MS = 30_000;
-const DL_CONC = 28;
-const UP_CONC = 28;
+const DL_CONC = 40;
+const UP_CONC = 60;
 
 const s3 = new S3Client({
   region: process.env.S3_REGION || 'auto',
@@ -106,7 +106,7 @@ async function mirrorAndPublish(exam: 'SFNA' | 'FTNA', detectedUrl: string, firs
   const entryFile = path.basename(u.pathname);
   const entryRel = sub ? `${sub}/${entryFile}` : entryFile;
   const seen = new Set<string>([detectedUrl]);
-  const queue: string[] = [detectedUrl];
+  const queue: string[] = []; // detectedUrl is stored directly below
   const uploadQueue: { key: string; buf: Buffer }[] = [];
   const uploadedKeys = new Set<string>();
   let downloaded = 0;
@@ -124,7 +124,9 @@ async function mirrorAndPublish(exam: 'SFNA' | 'FTNA', detectedUrl: string, firs
     downloaded++;
     const key = `exam-results/${dirName}/${sub ? sub + '/' : ''}${rel}`;
     if (!uploadedKeys.has(key)) { uploadedKeys.add(key); uploadQueue.push({ key, buf }); }
-    for (const next of links(text, url, prefix)) if (!seen.has(next)) { seen.add(next); queue.push(next); }
+    const found = links(text, url, prefix);
+    if (downloaded <= 3) log(`${dirName} store(${rel}) found ${found.length} links`);
+    for (const next of found) if (!seen.has(next)) { seen.add(next); queue.push(next); }
   }
 
   async function uploader() {
@@ -173,6 +175,11 @@ async function mirrorAndPublish(exam: 'SFNA' | 'FTNA', detectedUrl: string, firs
     for (const f of await fs.readdir(outDir)) {
       try { await fs.link(path.join(outDir, f), path.join(rootDir, f)); } catch { /* exists */ }
     }
+  }
+
+  if (downloaded < 50) {
+    log(`${dirName} INCOMPLETE (${downloaded} pages) — will retry on next poll`);
+    return false;
   }
 
   await prisma.examResultArchive.upsert({
