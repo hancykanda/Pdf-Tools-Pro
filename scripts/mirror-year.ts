@@ -70,12 +70,17 @@ async function worker() {
     const rel = url.slice(PREFIX.length).replace(/\\/g, '/');
     if (!rel || rel.includes('..')) continue;
     const dest = path.join(DEST, rel + '.gz');
-    try { await fs.access(dest); done++; continue; } catch { /* download */ }
-    const buf = await fetchBuffer(url);
-    if (!buf) continue;
-    await fs.mkdir(path.dirname(dest), { recursive: true });
-    await fs.writeFile(dest, zlib.gzipSync(buf, { level: 6 }));
-    done++;
+    let buf: Buffer | null = null;
+    try { buf = zlib.gunzipSync(await fs.readFile(dest)); done++; }
+    catch { /* download below */ }
+    if (!buf) {
+      buf = await fetchBuffer(url);
+      if (!buf) continue;
+      await fs.mkdir(path.dirname(dest), { recursive: true });
+      await fs.writeFile(dest, zlib.gzipSync(buf, { level: 6 }));
+      done++;
+    }
+    // Reconstruct links even for resumed files, so no branch is missed.
     const text = new TextDecoder('utf-8', { fatal: false }).decode(buf);
     for (const next of links(text, url)) queue.push(next);
     if (done % 200 === 0) console.log(`[${dir}] ${done} pages, queue ${queue.length}`);

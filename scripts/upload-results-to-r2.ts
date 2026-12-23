@@ -69,6 +69,8 @@ const MANIFEST: Record<string, { exam: string; year: number; entry: string; sour
   ACSEE2022: { exam: 'ACSEE', year: 2022, entry: 'index.htm', sourceUrl: 'https://maktaba.tetea.org/exam-results/ACSEE2022/index.htm', origin: 'Maktaba' },
   ACSEE2021: { exam: 'ACSEE', year: 2021, entry: 'index.htm', sourceUrl: 'https://maktaba.tetea.org/exam-results/ACSEE2021/index.htm', origin: 'Maktaba' },
   ACSEE2020: { exam: 'ACSEE', year: 2020, entry: 'index.htm', sourceUrl: 'https://maktaba.tetea.org/exam-results/ACSEE2020/index.htm', origin: 'Maktaba' },
+  DSEE2026: { exam: 'DSEE', year: 2026, entry: 'index.htm', sourceUrl: 'https://onlinesys.necta.go.tz/results/2026/dsee/index.htm', origin: 'NECTA' },
+  DSEE2025: { exam: 'DSEE', year: 2025, entry: 'index.htm', sourceUrl: 'https://onlinesys.necta.go.tz/results/2025/dsee/index.htm', origin: 'NECTA' },
   DSEE2024: { exam: 'DSEE', year: 2024, entry: 'index.htm', sourceUrl: 'https://maktaba.tetea.org/exam-results/DSEE2024/index.htm', origin: 'Maktaba' },
   DSEE2023: { exam: 'DSEE', year: 2023, entry: 'index.htm', sourceUrl: 'https://maktaba.tetea.org/exam-results/DSEE2023/index.htm', origin: 'Maktaba' },
   DSEE2022: { exam: 'DSEE', year: 2022, entry: 'index.htm', sourceUrl: 'https://maktaba.tetea.org/exam-results/DSEE2022/index.htm', origin: 'Maktaba' },
