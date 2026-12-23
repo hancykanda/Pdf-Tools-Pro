@@ -24,6 +24,7 @@
     "jobs:ajira": "npx --yes tsx scripts/jobs/ingest-ajira.ts",
     "jobs:nmb": "npx --yes tsx scripts/jobs/ingest-nmb.ts",
     "jobs:kenya": "npx --yes tsx scripts/jobs/ingest-myjobmag.ts",
+    "jobs:mabumbe": "npx --yes tsx scripts/jobs/ingest-mabumbe.ts --apply",
     "results:ingest": "npx --yes tsx scripts/ingest-necta-results.ts",
     "seo:results-hourly": "npx --yes tsx scripts/seo/results-hourly.ts",
     "results:ingest:2025": "npx --yes tsx scripts/ingest-necta-2025.ts --exam=both"
