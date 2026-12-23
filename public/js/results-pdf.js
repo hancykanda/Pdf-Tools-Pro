@@ -42,6 +42,7 @@
         '&s=' + encodeURIComponent(sid);
       if (navigator.sendBeacon) navigator.sendBeacon(u);
       else new Image().src = u;
+      if (window.gtag) window.gtag('event', name === 'view' ? 'result_view' : name, { page_path: location.pathname });
     } catch (e) {}
   }
   event('view');

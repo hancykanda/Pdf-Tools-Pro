@@ -13,7 +13,10 @@ import path from 'node:path';
 
 const ROOT = '/www/wwwroot/zevpdf.com/public/exam-results';
 const PORT = 3010;
-const INJECT = '<script src="/js/results-pdf.js?v=2" defer></script>';
+const INJECT = `<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q31ZXPPEC1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Q31ZXPPEC1');</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PCCH4TVG');</script>
+<script src="/js/results-pdf.js?v=4" defer></script>`;
 
 function inject(html) {
   let s = html.replace(/\/js\/navmenu\.js/g, '/js/navmenu-clean.js');
