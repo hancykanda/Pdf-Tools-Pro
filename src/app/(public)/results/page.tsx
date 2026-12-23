@@ -110,7 +110,7 @@ export default async function ResultsPage() {
               <tr>
                 <td>
                   <Link href="/learn/jinsi-ya-kuangalia-hali-ya-mkopo-wa-heslb-olams">
-                    Jinsi ya Kuangalia Hali ya Mkopo wa HESLB (OLAMS)
+                    How to Check Your HESLB Loan Status (OLAMS)
                   </Link>
                   <span className="mk-local">Guide</span>
                 </td>

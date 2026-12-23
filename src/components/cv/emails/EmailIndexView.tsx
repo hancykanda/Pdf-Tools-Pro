@@ -4,9 +4,9 @@ import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
 import { CvToolNav } from '@/components/cv/CvToolNav';
 import { LOCALE_CONFIG, type CvCountry, type CvLocale } from '@/lib/cv/countries';
 import { emailPath } from '@/lib/cv-emails/content';
-import { jobDescription, jobLabel } from '@/lib/cv-emails/jobs';
+import { jobDescription, jobLabel, localizedCountryName } from '@/lib/cv-emails/jobs';
 import type { EmailJobEntry } from '@/lib/cv-emails/content';
-import { emailUi } from '@/lib/cv-emails/ui';
+import { emailUi, fillCopy } from '@/lib/cv-emails/ui';
 
 interface EmailIndexViewProps {
   country: CvCountry;
@@ -40,13 +40,18 @@ export default function EmailIndexView({
           <Mail className="h-3.5 w-3.5" />
           {ui.breadcrumbEmails}
         </span>
-        <h1 className="text-3xl font-bold text-brand-dark">{ui.indexTitle}</h1>
-        <p className="text-gray-700">{ui.indexIntro}</p>
+        <h1 className="text-3xl font-bold text-brand-dark">
+          {fillCopy(ui.indexTitle, { country: localizedCountryName(country, locale) })}
+        </h1>
+        <p className="text-gray-700">
+          {fillCopy(ui.indexIntro, { country: localizedCountryName(country, locale) })}
+        </p>
         <p className="text-sm text-gray-600">
-          {ui.jobsAvailable.replace('{count}', String(jobs.length)).replace(
-            '{language}',
-            LOCALE_CONFIG[locale].nativeLabel,
-          )}
+          {fillCopy(ui.jobsAvailable, {
+            count: jobs.length,
+            language: LOCALE_CONFIG[locale].nativeLabel,
+            country: localizedCountryName(country, locale),
+          })}
         </p>
         {locales.length > 1 && (
           <p className="flex flex-wrap items-center gap-2 text-sm text-gray-600">

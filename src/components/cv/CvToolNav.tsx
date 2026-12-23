@@ -35,8 +35,8 @@ export function CvToolNav({
   const activeTool = current ?? pathname.split('/')[3];
 
   return (
-    <nav aria-label={ui.toolNav.label} className={`-mx-1 overflow-x-auto ${className}`}>
-      <ul className="flex min-w-max gap-1.5 px-1 pb-1">
+    <nav aria-label={ui.toolNav.label} className={`-mx-1 ${className}`}>
+      <ul className="flex flex-wrap gap-1.5 px-1 pb-1">
         {CV_TOOLS.map((tool) => {
           const active = activeTool === tool;
           return (

@@ -114,7 +114,7 @@ export default async function InterviewIndexPage({ params, searchParams }: Props
         <h1 className="text-3xl font-bold text-brand-dark">
           {fillCopy(ui.indexTitle, { country: countryName })}
         </h1>
-        <p className="text-gray-700">{ui.indexIntro}</p>
+        <p className="text-gray-700">{fillCopy(ui.indexIntro, { country: countryName })}</p>
         <p className="text-sm text-gray-600">
           {fillCopy(ui.jobsAvailable, {
             count: index.jobs.length,
