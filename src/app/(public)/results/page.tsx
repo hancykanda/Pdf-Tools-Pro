@@ -87,6 +87,13 @@ export default async function ResultsPage() {
                     </td>
                   </tr>
                 ))}
+                {(section.exam === 'SFNA' || section.exam === 'FTNA') && !section.rows.some((r) => r.year === 2026) && (
+                  <tr>
+                    <td>
+                      2026 Results <span className="mk-soon">Coming Soon</span>
+                    </td>
+                  </tr>
+                )}
               </tbody>
             </table>
           </section>
