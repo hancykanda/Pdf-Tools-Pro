@@ -34,6 +34,25 @@ http.createServer((req, res) => {
   const rel = urlPath.slice('/exam-results/'.length).replace(/\.gz$/i, '');
   const full = path.resolve(ROOT, rel);
   if (!full.startsWith(ROOT)) { res.writeHead(403).end('Forbidden'); return; }
+  // Hidden Google-Docs/Word writer iframes embedded in some verbatim result pages
+  // reference non-existent *_files/index.html assets. Return empty 204 (no 404 noise).
+  if (/_files\/index\.html?$/i.test(rel) || /results-shell\.css$/i.test(rel)) {
+    res.writeHead(204, { 'Cache-Control': 'public, max-age=3600' }).end();
+    return;
+  }
+  // Serve local image assets (e.g. strip.jpg) with correct MIME, no HTML wrapping.
+  if (/\.(jpe?g|png|gif|webp)$/i.test(rel)) {
+    try {
+      const img = fs.readFileSync(full + '.gz');
+      res.writeHead(200, { 'Content-Type': rel.toLowerCase().endsWith('.png') ? 'image/png' : 'image/jpeg', 'Content-Encoding': 'gzip', 'Cache-Control': 'public, max-age=86400' }).end(img);
+      return;
+    } catch { /* try raw */ }
+    try {
+      const img = fs.readFileSync(full);
+      res.writeHead(200, { 'Content-Type': rel.toLowerCase().endsWith('.png') ? 'image/png' : 'image/jpeg', 'Cache-Control': 'public, max-age=86400' }).end(img);
+      return;
+    } catch { res.writeHead(404).end('Not found'); return; }
+  }
 
   let buf = null;
   try {
