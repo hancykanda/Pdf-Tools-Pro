@@ -1,9 +1,26 @@
 import * as pdfjs from 'pdfjs-dist/legacy/build/pdf.mjs';
+import { DOMMatrix as CanvasDOMMatrix, Path2D as CanvasPath2D, ImageData as CanvasImageData } from '@napi-rs/canvas';
 
-pdfjs.GlobalWorkerOptions.workerSrc = new URL(
-  'pdfjs-dist/legacy/build/pdf.worker.mjs',
-  import.meta.url
-).toString();
+// pdf.js needs DOMMatrix in Node; the standalone bundle does not load it automatically.
+const g = globalThis as unknown as Record<string, unknown>;
+if (typeof g.DOMMatrix === 'undefined') g.DOMMatrix = CanvasDOMMatrix;
+if (typeof g.Path2D === 'undefined') g.Path2D = CanvasPath2D;
+if (typeof g.ImageData === 'undefined') g.ImageData = CanvasImageData;
+import { createRequire } from 'node:module';
+import fs from 'node:fs';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+// Resolve the worker from node_modules — a URL relative to this file points
+// at src/lib/pdfjs-dist/..., which does not exist (and breaks in the bundle).
+try {
+  pdfjs.GlobalWorkerOptions.workerSrc = pathToFileURL(
+    createRequire(import.meta.url).resolve('pdfjs-dist/legacy/build/pdf.worker.mjs')
+  ).href;
+} catch {
+  const fallback = path.join(process.cwd(), 'node_modules/pdfjs-dist/legacy/build/pdf.worker.mjs');
+  if (fs.existsSync(fallback)) pdfjs.GlobalWorkerOptions.workerSrc = pathToFileURL(fallback).href;
+}
 
 export async function extractPdfText(buffer: Buffer): Promise<string> {
   const uint8Array = new Uint8Array(buffer);

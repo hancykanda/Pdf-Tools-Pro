@@ -70,7 +70,7 @@ export default async function CvHubPage({ searchParams }: { searchParams: Promis
                 <Link
                   href={cvCountryUrl(code, COUNTRY_CONFIG[code].defaultLocale)}
                   aria-current={active ? 'page' : undefined}
-                  className={`flex h-full items-center justify-center rounded-xl border px-3 py-2.5 text-center text-sm font-bold shadow-sm transition ${
+                  className={`flex h-full min-h-11 cursor-pointer touch-manipulation items-center justify-center rounded-xl border px-3 py-2.5 text-center text-sm font-bold shadow-sm transition ${
                     active
                       ? 'border-[#5c0632] bg-[#5c0632] text-white ring-2 ring-[#c8a45c]/70'
                       : 'border-[#ecd8e1] bg-white text-[#450425] hover:border-[#c8a45c] hover:bg-[#fbf2f5]'
@@ -97,17 +97,17 @@ export default async function CvHubPage({ searchParams }: { searchParams: Promis
         <CvSectionHeading id="cv-hub-more" title={ui.hub.resourcesHeading} />
         <ul className="flex flex-wrap gap-2.5">
           <li>
-            <Link href="/jobs" className="inline-flex items-center rounded-full border border-[#dcc3cf] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]">
+            <Link href="/jobs" className="inline-flex min-h-10 cursor-pointer touch-manipulation items-center rounded-full border border-[#dcc3cf] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]">
               {ui.hub.jobsLink}
             </Link>
           </li>
           <li>
-            <Link href="/tools" className="inline-flex items-center rounded-full border border-[#dcc3cf] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]">
+            <Link href="/tools" className="inline-flex min-h-10 cursor-pointer touch-manipulation items-center rounded-full border border-[#dcc3cf] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]">
               {ui.hub.toolsLink}
             </Link>
           </li>
           <li>
-            <Link href={cvCreditsUrl()} className="inline-flex items-center rounded-full border border-[#dcc3cf] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]">
+            <Link href={cvCreditsUrl()} className="inline-flex min-h-10 cursor-pointer touch-manipulation items-center rounded-full border border-[#dcc3cf] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]">
               {ui.hub.creditsLink}
             </Link>
           </li>

@@ -117,15 +117,21 @@ export function CvSwitcher({ className = '' }: { className?: string }) {
     navigate(pathname, params);
   }
 
+  // Pre-hydration fallback: native listeners attached by an inline script so the
+  // selects respond immediately on slow phones (React handlers take over after).
+  const fallbackScript = `(function(){function init(){var c=document.getElementById('cv-country-select'),l=document.getElementById('cv-language-select');if(!c||!l||c.dataset.zvBound)return;c.dataset.zvBound='1';function pref(country,locale){var v=[];if(country)v.push('c='+country);if(locale)v.push('l='+locale);document.cookie='cv-pref='+v.join('|')+'; path=/; max-age=31536000; samesite=lax';}c.addEventListener('change',function(){var val=c.value;var loc=l.value;pref(val||undefined,loc);var path=location.pathname;var seg=path.split('/');var rest=seg.slice(3).join('/');var tools=['application-letter','reference-letter','cv-checker','cv-builder','cv-to-pdf','passport-photo','document-organizer','interview-questions'];var target;if(!val){target='/cv?lang='+encodeURIComponent(loc);}else if(seg[1]==='cv'&&seg[2]&&tools.indexOf(rest)>-1){target='/cv/'+val+'/'+rest+'?lang='+encodeURIComponent(loc);}else{target='/cv/'+val+'?lang='+encodeURIComponent(loc);}location.href=target;});l.addEventListener('change',function(){var loc=l.value;var cur='';try{cur=(document.cookie.match(/(?:^|; )cv-pref=([^;]*)/)||[])[1]||'';}catch(e){}var parts=cur.split('|');var country='';for(var i=0;i<parts.length;i++){if(parts[i].indexOf('c=')===0)country=parts[i].slice(2);}pref(country||undefined,loc);var u=new URL(location.href);u.searchParams.set('lang',loc);location.href=u.toString();});}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init);}else{init();}})();`;
+
   return (
-    <div className={`flex flex-wrap items-center gap-2 text-sm ${className}`}>
-      <Globe className="size-4 text-[#e8c88a]" aria-hidden="true" />
+    <div className={`flex min-w-0 flex-wrap items-center gap-2 text-sm max-[479px]:w-full ${className}`}>
+      <script dangerouslySetInnerHTML={{ __html: fallbackScript }} />
+      <Globe className="size-4 shrink-0 text-[#e8c88a]" aria-hidden="true" />
       <select
+        id="cv-country-select"
         aria-label={ui.switcher.country}
         title={ui.switcher.country}
         value={country ?? ''}
         onChange={(event) => changeCountry(event.target.value)}
-        className="h-9 min-w-0 max-w-[12rem] rounded-md border border-gray-300 bg-white px-2 text-sm text-gray-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        className="h-10 min-w-0 max-w-[12rem] flex-1 basis-[8rem] cursor-pointer touch-manipulation rounded-md border border-gray-300 bg-white px-2 text-sm text-gray-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:flex-none sm:basis-auto"
       >
         {!pathCountry && <option value="">{ui.switcher.auto}</option>}
         {CV_COUNTRIES.map((code) => (
@@ -135,11 +141,12 @@ export function CvSwitcher({ className = '' }: { className?: string }) {
         ))}
       </select>
       <select
+        id="cv-language-select"
         aria-label={ui.switcher.language}
         title={ui.switcher.language}
         value={effectiveLocale}
         onChange={(event) => changeLocale(event.target.value)}
-        className="h-9 min-w-0 max-w-[10rem] rounded-md border border-gray-300 bg-white px-2 text-sm text-gray-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        className="h-10 min-w-0 max-w-[10rem] flex-1 basis-[8rem] cursor-pointer touch-manipulation rounded-md border border-gray-300 bg-white px-2 text-sm text-gray-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:flex-none sm:basis-auto"
       >
         {localeOptions.map((code) => (
           <option key={code} value={code} lang={LOCALE_CONFIG[code].htmlLang}>

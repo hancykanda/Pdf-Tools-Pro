@@ -11,16 +11,19 @@ export function CvBreadcrumbs({ items, label = 'Breadcrumb' }: { items: CvBreadc
             return (
               <li key={item.path} className="flex items-center gap-1.5">
                 {index > 0 && (
-                  <span aria-hidden="true" className="text-gray-400">
+                  <span aria-hidden="true" className="inline-flex min-h-10 items-center text-gray-400">
                     /
                   </span>
                 )}
                 {isLast ? (
-                  <span aria-current="page" className="font-medium text-gray-900">
+                  <span aria-current="page" className="inline-flex min-h-10 items-center font-medium text-gray-900">
                     {item.name}
                   </span>
                 ) : (
-                  <Link href={item.path} className="hover:text-primary hover:underline">
+                  <Link
+                    href={item.path}
+                    className="inline-flex min-h-10 cursor-pointer touch-manipulation items-center hover:text-primary hover:underline"
+                  >
                     {item.name}
                   </Link>
                 )}

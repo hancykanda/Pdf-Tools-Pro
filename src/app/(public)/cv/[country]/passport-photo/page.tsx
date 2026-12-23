@@ -166,7 +166,7 @@ export default async function PassportPhotoPage({
 
   return (
     <div className="mx-auto max-w-5xl space-y-8 px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
-      <CvBreadcrumbs items={breadcrumbItems} label={localeUi.toolNav.label} />
+      <CvBreadcrumbs items={breadcrumbItems} />
 
       <ToolHeader
         badge={`${localeUi.tools[TOOL].name} · ${config.name}`}

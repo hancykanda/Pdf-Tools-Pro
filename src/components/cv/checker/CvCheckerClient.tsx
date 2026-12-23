@@ -248,7 +248,7 @@ export default function CvCheckerClient({
               setMode('upload');
               setError(null);
             }}
-            className={`inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold transition ${
+            className={`inline-flex min-h-11 cursor-pointer touch-manipulation items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold transition ${
               mode === 'upload'
                 ? 'bg-white text-[#5c0632] shadow-sm'
                 : 'text-[#6d4b5c] hover:text-[#5c0632]'
@@ -265,7 +265,7 @@ export default function CvCheckerClient({
               setMode('paste');
               setError(null);
             }}
-            className={`inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold transition ${
+            className={`inline-flex min-h-11 cursor-pointer touch-manipulation items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold transition ${
               mode === 'paste'
                 ? 'bg-white text-[#5c0632] shadow-sm'
                 : 'text-[#6d4b5c] hover:text-[#5c0632]'

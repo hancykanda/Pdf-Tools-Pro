@@ -10,6 +10,8 @@ const nextConfig: NextConfig = {
   // Emit `.next/standalone` so the Dockerfile runner stage can copy a
   // self-contained server bundle (`COPY --from=builder /app/.next/standalone ./`).
   output: "standalone",
+  // Native addon: keep external so Turbopack does not try to bundle the .node binary.
+  serverExternalPackages: ["@napi-rs/canvas"],
   // Long, immutable cache for hashed build assets and self-hosted fonts/logos.
   async headers() {
     return [

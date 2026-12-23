@@ -23,6 +23,7 @@ import { CvToolNav } from '@/components/cv/CvToolNav';
 import { pageMetadata } from '@/lib/seo';
 import { resolveToolCopy } from '@/components/cv/files/tools-copy';
 import { FaqSection, GuideSection, ToolHeader } from '@/components/cv/files/ToolPageParts';
+import CvToPdfTool from '@/components/cv/files/CvToPdfTool';
 
 const TOOL = 'cv-to-pdf' as const;
 
@@ -234,6 +235,8 @@ export default async function CvToPdfHubPage({
       />
 
       <CvToolNav />
+
+      <CvToPdfTool country={country} locale={locale} ui={ui} />
 
       <CvAdSlot format="banner" />
 

@@ -41,7 +41,7 @@ export function CvHero({ eyebrow, title, intro, children }: {
 
 export function CvSectionHeading({ id, title, subtitle }: { id: string; title: string; subtitle?: string }) {
   return (
-    <div className="mb-4 border-b-2 border-[#c8a45c]/70 pb-3">
+    <div className="mb-4 scroll-mt-40 border-b-2 border-[#c8a45c]/70 pb-3">
       <h2 id={id} className="font-display text-xl font-extrabold text-[#450425] sm:text-2xl">{title}</h2>
       {subtitle && <p className="mt-1 text-sm text-gray-500">{subtitle}</p>}
     </div>
@@ -65,7 +65,7 @@ export function CvToolGrid({ tools, country, ui, hrefFor }: {
             <Link
               href={hrefFor(tool)}
               aria-label={`${ui.tools[tool].name} — ${country}`}
-              className="group flex h-full flex-col rounded-2xl border border-[#ecd8e1] bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#c8a45c] hover:shadow-md sm:p-5"
+              className="group flex h-full cursor-pointer touch-manipulation flex-col rounded-2xl border border-[#ecd8e1] bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#c8a45c] hover:shadow-md sm:p-5"
             >
               <span className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#5c0632] text-[#f3d9a4] ring-1 ring-[#c8a45c]/60">
                 <Icon className="h-5 w-5" aria-hidden="true" />
@@ -90,7 +90,7 @@ export function CvChipLink({ href, active, children }: { href: string; active?: 
     <Link
       href={href}
       aria-current={active ? 'page' : undefined}
-      className={`inline-flex items-center rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
+      className={`inline-flex min-h-10 cursor-pointer touch-manipulation items-center rounded-full border px-3.5 py-2 text-xs font-semibold transition ${
         active
           ? 'border-[#5c0632] bg-[#5c0632] text-white'
           : 'border-[#dcc3cf] bg-white text-[#5c0632] hover:border-[#c8a45c] hover:bg-[#fbf2f5]'

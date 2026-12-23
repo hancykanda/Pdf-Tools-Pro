@@ -43,11 +43,53 @@ function decodeXmlEntities(value: string): string {
 }
 
 async function extractPdfDocumentText(buffer: Buffer): Promise<string> {
-  // Reuse the pdf.js helper already proven in the other PDF API routes (it
-  // preserves line breaks, which the rule checker relies on for headings and
-  // bullet detection). Dynamic import keeps it out of non-PDF requests.
-  const { extractPdfPageTexts } = await import('@/lib/pdfText');
-  const pages = await extractPdfPageTexts(buffer);
+  // pdf.js extraction with line breaks preserved (the rule checker relies on
+  // them for headings and bullet detection). Dynamic import keeps it out of
+  // non-PDF requests.
+  //
+  // NOTE: `@/lib/pdfText` sets `workerSrc` via `new URL(..., import.meta.url)`
+  // relative to `src/lib/`, which resolves to a non-existent
+  // `src/lib/pdfjs-dist/...` path both under tsx and in the Next server
+  // bundle — every PDF upload failed with "Setting up fake worker failed".
+  // Resolve the worker from node_modules explicitly instead (same pattern as
+  // src/lib/pdfRedact.test.ts), with a cwd-relative fallback for the
+  // bundled-server case.
+  const { createRequire } = await import('node:module');
+  const { pathToFileURL } = await import('node:url');
+  const { existsSync } = await import('node:fs');
+  const { join } = await import('node:path');
+  try {
+    const canvas = await import('@napi-rs/canvas');
+    const gg = globalThis as unknown as Record<string, unknown>;
+    if (typeof gg.DOMMatrix === 'undefined') gg.DOMMatrix = canvas.DOMMatrix;
+    if (typeof gg.Path2D === 'undefined') gg.Path2D = canvas.Path2D;
+    if (typeof gg.ImageData === 'undefined') gg.ImageData = canvas.ImageData;
+  } catch { /* worker/text extraction may still work without canvas */ }
+  const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
+  const candidates: string[] = [];
+  try {
+    candidates.push(
+      createRequire(import.meta.url).resolve('pdfjs-dist/legacy/build/pdf.worker.mjs'),
+    );
+  } catch {
+    // Fall through to the cwd candidate below.
+  }
+  candidates.push(join(process.cwd(), 'node_modules/pdfjs-dist/legacy/build/pdf.worker.mjs'));
+  const workerSrc = candidates.find((candidate) => existsSync(candidate));
+  if (workerSrc) pdfjs.GlobalWorkerOptions.workerSrc = pathToFileURL(workerSrc).href;
+
+  const doc = await pdfjs.getDocument({ data: new Uint8Array(buffer) }).promise;
+  const pages: string[] = [];
+  for (let i = 1; i <= doc.numPages; i++) {
+    const page = await doc.getPage(i);
+    const textContent = await page.getTextContent();
+    const text = (textContent.items as Array<{ str?: string; hasEOL?: boolean }>)
+      .map((item) => (item.str || '') + (item.hasEOL ? '\n' : ''))
+      .join(' ')
+      .replace(/[ \t]*\n[ \t]*/g, '\n');
+    pages.push(text);
+    await page.cleanup();
+  }
   return pages.join('\n').trim();
 }
 
@@ -161,7 +203,8 @@ export async function POST(request: NextRequest) {
       } else {
         return errorResponse('UNSUPPORTED_FILE', 'Upload a PDF, DOCX or TXT file', 400);
       }
-    } catch {
+    } catch (err) {
+      console.error('[cv-checker] extraction failed:', err instanceof Error ? err.message : err);
       return errorResponse('EXTRACTION_FAILED', 'Could not read text from this file', 422);
     }
   } else if (typeof body.text === 'string') {

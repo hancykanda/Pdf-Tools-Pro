@@ -148,7 +148,7 @@ export default async function CvCountryGuidePage({ params, searchParams }: Props
   const faqLd = cvFaqSchema(guide.faqs.map((f) => ({ question: f.q, answer: f.a })));
 
   return (
-    <main className="mx-auto max-w-6xl space-y-10 px-4 py-8">
+    <main className="mx-auto w-full max-w-6xl space-y-10 px-4 py-8 sm:px-6 lg:px-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: cvJsonLd(faqLd) }}
@@ -175,7 +175,7 @@ export default async function CvCountryGuidePage({ params, searchParams }: Props
                 href={cvCountryUrl(country, loc)}
                 lang={LOCALE_CONFIG[loc].htmlLang}
                 aria-current={loc === locale ? 'page' : undefined}
-                className={`rounded-full border px-3 py-1 ${
+                className={`inline-flex min-h-10 cursor-pointer touch-manipulation items-center rounded-full border px-3.5 py-2 ${
                   loc === locale
                     ? 'border-primary bg-primary text-primary-foreground'
                     : 'border-gray-300 bg-white hover:border-primary hover:text-primary'
@@ -228,7 +228,7 @@ export default async function CvCountryGuidePage({ params, searchParams }: Props
                 <li key={slug}>
                   <Link
                     href={cvTemplateUrl(country, slug, templateLocale)}
-                    className="flex items-center justify-between rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm font-medium text-gray-800 hover:border-primary hover:text-primary"
+                    className="flex min-h-11 cursor-pointer touch-manipulation items-center justify-between rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm font-medium text-gray-800 hover:border-primary hover:text-primary"
                   >
                     <span>{slug.replace(/-/g, ' ')}</span>
                     <span aria-hidden="true">→</span>
@@ -243,7 +243,7 @@ export default async function CvCountryGuidePage({ params, searchParams }: Props
           )}
           <Link
             href={`${cvCountryPath(country)}/templates`}
-            className="inline-block text-sm font-medium text-primary hover:underline"
+            className="inline-flex min-h-10 cursor-pointer touch-manipulation items-center text-sm font-medium text-primary hover:underline"
           >
             {fillCopy(ui.job.templatesCta, { country: countryName })} →
           </Link>
@@ -259,7 +259,7 @@ export default async function CvCountryGuidePage({ params, searchParams }: Props
                 <li key={entry.job}>
                   <Link
                     href={cvInterviewUrl(country, entry.job, entry.locale)}
-                    className="flex items-center justify-between rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm font-medium text-gray-800 hover:border-primary hover:text-primary"
+                    className="flex min-h-11 cursor-pointer touch-manipulation items-center justify-between rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm font-medium text-gray-800 hover:border-primary hover:text-primary"
                   >
                     <span>{jobLabel(entry.job, locale)}</span>
                     <span aria-hidden="true">→</span>
@@ -274,7 +274,7 @@ export default async function CvCountryGuidePage({ params, searchParams }: Props
           )}
           <Link
             href={cvToolUrl(country, 'interview-questions', locale)}
-            className="inline-block text-sm font-medium text-primary hover:underline"
+            className="inline-flex min-h-10 cursor-pointer touch-manipulation items-center text-sm font-medium text-primary hover:underline"
           >
             {chrome.tools['interview-questions'].name} →
           </Link>
@@ -303,21 +303,21 @@ export default async function CvCountryGuidePage({ params, searchParams }: Props
               open
               className="rounded-xl border border-gray-200 bg-white p-4"
             >
-              <summary className="cursor-pointer font-semibold text-brand-dark">{faq.q}</summary>
+              <summary className="flex min-h-10 cursor-pointer touch-manipulation items-center font-semibold text-brand-dark">{faq.q}</summary>
               <p className="mt-2 text-gray-700">{faq.a}</p>
             </details>
           ))}
         </div>
       </section>
 
-      <section className="flex flex-wrap gap-4 text-sm">
-        <Link href="/jobs" className="font-medium text-primary hover:underline">
+      <section className="flex flex-wrap gap-x-4 text-sm">
+        <Link href="/jobs" className="inline-flex min-h-10 cursor-pointer touch-manipulation items-center px-1 font-medium text-primary hover:underline">
           {ui.landing.jobsCta}
         </Link>
-        <Link href="/tools" className="font-medium text-primary hover:underline">
+        <Link href="/tools" className="inline-flex min-h-10 cursor-pointer touch-manipulation items-center px-1 font-medium text-primary hover:underline">
           {ui.landing.toolsCta}
         </Link>
-        <Link href={cvCreditsUrl()} className="font-medium text-primary hover:underline">
+        <Link href={cvCreditsUrl()} className="inline-flex min-h-10 cursor-pointer touch-manipulation items-center px-1 font-medium text-primary hover:underline">
           {chrome.hub.creditsLink}
         </Link>
       </section>
