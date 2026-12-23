@@ -4,7 +4,7 @@ import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
 import { JsonLd, faqJsonLd } from '@/components/seo/JsonLd';
 
-export const revalidate = 1800;
+export const revalidate = 1;
 
 export const metadata: Metadata = pageMetadata({
   title: 'Exam Results 2020–2026 — NECTA SFNA, PSLE, FTNA, QT, CSEE, ACSEE & DSEE',
