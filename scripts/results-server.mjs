@@ -14,16 +14,37 @@ import path from 'node:path';
 const ROOT = '/www/wwwroot/zevpdf.com/public/exam-results';
 const PORT = 3010;
 const INJECT = `<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q31ZXPPEC1"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Q31ZXPPEC1');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Q31ZXPPEC1',{page_title:document.title});</script>
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PCCH4TVG');</script>
 <script src="/js/results-pdf.js?v=4" defer></script>`;
 
-function inject(html) {
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\s+/g, ' ').trim().slice(0, 90);
+}
+
+/** Most NECTA result pages have no <title>, so GA4 reports page_title=(not set).
+ *  Derive a descriptive title (exam + year + file/heading) for those pages. */
+function derivedTitle(html, rel) {
+  const seg = rel.split('/').filter(Boolean);
+  const dir = (seg[seg.length - 2] || seg[0] || '').toUpperCase();
+  const exam = (dir.match(/^[A-Z]+/) || ['NECTA'])[0];
+  const year = (dir.match(/20\d\d/) || [])[0] || '';
+  const file = (seg[seg.length - 1] || '').replace(/\.html?$/i, '');
+  const h = (html.match(/<h[13][^>]*>([\s\S]*?)<\/h[13]>/i) || [])[1];
+  const heading = h ? esc(h.replace(/<[^>]+>/g, ' ')) : '';
+  const base = heading || `${exam}${year ? ' ' + year : ''} Exam Results`;
+  const suffix = file && !['index', exam.toLowerCase() + '.htm'].includes(file.toLowerCase()) ? ` — ${file}` : '';
+  return esc(`${base}${suffix} | ZevPdf`);
+}
+
+function inject(html, rel = '') {
   let s = html.replace(/\/js\/navmenu\.js/g, '/js/navmenu-clean.js');
   if (s.includes('results-pdf.js')) return s;
-  if (/<head[^>]*>/i.test(s)) return s.replace(/<head[^>]*>/i, (m) => `${m}${INJECT}`);
-  if (/<body[^>]*>/i.test(s)) return s.replace(/<body[^>]*>/i, (m) => `${m}${INJECT}`);
-  return `${INJECT}${s}`;
+  const needsTitle = !/<title[\s>]/i.test(s);
+  const titleTag = needsTitle ? `<title>${derivedTitle(html, rel)}</title>` : '';
+  if (/<head[^>]*>/i.test(s)) return s.replace(/<head[^>]*>/i, (m) => `${m}${titleTag}${INJECT}`);
+  if (/<body[^>]*>/i.test(s)) return s.replace(/<body[^>]*>/i, (m) => `${m}<head>${titleTag}${INJECT}</head>`);
+  return `<head>${titleTag}${INJECT}</head>${s}`;
 }
 
 http.createServer((req, res) => {
@@ -61,7 +82,7 @@ http.createServer((req, res) => {
   } catch { /* 404 */ }
   if (!buf) { res.writeHead(404, { 'Content-Type': 'text/html' }).end('<h1>404 Not Found</h1>'); return; }
 
-  const html = inject(buf.toString('utf8'));
+  const html = inject(buf.toString('utf8'), rel);
   const accept = String(req.headers['accept-encoding'] || '');
   const gzip = /\bgzip\b/i.test(accept);
   const body = gzip ? zlib.gzipSync(Buffer.from(html), { level: 6 }) : Buffer.from(html);
