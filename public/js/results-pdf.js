@@ -29,6 +29,23 @@
     '<span>Download PDF</span>';
   document.body.appendChild(btn);
 
+  // Funnel telemetry: view -> pdf_start -> pdf_download / pdf_error
+  var sid = 'anon';
+  try {
+    sid = sessionStorage.getItem('zv_sid');
+    if (!sid) { sid = Math.random().toString(36).slice(2, 12); sessionStorage.setItem('zv_sid', sid); }
+  } catch (e) {}
+  function event(name) {
+    try {
+      var u = '/results-event?e=' + encodeURIComponent(name) +
+        '&p=' + encodeURIComponent(location.pathname) +
+        '&s=' + encodeURIComponent(sid);
+      if (navigator.sendBeacon) navigator.sendBeacon(u);
+      else new Image().src = u;
+    } catch (e) {}
+  }
+  event('view');
+
   function loadScript(src) {
     return new Promise(function (resolve, reject) {
       var s = document.createElement('script');
@@ -65,6 +82,7 @@
     var label = btn.querySelector('span');
     var original = label.textContent;
     btn.disabled = true;
+    event('pdf_start');
     label.textContent = 'Preparing PDF…';
     try {
       if (!window.html2canvas) await loadScript('/js/vendor/html2canvas.min.js');
@@ -106,9 +124,11 @@
         footer(pdf, i + 1, slices);
       }
       pdf.save(fileName());
+      event('pdf_download');
       label.textContent = 'Downloaded ✓';
       setTimeout(function () { label.textContent = original; }, 2500);
     } catch (err) {
+      event('pdf_error');
       btn.style.display = '';
       label.textContent = 'Retry PDF';
       console.error('ZevPdf result PDF error:', err);

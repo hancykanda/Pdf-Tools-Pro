@@ -13,7 +13,7 @@ import path from 'node:path';
 
 const ROOT = '/www/wwwroot/zevpdf.com/public/exam-results';
 const PORT = 3010;
-const INJECT = '<script src="/js/results-pdf.js" defer></script>';
+const INJECT = '<script src="/js/results-pdf.js?v=2" defer></script>';
 
 function inject(html) {
   let s = html.replace(/\/js\/navmenu\.js/g, '/js/navmenu-clean.js');
