@@ -115,9 +115,13 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
 
   const shadowContent = `<template shadowrootmode="open"><style>${parsed.styles}
 :host{display:block}
-/* HTM shown with its original layout: no table/typography overrides here.
-   Only the file's own body colours are applied to the wrapper. */
-.zv-result-doc{background:${parsed.bgColor};color:${parsed.textColor}}
+.zv-result-doc{background:${parsed.bgColor};color:${parsed.textColor};padding:14px 16px;min-width:0}
+.zv-result-doc table{min-width:640px}
+.zv-result-doc table:has(tbody td:nth-child(5)){min-width:900px}
+.zv-result-doc table:has(tbody td:nth-child(5)) td:last-child{min-width:450px}
+.zv-result-doc td,.zv-result-doc th{padding:4px 6px;vertical-align:middle}
+@media (max-width:640px){.zv-result-doc{padding:8px}}
+@media print{@media print{.zv-result-doc table{min-width:0 !important;width:100% !important}.zv-result-doc table td:last-child{min-width:0 !important}}}
 .zv-result-doc a{color:${parsed.linkColor}}
 .zv-result-doc a:visited{color:${parsed.vlinkColor}}
 </style><div class="zv-result-doc">${parsed.bodyInner}</div></template>`;
