@@ -1,8 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowLeft, Home } from 'lucide-react';
-import { PrintButton } from './PrintButton';
+import { ArrowLeft, BookOpen, Briefcase, FileText, GraduationCap, School, Trophy, Wrench } from 'lucide-react';
 import { pageMetadata } from '@/lib/seo';
 
 /**
@@ -113,6 +112,9 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
   const parsed = await readResult(rel);
   if (!parsed) notFound();
 
+  const docHtml = `<!DOCTYPE html><html><head><meta charset="windows-1252"><title>${parsed.title}</title><style>${parsed.styles}</style></head><body bgcolor="${parsed.bgColor}" text="${parsed.textColor}" link="${parsed.linkColor}" vlink="${parsed.vlinkColor}">${parsed.bodyInner}</body></html>`;
+  const pdfName = `${rel.split('/').filter(Boolean).slice(-2).join('-').replace(/\.htm(l)?$/i, '') || 'necta-results'}.pdf`;
+
   const shadowContent = `<template shadowrootmode="open"><style>${parsed.styles}
 :host{display:block}
 .zv-result-doc{background:${parsed.bgColor};color:${parsed.textColor};padding:14px 16px;min-width:0;zoom:.84}
@@ -127,7 +129,7 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
 </style><div class="zv-result-doc">${parsed.bodyInner}</div></template>`;
 
   return (
-    <div className="mx-auto w-full min-w-0 max-w-6xl px-2 py-4 sm:px-6 sm:py-5 lg:px-8">
+    <div className="w-full min-w-0 px-2 py-4 sm:px-4 sm:py-5">
       <style>{`
         @media print {
           header, footer, nav, .zv-no-print { display: none !important; }
@@ -147,14 +149,7 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Back to results
           </Link>
-          <Link
-            href="/"
-            className="inline-flex min-h-10 items-center gap-2 rounded-full border border-[#dcc3cf] bg-white px-4 py-2 text-sm font-semibold text-[#3a2030] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]"
-          >
-            <Home className="h-4 w-4" aria-hidden="true" /> Home
-          </Link>
         </div>
-        <PrintButton />
       </div>
 
       <p className="zv-no-print mb-2 text-xs font-semibold text-[#8a6b7b] sm:hidden">Sogeza kulia kuona zaidi →</p>
@@ -174,29 +169,37 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
       />
 
       {/* Related links (hidden in print) */}
-      <section className="zv-no-print mt-8 rounded-2xl border border-[#ecd8e1] bg-white p-5 shadow-sm">
-        <h2 className="font-display text-lg font-extrabold text-[#450425]">More on ZevPdf</h2>
-        <div className="mt-3 flex flex-wrap gap-2">
+      <section className="zv-no-print mt-8">
+        <div className="mb-4 border-b-2 border-[#c8a45c] pb-3">
+          <h2 className="font-display text-xl font-extrabold text-[#450425] sm:text-2xl">More on ZevPdf</h2>
+          <p className="mt-1 text-sm text-gray-500">Everything you need beyond these results — prepare, apply and progress.</p>
+        </div>
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
           {[
-            ['/results', 'All NECTA Results 2020–2026'],
-            ['/results/standard-4', 'Standard 4 Results Browser'],
-            ['/results/form-2', 'Form 2 Results Browser'],
-            ['/tools', 'Free PDF Tools'],
-            ['/cv', 'CV Suite'],
-            ['/schools', 'Schools Directory'],
-            ['/jobs', 'Daily Jobs'],
-            ['/past-papers', 'Past Papers'],
-          ].map(([href, label]) => (
-            <Link
-              key={href}
-              href={href}
-              className="inline-flex min-h-10 items-center rounded-full border border-[#dcc3cf] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] transition hover:border-[#c8a45c] hover:bg-[#fbf2f5]"
-            >
-              {label}
+            { href: '/results', icon: Trophy, title: 'All NECTA Results', desc: '2020–2026 by exam and year' },
+            { href: '/results/standard-4', icon: GraduationCap, title: 'Standard 4 Browser', desc: 'SFNA by region and district' },
+            { href: '/results/form-2', icon: GraduationCap, title: 'Form 2 Browser', desc: 'FTNA by region and district' },
+            { href: '/tools', icon: Wrench, title: 'Free PDF Tools', desc: '33 tools: merge, compress, convert' },
+            { href: '/cv', icon: FileText, title: 'CV Suite', desc: 'CVs, letters, emails & checklists' },
+            { href: '/schools', icon: School, title: 'Schools Directory', desc: 'Schools across Tanzania' },
+            { href: '/jobs', icon: Briefcase, title: 'Daily Jobs', desc: 'Fresh vacancies from official portals' },
+            { href: '/past-papers', icon: BookOpen, title: 'Past Papers', desc: 'NECTA papers with answers' },
+          ].map(({ href, icon: Icon, title, desc }) => (
+            <Link key={href} href={href} className="group flex items-start gap-3 rounded-2xl border border-[#ecd8e1] bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-[#c8a45c] hover:shadow-md">
+              <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#5c0632] text-[#f3d9a4] ring-1 ring-[#c8a45c]/60">
+                <Icon className="h-5 w-5" aria-hidden="true" />
+              </span>
+              <span>
+                <strong className="block text-sm font-bold text-[#450425]">{title}</strong>
+                <span className="mt-0.5 block text-xs leading-relaxed text-gray-500">{desc}</span>
+              </span>
             </Link>
           ))}
         </div>
       </section>
+
+      <script dangerouslySetInnerHTML={{ __html: `window.__ZV_DOC__=${JSON.stringify(docHtml)};window.__ZV_NAME__=${JSON.stringify(pdfName)};` }} />
+      <script src="/js/viewer-download.js" defer />
     </div>
   );
 }
