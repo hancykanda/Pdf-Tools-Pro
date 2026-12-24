@@ -87,7 +87,7 @@ export default async function ResultsPage() {
                 {section.rows.map((r) => (
                   <tr key={r.dir}>
                     <td>
-                      <Link href={`/exam-results/${r.dir}/${r.entry}`}>
+                      <Link href={`/results/view/${r.dir}/${r.entry}`}>
                         {r.year} Results
                       </Link>
                       <span className="mk-local">{r.origin}</span>
