@@ -352,7 +352,7 @@ export default function HTMLtoPDFPage() {
                 </div>
                 <button
                   onClick={() => setStep('upload')}
-                  className="text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
+                  className="inline-flex min-h-[40px] items-center text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
                 >
                   ← Back to Source
                 </button>

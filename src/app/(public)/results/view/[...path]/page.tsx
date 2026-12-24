@@ -64,6 +64,58 @@ async function fetchResultHtml(rel: string): Promise<string | null> {
   return null;
 }
 
+/**
+ * Tag compact summary tables with a viewer-only class so the wide-table
+ * min-widths in the shadow CSS do not stretch them (REFERRED column stays
+ * normal width). The verbatim HTM on disk/R2 is untouched — this only
+ * annotates the copy served by this viewer.
+ * Detection: (a) a "MADARAJA YA UFAULU" / "DIVISION PERFORMANCE SUMMARY"
+ * heading immediately before a table (the table right after the heading),
+ * or (b) a REFERRED header cell near the start of the table's own content
+ * (before any nested table). Existing class attributes are merged, not
+ * overwritten (SFNA summaries carry class="tbl").
+ */
+function tagSummaryTables(bodyInner: string): string {
+  const tagRe = /<table\b[^>]*>/gi;
+  const tags: { index: number; tag: string }[] = [];
+  let m: RegExpExecArray | null;
+  while ((m = tagRe.exec(bodyInner)) !== null) tags.push({ index: m.index, tag: m[0] });
+  if (!tags.length) return bodyInner;
+
+  const toTag = new Set<number>();
+  const markerRe = /MADARAJA YA UFAULU|DIVISION PERFORMANCE SUMMARY/gi;
+  let mm: RegExpExecArray | null;
+  while ((mm = markerRe.exec(bodyInner)) !== null) {
+    const from = mm.index + mm[0].length;
+    const slice = bodyInner.slice(from, from + 400);
+    const closeIdx = slice.search(/<\/table\s*>/i);
+    const next = tags.find((t) => t.index >= from && t.index < from + 400);
+    if (next && (closeIdx === -1 || next.index - from < closeIdx)) toTag.add(next.index);
+  }
+  tags.forEach((t, i) => {
+    const endBound = i + 1 < tags.length ? tags[i + 1].index : t.index + 900;
+    const head = bodyInner.slice(t.index, Math.min(t.index + 900, endBound));
+    if (/<th\b[^>]*>\s*REFERRED\s*<\/th>/i.test(head)) toTag.add(t.index);
+  });
+  if (!toTag.size) return bodyInner;
+
+  const addClass = (tag: string) => {
+    const cm = tag.match(/\bclass\s*=\s*("([^"]*)"|'([^']*)')/i);
+    if (cm) {
+      const val = cm[2] ?? cm[3] ?? '';
+      if (val.split(/\s+/).includes('zv-summary-table')) return tag;
+      const quote = cm[1][0];
+      return tag.replace(cm[0], `class=${quote}${val ? `${val.trim()} ` : ''}zv-summary-table${quote}`);
+    }
+    return tag.replace(/<table/i, '<table class="zv-summary-table"');
+  };
+
+  return tags
+    .filter((t) => toTag.has(t.index))
+    .sort((a, b) => b.index - a.index)
+    .reduce((acc, t) => acc.slice(0, t.index) + addClass(t.tag) + acc.slice(t.index + t.tag.length), bodyInner);
+}
+
 async function readResult(rel: string): Promise<ParsedResult | null> {
   if (!/\.(htm|html)$/i.test(rel)) return null;
   const html = await fetchResultHtml(rel);
@@ -74,9 +126,9 @@ async function readResult(rel: string): Promise<ParsedResult | null> {
   const styles = [...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/gi)].map((m) => m[1]).join('\n');
   const bodyTag = html.match(/<body[^>]*>/i)?.[0] || '<body>';
   const attrs = parseAttrs(bodyTag);
-  const bodyInner = html
+  const bodyInner = tagSummaryTables(html
     .replace(/[\s\S]*?<body[^>]*>/i, '')
-    .replace(/<\/body>[\s\S]*$/i, '');
+    .replace(/<\/body>[\s\S]*$/i, ''));
 
   return {
     title,
@@ -121,8 +173,10 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
 .zv-result-doc table:has(tbody td:nth-child(5)){min-width:900px}
 .zv-result-doc table:has(tbody td:nth-child(5)) td:last-child{min-width:450px}
 .zv-result-doc td,.zv-result-doc th{padding:4px 6px;vertical-align:middle}
+.zv-result-doc table.zv-summary-table{min-width:0 !important;width:auto !important}
+.zv-result-doc table.zv-summary-table td:last-child,.zv-result-doc table.zv-summary-table th:last-child{min-width:0 !important}
 @media (max-width:640px){.zv-result-doc{padding:8px}}
-@media print{@media print{.zv-result-doc table{min-width:0 !important;width:100% !important}.zv-result-doc table td:last-child{min-width:0 !important}}}
+@media print{.zv-result-doc table{min-width:0 !important;width:100% !important}.zv-result-doc table td:last-child{min-width:0 !important}.zv-result-doc table.zv-summary-table{width:auto !important}}
 .zv-result-doc a{color:${parsed.linkColor}}
 .zv-result-doc a:visited{color:${parsed.vlinkColor}}
 </style><div class="zv-result-doc">${parsed.bodyInner}</div></template>`;
@@ -130,6 +184,8 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
   return (
     <div className="w-full min-w-0 px-2 py-4 sm:px-4 sm:py-5">
       <style>{`
+        /* Keep the footer scroll-to-top clear of the floating Download PDF pill */
+        button[aria-label="Scroll back to top"] { bottom: 84px !important; }
         @media print {
           header, footer, nav, .zv-no-print { display: none !important; }
           body { background: #fff !important; }

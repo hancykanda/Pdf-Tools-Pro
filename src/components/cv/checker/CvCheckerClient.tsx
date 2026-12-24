@@ -248,7 +248,7 @@ export default function CvCheckerClient({
               setMode('upload');
               setError(null);
             }}
-            className={`inline-flex min-h-11 cursor-pointer touch-manipulation items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold transition ${
+            className={`inline-flex min-h-11 min-w-0 cursor-pointer touch-manipulation items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-center text-sm font-semibold leading-tight transition ${
               mode === 'upload'
                 ? 'bg-white text-[#5c0632] shadow-sm'
                 : 'text-[#6d4b5c] hover:text-[#5c0632]'
@@ -265,7 +265,7 @@ export default function CvCheckerClient({
               setMode('paste');
               setError(null);
             }}
-            className={`inline-flex min-h-11 cursor-pointer touch-manipulation items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold transition ${
+            className={`inline-flex min-h-11 min-w-0 cursor-pointer touch-manipulation items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-center text-sm font-semibold leading-tight transition ${
               mode === 'paste'
                 ? 'bg-white text-[#5c0632] shadow-sm'
                 : 'text-[#6d4b5c] hover:text-[#5c0632]'
@@ -329,7 +329,7 @@ export default function CvCheckerClient({
                 <button
                   type="button"
                   onClick={removeFile}
-                  className="inline-flex items-center gap-1 rounded-lg px-2 py-1.5 text-xs font-semibold text-[#6d4b5c] hover:bg-white hover:text-[#5c0632]"
+                  className="inline-flex min-h-11 shrink-0 items-center gap-1 rounded-lg px-3 py-2 text-xs font-semibold text-[#6d4b5c] hover:bg-white hover:text-[#5c0632]"
                 >
                   <X className="h-4 w-4" aria-hidden="true" />
                   {t('removeFile')}

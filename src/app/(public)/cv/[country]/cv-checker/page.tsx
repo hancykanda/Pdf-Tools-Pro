@@ -289,8 +289,8 @@ export default async function CvCheckerPage({
             <div className="mt-4 divide-y divide-[#f3e6ec]">
               {faqs.map((faq) => (
                 <details key={faq.question} className="group py-3 first:pt-0 last:pb-0">
-                  <summary className="cursor-pointer list-none text-sm font-semibold text-[#2a0a1a] marker:content-none [&::-webkit-details-marker]:hidden">
-                    <span className="flex items-start justify-between gap-3">
+                  <summary className="flex min-h-11 cursor-pointer list-none items-center text-sm font-semibold text-[#2a0a1a] marker:content-none [&::-webkit-details-marker]:hidden">
+                    <span className="flex w-full items-start justify-between gap-3">
                       {faq.question}
                       <span
                         aria-hidden="true"

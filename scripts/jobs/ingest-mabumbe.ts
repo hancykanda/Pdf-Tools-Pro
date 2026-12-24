@@ -74,7 +74,7 @@ async function main() {
   const rows: ({
     slug: string; sourceKey: string; title: string; company: string; location: string;
     country: string; employmentType: string | null; description: string;
-    applyUrl: string; sourceUrl: string; source: string; postedAt: Date;
+    applyUrl: string; sourceUrl: string; source: string; postedAt: Date; validThrough: Date | null;
   })[] = [];
 
   for (const it of items) {
@@ -104,6 +104,7 @@ async function main() {
         description,
         applyUrl: sourceUrl, sourceUrl, source: 'Mabumbe.TZ',
         postedAt,
+        validThrough: ld.validThrough && !Number.isNaN(Date.parse(ld.validThrough)) ? new Date(ld.validThrough) : null,
       });
     } catch (e) {
       console.log('[mabumbe] skip', it.link, e instanceof Error ? e.message.slice(0, 80) : e);

@@ -163,7 +163,7 @@ export function PastPapersBrowser({ initialData }: { initialData?: PastPapersIni
               )}
             </div>
             {quota.isGuest && (
-              <Link href="/upgrade" className="text-sm text-brand-red hover:underline font-medium">See plans for more downloads →</Link>
+              <Link href="/upgrade" className="inline-flex min-h-[44px] items-center text-sm text-brand-red hover:underline font-medium">See plans for more downloads →</Link>
             )}
           </Card>
         )}
@@ -226,12 +226,12 @@ export function PastPapersBrowser({ initialData }: { initialData?: PastPapersIni
               </p>
               <div className="flex items-center gap-1">
                 <button type="button" onClick={() => gotoPage(page - 1)} disabled={page <= 1}
-                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-gray-200 text-sm text-gray-700 hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed">
+                  className="inline-flex items-center gap-1 min-h-[44px] px-3 py-2.5 rounded-lg border border-gray-200 text-sm text-gray-700 hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed">
                   <ChevronLeft className="w-4 h-4" /> Previous
                 </button>
                 <span className="px-3 text-sm text-gray-600">{page} / {totalPages}</span>
                 <button type="button" onClick={() => gotoPage(page + 1)} disabled={page >= totalPages}
-                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-gray-200 text-sm text-gray-700 hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed">
+                  className="inline-flex items-center gap-1 min-h-[44px] px-3 py-2.5 rounded-lg border border-gray-200 text-sm text-gray-700 hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed">
                   Next <ChevronRight className="w-4 h-4" />
                 </button>
               </div>
@@ -245,17 +245,17 @@ export function PastPapersBrowser({ initialData }: { initialData?: PastPapersIni
                       <div className="flex items-start gap-3">
                         <div className="p-2 rounded-lg bg-brand-red/10 text-brand-red shrink-0"><FileText className="w-5 h-5" /></div>
                         <div className="min-w-0 flex-1">
-                          <h3 className="font-semibold text-gray-900 leading-snug">{paper.title}</h3>
-                          <p className="text-xs text-gray-500 mt-0.5">{paper.level} · {paper.subject} · {paper.year} · {formatSize(paper.paperSize)}</p>
+                          <h3 className="font-semibold text-gray-900 leading-snug break-words">{paper.title}</h3>
+                          <p className="text-xs text-gray-500 mt-0.5 break-words">{paper.level} · {paper.subject} · {paper.year} · {formatSize(paper.paperSize)}</p>
                           <div className="flex flex-wrap gap-2 mt-3">
                             <button type="button" onClick={() => download(paper, 'paper')} disabled={downloading !== null}
-                              className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-brand-red text-white text-xs font-semibold rounded-lg hover:bg-brand-red/90 disabled:opacity-50 transition-colors">
+                              className="inline-flex min-h-[44px] items-center gap-1.5 px-3 py-2.5 bg-brand-red text-white text-xs font-semibold rounded-lg hover:bg-brand-red/90 disabled:opacity-50 transition-colors">
                               {downloading === `${paper.id}-paper` ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Download className="w-3.5 h-3.5" />}
                               Download paper
                             </button>
                             {paper.markingSchemeFileName && (
                               <button type="button" onClick={() => download(paper, 'scheme')} disabled={downloading !== null}
-                                className="inline-flex items-center gap-1.5 px-3 py-1.5 border border-brand-red text-brand-red text-xs font-semibold rounded-lg hover:bg-brand-red/5 disabled:opacity-50 transition-colors">
+                                className="inline-flex min-h-[44px] items-center gap-1.5 px-3 py-2.5 border border-brand-red text-brand-red text-xs font-semibold rounded-lg hover:bg-brand-red/5 disabled:opacity-50 transition-colors">
                                 {downloading === `${paper.id}-scheme` ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Download className="w-3.5 h-3.5" />}
                                 Marking scheme
                               </button>
@@ -270,7 +270,7 @@ export function PastPapersBrowser({ initialData }: { initialData?: PastPapersIni
             ))}
             <div className="flex justify-center pt-2">
               <button type="button" onClick={() => gotoPage(page + 1)} disabled={page >= totalPages}
-                className="inline-flex items-center gap-1 px-4 py-2 bg-brand-red text-white text-sm font-semibold rounded-lg hover:bg-brand-red/90 disabled:opacity-40 disabled:cursor-not-allowed">
+                className="inline-flex min-h-[44px] items-center gap-1 px-4 py-2.5 bg-brand-red text-white text-sm font-semibold rounded-lg hover:bg-brand-red/90 disabled:opacity-40 disabled:cursor-not-allowed">
                 Next page <ChevronRight className="w-4 h-4" />
               </button>
             </div>

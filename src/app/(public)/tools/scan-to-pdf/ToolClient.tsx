@@ -161,7 +161,7 @@ function ScanToPdfContent() {
                         </div>
                         <button
                           onClick={() => setFiles([])}
-                          className="cursor-pointer rounded-lg px-3 py-1.5 text-xs font-semibold text-red-500 transition-all hover:bg-red-50 hover:text-red-700"
+                          className="cursor-pointer rounded-lg inline-flex min-h-[40px] items-center px-3 py-1.5 text-xs font-semibold text-red-500 transition-all hover:bg-red-50 hover:text-red-700"
                         >
                           Clear All
                         </button>
@@ -470,7 +470,7 @@ function ScanThumbGrid({
                 aria-label={`Move ${file.name} earlier`}
                 onClick={() => onMove(index, index - 1)}
                 disabled={index === 0}
-                className="cursor-pointer rounded-lg p-1.5 text-gray-400 transition-colors hover:bg-gray-100 hover:text-brand-dark disabled:opacity-30"
+                className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg text-gray-400 transition-colors hover:bg-gray-100 hover:text-brand-dark disabled:opacity-30"
               >
                 <ArrowLeft className="h-3.5 w-3.5" />
               </button>
@@ -480,7 +480,7 @@ function ScanThumbGrid({
                 aria-label={`Move ${file.name} later`}
                 onClick={() => onMove(index, index + 1)}
                 disabled={index === files.length - 1}
-                className="cursor-pointer rounded-lg p-1.5 text-gray-400 transition-colors hover:bg-gray-100 hover:text-brand-dark disabled:opacity-30"
+                className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg text-gray-400 transition-colors hover:bg-gray-100 hover:text-brand-dark disabled:opacity-30"
               >
                 <ArrowRight className="h-3.5 w-3.5" />
               </button>
@@ -489,7 +489,7 @@ function ScanThumbGrid({
                 title="Remove"
                 aria-label={`Remove ${file.name}`}
                 onClick={() => onRemove(index)}
-                className="cursor-pointer rounded-lg p-1.5 text-gray-400 transition-colors hover:bg-red-50 hover:text-red-600"
+                className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg text-gray-400 transition-colors hover:bg-red-50 hover:text-red-600"
               >
                 <X className="h-3.5 w-3.5" />
               </button>

@@ -132,7 +132,7 @@ export default async function LearnArticlePage({ params }: Params) {
       />
 
       <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
-        <Link href="/learn" className="mb-8 inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#450425]">
+        <Link href="/learn" className="mb-8 inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#450425]">
           <ArrowLeft className="h-4 w-4" /> Back to all guides
         </Link>
 
@@ -152,11 +152,11 @@ export default async function LearnArticlePage({ params }: Params) {
           {updated !== published && <span>Updated {article.updatedAt.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</span>}
         </div>
 
-        <h1 className="mb-5 font-display text-3xl font-extrabold leading-tight text-brand-dark sm:text-4xl">{article.h1}</h1>
+        <h1 className="mb-5 font-display text-3xl font-extrabold leading-tight text-brand-dark sm:text-4xl break-words">{article.h1}</h1>
         <p className="mb-10 text-lg leading-relaxed text-gray-500">{article.excerpt}</p>
 
         <div
-          className="learn-prose max-w-none text-gray-700"
+          className="learn-prose max-w-none break-words text-gray-700 [&_img]:max-w-full [&_img]:h-auto [&_pre]:overflow-x-auto [&_pre]:max-w-full [&_iframe]:max-w-full [&_video]:max-w-full"
           dangerouslySetInnerHTML={{
             __html: article.body
               .replace(/<table/gi, '<div class="learn-table-wrap"><table')
@@ -170,7 +170,7 @@ export default async function LearnArticlePage({ params }: Params) {
             <div className="space-y-3">
               {faqs.map((f, i) => (
                 <details key={i} className="group rounded-xl border border-gray-200 p-4 open:border-[#c8a45c]">
-                  <summary className="cursor-pointer list-none font-semibold text-brand-dark">
+                  <summary className="flex min-h-[44px] cursor-pointer list-none items-center font-semibold text-brand-dark">
                     {f.question}
                   </summary>
                   <p className="mt-2 text-sm leading-relaxed text-gray-600">{f.answer}</p>
@@ -188,7 +188,7 @@ export default async function LearnArticlePage({ params }: Params) {
                 <Link
                   key={r.slug}
                   href={`/learn/${r.slug}`}
-                  className="group block rounded-xl border border-gray-200 p-5 transition-all hover:border-[#c8a45c] hover:shadow-sm"
+                  className="group block min-h-[44px] rounded-xl border border-gray-200 p-5 transition-all hover:border-[#c8a45c] hover:shadow-sm"
                 >
                   <span className="text-xs font-semibold uppercase tracking-wide text-[#5c0632]">{r.category}</span>
                   <h3 className="mt-1 font-display text-base font-bold text-brand-dark group-hover:text-[#450425]">{r.title}</h3>
@@ -205,16 +205,16 @@ export default async function LearnArticlePage({ params }: Params) {
             prepare your own revision material.
           </p>
           <div className="flex flex-wrap gap-3 text-sm font-semibold">
-            <Link href="/past-papers" className="inline-flex items-center gap-1 text-[#450425] hover:underline">
+            <Link href="/past-papers" className="inline-flex min-h-[44px] items-center gap-1 text-[#450425] hover:underline">
               Past papers <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link href="/notes" className="inline-flex items-center gap-1 text-[#450425] hover:underline">
+            <Link href="/notes" className="inline-flex min-h-[44px] items-center gap-1 text-[#450425] hover:underline">
               Study notes <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link href="/books" className="inline-flex items-center gap-1 text-[#450425] hover:underline">
+            <Link href="/books" className="inline-flex min-h-[44px] items-center gap-1 text-[#450425] hover:underline">
               TIE books <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link href="/tools" className="inline-flex items-center gap-1 text-[#450425] hover:underline">
+            <Link href="/tools" className="inline-flex min-h-[44px] items-center gap-1 text-[#450425] hover:underline">
               PDF tools <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

@@ -60,6 +60,8 @@ const otherLinks = [
   { name: 'Disclaimer', href: '/disclaimer' },
 ];
 
+const footerLinkCls = 'inline-flex min-h-10 items-center text-sm leading-snug text-white/70 transition-colors hover:text-[#e7cfa8]';
+
 export function SiteFooter() {
   const brand = useBranding();
   const logoSrc = brand.siteLogoDarkUrl || brand.siteLogoUrl;
@@ -83,7 +85,7 @@ export function SiteFooter() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10/80">
           {/* Brand Column */}
           <div className="lg:col-span-2 space-y-5">
-             <Link href="/" className="flex items-center gap-2.5 group text-left">
+             <Link href="/" className="flex min-h-10 items-center gap-2.5 group text-left">
                {logoSrc ? (
                  // eslint-disable-next-line @next/next/no-img-element
                  <Image src={logoFooter} alt={brand.siteName} width={160} height={40} className="h-10 w-auto object-contain" />
@@ -91,7 +93,7 @@ export function SiteFooter() {
                  <Logo onDark textClassName="text-2xl" />
                )}
              </Link>
-            <p className="text-xs text-white/70 max-w-sm leading-relaxed font-sans">
+            <p className="text-sm text-white/70 max-w-sm leading-relaxed font-sans">
               Professional PDF tools for everyone. Free tools for daily use, premium AI-powered workspace for educators.
             </p>
 
@@ -109,10 +111,10 @@ export function SiteFooter() {
               <FileStack className="w-3.5 h-3.5" style={{ color: accent }} />
               <span>Popular Tools</span>
             </p>
-            <ul className="space-y-2 text-xs font-sans">
+            <ul className="space-y-0.5 font-sans">
               {tools.slice(0, 5).map((tool) => (
                 <li key={tool.name}>
-                  <Link href={tool.href} className="hover:text-[#e7cfa8] text-white/70 transition-colors">
+                  <Link href={tool.href} className={footerLinkCls}>
                     {tool.name}
                   </Link>
                 </li>
@@ -126,12 +128,12 @@ export function SiteFooter() {
               <FileText className="w-3.5 h-3.5 text-emerald-500" />
               <span>Converters & Security</span>
             </p>
-            <ul className="space-y-2 text-xs font-sans">
-              <li><Link href="/tools/word-to-pdf" className="hover:text-[#e7cfa8] text-white/70 transition-colors">Word to PDF</Link></li>
-              <li><Link href="/tools/pdf-to-word" className="hover:text-[#e7cfa8] text-white/70 transition-colors">PDF to Word</Link></li>
-              <li><Link href="/tools/jpg-to-pdf" className="hover:text-[#e7cfa8] text-white/70 transition-colors">JPG to PDF</Link></li>
-              <li><Link href="/tools/pdf-to-jpg" className="hover:text-[#e7cfa8] text-white/70 transition-colors">PDF to JPG</Link></li>
-              <li><Link href="/tools/compress" className="hover:text-[#e7cfa8] text-white/70 transition-colors">Compress PDF</Link></li>
+            <ul className="space-y-0.5 font-sans">
+              <li><Link href="/tools/word-to-pdf" className={footerLinkCls}>Word to PDF</Link></li>
+              <li><Link href="/tools/pdf-to-word" className={footerLinkCls}>PDF to Word</Link></li>
+              <li><Link href="/tools/jpg-to-pdf" className={footerLinkCls}>JPG to PDF</Link></li>
+              <li><Link href="/tools/pdf-to-jpg" className={footerLinkCls}>PDF to JPG</Link></li>
+              <li><Link href="/tools/compress" className={footerLinkCls}>Compress PDF</Link></li>
             </ul>
           </div>
 
@@ -141,10 +143,10 @@ export function SiteFooter() {
               <Lock className="w-3.5 h-3.5 text-indigo-400" />
               <span>Other Links</span>
             </p>
-            <ul className="space-y-2 text-xs font-sans">
+            <ul className="space-y-0.5 font-sans">
               {otherLinks.map((link) => (
                 <li key={link.name}>
-                  <Link href={link.href} className="hover:text-[#e7cfa8] text-white/70 transition-colors">
+                  <Link href={link.href} className={footerLinkCls}>
                     {link.name}
                   </Link>
                 </li>
@@ -154,7 +156,7 @@ export function SiteFooter() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70 font-sans">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/70 font-sans">
           <div className="flex items-center gap-3">
             <span>© {year} {brand.siteName}. All rights reserved.</span>
             <span className="hidden sm:inline text-slate-700">•</span>
@@ -170,7 +172,7 @@ export function SiteFooter() {
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         aria-label="Scroll back to top"
         title="Back to top"
-        className="fixed bottom-5 right-5 z-50 p-3 rounded-full bg-[#5c0632] text-white shadow-lg hover:bg-[#450425] transition-colors"
+        className="fixed bottom-5 right-5 z-50 flex h-11 w-11 items-center justify-center rounded-full bg-[#5c0632] text-white shadow-lg hover:bg-[#450425] transition-colors"
       >
         <ArrowUp className="w-5 h-5" />
       </button>

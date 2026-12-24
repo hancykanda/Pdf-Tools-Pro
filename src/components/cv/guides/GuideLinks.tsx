@@ -53,7 +53,7 @@ export function GuideLinks({
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="block rounded-lg border border-transparent p-2 -m-2 font-medium text-primary transition-colors hover:border-gray-200 hover:bg-gray-50"
+                  className="flex min-h-11 items-center rounded-lg border border-transparent p-2 -m-2 font-medium text-primary transition-colors hover:border-gray-200 hover:bg-gray-50"
                 >
                   {item.title}
                 </Link>

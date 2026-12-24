@@ -335,7 +335,7 @@ export default function RedactPdfPage() {
                           setPages([]);
                           setError(null);
                         }}
-                        className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 px-3 py-1.5 rounded-lg transition-all cursor-pointer"
+                        className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 inline-flex min-h-[40px] items-center px-3 py-1.5 rounded-lg transition-all cursor-pointer"
                       >
                         Remove
                       </button>
@@ -388,7 +388,7 @@ export default function RedactPdfPage() {
                   </div>
                   <button
                     onClick={() => setStep('upload')}
-                    className="text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
+                    className="inline-flex min-h-[40px] items-center text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
                   >
                     ← Back
                   </button>
@@ -398,7 +398,7 @@ export default function RedactPdfPage() {
                   <button
                     onClick={() => goToPage(pageIndex - 1)}
                     disabled={pageIndex === 0}
-                    className="p-2 rounded-lg border border-gray-200 text-gray-600 disabled:opacity-30 hover:bg-gray-50 cursor-pointer disabled:cursor-not-allowed"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-gray-600 disabled:opacity-30 hover:bg-gray-50 cursor-pointer disabled:cursor-not-allowed"
                     aria-label="Previous page"
                   >
                     <ChevronLeft className="w-4 h-4" />
@@ -409,7 +409,7 @@ export default function RedactPdfPage() {
                   <button
                     onClick={() => goToPage(pageIndex + 1)}
                     disabled={pageIndex >= pages.length - 1}
-                    className="p-2 rounded-lg border border-gray-200 text-gray-600 disabled:opacity-30 hover:bg-gray-50 cursor-pointer disabled:cursor-not-allowed"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-gray-600 disabled:opacity-30 hover:bg-gray-50 cursor-pointer disabled:cursor-not-allowed"
                     aria-label="Next page"
                   >
                     <ChevronRight className="w-4 h-4" />
@@ -484,13 +484,13 @@ export default function RedactPdfPage() {
                       <div className="flex items-center gap-1">
                         <button
                           onClick={() => setBoxes((list) => list.slice(0, -1))}
-                          className="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 hover:text-brand-dark px-2 py-1 rounded-lg cursor-pointer"
+                          className="inline-flex min-h-[40px] items-center gap-1 text-xs font-semibold text-gray-500 hover:text-brand-dark px-2 py-1 rounded-lg cursor-pointer"
                         >
                           <Undo2 className="w-3.5 h-3.5" /> Undo
                         </button>
                         <button
                           onClick={() => setBoxes([])}
-                          className="inline-flex items-center gap-1 text-xs font-semibold text-gray-500 hover:text-red-600 px-2 py-1 rounded-lg cursor-pointer"
+                          className="inline-flex min-h-[40px] items-center gap-1 text-xs font-semibold text-gray-500 hover:text-red-600 px-2 py-1 rounded-lg cursor-pointer"
                         >
                           <Trash2 className="w-3.5 h-3.5" /> Clear
                         </button>
@@ -508,7 +508,7 @@ export default function RedactPdfPage() {
                         <button
                           key={box.id}
                           onClick={() => goToPage(box.pageIndex)}
-                          className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-gray-50 border border-gray-100 hover:bg-gray-100/70 text-left cursor-pointer"
+                          className="w-full flex min-h-[44px] items-center justify-between gap-2 px-3 py-2 rounded-xl bg-gray-50 border border-gray-100 hover:bg-gray-100/70 text-left cursor-pointer"
                         >
                           <span className="text-xs font-semibold text-gray-700">
                             Box {index + 1} · page {box.pageIndex + 1}
@@ -526,7 +526,7 @@ export default function RedactPdfPage() {
                                 setBoxes((list) => list.filter((b) => b.id !== box.id));
                               }
                             }}
-                            className="p-1 text-gray-400 hover:text-red-600"
+                            className="inline-flex h-10 w-10 items-center justify-center p-1 text-gray-400 hover:text-red-600"
                           >
                             <Trash2 className="w-3.5 h-3.5" />
                           </span>

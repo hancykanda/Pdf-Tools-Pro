@@ -18,6 +18,7 @@
     '#zv-viewer-download:hover{background:#450425}' +
     '#zv-viewer-download:disabled{opacity:.7;cursor:wait}' +
     '#zv-viewer-download svg{width:17px;height:17px;fill:none;stroke:#f3d9a4;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}' +
+    '@media (max-width:480px){#zv-viewer-download{right:12px;bottom:12px;padding:10px 14px;font-size:13px}}' +
     '@media print{#zv-viewer-download{display:none!important}}';
   document.head.appendChild(style);
 

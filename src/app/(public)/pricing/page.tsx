@@ -51,8 +51,8 @@ export default async function PricingPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="text-center mb-16">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
+        <div className="text-center mb-12 sm:mb-16">
           <Badge variant="warning" className="mb-4 gap-1">
             <Sparkles className="w-3.5 h-3.5" /> Pricing
           </Badge>
@@ -80,7 +80,7 @@ export default async function PricingPage() {
                   }`}
                 >
                   {featured && (
-                    <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full">
+                    <div className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap px-4 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full">
                       Most Popular
                     </div>
                   )}

@@ -148,7 +148,7 @@ export default function RepairPdfPage() {
                     </div>
                     <span className="text-xs text-gray-500">{formatSize(file.size)}</span>
                   </div>
-                  <button onClick={() => { setFile(null); setError(null); }} className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 px-3 py-1.5 rounded-lg transition-all cursor-pointer">Remove</button>
+                  <button onClick={() => { setFile(null); setError(null); }} className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 inline-flex min-h-[40px] items-center px-3 py-1.5 rounded-lg transition-all cursor-pointer">Remove</button>
                 </div>
               )}
               {error && (
@@ -176,7 +176,7 @@ export default function RepairPdfPage() {
                   <h2 className="font-display font-bold text-xl text-brand-dark mb-1">Repair Settings</h2>
                   <p className="text-sm text-gray-500">Review your file and start processing</p>
                 </div>
-                <button onClick={() => setStep('upload')} className="text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer">← Back to Upload</button>
+                <button onClick={() => setStep('upload')} className="inline-flex min-h-[40px] items-center text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer">← Back to Upload</button>
               </div>
               <div className="flex items-center gap-4 p-4 bg-gray-50 rounded-2xl">
                 <div className="p-3 bg-white border border-gray-100 rounded-xl text-brand-red"><Wrench className="w-6 h-6" /></div>

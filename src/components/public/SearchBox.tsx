@@ -35,12 +35,12 @@ export function SearchBox() {
   return (
     <PageContainer>
       <Section>
-        <h1 className="font-display font-extrabold text-4xl text-gray-900 mb-6">Search</h1>
+        <h1 className="font-display font-extrabold text-3xl text-gray-900 mb-6 sm:text-4xl">Search</h1>
         <form onSubmit={(e) => { e.preventDefault(); void run(q); }} className="mb-8">
           <div className="flex flex-col sm:flex-row gap-2">
             <input value={q} onChange={(e) => setQ(e.target.value)} autoFocus placeholder="Search notes, books, past papers…"
-              className="flex-1 rounded-lg border border-gray-200 bg-white px-3 sm:px-4 py-3 text-sm focus:border-brand-red focus:outline-none focus:ring-1 focus:ring-brand-red" />
-            <button type="submit" className="px-4 sm:px-5 py-3 bg-brand-red text-white text-sm font-semibold rounded-lg hover:bg-brand-red/90 flex items-center justify-center gap-2">
+              className="flex-1 rounded-lg border border-gray-200 bg-white px-3 sm:px-4 py-3 text-sm focus:border-brand-red focus:outline-none focus:ring-1 focus:ring-brand-red min-h-11" />
+            <button type="submit" className="px-4 sm:px-5 py-3 min-h-11 bg-brand-red text-white text-sm font-semibold rounded-lg hover:bg-brand-red/90 flex items-center justify-center gap-2">
               <Search className="w-4 h-4" /> Search
             </button>
           </div>
@@ -58,9 +58,9 @@ export function SearchBox() {
                   <div className="p-2 rounded-lg bg-brand-red/10 text-brand-red shrink-0">
                     {it.kind === 'paper' ? <FileText className="w-4 h-4" /> : <BookOpen className="w-4 h-4" />}
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <Link href={it.kind === 'paper' ? '/past-papers' : (it.hasText ? `/notes/${it.id}` : '/notes')}
-                      className="font-semibold text-gray-900 hover:text-brand-red">{it.title}</Link>
+                      className="inline-flex min-h-10 items-center font-semibold text-gray-900 hover:text-brand-red">{it.title}</Link>
                     <p className="text-xs text-gray-500 mt-0.5">{it.level} · {it.subject}{it.year ? ` · ${it.year}` : ''} · {it.kind === 'paper' ? 'Past paper' : it.category}</p>
                   </div>
                 </Card>

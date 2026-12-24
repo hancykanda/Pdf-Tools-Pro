@@ -75,7 +75,7 @@ export default async function LearnIndexPage() {
                       href={`/learn/${a.slug}`}
                       className="group block rounded-xl border border-gray-200 p-6 transition-all hover:border-[#c8a45c] hover:shadow-md"
                     >
-                      <div className="mb-3 flex items-center gap-3 text-xs text-gray-500">
+                      <div className="mb-3 flex flex-wrap items-center gap-3 text-xs text-gray-500">
                         <span className="inline-flex items-center gap-1 font-semibold uppercase tracking-wide text-[#5c0632]">
                           <BookOpen className="h-4 w-4" /> {a.category}
                         </span>
@@ -83,7 +83,7 @@ export default async function LearnIndexPage() {
                           <Clock className="h-3.5 w-3.5" /> {readTime(a.wordCount)}
                         </span>
                       </div>
-                      <h3 className="mb-2 font-display text-lg font-bold text-brand-dark transition-colors group-hover:text-[#450425]">
+                      <h3 className="mb-2 font-display text-lg font-bold text-brand-dark transition-colors group-hover:text-[#450425] break-words">
                         {a.title}
                       </h3>
                       <p className="mb-4 line-clamp-3 text-sm leading-relaxed text-gray-600">{a.excerpt}</p>

@@ -56,7 +56,7 @@ const strip = (html: string) => MOJIBAKE.reduce((v, [re, to]) => v.replace(re, t
 async function main() {
   const [detailItems, linkItems] = await Promise.all([feed(FEED_DETAILS), feed(FEED_LINKS)]);
   const now = Date.now();
-  const rows: { key: string; title: string; company: string; location: string; description: string; url: string; postedAt: Date }[] = [];
+  const rows: { key: string; title: string; company: string; location: string; description: string; url: string; postedAt: Date; validThrough: Date | null }[] = [];
   for (const it of detailItems) {
     const expiry = it.expiryDate ? new Date(it.expiryDate).getTime() : NaN;
     if (Number.isFinite(expiry) && expiry < now) continue; // deadline passed
@@ -84,7 +84,7 @@ async function main() {
         recruiter && recruiter !== company ? `Recruiter: ${recruiter}` : '',
         `Closing: ${it.expiryDate || 'not stated'}`,
       ].filter(Boolean).join('\n\n').slice(0, 12000),
-      url, postedAt: new Date(it.pubDate),
+      url, postedAt: new Date(it.pubDate), validThrough: it.expiryDate && !Number.isNaN(Date.parse(it.expiryDate)) ? new Date(it.expiryDate) : null,
     });
   }
   console.log(`[myjobmag] ${detailItems.length} feed items, ${rows.length} open with canonical links`);
@@ -98,7 +98,7 @@ async function main() {
       sourceKey: r.key, title: r.title, company: r.company,
       location: r.location, country: 'Kenya', category: null, employmentType: null, salary: null,
       description: r.description, applyUrl: r.url, sourceUrl: r.url,
-      source: 'MyJobMag', postedAt: r.postedAt,
+      source: 'MyJobMag', postedAt: r.postedAt, validThrough: r.validThrough,
     };
     await prisma.job.upsert({ where: { sourceKey: r.key }, create: data, update: data });
   }

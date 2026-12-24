@@ -199,20 +199,20 @@ export default function PhotoResizer({
                 <div className="min-w-0">
                   <p className="truncate text-sm font-semibold text-[#2a0a1a]">{file.name}</p>
                   <p className="mt-1 text-xs text-[#6d4b5c]">{formatBytes(file.size)}</p>
-                  <div className="mt-3 flex gap-2">
+                  <div className="mt-3 flex flex-wrap gap-2">
                     <button
                       type="button"
                       onClick={() => document.getElementById('cv-photo-input')?.click()}
-                      className="text-xs font-semibold text-[#5c0632] hover:text-[#2a0a1a] cursor-pointer"
+                      className="inline-flex min-h-11 items-center px-2 text-xs font-semibold text-[#5c0632] hover:text-[#2a0a1a] cursor-pointer"
                     >
                       {t('replace')}
                     </button>
                     <button
                       type="button"
                       onClick={clearFile}
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-gray-400 hover:text-red-600 cursor-pointer"
+                      className="inline-flex min-h-11 items-center gap-1 px-2 text-xs font-semibold text-gray-400 hover:text-red-600 cursor-pointer"
                     >
-                      <X className="h-3.5 w-3.5" aria-hidden="true" />
+                      <X className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                       {t('remove')}
                     </button>
                   </div>

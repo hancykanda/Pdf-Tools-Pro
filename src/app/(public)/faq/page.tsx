@@ -45,7 +45,7 @@ export default function FAQPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div className="mb-8">
-        <Link href="/" className="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-brand-red transition-all group">
+        <Link href="/" className="inline-flex min-h-10 items-center gap-2 py-2 text-sm font-semibold text-gray-500 hover:text-brand-red transition-all group">
           <ArrowLeft className="w-4 h-4 transform group-hover:-translate-x-1 transition-transform" />
           <span>Back to Home</span>
         </Link>

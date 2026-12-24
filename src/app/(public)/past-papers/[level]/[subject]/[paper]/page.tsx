@@ -72,25 +72,25 @@ export default async function PastPaperPage({ params }: Params) {
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <nav className="text-sm text-gray-500 mb-6" aria-label="Breadcrumb">
-        <Link href="/past-papers" className="hover:text-[#450425]">Past Papers</Link>
+        <Link href="/past-papers" className="inline-flex min-h-[44px] items-center hover:text-[#450425]">Past Papers</Link>
         <span className="mx-2">/</span>
-        <Link href={`/past-papers/${r.ls}`} className="hover:text-[#450425]">{r.level}</Link>
+        <Link href={`/past-papers/${r.ls}`} className="inline-flex min-h-[44px] items-center hover:text-[#450425]">{r.level}</Link>
         <span className="mx-2">/</span>
-        <Link href={`/past-papers/${r.ls}/${r.ss}`} className="hover:text-[#450425]">{p.subject}</Link>
+        <Link href={`/past-papers/${r.ls}/${r.ss}`} className="inline-flex min-h-[44px] items-center hover:text-[#450425]">{p.subject}</Link>
         <span className="mx-2">/</span><span>{p.year}</span>
       </nav>
-      <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#450425] mb-4">
+      <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#450425] mb-4 break-words">
         {p.year} {p.subject} — {p.title}
       </h1>
       <p className="text-gray-600 mb-6 leading-relaxed">
         {p.year} NECTA past paper for {p.subject}, {p.level}. File type: {p.paperFileName?.split('.').pop()?.toUpperCase() || 'PDF'}. Size: {Math.round((p.paperSize || 0) / 1024)} KB. {p.markingSchemeUrl ? 'A marking scheme is available for this paper.' : 'No marking scheme is available for this paper.'}
       </p>
       <div className="flex flex-wrap gap-3">
-        <a href={`/api/public/past-papers/download?id=${p.id}&file=paper`} className="px-5 py-2.5 bg-[#5c0632] text-white font-semibold rounded hover:bg-[#450425]">
+        <a href={`/api/public/past-papers/download?id=${p.id}&file=paper`} className="inline-flex min-h-[44px] max-w-full items-center justify-center px-5 py-2.5 bg-[#5c0632] text-white font-semibold rounded hover:bg-[#450425]">
           Download paper
         </a>
         {p.markingSchemeUrl && (
-          <a href={`/api/public/past-papers/download?id=${p.id}&file=scheme`} className="px-5 py-2.5 border border-[#c8a45c] text-[#450425] font-semibold rounded hover:bg-[#fbf2f5]">
+          <a href={`/api/public/past-papers/download?id=${p.id}&file=scheme`} className="inline-flex min-h-[44px] max-w-full items-center justify-center px-5 py-2.5 border border-[#c8a45c] text-[#450425] font-semibold rounded hover:bg-[#fbf2f5]">
             Download marking scheme
           </a>
         )}
@@ -117,7 +117,7 @@ export default async function PastPaperPage({ params }: Params) {
           <ul className="space-y-2">
             {related.map((q) => (
               <li key={q.id}>
-                <a href={`/past-papers/${r.ls}/${r.ss}/${paperSlug(q.year, q.title)}`} className="text-[#450425] hover:underline">
+                <a href={`/past-papers/${r.ls}/${r.ss}/${paperSlug(q.year, q.title)}`} className="block min-h-[44px] py-2 break-words text-[#450425] hover:underline">
                   {q.year} — {q.title}
                 </a>
               </li>

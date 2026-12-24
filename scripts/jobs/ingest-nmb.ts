@@ -36,7 +36,7 @@ function parseDate(raw: string): Date | null {
 }
 
 type Job = {
-  key: string; title: string; location: string; description: string; postedAt: Date;
+  key: string; title: string; location: string; description: string; postedAt: Date; validThrough: Date | null;
 };
 
 function parse(html: string): Job[] {
@@ -66,7 +66,7 @@ function parse(html: string): Job[] {
       `Opened: ${opened} · Closing: ${closes}${positions ? ` · Posts: ${positions[1]}` : ''}`,
       'Apply through the NMB Bank careers page (bank login required).',
     ].filter(Boolean).join('\n\n').slice(0, 12000);
-    out.push({ key: `nmb:${slugify(title)}-${slugify(opened || 'nmb')}`, title, location, description, postedAt });
+    out.push({ key: `nmb:${slugify(title)}-${slugify(opened || 'nmb')}`, title, location, description, postedAt, validThrough: parseDate(closes) });
   }
   return out;
 }
@@ -86,7 +86,7 @@ async function main() {
       sourceKey: j.key, title: j.title, company: COMPANY, location: j.location,
       country: 'Tanzania', category: null, employmentType: null, salary: null,
       description: j.description, applyUrl: URL, sourceUrl: URL,
-      source: 'NMB Bank', postedAt: j.postedAt,
+      source: 'NMB Bank', postedAt: j.postedAt, validThrough: j.validThrough,
     };
     await prisma.job.upsert({ where: { sourceKey: j.key }, create: data, update: data });
   }

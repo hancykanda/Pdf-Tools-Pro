@@ -131,7 +131,7 @@ export default async function LettersIndexPage({ params, searchParams }: Props) 
                   href={indexPath(country, loc, config.defaultLocale)}
                   lang={LOCALE_CONFIG[loc].htmlLang}
                   aria-current={loc === locale ? 'page' : undefined}
-                  className={`rounded-full border px-3 py-1 ${
+                  className={`inline-flex min-h-10 items-center rounded-full border px-3.5 py-2 ${
                     loc === locale
                       ? 'border-primary bg-primary text-primary-foreground'
                       : 'border-gray-300 bg-white hover:border-primary hover:text-primary'

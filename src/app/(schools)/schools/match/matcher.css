@@ -253,6 +253,9 @@
   background: var(--m-surface);
   border: 1px solid var(--m-border);
   border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
   padding: 0.42rem 0.8rem;
   cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
@@ -467,6 +470,7 @@
 .match-link {
   display: inline-flex;
   align-items: center;
+  min-height: 40px;
   gap: 0.35rem;
   font-size: 0.85rem;
   font-weight: 700;

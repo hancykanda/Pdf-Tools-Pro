@@ -173,8 +173,8 @@ function ItemShell({
     <div className="rounded-lg border p-3 space-y-3">
       <div className="flex items-center justify-between gap-2">
         <span className="text-sm font-semibold">{title}</span>
-        <Button type="button" variant="ghost" size="sm" onClick={onRemove}>
-          <Trash2 className="h-4 w-4" /> {removeLabel}
+        <Button type="button" variant="ghost" size="sm" className="h-auto min-h-11 shrink-0 whitespace-normal px-2 py-2 leading-tight" onClick={onRemove}>
+          <Trash2 className="h-4 w-4 shrink-0" /> {removeLabel}
         </Button>
       </div>
       {children}
@@ -314,17 +314,17 @@ export default function CvBuilderClient({
 
       <div className="grid gap-6 lg:grid-cols-2">
         {/* ------------------------------ Form ------------------------------ */}
-        <Card>
+        <Card className="min-w-0">
           <CardContent className="p-4 sm:p-6">
             <Tabs defaultValue="personal">
               <TabsList className="flex h-auto w-full flex-wrap justify-start">
-                <TabsTrigger value="personal">{s.tabPersonal}</TabsTrigger>
-                <TabsTrigger value="summary">{s.tabSummary}</TabsTrigger>
-                <TabsTrigger value="experience">{s.tabExperience}</TabsTrigger>
-                <TabsTrigger value="education">{s.tabEducation}</TabsTrigger>
-                <TabsTrigger value="skills">{s.tabSkills}</TabsTrigger>
-                <TabsTrigger value="referees">{s.tabReferees}</TabsTrigger>
-                <TabsTrigger value="design">{s.tabDesign}</TabsTrigger>
+                <TabsTrigger className="min-h-11" value="personal">{s.tabPersonal}</TabsTrigger>
+                <TabsTrigger className="min-h-11" value="summary">{s.tabSummary}</TabsTrigger>
+                <TabsTrigger className="min-h-11" value="experience">{s.tabExperience}</TabsTrigger>
+                <TabsTrigger className="min-h-11" value="education">{s.tabEducation}</TabsTrigger>
+                <TabsTrigger className="min-h-11" value="skills">{s.tabSkills}</TabsTrigger>
+                <TabsTrigger className="min-h-11" value="referees">{s.tabReferees}</TabsTrigger>
+                <TabsTrigger className="min-h-11" value="design">{s.tabDesign}</TabsTrigger>
               </TabsList>
 
               {/* Personal details */}
@@ -373,10 +373,10 @@ export default function CvBuilderClient({
                 <div className="space-y-2">
                   <Label>{s.photo}</Label>
                   <p className="text-xs text-muted-foreground">{s.photoHint}</p>
-                  <div className="flex items-center gap-3">
+                  <div className="flex flex-wrap items-center gap-3">
                     {data.photo ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={data.photo} alt="" className="h-20 w-16 rounded border object-cover" />
+                      <img src={data.photo} alt="" className="h-20 w-16 shrink-0 rounded border object-cover" />
                     ) : null}
                     <input
                       ref={photoInputRef}
@@ -385,12 +385,12 @@ export default function CvBuilderClient({
                       className="hidden"
                       onChange={(e) => handlePhoto(e.target.files?.[0] ?? null)}
                     />
-                    <Button type="button" variant="outline" size="sm" onClick={() => photoInputRef.current?.click()}>
-                      <Upload className="h-4 w-4" /> {s.uploadPhoto}
+                    <Button type="button" variant="outline" size="sm" className="min-h-11" onClick={() => photoInputRef.current?.click()}>
+                      <Upload className="h-4 w-4 shrink-0" /> {s.uploadPhoto}
                     </Button>
                     {data.photo ? (
-                      <Button type="button" variant="ghost" size="sm" onClick={() => patch({ photo: undefined })}>
-                        <X className="h-4 w-4" /> {s.removePhoto}
+                      <Button type="button" variant="ghost" size="sm" className="min-h-11" onClick={() => patch({ photo: undefined })}>
+                        <X className="h-4 w-4 shrink-0" /> {s.removePhoto}
                       </Button>
                     ) : null}
                   </div>
@@ -442,6 +442,7 @@ export default function CvBuilderClient({
                       {job.bullets.map((bullet, bIndex) => (
                         <div key={bIndex} className="flex gap-2">
                           <Input
+                            className="min-w-0 flex-1"
                             value={bullet}
                             onChange={(e) =>
                               updateExperience(index, {
@@ -466,6 +467,7 @@ export default function CvBuilderClient({
                         type="button"
                         variant="outline"
                         size="sm"
+                        className="min-h-11"
                         onClick={() => updateExperience(index, { bullets: [...job.bullets, ''] })}
                       >
                         <Plus className="h-4 w-4" /> {s.addBullet}
@@ -524,9 +526,9 @@ export default function CvBuilderClient({
                 <Label>{s.certifications}</Label>
                 {(data.certifications ?? []).map((cert, index) => (
                   <div key={index} className="grid gap-2 sm:grid-cols-[1fr_1fr_90px_auto]">
-                    <Input placeholder={s.certName} value={cert.name} onChange={(e) => updateCertification(index, { name: e.target.value })} />
-                    <Input placeholder={s.issuer} value={cert.issuer} onChange={(e) => updateCertification(index, { issuer: e.target.value })} />
-                    <Input placeholder={s.year} value={cert.year} onChange={(e) => updateCertification(index, { year: e.target.value })} />
+                    <Input className="min-w-0" placeholder={s.certName} value={cert.name} onChange={(e) => updateCertification(index, { name: e.target.value })} />
+                    <Input className="min-w-0" placeholder={s.issuer} value={cert.issuer} onChange={(e) => updateCertification(index, { issuer: e.target.value })} />
+                    <Input className="min-w-0" placeholder={s.year} value={cert.year} onChange={(e) => updateCertification(index, { year: e.target.value })} />
                     <Button
                       type="button"
                       variant="ghost"
@@ -547,6 +549,7 @@ export default function CvBuilderClient({
                   type="button"
                   variant="outline"
                   size="sm"
+                  className="min-h-11"
                   onClick={() =>
                     setData((prev) => ({ ...prev, certifications: [...(prev.certifications ?? []), emptyCertification()] }))
                   }
@@ -570,6 +573,7 @@ export default function CvBuilderClient({
                 {(data.languages ?? []).map((lang, index) => (
                   <div key={index} className="grid gap-2 sm:grid-cols-[1fr_1fr_auto]">
                     <Input
+                      className="min-w-0"
                       placeholder={s.languageName}
                       value={lang.name}
                       onChange={(e) =>
@@ -580,6 +584,7 @@ export default function CvBuilderClient({
                       }
                     />
                     <Input
+                      className="min-w-0"
                       placeholder={s.languageLevel}
                       value={lang.level}
                       onChange={(e) =>
@@ -609,6 +614,7 @@ export default function CvBuilderClient({
                   type="button"
                   variant="outline"
                   size="sm"
+                  className="min-h-11"
                   onClick={() =>
                     setData((prev) => ({ ...prev, languages: [...(prev.languages ?? []), { name: '', level: '' }] }))
                   }
@@ -703,7 +709,7 @@ export default function CvBuilderClient({
                         type="button"
                         aria-label={color}
                         onClick={() => setPalette(color)}
-                        className={`h-7 w-7 rounded-full border-2 ${palette === color ? 'border-foreground' : 'border-transparent'}`}
+                        className={`h-11 w-11 shrink-0 rounded-full border-2 ${palette === color ? 'border-foreground' : 'border-transparent'}`}
                         style={{ backgroundColor: color }}
                       />
                     ))}
@@ -712,7 +718,7 @@ export default function CvBuilderClient({
                       type="color"
                       value={palette}
                       onChange={(e) => setPalette(e.target.value)}
-                      className="h-8 w-12 cursor-pointer rounded border bg-background"
+                      className="h-11 w-14 shrink-0 cursor-pointer rounded-md border bg-background p-1 [&::-webkit-color-swatch]:rounded [&::-webkit-color-swatch]:border-none [&::-moz-color-swatch]:rounded [&::-moz-color-swatch]:border-none"
                     />
                   </div>
                 </div>
@@ -749,7 +755,7 @@ export default function CvBuilderClient({
         </Card>
 
         {/* ----------------------------- Preview ----------------------------- */}
-        <div className="space-y-4">
+        <div className="min-w-0 space-y-4">
           <div className="flex flex-wrap items-center gap-3">
             <Button type="button" onClick={() => download('pdf')} disabled={busy !== null}>
               <Download className="h-4 w-4" />
@@ -781,7 +787,7 @@ export default function CvBuilderClient({
               title={s.preview}
               srcDoc={html}
               sandbox=""
-              className="h-[1050px] w-full rounded-lg border bg-white shadow-sm"
+              className="h-[1050px] w-full max-w-full rounded-lg border bg-white shadow-sm"
             />
           </div>
         </div>

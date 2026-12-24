@@ -201,7 +201,7 @@ export default async function AjiraGuidePage({ params, searchParams }: RoutePara
           </h2>
           {copy.faqs.map((faq) => (
             <details key={faq.q} open className="rounded-xl border bg-white p-4">
-              <summary className="cursor-pointer font-semibold text-brand-dark">{faq.q}</summary>
+              <summary className="flex min-h-11 cursor-pointer items-center font-semibold text-brand-dark">{faq.q}</summary>
               <p className="mt-2 leading-relaxed text-gray-700">{faq.a}</p>
             </details>
           ))}
@@ -217,7 +217,7 @@ export default async function AjiraGuidePage({ params, searchParams }: RoutePara
       />
 
       <p className="text-sm">
-        <Link href={indexHref} className="font-medium text-primary hover:underline">
+        <Link href={indexHref} className="inline-flex min-h-10 items-center font-medium text-primary hover:underline">
           ← {ui.back}
         </Link>
       </p>

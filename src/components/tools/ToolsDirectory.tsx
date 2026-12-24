@@ -126,7 +126,7 @@ export function ToolsDirectory() {
             <button
               type="button"
               onClick={() => setActive('all')}
-              className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${active === 'all' ? 'bg-[#5c0632] text-white' : 'bg-white border border-[#ecd8e1] text-[#5c0632] hover:border-[#c8a45c]'}`}
+              className={`inline-flex min-h-[40px] items-center rounded-full px-3.5 py-2 text-xs font-semibold transition ${active === 'all' ? 'bg-[#5c0632] text-white' : 'bg-white border border-[#ecd8e1] text-[#5c0632] hover:border-[#c8a45c]'}`}
             >
               All ({TOTAL})
             </button>
@@ -135,7 +135,7 @@ export function ToolsDirectory() {
                 key={c.id}
                 href={`#${c.id}`}
                 onClick={() => setActive(c.id)}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${active === c.id ? 'bg-[#5c0632] text-white' : 'bg-white border border-[#ecd8e1] text-[#5c0632] hover:border-[#c8a45c]'}`}
+                className={`inline-flex min-h-[40px] items-center rounded-full px-3.5 py-2 text-xs font-semibold transition ${active === c.id ? 'bg-[#5c0632] text-white' : 'bg-white border border-[#ecd8e1] text-[#5c0632] hover:border-[#c8a45c]'}`}
               >
                 {c.name} ({c.tools.length})
               </a>

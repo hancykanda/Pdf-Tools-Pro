@@ -35,23 +35,23 @@ export default async function ReadResourcePage({ params }: { params: Promise<{ i
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       {resource.medium === 'swahili' && <LangSetter lang="sw" />}
-      <Link href="/notes" className="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-brand-red transition-all group mb-8">
+      <Link href="/notes" className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-gray-500 hover:text-brand-red transition-all group mb-8">
         <ArrowLeft className="w-4 h-4 transform group-hover:-translate-x-1 transition-transform" /> Back to Notes
       </Link>
       <article className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 sm:p-10">
-        <h1 className="font-display font-extrabold text-3xl text-[#450425] mb-3">{resource.title}</h1>
-        <p className="text-sm text-gray-500 mb-6">
+        <h1 className="font-display font-extrabold text-3xl text-[#450425] mb-3 break-words">{resource.title}</h1>
+        <p className="text-sm text-gray-500 mb-6 break-words">
           {resource.level.replace(/-/g, ' ')} · {resource.subject} · {resource.medium} medium
         </p>
         {resource.fileUrl && !resource.fileUrl.startsWith('http') && (
           <a href={`/api/public/resources/download?id=${resource.id}`} target="_blank" rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2 bg-brand-red text-white text-sm font-semibold rounded-lg hover:bg-brand-red/90 mb-8">
+            className="inline-flex min-h-[44px] items-center gap-2 px-4 py-2.5 bg-brand-red text-white text-sm font-semibold rounded-lg hover:bg-brand-red/90 mb-8">
             <Download className="w-4 h-4" /> Download PDF
           </a>
         )}
         {resource.contentHtml ? (
           <div
-            className="prose prose-gray max-w-none text-gray-800 leading-relaxed text-sm sm:text-base
+            className="prose prose-gray max-w-none break-words text-gray-800 leading-relaxed text-sm sm:text-base [&_img]:max-w-full [&_img]:h-auto [&_pre]:overflow-x-auto [&_pre]:max-w-full
               [&_h1]:font-display [&_h1]:text-2xl [&_h1]:font-bold [&_h1]:text-[#450425] [&_h1]:mt-8 [&_h1]:mb-3
               [&_h2]:font-display [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-[#450425] [&_h2]:mt-8 [&_h2]:mb-3
               [&_h3]:font-display [&_h3]:text-lg [&_h3]:font-bold [&_h3]:text-[#450425] [&_h3]:mt-6 [&_h3]:mb-2
@@ -61,10 +61,14 @@ export default async function ReadResourcePage({ params }: { params: Promise<{ i
               [&_li]:mb-1 [&_a]:text-brand-red [&_a]:underline
               [&_table]:w-full [&_table]:border-collapse [&_table]:mb-4 [&_th]:border [&_th]:border-gray-300 [&_th]:p-2 [&_th]:bg-slate-50 [&_td]:border [&_td]:border-gray-300 [&_td]:p-2
               [&_blockquote]:border-l-4 [&_blockquote]:border-brand-red [&_blockquote]:pl-4 [&_blockquote]:italic [&_blockquote]:my-4"
-            dangerouslySetInnerHTML={{ __html: resource.contentHtml }}
+            dangerouslySetInnerHTML={{
+              __html: resource.contentHtml
+                .replace(/<table/gi, '<div class="learn-table-wrap"><table')
+                .replace(/<\/table>/gi, '</table></div>'),
+            }}
           />
         ) : resource.textContent ? (
-          <div className="prose prose-gray max-w-none whitespace-pre-wrap text-gray-700 leading-relaxed text-sm sm:text-base">
+          <div className="prose prose-gray max-w-none whitespace-pre-wrap break-words text-gray-700 leading-relaxed text-sm sm:text-base">
             {resource.textContent}
           </div>
         ) : (

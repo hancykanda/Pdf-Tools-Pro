@@ -16,7 +16,7 @@ import { useBranding } from '@/components/layout/Branding';
 import { Logo } from '@/components/layout/Logo';
 import logoHeader from '@/branding/logo-header.webp';
 import { AccountMenu } from '@/components/layout/AccountMenu';
-import { LanguageSwitcher, useLang } from '@/components/layout/LanguageSwitcher';
+import { LanguageSwitcher, LanguageSwitcherIcon, useLang } from '@/components/layout/LanguageSwitcher';
 
 import { Button } from '@/components/ui/button';
 
@@ -72,7 +72,7 @@ const GROUPS: NavGroup[] = [
 ];
 
 const navBtn = 'px-3 text-sm font-semibold text-[#3a2030] hover:text-[#5c0632] hover:bg-[#fbf2f5]';
-const linkCls = 'flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-[#3a2030] hover:bg-[#fbf2f5] hover:text-[#5c0632]';
+const linkCls = 'flex min-h-10 items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-[#3a2030] hover:bg-[#fbf2f5] hover:text-[#5c0632]';
 
 
 function NavItemLink({ item, text, onClick }: { item: NavLink; text: string; onClick: () => void }) {
@@ -106,9 +106,9 @@ export default function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-[#ecd8e1] bg-white/95 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-4 sm:gap-4 sm:px-6 lg:px-8">
         {/* Logo */}
-        <Link href="/" className="flex shrink-0 items-center gap-2.5" aria-label="ZevPdf home" onClick={() => setOpenGroup(null)}>
+        <Link href="/" className="flex min-h-10 shrink-0 items-center gap-2.5" aria-label="ZevPdf home" onClick={() => setOpenGroup(null)}>
           {logoSrc ? (
             // eslint-disable-next-line @next/next/no-img-element
             <Image src={logoHeader} alt={brand.siteName} width={140} height={36} priority className="h-7 w-auto object-contain sm:h-8" />
@@ -163,13 +163,21 @@ export default function SiteHeader() {
           )}
         </div>
 
+        {/* Mobile header actions: search + language icon (menu keeps only nav/auth) */}
+        <div className="ml-auto flex items-center gap-1 lg:hidden">
+          <Button asChild variant="ghost" size="icon" aria-label="Search" className="h-10 w-10 shrink-0 text-[#5c0632] hover:bg-[#fbf2f5]">
+            <Link href="/search"><Search className="h-5 w-5" /></Link>
+          </Button>
+          <LanguageSwitcherIcon />
+        </div>
+
         {/* Mobile toggle */}
         <Button
           type="button"
           variant="ghost"
           size="icon"
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="text-[#5c0632] hover:bg-[#fbf2f5] lg:hidden"
+          className="h-10 w-10 shrink-0 text-[#5c0632] hover:bg-[#fbf2f5] lg:hidden"
           aria-label="Toggle navigation menu"
           aria-expanded={mobileOpen}
         >
@@ -185,7 +193,7 @@ export default function SiteHeader() {
               <h2 className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wide text-[#b08d9e]">
                 <active.icon className="h-4 w-4" aria-hidden="true" /> {t(active.key)}
               </h2>
-              <button type="button" onClick={() => setOpenGroup(null)} className="text-xs font-semibold text-[#5c0632] hover:underline">
+              <button type="button" onClick={() => setOpenGroup(null)} className="inline-flex min-h-10 items-center px-2 text-xs font-semibold text-[#5c0632] hover:underline">
                 Close ✕
               </button>
             </div>
@@ -226,8 +234,6 @@ export default function SiteHeader() {
 
             <div className="flex flex-wrap items-center gap-2 pt-3 text-sm">
               <Link href="/contact" onClick={() => setMobileOpen(false)} className={linkCls}>{t('nav.contact')}</Link>
-              <Link href="/search" onClick={() => setMobileOpen(false)} className={linkCls}>{t('nav.search')}</Link>
-              <LanguageSwitcher />
             </div>
 
             <div className="border-t border-[#ecd8e1] pt-3">

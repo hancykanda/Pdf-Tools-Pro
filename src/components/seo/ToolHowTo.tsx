@@ -111,7 +111,7 @@ export function ToolHowTo({ slug }: { slug: string }) {
               <Link
                 key={s}
                 href={`/tools/${s}`}
-                className="rounded-full border border-[#ecd8e1] bg-[#fdf9fb] px-4 py-1.5 text-sm font-semibold text-[#5c0632] hover:border-[#c8a45c] hover:bg-white"
+                className="inline-flex min-h-[40px] items-center rounded-full border border-[#ecd8e1] bg-[#fdf9fb] px-4 py-2 text-sm font-semibold text-[#5c0632] hover:border-[#c8a45c] hover:bg-white"
               >
                 {labelFor(s)}
               </Link>

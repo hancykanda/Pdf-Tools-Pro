@@ -258,7 +258,7 @@ export default async function PortalChecklistPage({ params, searchParams }: Prop
                   href={target}
                   lang={LOCALE_CONFIG[loc].htmlLang}
                   aria-current={loc === locale ? 'page' : undefined}
-                  className={`rounded-full border px-3 py-1 ${
+                  className={`inline-flex min-h-10 items-center rounded-full border px-3.5 py-2 ${
                     loc === locale
                       ? 'border-primary bg-primary text-primary-foreground'
                       : 'border-gray-300 bg-white hover:border-primary hover:text-primary'
@@ -305,7 +305,7 @@ export default async function PortalChecklistPage({ params, searchParams }: Prop
         <div className="space-y-3">
           {faqs.map((faq) => (
             <details key={faq.question} className="rounded-xl border border-gray-200 bg-white p-4">
-              <summary className="cursor-pointer font-semibold text-brand-dark">{faq.question}</summary>
+              <summary className="flex min-h-11 cursor-pointer items-center font-semibold text-brand-dark">{faq.question}</summary>
               <p className="mt-2 leading-relaxed text-gray-700">{faq.answer}</p>
             </details>
           ))}
@@ -352,14 +352,14 @@ export default async function PortalChecklistPage({ params, searchParams }: Prop
                   locale,
                   defaultLocale,
                 )}
-                className="rounded-full border border-gray-300 px-3 py-1 font-medium text-primary hover:border-primary"
+                className="inline-flex min-h-10 items-center rounded-full border border-gray-300 px-3.5 py-2 font-medium text-primary hover:border-primary"
               >
                 {other.name}
               </Link>
             ))}
             <Link
               href={withLang(`${cvCountryPath(country)}/checklists`, locale, defaultLocale)}
-              className="font-medium text-primary hover:underline"
+              className="inline-flex min-h-10 items-center px-2 font-medium text-primary hover:underline"
             >
               →
             </Link>

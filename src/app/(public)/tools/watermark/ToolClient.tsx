@@ -421,7 +421,7 @@ export default function WatermarkPage() {
                           setPageCount(0);
                           setError(null);
                         }}
-                        className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 px-3 py-1.5 rounded-lg transition-all cursor-pointer"
+                        className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 inline-flex min-h-[40px] items-center px-3 py-1.5 rounded-lg transition-all cursor-pointer"
                       >
                         Remove
                       </button>
@@ -462,7 +462,7 @@ export default function WatermarkPage() {
                     </div>
                     <button
                       onClick={() => setStep('upload')}
-                      className="text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
+                      className="inline-flex min-h-[40px] items-center text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
                     >
                       ← Back
                     </button>
@@ -471,7 +471,7 @@ export default function WatermarkPage() {
                   <div className="flex gap-2 p-1 bg-gray-100 rounded-xl mb-5">
                     <button
                       onClick={() => setMode('text')}
-                      className={`flex-1 flex items-center justify-center gap-2 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ${
+                      className={`flex-1 flex min-h-[40px] items-center justify-center gap-2 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ${
                         mode === 'text' ? 'bg-white text-brand-dark shadow-sm' : 'text-gray-500'
                       }`}
                     >
@@ -479,7 +479,7 @@ export default function WatermarkPage() {
                     </button>
                     <button
                       onClick={() => setMode('image')}
-                      className={`flex-1 flex items-center justify-center gap-2 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ${
+                      className={`flex-1 flex min-h-[40px] items-center justify-center gap-2 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ${
                         mode === 'image' ? 'bg-white text-brand-dark shadow-sm' : 'text-gray-500'
                       }`}
                     >
@@ -565,7 +565,7 @@ export default function WatermarkPage() {
                                   setImageFile(null);
                                   setImageUrl(null);
                                 }}
-                                className="p-1.5 text-gray-400 hover:text-red-600 rounded-lg cursor-pointer"
+                                className="inline-flex h-10 w-10 shrink-0 items-center justify-center text-gray-400 hover:text-red-600 rounded-lg cursor-pointer"
                                 title="Remove image"
                               >
                                 <X className="w-4 h-4" />

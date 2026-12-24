@@ -102,6 +102,7 @@ async function main() {
       category: null, employmentType: null, salary, description,
       applyUrl: PORTAL, sourceUrl: PORTAL, source: 'Ajira Portal',
       postedAt: new Date(v.openDate),
+      validThrough: v.closeDate && !Number.isNaN(Date.parse(v.closeDate)) ? new Date(v.closeDate) : null,
     };
     console.log(`  ${title} | ${company} | ${salary || '-'} | closes ${String(v.closeDate).slice(0, 10)}`);
     if (APPLY) {

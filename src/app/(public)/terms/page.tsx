@@ -9,13 +9,13 @@ export default function TermsPage() {
   return (
     <PageContainer>
       <Section>
-        <h1 className="font-display font-extrabold text-4xl text-[#450425] mb-6">Terms of Service</h1>
+        <h1 className="font-display font-extrabold text-3xl text-[#450425] mb-6 sm:text-4xl">Terms of Service</h1>
 
         <p className="text-gray-600 text-lg leading-relaxed mb-4">
           Last updated: January 1, 2026
         </p>
 
-        <h2 className="font-medium text-gray-900 mb-3">1. Acceptance of Terms</h2>
+        <h2 className="mt-8 mb-3 text-lg font-bold text-gray-900">1. Acceptance of Terms</h2>
         <p className="text-gray-600 text-lg leading-relaxed">
           These Terms of Service ("Terms") govern your use of ZevPdf (the "Service"),
           operated by ZevPdf. By accessing and using the Service, you agree to be bound
@@ -23,7 +23,7 @@ export default function TermsPage() {
           the Service.
         </p>
 
-        <h2 className="font-medium text-gray-900 mb-3">2. License Grant</h2>
+        <h2 className="mt-8 mb-3 text-lg font-bold text-gray-900">2. License Grant</h2>
         <p className="text-gray-600 text-lg leading-relaxed">
           Permission is granted to temporarily download one copy of the materials
           (information or software) on ZevPdf's website for personal, non-commercial
@@ -38,7 +38,7 @@ export default function TermsPage() {
           downloaded materials in your possession whether printed or electronic.
         </p>
 
-        <h2 className="font-medium text-gray-900 mb-3">3. Intellectual Property</h2>
+        <h2 className="mt-8 mb-3 text-lg font-bold text-gray-900">3. Intellectual Property</h2>
         <p className="text-gray-600 text-lg leading-relaxed">
           Unless otherwise stated, ZevPdf and/or its licensors own the intellectual property
           rights for all material on ZevPdf. All intellectual property rights are reserved.
@@ -48,7 +48,7 @@ export default function TermsPage() {
           expressly granted in these Terms.
         </p>
 
-        <h2 className="font-medium text-gray-900 mb-3">4. User Generated Content</h2>
+        <h2 className="mt-8 mb-3 text-lg font-bold text-gray-900">4. User Generated Content</h2>
         <p className="text-gray-600 text-lg leading-relaxed">
           In these Terms, "User Generated Content" means material of any kind that is posted
           on the Service by users or on behalf of users. You agree not to post any User Generated
@@ -61,7 +61,7 @@ export default function TermsPage() {
           to the terms of your posted content.
         </p>
 
-        <h2 className="font-medium text-gray-900 mb-3">5. Links to Third-Party Sites</h2>
+        <h2 className="mt-8 mb-3 text-lg font-bold text-gray-900">5. Links to Third-Party Sites</h2>
         <p className="text-gray-600 text-lg leading-relaxed">
           We may contain links to third-party websites that are not provided or maintained by
           ZevPdf. Please note that we do not guarantee the accuracy of material at those websites
@@ -69,7 +69,7 @@ export default function TermsPage() {
           risk. We do not endorse or guarantee the offerings of any third-party websites.
         </p>
 
-        <h2 className="font-medium text-gray-900 mb-3">6. Termination</h2>
+        <h2 className="mt-8 mb-3 text-lg font-bold text-gray-900">6. Termination</h2>
         <p className="text-gray-600 text-lg leading-relaxed">
           ZevPdf may terminate your access to the Service immediately, without prior notice or
           liability, for any reason whatsoever, including without limitation if you breach the
@@ -77,7 +77,7 @@ export default function TermsPage() {
           cease. If you wish to terminate these Terms, you may simply discontinue using the Service.
         </p>
 
-        <h2 className="font-medium text-gray-900 mb-3">7. Disclaimer</h2>
+        <h2 className="mt-8 mb-3 text-lg font-bold text-gray-900">7. Disclaimer</h2>
         <p className="text-gray-600 text-lg leading-relaxed">
           The Service is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of
           any kind, either express or implied. ZevPdf and its licensors make no representations
@@ -86,7 +86,7 @@ export default function TermsPage() {
           no warranty or representation about the accuracy, reliability, or completeness thereof.
         </p>
 
-        <h2 className="font-medium text-gray-900 mb-3">8. Limitation of Liability</h2>
+        <h2 className="mt-8 mb-3 text-lg font-bold text-gray-900">8. Limitation of Liability</h2>
         <p className="text-gray-600 text-lg leading-relaxed">
           In no event shall ZevPdf or its suppliers be liable for any damages (including, without
           limitation, loss of data, lost profits, or business interruption) arising out of the
@@ -98,7 +98,7 @@ export default function TermsPage() {
 
         <div className="mt-8 p-4 bg-slate-50 rounded-lg text-sm">
           <p className="text-gray-600">
-            If you have any questions about these Terms, please contact us at
+            If you have any questions about these Terms, please contact us at{' '}
             <a href="/contact" className="text-brand-red hover:underline">contact@zevpdf.com</a>.
           </p>
         </div>

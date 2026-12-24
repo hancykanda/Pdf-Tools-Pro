@@ -42,7 +42,7 @@
   color: rgba(255, 255, 255, .78);
   margin-bottom: .7rem;
 }
-.loc-crumbs a { color: rgba(255, 255, 255, .9); text-decoration: none; }
+.loc-crumbs a { color: rgba(255, 255, 255, .9); text-decoration: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 .15rem; }
 .loc-crumbs a:hover { color: var(--gold-light); text-decoration: underline; }
 .loc-crumbs span[aria-hidden] { color: rgba(255, 255, 255, .45); }
 
@@ -72,6 +72,7 @@
 .loc-chip {
   display: inline-flex;
   align-items: center;
+  min-height: 40px;
   padding: .38rem .8rem;
   font-size: .78rem;
   font-weight: 600;
@@ -331,6 +332,7 @@
 .loc-page-btn {
   display: inline-flex;
   align-items: center;
+  min-height: 40px;
   padding: .5rem 1rem;
   font-size: .82rem;
   font-weight: 700;
@@ -384,6 +386,7 @@
   display: inline-flex;
   align-items: center;
   gap: .25rem;
+  min-height: 40px;
   padding: .35rem .7rem;
   font-size: .78rem;
   font-weight: 600;

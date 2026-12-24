@@ -170,7 +170,7 @@ export default function PdfToJpgPage() {
                   </div>
                   <button
                     onClick={() => { setFile(null); setError(null); setDownloadUrl(''); }}
-                    className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 px-3 py-1.5 rounded-lg transition-all cursor-pointer"
+                    className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 inline-flex min-h-[40px] items-center px-3 py-1.5 rounded-lg transition-all cursor-pointer"
                   >
                     Remove and select another file
                   </button>
@@ -206,7 +206,7 @@ export default function PdfToJpgPage() {
                 </div>
                 <button
                   onClick={() => setStep('upload')}
-                  className="text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
+                  className="inline-flex min-h-[40px] items-center text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
                 >
                   ← Back to Upload
                 </button>

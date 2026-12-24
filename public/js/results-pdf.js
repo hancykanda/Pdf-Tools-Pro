@@ -23,6 +23,8 @@
     'stroke-linecap:round;stroke-linejoin:round}' +
     '#zev-pdf-btn svg{stroke:#f3d9a4}' +
     '#zev-home-btn svg{stroke:#5c0632}' +
+    '@media (max-width:480px){#zev-actions{right:12px;bottom:12px;gap:8px}' +
+    '#zev-pdf-btn,#zev-home-btn{padding:10px 14px;font-size:13px}}' +
     '@media print{#zev-actions,#zev-pdf-btn,#zev-home-btn{display:none!important}}';
   document.head.appendChild(style);
 

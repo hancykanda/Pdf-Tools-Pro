@@ -159,7 +159,7 @@ export default function LetterEditor({ country, locale, type, entry, addressing 
   };
 
   const renderField = (key: string, span = false) => (
-    <div key={key} className={span ? 'sm:col-span-2' : undefined}>
+    <div key={key} className={span ? 'min-w-0 sm:col-span-2' : 'min-w-0'}>
       <Label htmlFor={`cv-formal-${key}`} className="text-xs font-semibold text-gray-600">
         {fieldLabel(ui, key)}
       </Label>
@@ -198,7 +198,7 @@ export default function LetterEditor({ country, locale, type, entry, addressing 
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,380px)_minmax(0,1fr)]">
         {/* ---------------- Form column (no ads — this is a tool) ---------------- */}
-        <div className="space-y-4">
+        <div className="min-w-0 space-y-4">
           <Card>
             <CardHeader className="pb-3">
               <CardTitle className="text-base">{ui.headings.fields}</CardTitle>
@@ -212,8 +212,8 @@ export default function LetterEditor({ country, locale, type, entry, addressing 
                 {renderField('organization')}
                 {tokens.map((key) => renderField(key, LONG_FIELDS.has(key)))}
               </div>
-              <Button type="button" variant="ghost" size="sm" onClick={resetForm}>
-                <RefreshCw className="h-4 w-4" /> {ui.help.reset}
+              <Button type="button" variant="ghost" size="sm" className="min-h-11" onClick={resetForm}>
+                <RefreshCw className="h-4 w-4 shrink-0" /> {ui.help.reset}
               </Button>
             </CardContent>
           </Card>
@@ -233,31 +233,31 @@ export default function LetterEditor({ country, locale, type, entry, addressing 
         </div>
 
         {/* ---------------- Preview column ---------------- */}
-        <div className="space-y-4">
+        <div className="min-w-0 space-y-4">
           {needsSync && !dismissedSync && (
             <div className="flex flex-wrap items-center gap-2 rounded-lg border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">
               <AlertTriangle className="h-4 w-4 shrink-0" />
-              <span className="flex-1">{ui.help.staleNote}</span>
-              <Button size="sm" onClick={syncToForm}>
-                <RefreshCw className="h-4 w-4" /> {ui.help.regenerate}
+              <span className="min-w-0 flex-1">{ui.help.staleNote}</span>
+              <Button size="sm" className="min-h-11" onClick={syncToForm}>
+                <RefreshCw className="h-4 w-4 shrink-0" /> {ui.help.regenerate}
               </Button>
-              <Button size="sm" variant="ghost" onClick={() => setDismissedSync(true)}>
+              <Button size="sm" variant="ghost" className="min-h-11" onClick={() => setDismissedSync(true)}>
                 {ui.help.keepEdits}
               </Button>
             </div>
           )}
 
           <Card className="overflow-hidden">
-            <CardHeader className="flex-row items-center justify-between space-y-0 border-b bg-gray-50 py-3">
+            <CardHeader className="flex-row items-center justify-between gap-2 space-y-0 border-b bg-gray-50 py-3">
               <CardTitle className="text-base">{ui.headings.preview}</CardTitle>
-              <Button type="button" variant="outline" size="sm" onClick={syncToForm}>
-                <RefreshCw className="h-4 w-4" /> {ui.help.regenerate}
+              <Button type="button" variant="outline" size="sm" className="min-h-11 shrink-0" onClick={syncToForm}>
+                <RefreshCw className="h-4 w-4 shrink-0" /> {ui.help.regenerate}
               </Button>
             </CardHeader>
             <CardContent className="p-0">
               <div
                 id="cv-formal-sheet"
-                className="mx-auto my-4 w-[calc(100%-2rem)] max-w-[780px] bg-white p-6 shadow-sm ring-1 ring-gray-200 sm:p-10"
+                className="mx-auto my-4 w-[calc(100%-2rem)] max-w-[780px] bg-white p-6 shadow-sm ring-1 ring-gray-200 [overflow-wrap:anywhere] sm:p-10"
                 style={{ fontFamily: 'Georgia, serif' }}
               >
                 <div className="border-b-2 border-[#450425] pb-3">

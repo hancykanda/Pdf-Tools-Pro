@@ -172,7 +172,7 @@ export default function HomeClient() {
             {searchQuery && (
               <button
                 onClick={() => setSearchQuery('')}
-                className="absolute right-3 top-1/2 -translate-y-1/2 p-1 hover:bg-gray-100 text-gray-500 rounded-full transition-colors"
+                className="absolute right-2 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center hover:bg-gray-100 text-gray-500 rounded-full transition-colors"
                 aria-label="Clear search"
               >
                 <X className="w-4 h-4" />

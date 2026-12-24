@@ -6,7 +6,7 @@ import { CheckCircle2, Loader2, MessageSquare, PhoneCall, FileText } from 'lucid
 type Mode = 'inquiry' | 'callback' | 'apply';
 
 const input =
-  'mt-1 w-full rounded-lg border border-[#dcc3cf] bg-white px-3 py-2 text-sm text-[#2a0a1a] focus:border-[#5c0632] focus:outline-none focus:ring-2 focus:ring-[#5c0632]/15';
+  'mt-1 w-full rounded-lg border border-[#dcc3cf] bg-white px-3 py-2.5 text-sm text-[#2a0a1a] focus:border-[#5c0632] focus:outline-none focus:ring-2 focus:ring-[#5c0632]/15';
 const label = 'block text-xs font-semibold text-[#5c2a45]';
 
 export function SchoolContactForms({ slug, schoolName, defaultMode = 'inquiry' }: { slug: string; schoolName: string; defaultMode?: Mode }) {
@@ -83,7 +83,7 @@ export function SchoolContactForms({ slug, schoolName, defaultMode = 'inquiry' }
             key={m.id}
             type="button"
             onClick={() => { setMode(m.id); setError(null); }}
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold transition-colors ${
+            className={`inline-flex min-h-[40px] items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold transition-colors ${
               mode === m.id ? 'bg-[#fbf2f5] text-[#5c0632]' : 'text-[#8a6b7b] hover:bg-[#fdf9fb]'
             }`}
           >

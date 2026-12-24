@@ -226,7 +226,7 @@ export default function CvToPdfTool({
               <FileUp className="h-4 w-4" aria-hidden="true" />
               {t('uploadTitle')}
             </button>
-            {fileName ? <span className="text-sm text-[#6d4b5c]">{fileName}</span> : null}
+            {fileName ? <span className="min-w-0 max-w-full break-all text-sm text-[#6d4b5c]">{fileName}</span> : null}
           </div>
 
           <ToolPrimaryButton onClick={downloadPdf} disabled={!text.trim()} loading={busy}>

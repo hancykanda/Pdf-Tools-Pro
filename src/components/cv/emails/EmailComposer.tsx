@@ -121,26 +121,28 @@ export default function EmailComposer({ country, locale, content, jobLabel }: Em
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 className="text-xl font-semibold text-brand-dark">{ui.composer.heading}</h2>
-        <div className="flex gap-2" role="tablist" aria-label={ui.composer.heading}>
+        <div className="flex flex-wrap gap-2" role="tablist" aria-label={ui.composer.heading}>
           <Button
             type="button"
             role="tab"
             aria-selected={tab === 'email'}
             size="sm"
+            className="min-h-11"
             variant={tab === 'email' ? 'default' : 'outline'}
             onClick={() => switchTab('email')}
           >
-            <Mail className="h-4 w-4" /> {ui.composer.emailTab}
+            <Mail className="h-4 w-4 shrink-0" /> {ui.composer.emailTab}
           </Button>
           <Button
             type="button"
             role="tab"
             aria-selected={tab === 'followUp'}
             size="sm"
+            className="min-h-11"
             variant={tab === 'followUp' ? 'default' : 'outline'}
             onClick={() => switchTab('followUp')}
           >
-            <Send className="h-4 w-4" /> {ui.composer.followUpTab}
+            <Send className="h-4 w-4 shrink-0" /> {ui.composer.followUpTab}
           </Button>
         </div>
       </div>
@@ -149,7 +151,7 @@ export default function EmailComposer({ country, locale, content, jobLabel }: Em
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,360px)_minmax(0,1fr)]">
         {/* Fields */}
-        <Card>
+        <Card className="min-w-0">
           <CardHeader className="pb-3">
             <CardTitle className="text-base">{ui.composer.fieldsHeading}</CardTitle>
           </CardHeader>
@@ -180,14 +182,14 @@ export default function EmailComposer({ country, locale, content, jobLabel }: Em
                 )}
               </div>
             ))}
-            <Button type="button" variant="ghost" size="sm" onClick={reset}>
-              <RotateCcw className="h-4 w-4" /> {ui.composer.reset}
+            <Button type="button" variant="ghost" size="sm" className="min-h-11" onClick={reset}>
+              <RotateCcw className="h-4 w-4 shrink-0" /> {ui.composer.reset}
             </Button>
           </CardContent>
         </Card>
 
         {/* Preview */}
-        <div className="space-y-4">
+        <div className="min-w-0 space-y-4">
           <Card>
             <CardHeader className="pb-3">
               <CardTitle className="text-base">{ui.composer.subjectHeading}</CardTitle>
@@ -200,7 +202,7 @@ export default function EmailComposer({ country, locale, content, jobLabel }: Em
                       <button
                         type="button"
                         onClick={() => pickSubject(index)}
-                        className={`w-full rounded-lg border px-3 py-2 text-left text-sm transition-colors ${
+                        className={`min-h-11 w-full rounded-lg border px-3 py-2 text-left text-sm transition-colors ${
                           index === subjectIndex
                             ? 'border-[#450425] bg-[#450425]/5 text-gray-900'
                             : 'border-gray-200 bg-white text-gray-700 hover:border-gray-400'
@@ -219,7 +221,7 @@ export default function EmailComposer({ country, locale, content, jobLabel }: Em
                   {generated.subject}
                 </p>
               )}
-              <Button type="button" variant="outline" size="sm" onClick={() => copyText(generated.subject, 'subject')}>
+              <Button type="button" variant="outline" size="sm" className="min-h-11" onClick={() => copyText(generated.subject, 'subject')}>
                 {copiedSubject ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
                 {copiedSubject ? ui.composer.copied : ui.composer.copySubject}
               </Button>

@@ -244,7 +244,7 @@ export default function RotatePdfPage() {
                           setRotations([]);
                           setError(null);
                         }}
-                        className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 px-3 py-1.5 rounded-lg transition-all cursor-pointer"
+                        className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 inline-flex min-h-[40px] items-center px-3 py-1.5 rounded-lg transition-all cursor-pointer"
                       >
                         Remove
                       </button>
@@ -289,7 +289,7 @@ export default function RotatePdfPage() {
                   </div>
                   <button
                     onClick={() => setStep('upload')}
-                    className="text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
+                    className="inline-flex min-h-[40px] items-center text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
                   >
                     ← Back to Upload
                   </button>
@@ -358,14 +358,14 @@ export default function RotatePdfPage() {
                             <button
                               onClick={() => rotatePage(index, -90)}
                               title="Rotate left"
-                              className="flex-1 flex items-center justify-center py-1.5 rounded-lg border border-gray-200 bg-white text-gray-600 hover:text-brand-red hover:border-brand-red transition-all cursor-pointer"
+                              className="flex-1 flex min-h-[40px] items-center justify-center py-1.5 rounded-lg border border-gray-200 bg-white text-gray-600 hover:text-brand-red hover:border-brand-red transition-all cursor-pointer"
                             >
                               <RotateCcw className="w-4 h-4" />
                             </button>
                             <button
                               onClick={() => rotatePage(index, 90)}
                               title="Rotate right"
-                              className="flex-1 flex items-center justify-center py-1.5 rounded-lg border border-gray-200 bg-white text-gray-600 hover:text-brand-red hover:border-brand-red transition-all cursor-pointer"
+                              className="flex-1 flex min-h-[40px] items-center justify-center py-1.5 rounded-lg border border-gray-200 bg-white text-gray-600 hover:text-brand-red hover:border-brand-red transition-all cursor-pointer"
                             >
                               <RotateCw className="w-4 h-4" />
                             </button>

@@ -147,7 +147,7 @@ export default async function InterviewJobPage({ params, searchParams }: Props) 
                   href={target}
                   lang={LOCALE_CONFIG[loc].htmlLang}
                   aria-current={loc === locale ? 'page' : undefined}
-                  className={`rounded-full border px-3 py-1 ${
+                  className={`inline-flex min-h-10 items-center rounded-full border px-3.5 py-2 ${
                     loc === locale
                       ? 'border-primary bg-primary text-primary-foreground'
                       : 'border-gray-300 bg-white hover:border-primary hover:text-primary'
@@ -180,8 +180,8 @@ export default async function InterviewJobPage({ params, searchParams }: Props) 
               open
               className="rounded-xl border border-gray-200 bg-white p-4"
             >
-              <summary className="cursor-pointer font-semibold text-brand-dark">
-                <span className="mr-2 text-primary">{indexNum + 1}.</span>
+              <summary className="flex min-h-11 cursor-pointer items-center font-semibold text-brand-dark">
+                <span className="mr-2 shrink-0 text-primary">{indexNum + 1}.</span>
                 {item.q}
               </summary>
               <p className="mt-3 leading-relaxed text-gray-700">{item.a}</p>
@@ -208,7 +208,7 @@ export default async function InterviewJobPage({ params, searchParams }: Props) 
         <div className="space-y-3">
           {data.faqs.map((faq) => (
             <details key={faq.q} open className="rounded-xl border border-gray-200 bg-white p-4">
-              <summary className="cursor-pointer font-semibold text-brand-dark">{faq.q}</summary>
+              <summary className="flex min-h-11 cursor-pointer items-center font-semibold text-brand-dark">{faq.q}</summary>
               <p className="mt-2 text-gray-700">{faq.a}</p>
             </details>
           ))}
@@ -237,7 +237,7 @@ export default async function InterviewJobPage({ params, searchParams }: Props) 
           ))}
           {related.length === 0 && (
             <li className="text-sm text-gray-600">
-              <Link href={indexHref} className="font-medium text-primary hover:underline">
+              <Link href={indexHref} className="inline-flex min-h-10 items-center font-medium text-primary hover:underline">
                 {ui.breadcrumbInterview} →
               </Link>
             </li>
@@ -249,14 +249,14 @@ export default async function InterviewJobPage({ params, searchParams }: Props) 
         <h2 className="text-lg font-semibold text-brand-dark">{ui.job.otherJobs}</h2>
         <ul className="flex flex-wrap gap-4 text-sm">
           <li>
-            <Link href={indexHref} className="font-medium text-primary hover:underline">
+            <Link href={indexHref} className="inline-flex min-h-10 items-center font-medium text-primary hover:underline">
               {ui.breadcrumbInterview}
             </Link>
           </li>
           <li>
             <Link
               href={`${cvCountryPath(country)}/templates`}
-              className="font-medium text-primary hover:underline"
+              className="inline-flex min-h-10 items-center font-medium text-primary hover:underline"
             >
               {fillCopy(ui.job.templatesCta, { country: countryName })}
             </Link>
@@ -264,23 +264,23 @@ export default async function InterviewJobPage({ params, searchParams }: Props) 
           <li>
             <Link
               href={cvToolUrl(country, 'application-letter', locale)}
-              className="font-medium text-primary hover:underline"
+              className="inline-flex min-h-10 items-center font-medium text-primary hover:underline"
             >
               {ui.job.letterCta}
             </Link>
           </li>
           <li>
-            <Link href="/jobs" className="font-medium text-primary hover:underline">
+            <Link href="/jobs" className="inline-flex min-h-10 items-center font-medium text-primary hover:underline">
               {ui.job.jobsCta}
             </Link>
           </li>
           <li>
-            <Link href="/tools" className="font-medium text-primary hover:underline">
+            <Link href="/tools" className="inline-flex min-h-10 items-center font-medium text-primary hover:underline">
               {ui.job.toolsCta}
             </Link>
           </li>
           <li>
-            <Link href={cvCreditsUrl()} className="font-medium text-primary hover:underline">
+            <Link href={cvCreditsUrl()} className="inline-flex min-h-10 items-center font-medium text-primary hover:underline">
               {chrome.hub.creditsLink}
             </Link>
           </li>

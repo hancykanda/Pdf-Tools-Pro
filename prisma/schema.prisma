@@ -479,6 +479,7 @@ model Job {
   sourceUrl     String
   source        String   // Remotive | Remote OK
   postedAt      DateTime
+  validThrough  DateTime?
   createdAt     DateTime @default(now())
 
   @@index([postedAt])

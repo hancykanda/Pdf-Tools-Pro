@@ -237,7 +237,7 @@ export default function DocumentOrganizer({
                   disabled={index === 0 || busy}
                   aria-label={t('moveUp')}
                   title={t('moveUp')}
-                  className="rounded-md p-1.5 text-gray-400 hover:bg-[#fbf2f5] hover:text-[#5c0632] disabled:opacity-30 cursor-pointer"
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-gray-400 hover:bg-[#fbf2f5] hover:text-[#5c0632] disabled:opacity-30 cursor-pointer"
                 >
                   <ArrowUp className="h-4 w-4" />
                 </button>
@@ -247,7 +247,7 @@ export default function DocumentOrganizer({
                   disabled={index === items.length - 1 || busy}
                   aria-label={t('moveDown')}
                   title={t('moveDown')}
-                  className="rounded-md p-1.5 text-gray-400 hover:bg-[#fbf2f5] hover:text-[#5c0632] disabled:opacity-30 cursor-pointer"
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-gray-400 hover:bg-[#fbf2f5] hover:text-[#5c0632] disabled:opacity-30 cursor-pointer"
                 >
                   <ArrowDown className="h-4 w-4" />
                 </button>
@@ -257,7 +257,7 @@ export default function DocumentOrganizer({
                   disabled={busy}
                   aria-label={t('remove')}
                   title={t('remove')}
-                  className="rounded-md p-1.5 text-gray-400 hover:bg-red-50 hover:text-red-600 disabled:opacity-30 cursor-pointer"
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-gray-400 hover:bg-red-50 hover:text-red-600 disabled:opacity-30 cursor-pointer"
                 >
                   <X className="h-4 w-4" />
                 </button>
@@ -280,7 +280,7 @@ export default function DocumentOrganizer({
               type="button"
               onClick={clearAll}
               disabled={busy}
-              className="text-xs font-semibold text-red-500 hover:text-red-700 cursor-pointer disabled:opacity-40"
+              className="inline-flex min-h-11 items-center px-2 text-xs font-semibold text-red-500 hover:text-red-700 cursor-pointer disabled:opacity-40"
             >
               {t('clearAll')}
             </button>
@@ -304,7 +304,7 @@ export default function DocumentOrganizer({
           type="checkbox"
           checked={compress}
           onChange={(e) => setCompress(e.target.checked)}
-          className="mt-0.5 h-4 w-4 accent-[#5c0632]"
+          className="mt-0.5 h-5 w-5 shrink-0 accent-[#5c0632]"
         />
         <label htmlFor="cv-org-compress" className="cursor-pointer">
           <span className="block text-sm font-semibold text-[#2a0a1a]">{t('compressLabel')}</span>
@@ -351,7 +351,7 @@ export default function DocumentOrganizer({
               <button
                 type="button"
                 onClick={() => runMerge(true)}
-                className="shrink-0 text-xs font-bold underline cursor-pointer"
+                className="inline-flex min-h-11 shrink-0 items-center px-1 text-xs font-bold underline cursor-pointer"
               >
                 {t('retryCompress')}
               </button>

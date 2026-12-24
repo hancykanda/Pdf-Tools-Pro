@@ -35,6 +35,10 @@
 .rk-crumbs a {
   color: #c8a45c;
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 0.15rem;
 }
 
 .rk-crumbs a:hover {
@@ -88,7 +92,9 @@
 }
 
 .rk-tab {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
   padding: 0.42rem 1rem;
   border-radius: 999px;
   font-weight: 600;
@@ -119,6 +125,9 @@
 }
 
 .rk-year {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
   padding: 0.32rem 0.7rem;
   border: 1px solid #ecd8e1;
   border-radius: 8px;
@@ -307,7 +316,9 @@
 }
 
 .rk-empty-link {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
   padding: 0.55rem 1.2rem;
   border-radius: 999px;
   background: #5c0632;
@@ -396,6 +407,11 @@
     min-width: 0;
     display: block;
     text-align: left;
+  }
+
+  .rk-school {
+    display: inline-block;
+    padding: 0.6rem 0;
   }
 
   .rk-cell-school::before {

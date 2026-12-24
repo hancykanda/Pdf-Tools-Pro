@@ -156,7 +156,7 @@ function MergePageContent() {
                       </div>
                       <button
                         onClick={() => setFiles([])}
-                        className="cursor-pointer rounded-lg px-3 py-1.5 text-xs font-semibold text-red-500 transition-all hover:bg-red-50 hover:text-red-700"
+                        className="cursor-pointer rounded-lg inline-flex min-h-[40px] items-center px-3 py-1.5 text-xs font-semibold text-red-500 transition-all hover:bg-red-50 hover:text-red-700"
                       >
                         Clear All
                       </button>
@@ -225,7 +225,7 @@ function MergePageContent() {
                   <button
                     onClick={() => setStep('upload')}
                     disabled={isProcessing}
-                    className="cursor-pointer text-xs font-semibold text-gray-500 transition-colors hover:text-brand-red disabled:cursor-not-allowed disabled:opacity-40"
+                    className="inline-flex min-h-[40px] shrink-0 cursor-pointer items-center text-xs font-semibold text-gray-500 transition-colors hover:text-brand-red disabled:cursor-not-allowed disabled:opacity-40"
                   >
                     ← Back to Upload
                   </button>
@@ -400,13 +400,13 @@ function MergeFileRow({
         compact ? 'p-3' : 'p-4'
       } ${dragging ? 'opacity-40' : ''}`}
     >
-      <GripVertical className="w-4 h-4 text-gray-400 shrink-0" />
+      <GripVertical className="hidden w-4 h-4 shrink-0 text-gray-400 sm:block" />
 
       <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-gray-200 bg-white text-xs font-bold text-gray-500">
         {index + 1}
       </div>
 
-      <div className="shrink-0 rounded-xl border border-gray-100 bg-white p-2 text-brand-red">
+      <div className="hidden shrink-0 rounded-xl border border-gray-100 bg-white p-2 text-brand-red sm:block">
         <FileText className="w-4 h-4" />
       </div>
 
@@ -421,7 +421,7 @@ function MergeFileRow({
           disabled={index === 0}
           title="Move up"
           aria-label={`Move ${file.name} up`}
-          className="cursor-pointer rounded-lg border border-transparent p-2 text-gray-400 transition-all hover:border-gray-200 hover:bg-white hover:text-brand-dark disabled:opacity-30"
+          className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg border border-transparent text-gray-400 transition-all hover:border-gray-200 hover:bg-white hover:text-brand-dark disabled:opacity-30"
         >
           <ArrowUp className="w-4 h-4" />
         </button>
@@ -430,7 +430,7 @@ function MergeFileRow({
           disabled={index === total - 1}
           title="Move down"
           aria-label={`Move ${file.name} down`}
-          className="cursor-pointer rounded-lg border border-transparent p-2 text-gray-400 transition-all hover:border-gray-200 hover:bg-white hover:text-brand-dark disabled:opacity-30"
+          className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg border border-transparent text-gray-400 transition-all hover:border-gray-200 hover:bg-white hover:text-brand-dark disabled:opacity-30"
         >
           <ArrowDown className="w-4 h-4" />
         </button>
@@ -438,7 +438,7 @@ function MergeFileRow({
           onClick={onRemove}
           title="Remove"
           aria-label={`Remove ${file.name}`}
-          className="cursor-pointer rounded-lg border border-transparent p-2 text-gray-400 transition-all hover:border-red-100 hover:bg-red-50 hover:text-red-600"
+          className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg border border-transparent text-gray-400 transition-all hover:border-red-100 hover:bg-red-50 hover:text-red-600"
         >
           <X className="w-4 h-4" />
         </button>

@@ -83,7 +83,7 @@ export function FaqSection({ heading, faqs }: { heading: string; faqs: CvToolFaq
             key={faq.question}
             className="group rounded-2xl border border-[#ecd8e1] bg-white px-5 py-4"
           >
-            <summary className="cursor-pointer list-none text-sm font-semibold text-[#2a0a1a] marker:hidden sm:text-base">
+            <summary className="flex min-h-11 cursor-pointer list-none items-center text-sm font-semibold text-[#2a0a1a] marker:hidden sm:text-base">
               {faq.question}
             </summary>
             <p className="mt-3 text-sm leading-relaxed text-[#6d4b5c]">{faq.answer}</p>

@@ -50,7 +50,7 @@ export default async function BlogPostPage({
         ]),
       ]} />
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <Link href="/blog" className="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#450425] mb-8">
+        <Link href="/blog" className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-gray-500 hover:text-[#450425] mb-8">
           <ArrowLeft className="w-4 h-4" /> Back to blog
         </Link>
 
@@ -63,12 +63,12 @@ export default async function BlogPostPage({
           <span>By {post.author}</span>
         </div>
 
-        <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight mb-5">
+        <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight mb-5 break-words">
           {post.title}
         </h1>
         <p className="text-lg text-gray-500 leading-relaxed mb-10">{post.excerpt}</p>
 
-        <div className="prose prose-base max-w-none text-gray-700 space-y-6">
+        <div className="prose prose-base max-w-none break-words text-gray-700 space-y-6">
           {post.body.map((paragraph, i) => (
             <p key={i} className="leading-relaxed">{paragraph}</p>
           ))}
@@ -80,18 +80,18 @@ export default async function BlogPostPage({
             Everything you need is free on ZevPdf — tools, past papers, notes, and books, all in one place.
           </p>
           <div className="flex flex-wrap gap-4">
-            <Link href="/tools" className="inline-flex items-center gap-2 text-sm font-semibold text-[#450425] hover:text-[#450425]">
+            <Link href="/tools" className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-[#450425] hover:text-[#450425]">
               Explore the free tools <ArrowRight className="w-4 h-4" />
             </Link>
             {Object.keys(toolContent).slice(0, 4).map((slug) => (
-              <Link key={slug} href={`/tools/${slug}`} className="inline-flex items-center gap-2 text-sm font-semibold text-[#450425] hover:text-[#450425]">
+              <Link key={slug} href={`/tools/${slug}`} className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-[#450425] hover:text-[#450425]">
                 {toolContent[slug].name} <ArrowRight className="w-4 h-4" />
               </Link>
             ))}
-            <Link href="/past-papers" className="inline-flex items-center gap-2 text-sm font-semibold text-[#450425] hover:text-[#450425]">
+            <Link href="/past-papers" className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-[#450425] hover:text-[#450425]">
               NECTA past papers <ArrowRight className="w-4 h-4" />
             </Link>
-            <Link href="/notes" className="inline-flex items-center gap-2 text-sm font-semibold text-[#450425] hover:text-[#450425]">
+            <Link href="/notes" className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-[#450425] hover:text-[#450425]">
               Study notes and books <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -102,7 +102,7 @@ export default async function BlogPostPage({
             <h2 className="font-display text-xl font-bold text-brand-dark mb-5">Keep reading</h2>
             <div className="grid gap-4 sm:grid-cols-3">
               {related.map((item) => (
-                <Link key={item.slug} href={`/blog/${item.slug}`} className="group">
+                <Link key={item.slug} href={`/blog/${item.slug}`} className="group block min-h-[44px] py-2">
                   <span className="block text-xs text-[#5c0632] font-semibold uppercase tracking-wide mb-1">{item.category}</span>
                   <span className="block text-sm font-semibold text-brand-dark group-hover:text-[#450425] leading-snug">
                     {item.title}

@@ -189,16 +189,16 @@ export function PortalChecklist({
           href={officialUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
+          className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
         >
-          <ExternalLink className="h-4 w-4" aria-hidden="true" />
+          <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
           {ui.openPortalLabel}: {officialName}
         </a>
         <button
           type="button"
           onClick={reset}
           disabled={done === 0}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-gray-200 px-3 py-1.5 text-sm text-gray-600 transition hover:border-primary hover:text-primary disabled:cursor-not-allowed disabled:opacity-40"
+          className="inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-sm text-gray-600 transition hover:border-primary hover:text-primary disabled:cursor-not-allowed disabled:opacity-40"
         >
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
           {ui.resetLabel}
@@ -237,7 +237,7 @@ export function PortalChecklist({
                         type="checkbox"
                         checked={isDone}
                         onChange={() => toggle(item.id)}
-                        className="mt-1 h-4 w-4 shrink-0 cursor-pointer accent-primary"
+                        className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer accent-primary"
                       />
                       <div className="min-w-0 flex-1">
                         <label
@@ -263,7 +263,7 @@ export function PortalChecklist({
                             href={item.sourceUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 font-medium text-primary hover:underline"
+                            className="inline-flex min-h-10 items-center gap-1 font-medium text-primary hover:underline"
                           >
                             <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                             {ui.sourceLabel}: {sourceHost(item.sourceUrl)}

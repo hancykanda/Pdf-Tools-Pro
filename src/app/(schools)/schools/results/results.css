@@ -37,6 +37,10 @@
 .res-crumbs a {
   color: #c8a45c;
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 0.15rem;
 }
 
 .res-crumbs a:hover {
@@ -198,6 +202,7 @@
 .res-chip {
   display: inline-flex;
   align-items: center;
+  min-height: 40px;
   gap: 0.3rem;
   padding: 0.28rem 0.7rem;
   font-size: 0.8rem;
@@ -319,6 +324,9 @@
 }
 
 .res-page-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
   padding: 0.42rem 0.85rem;
   font-size: 0.85rem;
   font-weight: 600;
@@ -471,7 +479,9 @@
 }
 
 .res-links li a {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
   padding: 0.42rem 0.8rem;
   font-size: 0.84rem;
   font-weight: 600;
@@ -489,6 +499,7 @@
 .res-back {
   display: inline-flex;
   align-items: center;
+  min-height: 40px;
   gap: 0.35rem;
   margin-top: 1.6rem;
   font-size: 0.88rem;
@@ -603,6 +614,11 @@
     display: block;
     text-align: left;
     font-size: 1rem;
+  }
+
+  .res-school-link {
+    display: inline-block;
+    padding: 0.55rem 0;
   }
 
   .res-cell-school::before {

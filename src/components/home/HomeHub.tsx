@@ -66,7 +66,7 @@ function ListCard({ heading, items, seeAll, empty }: { heading: string; items: H
     <Card className="min-w-0 border-[#ecd8e1] shadow-sm transition-shadow hover:shadow-md">
       <CardHeader className="flex flex-row items-center justify-between gap-2 space-y-0 pb-2">
         <CardTitle className="min-w-0 font-display text-xl text-[#2a0a1a]">{heading}</CardTitle>
-        <Button asChild variant="link" size="sm" className="h-auto shrink-0 p-0 text-[#5c0632]">
+        <Button asChild variant="link" size="sm" className="h-10 min-h-10 shrink-0 px-2 text-[#5c0632]">
           <Link href={seeAll}>See all <ArrowRight className="h-3.5 w-3.5" /></Link>
         </Button>
       </CardHeader>
@@ -77,9 +77,9 @@ function ListCard({ heading, items, seeAll, empty }: { heading: string; items: H
           <ul className="divide-y divide-[#f3e6ec]">
             {items.map((it) => (
               <li key={it.href + it.title}>
-                <Link href={it.href} className="group flex min-w-0 items-center justify-between gap-3 py-2.5">
+                <Link href={it.href} className="group flex min-w-0 items-center justify-between gap-3 py-3">
                   <span className="min-w-0">
-                    <span className="block truncate text-sm font-semibold text-[#2a0a1a] group-hover:text-[#5c0632]">{it.title}</span>
+                    <span className="line-clamp-2 break-words text-sm font-semibold leading-snug text-[#2a0a1a] group-hover:text-[#5c0632]">{it.title}</span>
                     {it.subtitle && <span className="block truncate text-xs text-[#8a6b7b]">{it.subtitle}</span>}
                   </span>
                   <ArrowRight className="h-4 w-4 shrink-0 text-[#c8a45c] transition-transform group-hover:translate-x-0.5" />
@@ -220,7 +220,7 @@ export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount
                   <CardDescription className="text-[#7a5a6a]">{s.desc}</CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <Link href={s.href} className="inline-flex items-center gap-1 text-sm font-semibold text-[#5c0632]">
+                  <Link href={s.href} className="inline-flex min-h-10 items-center gap-1 text-sm font-semibold text-[#5c0632]">
                     Open <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                   </Link>
                 </CardContent>
@@ -310,7 +310,7 @@ export function HomeHub({ papers, notes, books, analyses, toolCards, schoolCount
                   </div>
                   <Button type="submit" className="h-11 rounded-xl bg-[#c8a45c] px-4 font-bold text-[#2a0a1a] hover:bg-[#d8b878]">Search</Button>
                 </form>
-                <Button asChild variant="ghost" className="mt-3 px-0 text-[#e7cfa8] hover:bg-transparent hover:text-white">
+                <Button asChild variant="ghost" className="mt-3 min-h-10 px-2 text-[#e7cfa8] hover:bg-transparent hover:text-white">
                   <Link href="/schools">Open Schools Directory <ArrowRight className="h-4 w-4" /></Link>
                 </Button>
               </div>

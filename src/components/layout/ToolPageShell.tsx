@@ -29,7 +29,7 @@ export function ToolPageShell({
           <div className="flex items-center gap-2 mb-4">
             <Link
               href="/tools"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-brand-red transition-all group"
+              className="inline-flex min-h-[40px] items-center gap-2 text-sm font-semibold text-gray-500 hover:text-brand-red transition-all group"
             >
               <ArrowLeft className="w-4 h-4 transform group-hover:-translate-x-1 transition-transform" />
               <span>All Tools</span>
@@ -37,7 +37,7 @@ export function ToolPageShell({
           </div>
 
           <div className="flex items-start gap-4">
-            <div className="relative">
+            <div className="relative shrink-0">
               <div className="p-3 bg-red-50 text-brand-red rounded-2xl">
                 {Icon && <Icon className="w-8 h-8" />}
               </div>
@@ -45,8 +45,8 @@ export function ToolPageShell({
                 <div className="absolute -top-1 -right-1 w-4 h-4 bg-gradient-to-r from-red-500 via-amber-500 to-indigo-500 rounded-full" />
               )}
             </div>
-            <div className="flex-1">
-              <div className="flex items-center gap-3 mb-1">
+            <div className="min-w-0 flex-1">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-1">
                 <h1 className="font-display font-extrabold text-2xl sm:text-3xl text-brand-dark">{title}</h1>
                 {popular && (
                   <span className="flex items-center gap-1 text-[10px] uppercase font-bold tracking-wider text-amber-600 bg-amber-50 px-2.5 py-1 rounded-full border border-amber-200/50">
@@ -113,8 +113,17 @@ export function ToolUploadZone({
         e.preventDefault();
         e.stopPropagation();
       }}
-      className="border-2 border-dashed border-gray-200 rounded-3xl p-8 sm:p-12 text-center hover:border-brand-red transition-colors cursor-pointer"
+      className="relative border-2 border-dashed border-gray-200 rounded-3xl p-8 sm:p-12 text-center hover:border-brand-red transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-red/40"
+      role="button"
+      tabIndex={0}
+      aria-label={title}
       onClick={() => inputRef.current?.click()}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          inputRef.current?.click();
+        }
+      }}
     >
       <input
         ref={inputRef}
@@ -152,7 +161,7 @@ export function ToolPrimaryButton({
     <button
       onClick={onClick}
       disabled={isDisabled}
-      className={`w-full flex items-center justify-center gap-2 px-6 py-4 bg-brand-red text-white hover:bg-red-700 font-semibold rounded-2xl cursor-pointer transition-all shadow-lg shadow-red-500/10 text-xs uppercase tracking-wider ${isDisabled && !loading ? 'opacity-40 cursor-not-allowed' : ''} ${className}`}
+      className={`w-full min-h-[48px] flex items-center justify-center gap-2 px-6 py-4 bg-brand-red text-white hover:bg-red-700 font-semibold rounded-2xl cursor-pointer transition-all shadow-lg shadow-red-500/10 text-xs uppercase tracking-wider ${isDisabled && !loading ? 'opacity-40 cursor-not-allowed' : ''} ${className}`}
     >
       {children}
     </button>
@@ -174,7 +183,7 @@ export function ToolSecondaryButton({
     <button
       onClick={onClick}
       disabled={disabled}
-      className={`flex items-center justify-center gap-2 px-6 py-3 bg-white text-gray-700 hover:bg-gray-50 font-semibold rounded-2xl border border-gray-200 cursor-pointer transition-all disabled:opacity-40 disabled:cursor-not-allowed ${className}`}
+      className={`inline-flex min-h-[44px] items-center justify-center gap-2 px-6 py-3 bg-white text-gray-700 hover:bg-gray-50 font-semibold rounded-2xl border border-gray-200 cursor-pointer transition-all disabled:opacity-40 disabled:cursor-not-allowed ${className}`}
     >
       {children}
     </button>
@@ -229,7 +238,7 @@ export function FileItem({
           <button
             onClick={onMoveUp}
             disabled={!canMoveUp}
-            className="p-1.5 text-gray-500 hover:text-brand-dark hover:bg-white rounded-lg border border-transparent disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center text-gray-500 hover:text-brand-dark hover:bg-white rounded-lg border border-transparent disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
             title="Move Up"
           >
             <ArrowUp className="w-4 h-4" />
@@ -239,7 +248,7 @@ export function FileItem({
           <button
             onClick={onMoveDown}
             disabled={!canMoveDown}
-            className="p-1.5 text-gray-500 hover:text-brand-dark hover:bg-white rounded-lg border border-transparent disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center text-gray-500 hover:text-brand-dark hover:bg-white rounded-lg border border-transparent disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
             title="Move Down"
           >
             <ArrowDown className="w-4 h-4" />
@@ -247,7 +256,7 @@ export function FileItem({
         )}
         <button
           onClick={onRemove}
-          className="p-1.5 text-gray-500 hover:text-red-600 hover:bg-white rounded-lg border border-transparent cursor-pointer"
+          className="inline-flex h-10 w-10 items-center justify-center text-gray-500 hover:text-red-600 hover:bg-white rounded-lg border border-transparent cursor-pointer"
           title="Remove"
         >
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

@@ -43,10 +43,10 @@ export default async function PastPaperLevelPage({ params }: Params) {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <nav className="text-sm text-gray-500 mb-6" aria-label="Breadcrumb">
-        <Link href="/past-papers" className="hover:text-[#450425]">Past Papers</Link>
+        <Link href="/past-papers" className="inline-flex min-h-[44px] items-center hover:text-[#450425]">Past Papers</Link>
         <span className="mx-2">/</span><span>{level}</span>
       </nav>
-      <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#450425] mb-3">
+      <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#450425] mb-3 break-words">
         {level} Past Papers
       </h1>
       <p className="text-gray-600 mb-8 leading-relaxed">
@@ -57,7 +57,7 @@ export default async function PastPaperLevelPage({ params }: Params) {
         {subjects.map((s) => (
           <li key={s.subject}>
             <a href={`/past-papers/${slugify(level)}/${slugify(s.subject)}`} className="block bg-white border border-gray-200 rounded-lg p-4 hover:border-[#c8a45c] transition-colors">
-              <span className="font-semibold text-brand-dark">{s.subject}</span>
+              <span className="font-semibold text-brand-dark break-words">{s.subject}</span>
               <span className="block text-sm text-gray-500 mt-1">{s._count._all} papers</span>
             </a>
           </li>

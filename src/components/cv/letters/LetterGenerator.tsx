@@ -161,7 +161,7 @@ export default function LetterGenerator({
   };
 
   const renderField = (key: string) => (
-    <div key={key} className={key === 'recipientAddress' || key === 'address' || key === 'skills' || key === 'achievement' ? 'sm:col-span-2' : undefined}>
+    <div key={key} className={key === 'recipientAddress' || key === 'address' || key === 'skills' || key === 'achievement' ? 'min-w-0 sm:col-span-2' : 'min-w-0'}>
       <Label htmlFor={`cv-letter-${key}`} className="text-xs font-semibold text-gray-600">
         {ui.fields[key]}
       </Label>
@@ -231,7 +231,7 @@ export default function LetterGenerator({
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,380px)_minmax(0,1fr)]">
         {/* ---------------- Form column ---------------- */}
-        <div className="space-y-4">
+        <div className="min-w-0 space-y-4">
           <Card>
             <CardHeader className="pb-3">
               <CardTitle className="text-base">{ui.headings.type}</CardTitle>
@@ -260,17 +260,19 @@ export default function LetterGenerator({
                     type="button"
                     variant="outline"
                     size="sm"
+                    className="h-auto min-h-11 min-w-0 whitespace-normal px-2 py-2 text-center leading-tight"
                     onClick={() => setSubjectIdx((i) => i + 1)}
                   >
-                    <FileText className="h-4 w-4" /> {ui.help.variant}
+                    <FileText className="h-4 w-4 shrink-0" /> {ui.help.variant}
                   </Button>
                   <Button
                     type="button"
                     variant="outline"
                     size="sm"
+                    className="h-auto min-h-11 min-w-0 whitespace-normal px-2 py-2 text-center leading-tight"
                     onClick={() => setVariant((i) => i + 1)}
                   >
-                    <WandSparkles className="h-4 w-4" /> {ui.help.variant}
+                    <WandSparkles className="h-4 w-4 shrink-0" /> {ui.help.variant}
                   </Button>
                 </div>
               )}
@@ -295,13 +297,14 @@ export default function LetterGenerator({
               <CardTitle className="text-base">{ui.headings.letterhead}</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="grid grid-cols-3 gap-2">
+              <div className="flex flex-wrap gap-2">
                 {(['classic', 'modern', 'minimal'] as const).map((style) => (
                   <Button
                     key={style}
                     type="button"
                     size="sm"
                     variant={letterhead === style ? 'default' : 'outline'}
+                    className="h-auto min-h-11 min-w-0 flex-1 basis-28 whitespace-normal px-2 py-2 text-center leading-tight"
                     onClick={() => setLetterhead(style)}
                   >
                     {ui.letterheads[style]}
@@ -310,14 +313,14 @@ export default function LetterGenerator({
               </div>
               <div>
                 <Label className="text-xs font-semibold text-gray-600">{ui.headings.accent}</Label>
-                <div className="mt-1 flex items-center gap-2">
+                <div className="mt-1 flex flex-wrap items-center gap-2">
                   {ACCENT_SWATCHES.map((c) => (
                     <button
                       key={c}
                       type="button"
                       aria-label={c}
                       onClick={() => setAccent(c)}
-                      className={`h-6 w-6 rounded-full border-2 ${
+                      className={`h-11 w-11 shrink-0 rounded-full border-2 ${
                         accent === c ? 'border-gray-900' : 'border-transparent'
                       }`}
                       style={{ backgroundColor: c }}
@@ -328,7 +331,7 @@ export default function LetterGenerator({
                     value={accent}
                     onChange={(e) => setAccent(e.target.value)}
                     aria-label={ui.headings.accent}
-                    className="h-7 w-10 cursor-pointer rounded border border-input bg-background"
+                    className="h-11 w-14 shrink-0 cursor-pointer rounded-md border border-input bg-background p-1 [&::-webkit-color-swatch]:rounded [&::-webkit-color-swatch]:border-none [&::-moz-color-swatch]:rounded [&::-moz-color-swatch]:border-none"
                   />
                 </div>
               </div>
@@ -352,31 +355,31 @@ export default function LetterGenerator({
         </div>
 
         {/* ---------------- Preview column ---------------- */}
-        <div className="space-y-4">
+        <div className="min-w-0 space-y-4">
           {needsSync && !dismissedSync && (
             <div className="flex flex-wrap items-center gap-2 rounded-lg border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">
               <AlertTriangle className="h-4 w-4 shrink-0" />
-              <span className="flex-1">{ui.help.staleNote}</span>
-              <Button size="sm" onClick={syncToForm}>
-                <RefreshCw className="h-4 w-4" /> {ui.help.regenerate}
+              <span className="min-w-0 flex-1">{ui.help.staleNote}</span>
+              <Button size="sm" className="min-h-11" onClick={syncToForm}>
+                <RefreshCw className="h-4 w-4 shrink-0" /> {ui.help.regenerate}
               </Button>
-              <Button size="sm" variant="ghost" onClick={() => setDismissedSync(true)}>
+              <Button size="sm" variant="ghost" className="min-h-11" onClick={() => setDismissedSync(true)}>
                 {ui.help.keepEdits}
               </Button>
             </div>
           )}
 
           <Card className="overflow-hidden">
-            <CardHeader className="flex-row items-center justify-between space-y-0 border-b bg-gray-50 py-3">
+            <CardHeader className="flex-row items-center justify-between gap-2 space-y-0 border-b bg-gray-50 py-3">
               <CardTitle className="text-base">{ui.headings.preview}</CardTitle>
-              <Button type="button" variant="outline" size="sm" onClick={syncToForm}>
-                <RefreshCw className="h-4 w-4" /> {ui.help.regenerate}
+              <Button type="button" variant="outline" size="sm" className="min-h-11 shrink-0" onClick={syncToForm}>
+                <RefreshCw className="h-4 w-4 shrink-0" /> {ui.help.regenerate}
               </Button>
             </CardHeader>
             <CardContent className="p-0">
               <div
                 id="cv-letter-sheet"
-                className="mx-auto my-4 w-[calc(100%-2rem)] max-w-[780px] bg-white p-6 shadow-sm ring-1 ring-gray-200 sm:p-10"
+                className="mx-auto my-4 w-[calc(100%-2rem)] max-w-[780px] bg-white p-6 shadow-sm ring-1 ring-gray-200 [overflow-wrap:anywhere] sm:p-10"
                 style={{ fontFamily: letterhead === 'minimal' ? 'Arial, sans-serif' : 'Georgia, serif' }}
               >
                 {/* Letterhead (visual mirror of the exported document) */}

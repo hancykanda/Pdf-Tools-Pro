@@ -172,7 +172,7 @@ export default async function InterviewIndexPage({ params, searchParams }: Props
           <li>
             <Link
               href={`${cvCountryPath(country)}/templates`}
-              className="font-medium text-primary hover:underline"
+              className="inline-flex min-h-10 items-center font-medium text-primary hover:underline"
             >
               {fillCopy(ui.job.templatesCta, { country: countryName })}
             </Link>
@@ -180,23 +180,23 @@ export default async function InterviewIndexPage({ params, searchParams }: Props
           <li>
             <Link
               href={cvToolUrl(country, 'application-letter', locale)}
-              className="font-medium text-primary hover:underline"
+              className="inline-flex min-h-10 items-center font-medium text-primary hover:underline"
             >
               {ui.job.letterCta}
             </Link>
           </li>
           <li>
-            <Link href="/jobs" className="font-medium text-primary hover:underline">
+            <Link href="/jobs" className="inline-flex min-h-10 items-center font-medium text-primary hover:underline">
               {ui.job.jobsCta}
             </Link>
           </li>
           <li>
-            <Link href="/tools" className="font-medium text-primary hover:underline">
+            <Link href="/tools" className="inline-flex min-h-10 items-center font-medium text-primary hover:underline">
               {ui.job.toolsCta}
             </Link>
           </li>
           <li>
-            <Link href={cvCreditsUrl()} className="font-medium text-primary hover:underline">
+            <Link href={cvCreditsUrl()} className="inline-flex min-h-10 items-center font-medium text-primary hover:underline">
               {chrome.hub.creditsLink}
             </Link>
           </li>

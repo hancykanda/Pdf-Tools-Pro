@@ -146,9 +146,9 @@ export function ResourcesBrowser({ defaultCategory = '', title = 'Resources', an
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="text-sm text-gray-500">{total} resource{total === 1 ? '' : 's'} · Page {page} of {totalPages}</p>
               <div className="flex items-center gap-1">
-                <button type="button" onClick={() => goto(page - 1)} disabled={page <= 1} className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-gray-200 text-sm text-gray-700 hover:bg-gray-50 disabled:opacity-40"><ChevronLeft className="w-4 h-4" /> Previous</button>
+                <button type="button" onClick={() => goto(page - 1)} disabled={page <= 1} className="inline-flex items-center gap-1 min-h-[44px] px-3 py-2.5 rounded-lg border border-gray-200 text-sm text-gray-700 hover:bg-gray-50 disabled:opacity-40"><ChevronLeft className="w-4 h-4" /> Previous</button>
                 <span className="px-3 text-sm text-gray-600">{page} / {totalPages}</span>
-                <button type="button" onClick={() => goto(page + 1)} disabled={page >= totalPages} className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-gray-200 text-sm text-gray-700 hover:bg-gray-50 disabled:opacity-40">Next <ChevronRight className="w-4 h-4" /></button>
+                <button type="button" onClick={() => goto(page + 1)} disabled={page >= totalPages} className="inline-flex items-center gap-1 min-h-[44px] px-3 py-2.5 rounded-lg border border-gray-200 text-sm text-gray-700 hover:bg-gray-50 disabled:opacity-40">Next <ChevronRight className="w-4 h-4" /></button>
               </div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -157,21 +157,21 @@ export function ResourcesBrowser({ defaultCategory = '', title = 'Resources', an
                   <div className="flex items-start gap-3 flex-1">
                     <div className="p-2 rounded-lg bg-brand-red/10 text-brand-red shrink-0"><FileText className="w-5 h-5" /></div>
                     <div className="min-w-0">
-                      <h3 className="font-semibold leading-snug text-sm">
-                        <a href={`/notes/${r.id}`} className="hover:text-brand-red hover:underline">{r.title}</a>
+                      <h3 className="font-semibold leading-snug text-sm break-words">
+                        <a href={`/notes/${r.id}`} className="inline-block py-3 break-words hover:text-brand-red hover:underline">{r.title}</a>
                       </h3>
-                      <p className="text-xs text-gray-500 mt-1">{label(r.category)} · {label(r.level)} · {r.subject}</p>
-                      <p className="text-xs text-gray-400 mt-0.5">{label(r.medium)} · {formatSize(r.fileSize)} · {r.downloadCount} downloads</p>
+                      <p className="text-xs text-gray-500 mt-1 break-words">{label(r.category)} · {label(r.level)} · {r.subject}</p>
+                      <p className="text-xs text-gray-400 mt-0.5 break-words">{label(r.medium)} · {formatSize(r.fileSize)} · {r.downloadCount} downloads</p>
                     </div>
                   </div>
                   <div className="mt-3 flex gap-2">
                     {r.hasText ? (
-                      <a href={`/notes/${r.id}`} className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-brand-red text-white text-xs font-semibold rounded-lg hover:bg-brand-red/90">
+                      <a href={`/notes/${r.id}`} className="flex-1 inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3 py-2.5 bg-brand-red text-white text-xs font-semibold rounded-lg hover:bg-brand-red/90">
                         <BookOpen className="w-3.5 h-3.5" /> Read on ZevPdf
                       </a>
                     ) : (
                       <a href={`/api/public/resources/download?id=${r.id}`} target="_blank" rel="noopener noreferrer"
-                        className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-brand-red text-white text-xs font-semibold rounded-lg hover:bg-brand-red/90">
+                        className="flex-1 inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3 py-2.5 bg-brand-red text-white text-xs font-semibold rounded-lg hover:bg-brand-red/90">
                         <Download className="w-3.5 h-3.5" /> Download PDF
                       </a>
                     )}

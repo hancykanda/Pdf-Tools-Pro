@@ -264,7 +264,7 @@ export default function JpgToPdfPage() {
             type="button"
             onClick={() => moveItem(index, index - 1)}
             disabled={index === 0}
-            className="p-1 text-gray-400 hover:text-brand-dark hover:bg-gray-100 rounded-md disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center text-gray-400 hover:text-brand-dark hover:bg-gray-100 rounded-md disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
             title="Move earlier"
           >
             <ChevronLeft className="w-3.5 h-3.5" />
@@ -273,7 +273,7 @@ export default function JpgToPdfPage() {
             type="button"
             onClick={() => moveItem(index, index + 1)}
             disabled={index === items.length - 1}
-            className="p-1 text-gray-400 hover:text-brand-dark hover:bg-gray-100 rounded-md disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center text-gray-400 hover:text-brand-dark hover:bg-gray-100 rounded-md disabled:opacity-30 disabled:hover:bg-transparent cursor-pointer"
             title="Move later"
           >
             <ChevronRight className="w-3.5 h-3.5" />
@@ -282,7 +282,7 @@ export default function JpgToPdfPage() {
         <button
           type="button"
           onClick={() => handleRemove(item.id)}
-          className="p-1 text-gray-400 hover:text-red-600 hover:bg-red-50 rounded-md cursor-pointer"
+          className="inline-flex h-10 w-10 items-center justify-center text-gray-400 hover:text-red-600 hover:bg-red-50 rounded-md cursor-pointer"
           title="Remove"
         >
           <X className="w-3.5 h-3.5" />
@@ -334,7 +334,7 @@ export default function JpgToPdfPage() {
                     </div>
                     <button
                       onClick={clearAll}
-                      className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 px-3 py-1.5 rounded-lg transition-all cursor-pointer"
+                      className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 inline-flex min-h-[40px] items-center px-3 py-1.5 rounded-lg transition-all cursor-pointer"
                     >
                       Clear All
                     </button>
@@ -397,7 +397,7 @@ export default function JpgToPdfPage() {
                 </div>
                 <button
                   onClick={() => setStep('upload')}
-                  className="text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
+                  className="inline-flex min-h-[40px] items-center text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
                 >
                   ← Back to Upload
                 </button>

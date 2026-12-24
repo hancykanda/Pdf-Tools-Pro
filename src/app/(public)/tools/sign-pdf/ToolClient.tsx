@@ -574,7 +574,7 @@ export default function SignPdfPage() {
                           setPages([]);
                           setError(null);
                         }}
-                        className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 px-3 py-1.5 rounded-lg transition-all cursor-pointer"
+                        className="text-xs font-semibold text-red-500 hover:text-red-700 hover:bg-red-50 inline-flex min-h-[40px] items-center px-3 py-1.5 rounded-lg transition-all cursor-pointer"
                       >
                         Remove
                       </button>
@@ -628,7 +628,7 @@ export default function SignPdfPage() {
                   </div>
                   <button
                     onClick={() => setStep('upload')}
-                    className="text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
+                    className="inline-flex min-h-[40px] items-center text-xs font-semibold text-gray-500 hover:text-brand-red transition-colors cursor-pointer"
                   >
                     ← Back
                   </button>
@@ -638,7 +638,7 @@ export default function SignPdfPage() {
                   <button
                     onClick={() => goToPage(pageIndex - 1)}
                     disabled={pageIndex === 0}
-                    className="p-2 rounded-lg border border-gray-200 text-gray-600 disabled:opacity-30 hover:bg-gray-50 cursor-pointer disabled:cursor-not-allowed"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-gray-600 disabled:opacity-30 hover:bg-gray-50 cursor-pointer disabled:cursor-not-allowed"
                     aria-label="Previous page"
                   >
                     <ChevronLeft className="w-4 h-4" />
@@ -649,7 +649,7 @@ export default function SignPdfPage() {
                   <button
                     onClick={() => goToPage(pageIndex + 1)}
                     disabled={pageIndex >= pages.length - 1}
-                    className="p-2 rounded-lg border border-gray-200 text-gray-600 disabled:opacity-30 hover:bg-gray-50 cursor-pointer disabled:cursor-not-allowed"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-gray-600 disabled:opacity-30 hover:bg-gray-50 cursor-pointer disabled:cursor-not-allowed"
                     aria-label="Next page"
                   >
                     <ChevronRight className="w-4 h-4" />
@@ -724,7 +724,7 @@ export default function SignPdfPage() {
                           setSignature(null);
                           setPlacement(null);
                         }}
-                        className={`flex items-center justify-center gap-1.5 py-2 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                        className={`flex min-h-[40px] items-center justify-center gap-1.5 py-2 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                           mode === tab.key
                             ? 'bg-white text-brand-dark shadow-sm'
                             : 'text-gray-500 hover:text-gray-700'

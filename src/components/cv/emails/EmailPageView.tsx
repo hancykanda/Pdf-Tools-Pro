@@ -87,7 +87,7 @@ export default function EmailPageView({
                 href={emailPath(country, job, loc)}
                 lang={LOCALE_CONFIG[loc].htmlLang}
                 aria-current={loc === locale ? 'page' : undefined}
-                className={`rounded-full border px-3 py-1 ${
+                className={`inline-flex min-h-10 items-center rounded-full border px-3.5 py-2 ${
                   loc === locale
                     ? 'border-primary bg-primary text-primary-foreground'
                     : 'border-gray-300 bg-white hover:border-primary hover:text-primary'
@@ -201,7 +201,7 @@ export default function EmailPageView({
         <div className="space-y-3">
           {content.faq.map((item) => (
             <details key={item.q} open className="rounded-xl border border-gray-200 bg-white p-4">
-              <summary className="cursor-pointer font-semibold text-brand-dark">{item.q}</summary>
+              <summary className="flex min-h-11 cursor-pointer items-center font-semibold text-brand-dark">{item.q}</summary>
               <p className="mt-2 leading-relaxed text-gray-700">{item.a}</p>
             </details>
           ))}

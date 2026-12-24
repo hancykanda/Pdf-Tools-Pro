@@ -74,7 +74,7 @@ export function ToolInfoSection({ slug }: { slug: string }) {
           </p>
           <Link
             href="/tools"
-            className="inline-flex items-center gap-1 text-sm font-semibold text-[#450425] hover:text-[#450425]"
+            className="inline-flex min-h-[40px] items-center gap-1 px-2 text-sm font-semibold text-[#450425] hover:text-[#450425]"
           >
             Browse all tools <ArrowRight className="w-4 h-4" />
           </Link>

@@ -88,7 +88,7 @@ export default async function ComparePage({
     <div className="sc-section">
       <JsonLd data={breadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Schools', path: '/schools' }, { name: 'Compare', path: '/schools/compare' }])} />
       <div className="sc-inner" style={{ maxWidth: 1200 }}>
-        <Link href="/schools/shortlist" className="mb-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#8a6b7b] hover:text-[#5c0632]">
+        <Link href="/schools/shortlist" className="mb-4 inline-flex min-h-[40px] items-center gap-1.5 text-sm font-semibold text-[#8a6b7b] hover:text-[#5c0632]">
           <ArrowLeft className="h-4 w-4" /> Back to shortlist
         </Link>
         <h1 className="sc-title" style={{ marginBottom: 6 }}>Compare schools</h1>
@@ -133,7 +133,7 @@ export default async function ComparePage({
                     <th scope="row" className="sticky left-0 z-10 bg-white p-3" />
                     {columns.map((c) => (
                       <td key={c.school.slug} className="border-l border-[#f6ecef] p-3">
-                        <Link href={`/schools/school/${c.school.slug}`} className="text-sm font-bold text-[#5c0632] hover:underline">View profile →</Link>
+                        <Link href={`/schools/school/${c.school.slug}`} className="inline-flex min-h-[40px] items-center text-sm font-bold text-[#5c0632] hover:underline">View profile →</Link>
                       </td>
                     ))}
                   </tr>

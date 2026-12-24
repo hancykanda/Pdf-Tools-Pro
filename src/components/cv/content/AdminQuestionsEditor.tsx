@@ -227,7 +227,7 @@ export function AdminQuestionsEditor() {
                 setCountry(event.target.value);
                 setStatus('');
               }}
-              className="h-9 rounded-lg border border-border bg-white px-2 text-sm text-foreground"
+              className="h-11 rounded-lg border border-border bg-white px-2 text-sm text-foreground"
             >
               {CV_COUNTRIES.map((code) => (
                 <option key={code} value={code}>
@@ -244,7 +244,7 @@ export function AdminQuestionsEditor() {
                 setLocale(event.target.value);
                 setStatus('');
               }}
-              className="h-9 rounded-lg border border-border bg-white px-2 text-sm text-foreground"
+              className="h-11 rounded-lg border border-border bg-white px-2 text-sm text-foreground"
             >
               {CV_LOCALES.map((code) => (
                 <option key={code} value={code}>
@@ -262,7 +262,7 @@ export function AdminQuestionsEditor() {
                 setStatus('');
               }}
               list="cv-interview-job-slugs"
-              className="h-9 w-44 rounded-lg border border-border bg-white px-2 text-sm text-foreground"
+              className="h-11 w-44 rounded-lg border border-border bg-white px-2 text-sm text-foreground"
             />
             <datalist id="cv-interview-job-slugs">
               {INTERVIEW_JOBS.map((slug) => (
@@ -274,7 +274,7 @@ export function AdminQuestionsEditor() {
             type="button"
             onClick={() => void loadFile()}
             disabled={disabled}
-            className="h-9 rounded-lg border border-border px-3 text-sm font-semibold hover:border-primary disabled:opacity-50"
+            className="h-11 rounded-lg border border-border px-3 text-sm font-semibold hover:border-primary disabled:opacity-50"
           >
             {loadingFile ? 'Loading…' : 'Load'}
           </button>
@@ -282,7 +282,7 @@ export function AdminQuestionsEditor() {
             type="button"
             onClick={startNew}
             disabled={disabled}
-            className="h-9 rounded-lg border border-border px-3 text-sm font-semibold hover:border-primary disabled:opacity-50"
+            className="h-11 rounded-lg border border-border px-3 text-sm font-semibold hover:border-primary disabled:opacity-50"
           >
             New skeleton
           </button>
@@ -290,7 +290,7 @@ export function AdminQuestionsEditor() {
             type="button"
             onClick={() => void saveFile()}
             disabled={disabled}
-            className="h-9 rounded-lg bg-[#5c0632] px-4 text-sm font-semibold text-white disabled:opacity-50"
+            className="h-11 rounded-lg bg-[#5c0632] px-4 text-sm font-semibold text-white disabled:opacity-50"
           >
             {busy ? 'Saving…' : 'Save'}
           </button>
@@ -298,7 +298,7 @@ export function AdminQuestionsEditor() {
             type="button"
             onClick={() => void deleteFile()}
             disabled={disabled}
-            className="h-9 rounded-lg border border-red-200 px-3 text-sm font-semibold text-red-700 hover:bg-red-50 disabled:opacity-50"
+            className="h-11 rounded-lg border border-red-200 px-3 text-sm font-semibold text-red-700 hover:bg-red-50 disabled:opacity-50"
           >
             Delete
           </button>
