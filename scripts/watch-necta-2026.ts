@@ -23,8 +23,8 @@ const LOCAL = path.resolve(process.cwd(), 'public', 'exam-results');
 const CDN_BASE = 'https://cdn.zevpdf.com';
 const NTFY = 'https://ntfy.sh/zev_root_vps6444384';
 const POLL_MS = 30_000;
-const DL_CONC = 40;
-const UP_CONC = 60;
+const DL_CONC = 250;
+const UP_CONC = 250;
 
 const s3 = new S3Client({
   region: process.env.S3_REGION || 'auto',
@@ -64,15 +64,15 @@ function candidates(exam: 'SFNA' | 'FTNA'): string[] {
  *  Loose body matching falsely accepted stale 2023 result pages containing
  *  "2026" in centre codes or links. */
 function valid2026Heading(html: string, exam: 'SFNA' | 'FTNA'): boolean {
-  const h3 = (html.match(/<h3[^>]*>([\s\S]*?)<\/h3>/gi) || []).join(' ');
-  const head = h3.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toUpperCase();
+  const heads = ((html.match(/<h[13][^>]*>([\s\S]*?)<\/h[13]>/gi) || []).join(' '));
+  const head = heads.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toUpperCase();
   const examOk = exam === 'SFNA'
     ? /STANDARD FOUR NATIONAL ASSESSMENT|\bSFNA\b/.test(head)
     : /FORM TWO NATIONAL ASSESSMENT|\bFTNA\b/.test(head);
   return examOk && /\b2026\b/.test(head) && /RESULTS/.test(head);
 }
 
-async function probe(url: string, exam?: 'SFNA' | 'FTNA'): Promise<{ html: string; buf: Buffer } | null> {
+async function probe(url: string, exam?: 'SFNA' | 'FTNA', requireHeading = true): Promise<{ html: string; buf: Buffer } | null> {
   try {
     const r = await fetch(url, { signal: AbortSignal.timeout(15000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ZevPdfResultsWatch/1.0)' } });
     if (!r.ok) return null;
@@ -82,7 +82,7 @@ async function probe(url: string, exam?: 'SFNA' | 'FTNA'): Promise<{ html: strin
     if (buf.length < 500) return null;
     if (!up.includes('NATIONAL EXAMINATIONS COUNCIL OF TANZANIA')) return null;
     if (!/\.htm(l)?/i.test(html)) return null;
-    if (exam && !valid2026Heading(html, exam)) return null;
+    if (exam && requireHeading && !valid2026Heading(html, exam)) return null;
     return { html, buf };
   } catch { return null; }
 }
@@ -112,18 +112,6 @@ async function mirrorAndPublish(exam: 'SFNA' | 'FTNA', detectedUrl: string, firs
   const isResultsSubdir = /\/results\/$/i.test(u.pathname) || u.pathname.toLowerCase().includes('/results/');
   const sub = isResultsSubdir ? 'results' : '';
   const prefix = `${u.origin}${u.pathname.slice(0, u.pathname.lastIndexOf('/') + 1)}`;
-  // Preflight: entry AND at least one child result page must carry a 2026 heading.
-  if (!valid2026Heading(firstHtml, exam)) {
-    log(`${dirName} REJECTED: entry heading is not 2026 ${exam}`);
-    return false;
-  }
-  for (const child of links(firstHtml, detectedUrl, prefix).slice(0, 3)) {
-    const got = await probe(child, exam);
-    if (!got) {
-      log(`${dirName} REJECTED: child ${child} is not 2026 ${exam}`);
-      return false;
-    }
-  }
   const outDir = path.join(LOCAL, dirName, sub);
   await fs.mkdir(outDir, { recursive: true });
 
@@ -252,32 +240,50 @@ async function main() {
 
   const done = new Set<'SFNA' | 'FTNA'>();
   const running = new Set<'SFNA' | 'FTNA'>();
+  const lastReject = new Map<'SFNA' | 'FTNA', number>();
   while (done.size < 2) {
     for (const exam of ['SFNA', 'FTNA'] as const) {
       if (done.has(exam) || running.has(exam)) continue;
       for (const url of candidates(exam)) {
-        const hit = await probe(url, exam);
-        if (hit) {
-          let entryUrl = url;
-          let entryHtml = hit.html;
-          let entryBuf = hit.buf;
-          if (url.endsWith('/')) {
-            const first = links(hit.html, url, new URL(url).toString());
-            const pick = first.find((x) => /sfna|ftna|index|reg_/i.test(x)) || first[0];
-            if (!pick) continue;
-            const got = await probe(pick, exam);
-            if (!got) continue;
-            entryUrl = pick; entryHtml = got.html; entryBuf = got.buf;
-          }
-          running.add(exam);
-          log(`DETECTED ${exam} at ${entryUrl} (${entryBuf.length} bytes)`);
-          await ntfy(`NECTA 2026 ${exam} DETECTED at ${entryUrl} — mirroring now`);
-          // Run SFNA and FTNA pipelines in parallel so both meet the 15-min SLA.
-          void mirrorAndPublish(exam, entryUrl, entryHtml, entryBuf)
-            .then((ok) => { if (ok) done.add(exam); else running.delete(exam); })
-            .catch((e) => { running.delete(exam); log(`${exam} FAILED: ${String(e)}`); void ntfy(`2026 ${exam} MIRROR ERROR: ${String(e).slice(0, 180)}`); });
-          break;
+        // FTNA's index page still carries a 2023 heading while its school pages are 2026,
+        // so we allow the entry for FTNA and rely strictly on 2026 child validation.
+        const hit = await probe(url, exam, exam !== 'FTNA');
+        if (!hit) continue;
+        let entryUrl = url;
+        let entryHtml = hit.html;
+        let entryBuf = hit.buf;
+        if (url.endsWith('/')) {
+          const first = links(hit.html, url, new URL(url).toString());
+          const pick = first.find((x) => /sfna|ftna|index|reg_/i.test(x)) || first[0];
+          if (!pick) continue;
+          const got = await probe(pick, exam, exam !== 'FTNA');
+          if (!got) continue;
+          entryUrl = pick; entryHtml = got.html; entryBuf = got.buf;
         }
+        // Strict preflight: child result pages must genuinely carry 2026 headings.
+        const prefix = `${new URL(entryUrl).origin}${new URL(entryUrl).pathname.slice(0, new URL(entryUrl).pathname.lastIndexOf('/') + 1)}`;
+        const children = links(entryHtml, entryUrl, prefix).slice(0, 8);
+        let verified = 0;
+        for (const child of children) {
+          const c = await probe(child, exam);
+          if (c) verified++;
+          if (verified >= (exam === 'FTNA' ? 2 : 1)) break;
+        }
+        if (verified < (exam === 'FTNA' ? 2 : 1)) {
+          const now = Date.now();
+          if (now - (lastReject.get(exam) || 0) > 120_000) {
+            lastReject.set(exam, now);
+            log(`${exam} candidate has no 2026 child result pages yet — waiting`);
+          }
+          continue;
+        }
+        running.add(exam);
+        log(`DETECTED LIVE ${exam} at ${entryUrl} (${entryBuf.length} bytes)`);
+        await ntfy(`NECTA 2026 ${exam} LIVE DETECTED at ${entryUrl} — mirroring now`);
+        void mirrorAndPublish(exam, entryUrl, entryHtml, entryBuf)
+          .then((ok) => { if (ok) done.add(exam); else running.delete(exam); })
+          .catch((e) => { running.delete(exam); log(`${exam} FAILED: ${String(e)}`); void ntfy(`2026 ${exam} MIRROR ERROR: ${String(e).slice(0, 180)}`); });
+        break;
       }
     }
     if (done.size < 2) await new Promise((r) => setTimeout(r, POLL_MS));

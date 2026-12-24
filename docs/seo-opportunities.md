@@ -1,6 +1,6 @@
 # SEO opportunities — Semrush-style report
 
-Generated: 2026-12-21T00:58:37.423Z
+Generated: 2026-12-21T12:08:56.046Z
 
 ## 28-day totals
 - Clicks: **166**
@@ -9,8 +9,8 @@ Generated: 2026-12-21T00:58:37.423Z
 
 ## Site health
 - robots sitemap: https://zevpdf.com/sitemap-index.xml
-- sitemap index chunks: 25
-- indexed school count: 116459
+- sitemap index chunks: 2
+- indexed school count: 492
 
 ## Top low-CTR opportunities (position 3–15, zero clicks)
 
