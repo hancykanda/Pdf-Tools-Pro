@@ -75,17 +75,9 @@ async function readResult(rel: string): Promise<ParsedResult | null> {
   const styles = [...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/gi)].map((m) => m[1]).join('\n');
   const bodyTag = html.match(/<body[^>]*>/i)?.[0] || '<body>';
   const attrs = parseAttrs(bodyTag);
-  let bodyInner = html
+  const bodyInner = html
     .replace(/[\s\S]*?<body[^>]*>/i, '')
     .replace(/<\/body>[\s\S]*$/i, '');
-  // Tag compact summary tables (viewer-only class; HTM on disk untouched) so
-  // the wide-table rules below do not stretch them.
-  bodyInner = bodyInner.replace(/<table\b[^>]*>/gi, (tag, offset: number) => {
-    const head = bodyInner.slice(offset, offset + 900);
-    return /MADARAJA YA UFAULU|DIVISION PERFORMANCE SUMMARY/i.test(head)
-      ? tag.replace(/<table/i, '<table class="zv-summary-table"')
-      : tag;
-  });
 
   return {
     title,
@@ -128,8 +120,6 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
 .zv-result-doc table:has(tbody td:nth-child(5)){min-width:900px}
 .zv-result-doc table:has(tbody td:nth-child(5)) td:last-child{min-width:450px}
 .zv-result-doc td,.zv-result-doc th{padding:4px 6px;vertical-align:middle}
-.zv-result-doc table.zv-summary-table{min-width:0 !important;width:auto !important}
-.zv-result-doc table.zv-summary-table td:last-child{min-width:0 !important}
 @media (max-width:640px){.zv-result-doc{padding:8px}}
 @media print{@media print{.zv-result-doc table{min-width:0 !important;width:100% !important}.zv-result-doc table td:last-child{min-width:0 !important}}}
 .zv-result-doc a{color:${parsed.linkColor}}
