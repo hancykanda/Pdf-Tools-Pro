@@ -115,7 +115,7 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
 
   const shadowContent = `<template shadowrootmode="open"><style>${parsed.styles}
 :host{display:block}
-.zv-result-doc{background:${parsed.bgColor};color:${parsed.textColor};padding:14px 16px;min-width:0}
+.zv-result-doc{background:${parsed.bgColor};color:${parsed.textColor};padding:14px 16px;min-width:0;zoom:.84}
 .zv-result-doc table{min-width:640px}
 .zv-result-doc table:has(tbody td:nth-child(5)){min-width:900px}
 .zv-result-doc table:has(tbody td:nth-child(5)) td:last-child{min-width:450px}
