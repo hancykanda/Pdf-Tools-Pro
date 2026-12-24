@@ -12,6 +12,8 @@ const nextConfig: NextConfig = {
   output: "standalone",
   // Native addon: keep external so Turbopack does not try to bundle the .node binary.
   serverExternalPackages: ["@napi-rs/canvas"],
+  // CV content JSON is read from process.cwd()/content/cv at runtime.
+  outputFileTracingIncludes: { "/*": ["./content/cv/**/*"] },
   // Long, immutable cache for hashed build assets and self-hosted fonts/logos.
   async headers() {
     return [

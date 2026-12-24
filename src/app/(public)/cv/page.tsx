@@ -2,8 +2,6 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { cookies, headers } from 'next/headers';
 import { CvAdSlot } from '@/components/cv/CvAdSlot';
-import { CvBreadcrumbs } from '@/components/cv/CvBreadcrumbs';
-import { CvToolNav } from '@/components/cv/CvToolNav';
 import { CvUpgradeNote } from '@/components/cv/CvUpgradeNote';
 import { CvHero, CvSectionHeading, CvToolGrid } from '@/components/cv/CvShell';
 import { CV_COUNTRIES, COUNTRY_CONFIG, CV_LOCALES, LOCALE_CONFIG } from '@/lib/cv/countries';
@@ -38,16 +36,9 @@ export default async function CvHubPage({ searchParams }: { searchParams: Promis
   const ui = cvUi(ctx.locale);
   const countryName = COUNTRY_CONFIG[ctx.country].name;
 
-  const breadcrumbs = [
-    { name: ui.breadcrumbHome, path: '/' },
-    { name: ui.sectionTitle, path: '/cv' },
-  ];
 
   return (
     <div className="mx-auto max-w-6xl space-y-10 px-4 pb-14 pt-6 sm:px-6 lg:px-8">
-      <CvBreadcrumbs items={breadcrumbs} />
-      <CvToolNav />
-
       <CvHero eyebrow={ui.sectionTitle} title={ui.hub.title}>
         <p className="max-w-3xl text-sm leading-relaxed text-[#f5e3ec] sm:text-base">{ui.hub.intro}</p>
         <p className="mt-3 max-w-3xl text-xs leading-relaxed text-[#e8c8d8] sm:text-sm">
