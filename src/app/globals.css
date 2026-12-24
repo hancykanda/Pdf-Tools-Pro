@@ -203,5 +203,16 @@ main a:hover { color: #a0134b; }
 .learn-prose table { width: 100%; border-collapse: collapse; font-size: .92rem; }
 .learn-prose th, .learn-prose td { border: 1px solid #ecd8e1; padding: .5rem .65rem; text-align: left; }
 .learn-prose th { background: #fbf2f5; color: #2a0a1a; font-weight: 700; }
+.learn-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1rem 0;
+  border: 1px solid #ecd8e1;
+  border-radius: 10px;
+}
+.learn-table-wrap table { margin: 0; border: 0; }
+@media (max-width: 640px) {
+  .learn-table-wrap table { min-width: 560px; }
+}
 
 /* zevpdf css cache refresh 2026-12-22 */

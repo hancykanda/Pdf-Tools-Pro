@@ -4,12 +4,10 @@ import { notFound } from 'next/navigation';
 import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
 import { fromSlug, paperSlug, slugify } from '@/lib/slug';
-import { fetchPaperStaticParams } from '@/lib/publicStaticParams';
 
 
-export async function generateStaticParams() {
-  return fetchPaperStaticParams(1000);
-}
+// On-demand ISR: papers are generated on first visit and cached (no ~1,000-page build cost).
+export const revalidate = 3600;
 
 type Params = { params: Promise<{ level: string; subject: string; paper: string }> };
 

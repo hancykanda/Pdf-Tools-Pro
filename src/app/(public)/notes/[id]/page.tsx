@@ -5,12 +5,10 @@ import { ArrowLeft, Download } from 'lucide-react';
 import { prisma } from '@/lib/prisma';
 import { pageMetadata } from '@/lib/seo';
 import { LangSetter } from '@/components/seo/LangSetter';
-import { fetchResourceStaticParams } from '@/lib/publicStaticParams';
 
 
-export async function generateStaticParams() {
-  return fetchResourceStaticParams(1000);
-}
+// On-demand ISR: notes are generated on first visit and cached (no 1,000-page build cost).
+export const revalidate = 3600;
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;

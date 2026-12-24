@@ -53,7 +53,39 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 export default async function LearnArticlePage({ params }: Params) {
   const { slug } = await params;
   const article = await getArticle(slug);
-  if (!article) notFound();
+  if (!article) {
+    // Retired duplicate posts 301 to their canonical article (same intent cluster).
+    const retired = await prisma.seoArticle
+      .findFirst({ where: { slug: normalizeSlug(slug), status: 'RETIRED' }, select: { primaryKeyword: true, title: true, category: true } })
+      .catch(() => null);
+    if (retired) {
+      const stop = new Set(['ya','wa','kwa','na','the','for','2026','2025','2024','2023','2027']);
+      const toks = (s: string) => new Set(s.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 2 && !stop.has(w)));
+      const mine = toks(`${retired.title} ${retired.primaryKeyword}`);
+      const mineSlug = toks(slug.replace(/-/g, ' '));
+      const cands = await prisma.seoArticle
+        .findMany({ where: { status: 'PUBLISHED' }, select: { slug: true, title: true, primaryKeyword: true, wordCount: true }, take: 300 })
+        .catch(() => []);
+      const retiredYear = (retired.title.match(/\b(20\d\d)\b/) || [])[1] || '';
+      let best: { slug: string; score: number } | null = null;
+      for (const c of cands) {
+        const theirs = toks(`${c.title} ${c.primaryKeyword}`);
+        const theirSlug = toks(c.slug.replace(/-/g, ' '));
+        let inter = 0;
+        for (const w of mine) if (theirs.has(w)) inter++;
+        const sameYear = retiredYear && (c.title.includes(retiredYear) || c.slug.includes(retiredYear)) ? 10 : 0;
+        let slugInter = 0; for (const w of mineSlug) if (theirSlug.has(w)) slugInter++;
+        const REGIONS = ['arusha','dar-es-salaam','dodoma','geita','iringa','kagera','katavi','kigoma','kilimanjaro','lindi','manyara','mara','mbeya','morogoro','mtwara','mwanza','njombe','pwani','rukwa','ruvuma','shinyanga','simiyu','singida','songwe','tabora','tanga'];
+        const retiredHasRegion = REGIONS.some((r) => slug.includes(r));
+        const candHasRegion = REGIONS.some((r) => c.slug.includes(r));
+        const regionPenalty = !retiredHasRegion && candHasRegion ? -4 : 0;
+        const score = inter + slugInter * 3 + sameYear + regionPenalty + c.wordCount / 100000;
+        if (!best || score > best.score) best = { slug: c.slug, score };
+      }
+      if (best && best.score > 1) permanentRedirect(`/learn/${best.slug}`);
+    }
+    notFound();
+  }
 
   const canonicalSlug = normalizeSlug(slug);
   if (canonicalSlug !== slug) permanentRedirect(`/learn/${canonicalSlug}`);
@@ -125,7 +157,11 @@ export default async function LearnArticlePage({ params }: Params) {
 
         <div
           className="learn-prose max-w-none text-gray-700"
-          dangerouslySetInnerHTML={{ __html: article.body }}
+          dangerouslySetInnerHTML={{
+            __html: article.body
+              .replace(/<table/gi, '<div class="learn-table-wrap"><table')
+              .replace(/<\/table>/gi, '</table></div>'),
+          }}
         />
 
         {faqs.length > 0 && (
