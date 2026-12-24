@@ -1,23 +1,15 @@
-'use client';
-
-import { useEffect, useRef } from 'react';
 import Link from 'next/link';
 import type { CvCountry, CvLocale } from '@/lib/cv/countries';
 import { cvUi } from '@/lib/cv/locales';
 import { CV_TOOLS, cvToolUrl, type CvTool } from '@/lib/cv/urls';
 import { CV_TOOL_ICONS } from './CvShell';
-import { useCvClientPreference } from './CvSwitcher';
 
 /**
- * Tool navigation bar for every CV page: a sticky, bordered strip with one
- * pill per tool (icon + label) in a single horizontally scrollable row, so
- * the stuck bar stays one row tall (~60px) on every screen size and never
- * covers more than a thin band of the content below it.
- *
- * Without props it reads the selection on the client and renders nothing until
- * a country is known (path, ?country= or cv-pref cookie), so it never links to
- * a guessed country. Pass `country`/`locale`/`current` to render it on a page
- * that already knows them.
+ * Tool navigation bar for every CV page: plain server-rendered links so every
+ * pill works immediately on slow connections, before any JS hydrates.
+ * When country/locale are passed (most pages) the active pill is highlighted
+ * server-side; when omitted (hub + a few tools) a tiny inline script highlights
+ * the active pill after hydration without gating navigation.
  */
 export function CvToolNav({
   country: countryProp,
@@ -27,46 +19,36 @@ export function CvToolNav({
 }: {
   country?: CvCountry;
   locale?: CvLocale;
-  /** Active tool slug, for highlighting. Defaults to the tool in the URL path. */
   current?: CvTool;
   className?: string;
 }) {
-  const { pathname, country, effectiveCountry, effectiveLocale } = useCvClientPreference();
-  const activeCountry = countryProp ?? effectiveCountry;
-  const locale = localeProp ?? effectiveLocale;
-  const ui = cvUi(locale);
-  const activeTool = current ?? pathname.split('/')[3];
+  const fallbackCountry: CvCountry = countryProp ?? 'tz';
+  const fallbackLocale: CvLocale = localeProp ?? 'sw';
+  // Always use English tool labels for server-rendered fallback pills when no locale is passed;
+  // the inline script rewires hrefs to the visitor's cookie/path locale pre-hydration.
+  const ui = cvUi(localeProp ?? 'en');
+  const activeTool = current;
 
-  // Single-row scrollable bar: keep the active pill visible without scrolling the page.
-  const listRef = useRef<HTMLUListElement>(null);
-  useEffect(() => {
-    const list = listRef.current;
-    const activeLink = list?.querySelector<HTMLElement>('[aria-current="page"]');
-    if (!list || !activeLink) return;
-    const left = activeLink.getBoundingClientRect().left - list.getBoundingClientRect().left + list.scrollLeft - 12;
-    list.scrollTo({ left: Math.max(0, left) });
-  }, [activeTool]);
-
-  if (!countryProp && !country) return null;
+  const autoScript = countryProp && localeProp ? '' : `(function(){function init(){var c=(document.cookie.match(/(?:^|; )cv-pref=([^;]*)/)||[])[1]||'';var parts=c.split('|'),ct='',lc='';for(var i=0;i<parts.length;i++){if(parts[i].indexOf('c=')===0)ct=parts[i].slice(2);if(parts[i].indexOf('l=')===0)lc=parts[i].slice(2);}var p=location.pathname.split('/');if(!ct&&p[1]==='cv'&&p[2])ct=p[2];if(!ct)ct='tz';if(!lc)lc=ct==='tz'?'sw':'en';var seg=p[3]||'';var nav=document.getElementById('cv-tool-nav');if(!nav||!nav.dataset.zvAuto){nav.dataset.zvAuto='1';nav.querySelectorAll('a[data-tool]').forEach(function(a){var tool=a.getAttribute('data-tool');var params=new URLSearchParams(location.search);params.set('lang',lc);var prefix='/cv/'+ct+'/';a.href=prefix+tool+'?'+params.toString();if(tool===seg)a.setAttribute('aria-current','page');});}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init);}else{init();}})();`;
 
   return (
     <nav
+      id="cv-tool-nav"
       aria-label={ui.toolNav.label}
-      className={`sticky top-16 z-30 rounded-2xl border border-[#ecd8e1] bg-white/95 px-2 py-2 shadow-[0_2px_10px_rgba(92,6,50,0.06)] backdrop-blur sm:px-3 ${className}`}
+      className={`sticky top-16 z-30 -mx-4 border-y border-[#ecd8e1] bg-white/95 px-4 py-2.5 shadow-[0_2px_10px_rgba(92,6,50,0.06)] backdrop-blur sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8 ${className}`}
     >
-      <ul
-        ref={listRef}
-        className="flex flex-nowrap items-center gap-1.5 overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-      >
+      <script dangerouslySetInnerHTML={{ __html: autoScript }} />
+      <ul className="flex flex-nowrap items-center gap-1.5 overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {CV_TOOLS.map((tool) => {
           const active = activeTool === tool;
           const Icon = CV_TOOL_ICONS[tool];
           return (
             <li key={tool} className="shrink-0">
               <Link
-                href={cvToolUrl(activeCountry, tool, locale)}
+                href={cvToolUrl(fallbackCountry, tool, fallbackLocale)}
+                data-tool={tool}
                 aria-current={active ? 'page' : undefined}
-                className={`inline-flex min-h-10 cursor-pointer touch-manipulation items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
+                className={`inline-flex min-h-10 cursor-pointer touch-manipulation items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-semibold transition sm:text-sm ${
                   active
                     ? 'border-[#5c0632] bg-[#5c0632] text-white shadow-sm'
                     : 'border-[#dcc3cf] bg-white text-[#3a2030] hover:border-[#c8a45c] hover:bg-[#fbf2f5] hover:text-[#5c0632]'

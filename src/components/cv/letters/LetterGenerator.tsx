@@ -15,13 +15,6 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from '@/components/ui/select';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { toast } from '@/components/ui/sonner';
 import { CvPremiumBadge } from '@/components/cv/CvPremiumBadge';
@@ -244,25 +237,22 @@ export default function LetterGenerator({
               <CardTitle className="text-base">{ui.headings.type}</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4">
-              <Select
+              <select
+                aria-label={ui.headings.type}
                 value={typeKey}
-                onValueChange={(v) => {
-                  setTypeKey(v);
+                onChange={(e) => {
+                  setTypeKey(e.target.value);
                   setVariant(0);
                   setSubjectIdx(0);
                 }}
+                className="h-10 w-full rounded-lg border border-[#dcc3cf] bg-white px-3 text-sm font-medium text-[#3a2030] focus:border-[#5c0632] focus:outline-none"
               >
-                <SelectTrigger>
-                  <SelectValue />
-                </SelectTrigger>
-                <SelectContent>
-                  {typeMap.map((t) => (
-                    <SelectItem key={t.key} value={t.key}>
-                      {t.label}
-                    </SelectItem>
-                  ))}
-                </SelectContent>
-              </Select>
+                {typeMap.map((t) => (
+                  <option key={t.key} value={t.key}>
+                    {t.label}
+                  </option>
+                ))}
+              </select>
 
               {entry && (
                 <div className="grid grid-cols-2 gap-2">
