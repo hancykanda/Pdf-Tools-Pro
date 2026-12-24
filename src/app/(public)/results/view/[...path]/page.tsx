@@ -54,7 +54,7 @@ async function fetchResultHtml(rel: string): Promise<string | null> {
       const res = await fetch(`${R2_BASE}/${cand}`, {
         headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ZevPdfResultsViewer/1.0)' },
         signal: AbortSignal.timeout(20000),
-        cache: 'no-store',
+        next: { revalidate: 86400 },
       });
       if (!res.ok) continue;
       const buf = Buffer.from(await res.arrayBuffer());
@@ -115,18 +115,25 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
 
   const shadowContent = `<template shadowrootmode="open"><style>${parsed.styles}
 :host{display:block}
-.zv-result-doc{background:${parsed.bgColor};color:${parsed.textColor};padding:14px 16px;overflow-x:auto}
+.zv-result-doc{background:${parsed.bgColor};color:${parsed.textColor};padding:14px 16px;min-width:0}
+.zv-result-doc table{min-width:640px}
+.zv-result-doc table:has(tbody td:nth-child(5)){min-width:900px}
+.zv-result-doc table:has(tbody td:nth-child(5)) td:last-child{min-width:450px}
+.zv-result-doc td,.zv-result-doc th{padding:4px 6px;vertical-align:middle}
+@media (max-width:640px){.zv-result-doc{padding:8px}}
+@media print{@media print{.zv-result-doc table{min-width:0 !important;width:100% !important}.zv-result-doc table td:last-child{min-width:0 !important}}}
 .zv-result-doc a{color:${parsed.linkColor}}
 .zv-result-doc a:visited{color:${parsed.vlinkColor}}
 </style><div class="zv-result-doc">${parsed.bodyInner}</div></template>`;
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-3 py-5 sm:px-6 lg:px-8">
+    <div className="mx-auto w-full min-w-0 max-w-6xl px-2 py-4 sm:px-6 sm:py-5 lg:px-8">
       <style>{`
         @media print {
           header, footer, nav, .zv-no-print { display: none !important; }
           body { background: #fff !important; }
           .zv-result-wrap { overflow: visible !important; }
+          button[aria-label="Scroll back to top"] { display: none !important; }
         }
         @page { size: A4 landscape; margin: 10mm; }
       `}</style>
@@ -150,13 +157,14 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
         <PrintButton />
       </div>
 
-      <p className="zv-no-print mb-3 text-xs text-gray-500">
+      <p className="zv-no-print mb-2 text-xs font-semibold text-[#8a6b7b] sm:hidden">Sogeza kulia kuona zaidi →</p>
+      <p className="zv-no-print mb-3 hidden text-xs text-gray-500 sm:block">
         Official NECTA result page shown exactly as published, mirrored verbatim on ZevPdf. Verify certificates with NECTA or your school.
       </p>
 
       {/* Verbatim result inside Shadow DOM */}
       <div
-        className="zv-result-wrap overflow-x-auto rounded-xl border border-[#ecd8e1] bg-white shadow-sm"
+        className="zv-result-wrap w-full min-w-0 max-w-full overflow-x-auto rounded-xl border border-[#ecd8e1] bg-white shadow-sm"
         dangerouslySetInnerHTML={{ __html: shadowContent }}
       />
       <script
