@@ -168,28 +168,34 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
       />
 
       {/* Related links (hidden in print) */}
-      <section className="zv-no-print mt-8">
-        <div className="mb-4 border-b-2 border-[#c8a45c] pb-3">
-          <h2 className="font-display text-xl font-extrabold text-[#450425] sm:text-2xl">More on ZevPdf</h2>
-          <p className="mt-1 text-sm text-gray-500">Everything you need beyond these results — prepare, apply and progress.</p>
+      <section className="zv-no-print mt-10">
+        <div className="mb-5 flex items-end justify-between gap-4 border-b border-[#ecd8e1] pb-4">
+          <div>
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#b08d9e]">Explore ZevPdf</p>
+            <h2 className="mt-1 font-display text-xl font-extrabold text-[#450425] sm:text-2xl">More on ZevPdf</h2>
+            <p className="mt-1 text-sm text-gray-500">Beyond these results — prepare, apply and progress.</p>
+          </div>
+          <Link href="/results" className="hidden shrink-0 items-center gap-1 text-sm font-bold text-[#5c0632] hover:underline sm:inline-flex">
+            All results <ArrowLeft className="h-4 w-4 rotate-180" aria-hidden="true" />
+          </Link>
         </div>
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
           {[
             { href: '/results', icon: Trophy, title: 'All NECTA Results', desc: '2020–2026 by exam and year' },
             { href: '/results/standard-4', icon: GraduationCap, title: 'Standard 4 Browser', desc: 'SFNA by region and district' },
             { href: '/results/form-2', icon: GraduationCap, title: 'Form 2 Browser', desc: 'FTNA by region and district' },
-            { href: '/tools', icon: Wrench, title: 'Free PDF Tools', desc: '33 tools: merge, compress, convert' },
+            { href: '/tools', icon: Wrench, title: 'Free PDF Tools', desc: 'Merge, compress & convert — 33 tools' },
             { href: '/cv', icon: FileText, title: 'CV Suite', desc: 'CVs, letters, emails & checklists' },
             { href: '/schools', icon: School, title: 'Schools Directory', desc: 'Schools across Tanzania' },
-            { href: '/jobs', icon: Briefcase, title: 'Daily Jobs', desc: 'Fresh vacancies from official portals' },
+            { href: '/jobs', icon: Briefcase, title: 'Daily Jobs', desc: 'Fresh vacancies, official portals' },
             { href: '/past-papers', icon: BookOpen, title: 'Past Papers', desc: 'NECTA papers with answers' },
           ].map(({ href, icon: Icon, title, desc }) => (
-            <Link key={href} href={href} className="group flex items-start gap-3 rounded-2xl border border-[#ecd8e1] bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-[#c8a45c] hover:shadow-md">
-              <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#5c0632] text-[#f3d9a4] ring-1 ring-[#c8a45c]/60">
-                <Icon className="h-5 w-5" aria-hidden="true" />
+            <Link key={href} href={href} className="group flex items-center gap-3 rounded-xl border border-[#f0e2e9] bg-white px-4 py-3.5 transition hover:border-[#c8a45c] hover:shadow-sm">
+              <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#fbf2f5] text-[#5c0632] ring-1 ring-[#ecd8e1] transition group-hover:bg-[#5c0632] group-hover:text-[#f3d9a4]">
+                <Icon className="h-4.5 w-4.5" aria-hidden="true" />
               </span>
-              <span>
-                <strong className="block text-sm font-bold text-[#450425]">{title}</strong>
+              <span className="min-w-0">
+                <strong className="block text-sm font-bold leading-tight text-[#450425]">{title}</strong>
                 <span className="mt-0.5 block text-xs leading-relaxed text-gray-500">{desc}</span>
               </span>
             </Link>
