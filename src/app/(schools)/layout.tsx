@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import SiteHeader from '@/components/layout/SiteHeader';
 import { SiteFooter } from '@/components/layout/SiteFooter';
+import TrendingSlider from '@/components/layout/TrendingSlider';
 import { BrandingProvider } from '@/components/layout/Branding';
 import { getSiteBranding } from '@/lib/settings';
 import { pageMetadata } from '@/lib/seo';
@@ -22,6 +23,7 @@ export default async function SchoolsLayout({ children }: { children: React.Reac
         <SiteHeader />
         <main className="flex-grow">{children}</main>
         <SiteFooter />
+        <TrendingSlider />
       </div>
     </BrandingProvider>
   );
