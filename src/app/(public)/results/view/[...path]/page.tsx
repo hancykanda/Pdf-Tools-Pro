@@ -112,7 +112,6 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
   const parsed = await readResult(rel);
   if (!parsed) notFound();
 
-  const docHtml = `<!DOCTYPE html><html><head><meta charset="windows-1252"><title>${parsed.title}</title><style>${parsed.styles}</style></head><body bgcolor="${parsed.bgColor}" text="${parsed.textColor}" link="${parsed.linkColor}" vlink="${parsed.vlinkColor}">${parsed.bodyInner}</body></html>`;
   const pdfName = `${rel.split('/').filter(Boolean).slice(-2).join('-').replace(/\.htm(l)?$/i, '') || 'necta-results'}.pdf`;
 
   const shadowContent = `<template shadowrootmode="open"><style>${parsed.styles}
@@ -198,8 +197,8 @@ export default async function ResultViewerPage({ params }: { params: Promise<{ p
         </div>
       </section>
 
-      <script dangerouslySetInnerHTML={{ __html: `window.__ZV_DOC__=${JSON.stringify(docHtml)};window.__ZV_NAME__=${JSON.stringify(pdfName)};` }} />
-      <script src="/js/viewer-download.js" defer />
+      <script dangerouslySetInnerHTML={{ __html: `window.__ZV_PATH__=${JSON.stringify(rel)};window.__ZV_NAME__=${JSON.stringify(pdfName)};` }} />
+      <script src="/js/viewer-download.js?v=3" defer />
     </div>
   );
 }
