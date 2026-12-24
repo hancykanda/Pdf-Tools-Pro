@@ -1,9 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import fs from 'node:fs/promises';
-import path from 'node:path';
-import zlib from 'node:zlib';
 import { ArrowLeft, Home } from 'lucide-react';
 import { PrintButton } from './PrintButton';
 import { pageMetadata } from '@/lib/seo';
@@ -24,7 +21,7 @@ import { pageMetadata } from '@/lib/seo';
  */
 export const dynamic = 'force-dynamic';
 
-const ROOT = '/www/wwwroot/zevpdf.com/public/exam-results';
+const R2_BASE = 'https://cdn.zevpdf.com/exam-results';
 
 type ParsedResult = {
   title: string;
@@ -44,19 +41,34 @@ function parseAttrs(tag: string): Record<string, string> {
   return out;
 }
 
-async function readResult(rel: string): Promise<ParsedResult | null> {
-  const full = path.resolve(ROOT, rel);
-  if (!full.startsWith(ROOT)) return null;
-  if (!/\.(htm|html)$/i.test(rel)) return null;
-
-  let buf: Buffer | null = null;
-  try {
-    buf = zlib.gunzipSync(await fs.readFile(`${full}.gz`));
-  } catch {
-    try { buf = await fs.readFile(full); } catch { return null; }
+async function fetchResultHtml(rel: string): Promise<string | null> {
+  const segs = rel.split('/');
+  const candidates = [
+    rel,
+    rel.replace(/\/results\/results\//, '/results/'),
+    segs.length > 2 ? `${segs[0]}/${segs[segs.length - 1]}` : '',
+    segs.length > 2 ? `${segs[0]}/results/${segs[segs.length - 1]}` : '',
+  ].filter((v, i, a) => v && a.indexOf(v) === i);
+  for (const cand of candidates) {
+    try {
+      const res = await fetch(`${R2_BASE}/${cand}`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ZevPdfResultsViewer/1.0)' },
+        signal: AbortSignal.timeout(20000),
+        cache: 'no-store',
+      });
+      if (!res.ok) continue;
+      const buf = Buffer.from(await res.arrayBuffer());
+      if (buf.length === 0) continue;
+      return new TextDecoder('windows-1252').decode(buf);
+    } catch { /* try next candidate */ }
   }
-  // NECTA publishes these pages in windows-1252.
-  const html = new TextDecoder('windows-1252').decode(buf);
+  return null;
+}
+
+async function readResult(rel: string): Promise<ParsedResult | null> {
+  if (!/\.(htm|html)$/i.test(rel)) return null;
+  const html = await fetchResultHtml(rel);
+  if (!html) return null;
 
   const titleMatch = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
   const title = titleMatch ? titleMatch[1].replace(/\s+/g, ' ').trim() : 'NECTA Exam Results';
