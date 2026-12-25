@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import { Providers } from '@/components/providers';
+import AnalyticsPageView from '@/components/layout/AnalyticsPageView';
 import { inter } from './fonts';
 import './globals.css';
 
@@ -133,6 +134,7 @@ gtag('js', new Date());
 gtag('config', 'G-Q31ZXPPEC1');`,
             }}
           />
+          <AnalyticsPageView />
           {children}
         </body>
       </html>
